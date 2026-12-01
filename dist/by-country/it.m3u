@@ -65,6 +65,8 @@ https://d3k8wzt41aflvx.cloudfront.net/RAIP/Live.m3u8
 https://streamcdnr6-dddfac816632463dac50b21109dc1bb3.msvdn.net/live/S58803518/OOZape6Nxp4H/playlist.m3u8
 #EXTINF:-1 tvg-id="12TVParma.it@SD" tvg-name="12 TV Parma" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/mBYxWOg.png",12 TV Parma
 https://5929b138b139d.streamlock.net/12TVParma/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="50Canale.it@SD" tvg-name="50 Canale" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/D3OTRzf.png",50 Canale
+https://load-balancer.azotosolutions.com/cdnedge37/canale50/playlist.m3u8
 #EXTINF:-1 tvg-id="51RadioTV.it@SD" tvg-name="51 Radio TV" group-title="Other broadcasters" tvg-logo="https://www.51news.it/images/loghi/logo_tv_radio_51news.png",51 Radio TV
 http://wms.shared.streamshow.it/canale51/canale51/playlist.m3u8
 #EXTINF:-1 tvg-id="7080TV.it@SD" tvg-name="70-80 TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/y4kNV3Q.png",70-80 TV
@@ -415,5 +417,3 @@ http://fms.tvavicenza.it:1935/live/diretta_1/playlist.m3u8
 https://umbriatv.stream.rubidia.it:8083/live/umbriatv/playlist.m3u8
 #EXTINF:-1 tvg-id="UniNettunoUniversityTV.it@SD" tvg-name="UniNettuno University TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/c9So8nf.png",UniNettuno University TV
 https://stream6-rai-it.akamaized.net/live/uninettuno/playlist.m3u8
-#EXTINF:-1 tvg-id="Value24TV.it@SD" tvg-name="Value 24 TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/FdEyI96.png",Value 24 TV
-https://5f22d76e220e1.streamlock.net/canale1/canale1/playlist.m3u8

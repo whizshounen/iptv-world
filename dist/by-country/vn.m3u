@@ -16,6 +16,7 @@ https://freem3u.xyz/api/live/play.m3u8?vid=9
 #EXTINF:-1 tvg-id="HTV5.vn@HD" tvg-name="HTV5" group-title="HTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c3/HTV5_Bchannel.png",HTV5
 https://freem3u.xyz/api/live/play.m3u8?vid=151
 #EXTINF:-1 tvg-id="HTV7.vn@SD" tvg-name="HTV7" group-title="HTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c0/HTV7_logo.webp",HTV7
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://dethich.pw/htv7/index.m3u8
 #EXTINF:-1 tvg-id="HTV9.vn@SD" tvg-name="HTV9" group-title="HTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bf/HTV9_logo.webp",HTV9
 https://freem3u.xyz/api/live/play.m3u8?vid=194
@@ -125,10 +126,17 @@ https://freem3u.xyz/api/live/play.m3u8?vid=136
 https://vmttv.dpdns.org/tv360?id=175
 #EXTINF:-1 tvg-id="ONStyleTV.vn@SD" tvg-name="ON Style TV" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/JFw65Mtk/IMG-2529.webp",ON Style TV
 https://freem3u.xyz/api/live/play.m3u8?vid=184
+#EXTINF:-1 tvg-id="ONVFamily.vn@SD" tvg-name="ON VFamily" group-title="Other broadcasters" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/VTVCab20%20-%20ON%20VFamily.png",ON VFamily
+https://vmttv.dpdns.org/tv360?id=187
 #EXTINF:-1 tvg-id="QPVN.vn@HD" tvg-name="QPVN" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/GQO7UNu.png",QPVN
 https://qpvn.vn/live/qpvn/master.m3u8
 #EXTINF:-1 tvg-id="QuangNamTV.vn@SD" tvg-name="Quang Nam TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/uWiOoVg.png",Quang Nam TV
 https://freem3u.xyz/api/live/play.m3u8?vid=80
+#EXTINF:-1 tvg-id="SCTV12.vn@SD" tvg-name="SCTV12" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/5pDFkH0.png",SCTV12
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv12/master.m3u8
+#EXTINF:-1 tvg-id="SCTV20.vn@SD" tvg-name="SCTV20" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/7ABZhfZ.png",SCTV20
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv20/master.m3u8
 #EXTINF:-1 tvg-id="TayNinhTV.vn@SD" tvg-name="Tay Ninh TV" group-title="Other broadcasters" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/Logo%20kh%C3%A1c/TTV11%20-%20Truy%E1%BB%81n%20h%C3%ACnh%20T%C3%A2y%20Ninh%20HD/TTV11%20-%20Truy%E1%BB%81n%20h%C3%ACnh%20T%C3%A2y%20Ninh.png",Tay Ninh TV
 https://live-hq.evgcdn.net/live/2851dc2c9af68834814a89e61db0faee561/chunklist.m3u8
 #EXTINF:-1 tvg-id="TeaTV.vn@SD" tvg-name="Tea TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/WorbnyD.jpg",Tea TV
