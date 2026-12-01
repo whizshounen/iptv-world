@@ -1,65 +1,38 @@
-# IPTV World — tested streams, broadcaster groups, automatic healing
+# IPTV World
 
-A worldwide M3U assembled from the selected public channel lists. The cloud job
-rechecks streams every three hours and publishes only channels whose playlist
-manifest **and a real media segment** respond. A successful HTTP status alone is
-not counted as live.
+A self-healing M3U catalog of public streams grouped by **country → broadcaster brand**. Import the [world playlist](https://raw.githubusercontent.com/whizshounen/iptv-world/main/dist/world.m3u) into an IPTV player such as VLC or IPTVnator:
 
-## Playlists
-
-**Broadcaster/brand groups** (load this in IPTVnator):
-
-```
+```text
 https://raw.githubusercontent.com/whizshounen/iptv-world/main/dist/world.m3u
 ```
 
-Groups recognized brands as `Brand · BBC`, `Brand · Astro`, `Brand · ESPN`,
-and so on. Unknown channels keep their source category rather than being
-misclassified. There are also one-file-per-group playlists in `dist/by-group/`.
+M3U has a flat group field, so the world playlist shows labels like `Malaysia > RTM`. In a **country playlist**, groups show only the brand. For example: [Malaysia](https://raw.githubusercontent.com/whizshounen/iptv-world/main/dist/by-country/my.m3u), [United Kingdom](https://raw.githubusercontent.com/whizshounen/iptv-world/main/dist/by-country/uk.m3u), [United States](https://raw.githubusercontent.com/whizshounen/iptv-world/main/dist/by-country/us.m3u).
 
-**Genre/category view** (preserves source tags like News, Sports, Movies):
+- [Country and brand index](dist/index.json): country playlist paths and brand counts.
+- [Health report](dist/stats.json): last successful check, coverage, probe counts, failovers and playback audit.
+- Country means the broadcaster's home country or territory in the upstream catalog, not where a stream can be watched. Channels without a known network appear under `Other broadcasters`. Distinct regional, language and timeshift feeds stay separate; technical SD/HD variants compete for one slot.
 
-```
-https://raw.githubusercontent.com/whizshounen/iptv-world/main/dist/world-by-category.m3u
-```
+## How it heals
 
-**Live audit stats:**
+1. Refresh the public [IPTV-Org index](https://iptv-org.github.io/iptv/index.m3u) and its channel, country and stream metadata. The stream API contributes alternate URLs for known feeds; the published playlist is never imported as a source.
+2. Probe HLS/DASH through to recognizable media segments, or check the bytes of a direct stream. An HTTP 200, an HTML page, or a manifest alone is not enough. Preserve supported User-Agent and Referer options used to verify playback.
+3. Keep a working primary to avoid unnecessary churn. If it fails, switch to a verified mirror. A bounded state pool retains known candidates across upstream outages and revisits unresponsive hosts with rotating samples.
+4. Recheck a random sample of the selected playback profiles. If fewer than 90% pass, the new catalog is empty, global coverage falls below 78% of the prior release, or a country with at least 30 feeds falls below 55%, keep the last release and mark the run failed. Check the [Actions run](https://github.com/whizshounen/iptv-world/actions/workflows/self-heal.yml) for the hold reason.
 
-```
-https://raw.githubusercontent.com/whizshounen/iptv-world/main/dist/stats.json
-```
+GitHub Actions targets a three-hour cadence. Scheduled runs can be delayed by GitHub. A successful run publishes the complete release in a normal Git commit; a failed or stale run cannot overwrite it.
 
-## Healing and quality checks
+## Scope
 
-- Sources are refreshed every run; URLs from earlier runs are retained in the
-gzipped `state.json.gz` mirror pool.
-- A stream counts as live only after an HTTP response and at least one media
-segment is fetched: HLS master → media playlist → segment; DASH MPD → segment;
-raw media → non-error media bytes.
-- Broken candidates are excluded. The next candidate for that channel is
-promoted automatically. A later recovery can be recognized because old
-candidates are persisted.
-- The build checks all candidate URLs in parallel, with provider-specific UA
-fallbacks and host-level circuit breakers.
-- A random audit can be run with `python3 verify.py dist/world.m3u 100`.
-- GitHub Actions runs every three hours and on builder/workflow changes. It
-folds its own generated commits so playlist history does not grow forever.
+No community reseller bundles, account URLs, DRM license directives, or unclassified source dumps. Only catalog-backed, non-adult, non-retired feeds with supported public HTTP(S) streams are eligible. We do not bypass login, regional restrictions or DRM. A stream checked from the runner may still be geo-blocked locally, off air, encrypted or incompatible with a particular player. Media signature checks are not a full decode or a guarantee of stream rights or uptime.
 
-## Sources
+The old genre view and generated `by-group/` files are replaced by `by-country/`; the `dist/world.m3u` URL is unchanged.
 
-Current inputs include `iptv-org`'s worldwide playlist and public channel
-lists from the four named community repositories. A separate file in one repo
-contained shared access credentials, so that file is deliberately excluded from
-the public build/state. These lists are not guarantees of channel rights or
-regional availability. Geo-blocking and provider-side changes can
-still prevent playback from a particular viewer's location.
-
-## Run locally
+## Run and test
 
 ```bash
-THREADS=250 python3 build.py
-python3 verify.py dist/world.m3u 100
+python3 -m unittest discover -s tests -v
+python3 build.py --root /tmp/iptv-preview --threads 120
+python3 verify.py /tmp/iptv-preview/dist/world.m3u 100
 ```
 
-The playlist reports the number confirmed from the GitHub runner's network;
-that may differ from what works on a viewer's ISP or in their country.
+Requires Python 3.12+ and no third-party packages. `--root` keeps the preview's candidate state and outputs apart from the checkout. Run without it to rebuild `dist/` and `state.json.gz` locally. The tests cover primary failure, cached mirror failover during upstream loss, rejection of a bad release, and recovery after the outage.

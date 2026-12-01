@@ -1,42 +1,188 @@
+import gzip
+import json
+from collections import Counter
+from pathlib import Path
+from tempfile import TemporaryDirectory
 import unittest
+from unittest.mock import patch
+
 import build
+import catalog
+import probes
+
+NOW = 1_795_000_000
+PRIMARY = 'https://streams.example.net/main.m3u8'
+MIRROR = 'https://backup.example.net/main.m3u8'
+SINGAPORE = 'https://streams.example.net/cna.m3u8'
+BAD = 'https://bad.example.net/live.m3u8'
+REF = 'https://watch.example.net/'
 
 
-class BuilderTests(unittest.TestCase):
-    def test_known_broadcaster_brand_groups(self):
-        self.assertEqual(build.brand_for("BBC World News"), "BBC")
-        self.assertEqual(build.brand_for("Astro Ria"), "Astro")
-        self.assertEqual(build.brand_for("National Geographic Wild"), "National Geographic")
-        self.assertEqual(build.brand_for("ESPN 2"), "ESPN")
-
-    def test_unknown_channel_is_not_guessed(self):
-        self.assertEqual(build.brand_for("Township Community Television"), "")
-
-    def test_m3u_parser_preserves_options_and_url(self):
-        source = '''#EXTM3U\n#EXTINF:-1 tvg-id="bbc" group-title="News",BBC News\n#EXTVLCOPT:http-user-agent=TestAgent\nhttps://example.test/live.m3u8\n'''
-        result = build.parse(source, "test")
-        self.assertEqual(len(result), 1)
-        self.assertEqual(result[0]["group"], "News")
-        self.assertEqual(result[0]["name"], "BBC News")
-        self.assertEqual(result[0]["opts"], ["#EXTVLCOPT:http-user-agent=TestAgent"])
-
-    def test_dash_template_resolves_representation_and_sequence(self):
-        mpd = b'''<MPD xmlns="urn:mpeg:dash:schema:mpd:2011"><Period><AdaptationSet>
-        <SegmentTemplate media="chunk-$RepresentationID$-$Number%05d$.m4s" startNumber="42"/>
-        <Representation id="video" bandwidth="800000"/>
-        </AdaptationSet></Period></MPD>'''
-        urls = list(build.dash_segment_urls(mpd, "https://cdn.test/channel/manifest.mpd"))
-        self.assertEqual(urls[0], "https://cdn.test/channel/chunk-video-00042.m4s")
-
-    def test_credential_urls_are_never_republished(self):
-        self.assertFalse(build.safe_candidate_url("http://user:pass@example.test/live.m3u8"))
-        self.assertFalse(build.safe_candidate_url("http://103.196.177.230:80/user/pass/12.m3u8", "prev"))
-        self.assertFalse(build.safe_candidate_url("https://example.test/channel", "adg-roch"))
-        self.assertTrue(build.safe_candidate_url("https://example.test/live.m3u8", "iptv-org"))
-
-    def test_html_error_page_is_not_media(self):
-        self.assertFalse(build.media_payload(b"<html><body>blocked</body></html>" + b" " * 200, "text/html"))
+def primary_index(url=PRIMARY):
+    return ('TV1.my', 'HD', url, None, REF, '', 'TV1 (720p)')
 
 
-if __name__ == "__main__":
+def mirror(url=MIRROR):
+    return dict(channel='TV1.my', feed='SD', url=url, user_agent='TestAgent', referrer=REF)
+
+
+def sources(index=None, mirrors=None):
+    return {
+        'index': index if index is not None else [primary_index(),
+                  ('CNA.sg', 'East', SINGAPORE, None, None, '', 'CNA East')],
+        'channels': [dict(id='TV1.my', name='TV1 (Malaysia)', country='MY'),
+                     dict(id='CNA.sg', name='CNA, Asia', country='SG', network='Mediacorp'),
+                     dict(id='Closed.my', name='Closed', country='MY', closed='2021-01-01'),
+                     dict(id='Adult.sg', name='Adult', country='SG', is_nsfw=True)],
+        'countries': [dict(code='MY', name='Malaysia'), dict(code='SG', name='Singapore')],
+        'mirrors': mirrors if mirrors is not None else [mirror()],
+    }
+
+
+class CatalogTests(unittest.TestCase):
+    def test_parse_names_with_commas_and_allow_only_playback_options(self):
+        payload = ('\ufeff#EXTM3U\n#EXTINF:-1 tvg-id="X.us" tvg-name="Name, Inc.",Channel, Inc.\n'
+                   '#KODIPROP:inputstream.adaptive.license_key=omit\n'
+                   '#EXTVLCOPT:http-user-agent=TestAgent\n#EXTVLCOPT:http-referrer=https://site.example/\n'
+                   'https://tv.example/live.m3u8\n')
+        [entry] = list(catalog.parse(payload))
+        self.assertEqual(entry['name'], 'Channel, Inc.')
+        self.assertEqual(entry['tvg-id'], 'X.us')
+        self.assertEqual(entry['agent'], 'TestAgent')
+        self.assertEqual(entry['referrer'], 'https://site.example/')
+        self.assertFalse(any('omit' in value for value in entry.values()))
+
+    def test_public_playback_url_policy(self):
+        for url in ('http://user:pass@example.test/a', 'https://example.test/live/account/pass/1.m3u8',
+                    'http://103.196.177.230/some/path', 'https://example.test/?password=secret',
+                    'http://127.0.0.1/a', 'http://169.254.169.254/a', 'http://[::1]/a',
+                    'https://printer.local/feeds', 'https://example.net:99999/',
+                    'rtsp://example.test/channel', 'https://example.test/\nheader'):
+            with self.subTest(url=url):
+                self.assertFalse(catalog.candidate_url(url))
+        self.assertTrue(catalog.candidate_url('https://example.test/live.m3u8'))
+
+    def test_feed_identity_does_not_merge_different_markets_or_countries(self):
+        self.assertEqual(catalog.feed_key('BBCNews.uk', 'HD'), catalog.feed_key('BBCNews.uk', 'SD'))
+        self.assertNotEqual(catalog.feed_key('BBCNews.uk', 'US'), catalog.feed_key('BBCNews.uk', 'SD'))
+        self.assertNotEqual(catalog.feed_key('BBCNews.uk', 'SD'), catalog.feed_key('BBCNews.us', 'SD'))
+        self.assertEqual(catalog.feed_key('100.astro', 'SD'), '')
+
+    def test_brand_uses_explicit_metadata_not_incidental_name_words(self):
+        self.assertEqual(catalog.brand_for('News24', 'BBC Television'), 'BBC')
+        self.assertEqual(catalog.brand_for('Township Fox Hunting'), 'Other broadcasters')
+        self.assertEqual(catalog.brand_for('Colors of Wood', 'Independent'), 'Other broadcasters')
+
+
+class HealTests(unittest.TestCase):
+    def test_curated_sources_and_mirror_scope(self):
+        s = sources(mirrors=[mirror(), mirror(BAD) | {'feed': 'East'}, mirror(BAD) | {'channel': None}])
+        s['index'] += [('Closed.my', 'SD', BAD, None, None, '', ''),
+                       ('Adult.sg', 'SD', BAD, None, None, '', ''),
+                       ('Invalid.my', 'SD', BAD, None, None, '', '')]
+        pool, countries, excluded = build.assemble({}, s, NOW)
+        self.assertEqual(set(pool), {'tv1.my', 'cna.sg@east'})
+        self.assertEqual(set(pool['tv1.my']['cands']), {PRIMARY, MIRROR})
+        self.assertEqual(pool['tv1.my']['meta']['brand'], 'RTM')
+        self.assertEqual(countries['MY'], 'Malaysia')
+        self.assertEqual(excluded, 3)
+
+    def test_migrates_only_attributed_live_history(self):
+        trusted = 'https://old.example.net/public.m3u8'
+        state = dict(version=3, channels={'one': dict(tvg_id='TV1.my@SD', live=[trusted, BAD], cands={
+            trusted: dict(src='iptv-org', opts=[]), BAD: dict(src='prev', opts=[]),
+        })})
+        pool, _, _ = build.assemble(state, sources(), NOW)
+        self.assertEqual(set(pool['tv1.my']['cands']), {PRIMARY, MIRROR, trusted})
+
+    def test_historical_mirrors_expire_and_pool_is_bounded(self):
+        many = [mirror(f'https://mirror{i}.example.net/live.m3u8') for i in range(20)]
+        pool, countries, _ = build.assemble({}, sources(mirrors=many), NOW)
+        self.assertEqual(len(pool['tv1.my']['cands']), build.MIRROR_LIMIT)
+        state = dict(version=4, countries=countries, feeds=pool)
+        next_pool, _, _ = build.assemble(state, sources(mirrors=[]), NOW + build.HISTORY_TTL + 1)
+        self.assertEqual(set(next_pool['tv1.my']['cands']), {PRIMARY})
+
+    def test_duplicate_url_keeps_other_channels_with_working_alternate(self):
+        s = sources(index=[primary_index(), ('CNA.sg', 'East', PRIMARY, None, REF, '', 'CNA East')])
+        pool, _, _ = build.assemble({}, s, NOW)
+        alive = {catalog.profile(c): ('TestAgent', 'hls-segment')
+                 for rec in pool.values() for c in rec['cands'].values()}
+        picked, dropped = build.select(pool, alive, NOW)
+        self.assertEqual(picked['cna.sg@east']['url'], PRIMARY)
+        self.assertEqual(picked['tv1.my']['url'], MIRROR)
+        self.assertEqual(dropped, 0)
+
+    def test_country_guard_for_large_localized_outage(self):
+        with self.assertRaisesRegex(build.HoldBuild, 'Major country'):
+            build.coverage_guard({'live_channels': 500, 'country_counts': {'SG': 50}}, Counter(MY=500))
+        with self.assertRaisesRegex(build.HoldBuild, 'Global coverage'):
+            build.coverage_guard({'live_channels': 200}, Counter(MY=100))
+        with self.assertRaisesRegex(build.HoldBuild, 'No verified'):
+            build.coverage_guard({}, Counter())
+
+    def test_probe_falls_back_and_audits_the_working_headers(self):
+        def validator(url, uas, *, referrer=None):
+            self.assertEqual(referrer, REF)
+            return uas == [probes.UA_BROWSER], 'hls-segment'
+        with patch.object(probes, 'validate_url', side_effect=validator):
+            self.assertEqual(build.check((PRIMARY, 'FailedAgent', REF)), (probes.UA_BROWSER, 'hls-segment'))
+            stats = build.audit([dict(url=PRIMARY, working_ua=probes.UA_BROWSER, referrer=REF)], 0, 1)
+            self.assertEqual(stats, {'checked': 1, 'passed': 1})
+
+    def test_multi_run_failover_source_outage_hold_and_recovery(self):
+        current = {PRIMARY, SINGAPORE}
+        with TemporaryDirectory() as tmp, patch.object(build, 'fetch_sources', return_value=sources()) as fetch, \
+                patch.object(probes, 'validate_url', side_effect=lambda url, *a, **k: (url in current, 'hls-segment')):
+            root = Path(tmp)
+            world = root / 'dist/world.m3u'
+            archive = root / 'state.json.gz'
+            build.rebuild(root, 4)
+            self.assertIn(PRIMARY, world.read_text())
+            self.assertIn('Malaysia > RTM', world.read_text())
+            self.assertIn('Singapore > Mediacorp', world.read_text())
+
+            # All upstream sources disappear and a working alternate takes over.
+            fetch.return_value = dict.fromkeys(build.SOURCES)
+            current.remove(PRIMARY)
+            current.add(MIRROR)
+            build.rebuild(root, 4)
+            healed = world.read_bytes()
+            state = archive.read_bytes()
+            self.assertIn(MIRROR.encode(), healed)
+            self.assertIn(b'http-user-agent=TestAgent', healed)
+            self.assertIn(b'http-referrer=https://watch.example.net/', healed)
+            stats = json.loads((root / 'dist/stats.json').read_text())
+            self.assertEqual(stats['primary_switches'], 1)
+            with gzip.open(archive, 'rt') as f:
+                self.assertEqual(json.load(f)['feeds']['tv1.my']['primary'], MIRROR)
+
+            # Empty output is held; neither the playlist nor state is replaced.
+            current.clear()
+            with self.assertRaises(build.HoldBuild):
+                build.rebuild(root, 4)
+            self.assertEqual(world.read_bytes(), healed)
+            self.assertEqual(archive.read_bytes(), state)
+
+            current.update((PRIMARY, SINGAPORE))
+            build.rebuild(root, 4)
+            self.assertIn(PRIMARY, world.read_text())
+            self.assertNotIn(MIRROR, world.read_text())
+            index = json.loads((root / 'dist/index.json').read_text())
+            self.assertEqual([(item['code'], item['brands']) for item in index],
+                             [('MY', {'RTM': 1}), ('SG', {'Mediacorp': 1})])
+            self.assertIn('group-title="RTM"', (root / 'dist/by-country/my.m3u').read_text())
+
+    def test_failed_audit_never_creates_a_replacement(self):
+        with TemporaryDirectory() as tmp, patch.object(build, 'fetch_sources', return_value=sources()), \
+                patch.object(build, 'audit', side_effect=build.HoldBuild('audit failed')), \
+                patch.object(probes, 'validate_url', return_value=(True, 'hls-segment')):
+            root = Path(tmp)
+            with self.assertRaisesRegex(build.HoldBuild, 'audit failed'):
+                build.rebuild(root, 4)
+            self.assertFalse((root / 'dist').exists())
+            self.assertFalse((root / 'state.json.gz').exists())
+
+
+if __name__ == '__main__':
     unittest.main()
