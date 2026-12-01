@@ -186,6 +186,8 @@ https://newscript.gestec-video.com/hls/8TVEVENTOS.m3u8
 https://cache2.zapitv.com/live/eds_c2/la_septima/dash_live_ez/la_septima.mpd
 #EXTINF:-1 tvg-id="LancelotTV.es@SD" tvg-name="Lancelot TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/RlzVIJP.png",Lancelot TV
 https://5c0956165db0b.streamlock.net:8090/directo/_definst_/lancelot.television/master.m3u8
+#EXTINF:-1 tvg-id="LiraTV.es@SD" tvg-name="LiraTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/hBswXYZ.png",LiraTV
+https://cloud2.streaminglivehd.com:1936/liratv/liratv/playlist.m3u8
 #EXTINF:-1 tvg-id="LogosTV.es@SD" tvg-name="Logos TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Kr3U3Ub.png",Logos TV
 https://streamer1.streamhost.org/salive/logosH/master.m3u8
 #EXTINF:-1 tvg-id="LogosTVKids.es@SD" tvg-name="Logos TV Kids" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Kr3U3Ub.png",Logos TV Kids
@@ -300,8 +302,12 @@ https://cloud.tvomix.com/TVOJESUS/index.m3u8
 https://cloud.tvomix.com/TVOMIX/index.m3u8
 #EXTINF:-1 tvg-id="TVR.es@SD" tvg-name="TVR" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/nRq3YfT/Logo-Rioja-Televisi-n-S-A.png",TVR
 https://5924d3ad0efcf.streamlock.net/riojatv/riojatvlive/playlist.m3u8
+#EXTINF:-1 tvg-id="TVReus.es@SD" tvg-name="TVReus" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Ee0C8UH.jpg",TVReus
+https://eu1.servers10.com:8081/8166/index.m3u8
 #EXTINF:-1 tvg-id="UneVinalopo.es@SD" tvg-name="Une Vinalopo" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/WpGR7RQ.png",Une Vinalopo
 https://streamingtvi.gestec-video.com/hls/unesd.m3u8
+#EXTINF:-1 tvg-id="UniversTV.es@SD" tvg-name="Univers TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/EW2bfix.png",Univers TV
+https://cloud2.streaminglivehd.com:1936/universfaller/universfaller/playlist.m3u8
 #EXTINF:-1 tvg-id="UrolaTelebista.es@SD" tvg-name="Urola Telebista" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/V23bltn.png",Urola Telebista
 https://5940924978228.streamlock.net/j_Directo2/mp4:j_Directo2/playlist.m3u8
 #EXTINF:-1 tvg-id="VinxTV.es@SD" tvg-name="Vinx TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/6EGV2eo.png",Vinx TV
@@ -328,6 +334,8 @@ https://rtvelivestream.rtve.es/rtvesec/cat/24h_cat_main_dvr.m3u8
 https://lge-lgla2.otteravision.com/lge/lgcla/lgcla.m3u8
 #EXTINF:-1 tvg-id="ClanInternacional.es@SD" tvg-name="Clan Internacional" group-title="TVE" tvg-logo="https://i.ibb.co/vv3FC2Nv/clan.png",Clan Internacional
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/clan_int_main_1080.m3u8
+#EXTINF:-1 tvg-id="La2Catalunya.es@SD" tvg-name="La 2 Catalunya" group-title="TVE" tvg-logo="https://i.ibb.co/Lztt9rgr/La-2-Catalunya.png",La 2 Catalunya
+https://ztnr.rtve.es/ztnr/3987218.m3u8
 #EXTINF:-1 tvg-id="Radio3.es@SD" tvg-name="Radio 3" group-title="TVE" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/RNE_Radio_3_2026.svg/500px-RNE_Radio_3_2026.svg.png",Radio 3
 https://rtvelivestream.rtve.es/rtvesec/rne/rne3_main.m3u8
 #EXTINF:-1 tvg-id="RNEparatodos.es@SD" tvg-name="RNE para todos" group-title="TVE" tvg-logo="https://i.ibb.co/dsgrWTP8/fast-rneaudioparatodos-nac.png",RNE para todos

@@ -1,5 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="AbaiTV.kz@SD" tvg-name="Abai TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Nw2R7Dq.png",Abai TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://abaitv-stream.qazcdn.com/abaitv/abaitv/playlist.m3u8
 #EXTINF:-1 tvg-id="Balapan.kz@HD" tvg-name="Balapan" group-title="Other broadcasters" tvg-logo="https://vote.rtrk.kz/img/balapan-logo.png",Balapan
 https://balapantv-stream.qazcdn.com/balapantv/balapantv/playlist.m3u8

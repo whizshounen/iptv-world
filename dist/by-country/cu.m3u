@@ -1,3 +1,5 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="CubavisionInternacional.cu@SD" tvg-name="Cubavision Internacional" group-title="ICRT" tvg-logo="https://i.imgur.com/0ZHm9f6.png",Cubavision Internacional
 http://90.183.52.46:4000/play/a04a/index.m3u8
+#EXTINF:-1 tvg-id="PrensaLatinaTV.cu@SD" tvg-name="Prensa Latina TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/jbm2S9O.jpg",Prensa Latina TV
+https://eu1.servers10.com:8081/8192/index.m3u8
