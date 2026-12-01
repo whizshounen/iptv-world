@@ -10,12 +10,12 @@ The world playlist lists countries and their channels A–Z. M3U groups are flat
 
 - [Country and brand index](dist/index.json): country playlist paths and brand counts.
 - [Health report](dist/stats.json): last successful check, coverage, probe counts, failovers and playback audit.
-- [Malaysia → Astro: subscription guide](dist/subscriptions.md): shows which listings require an Astro subscription and links to the official guides and Astro GO. This is separate from the M3U because playback requires an eligible account and Astro’s app or web player. The healer refreshes the official lineup, checks guide links, and keeps the last checked list when Astro’s site cannot be reached.
+- [Malaysia playlist](https://raw.githubusercontent.com/whizshounen/iptv-world/main/dist/by-country/my.m3u): verified Astro streams appear under `Astro`, with `[Subscription]` or `[PPV]` in the channel name. The [official Astro guide](dist/subscriptions.md) covers additional channels available via Astro GO; web pages are not treated as streams.
 - Country means the broadcaster's home country or territory in the upstream catalog, not where a stream can be watched. Channels without a known network appear under `Other broadcasters`. Distinct regional, language and timeshift feeds stay separate; technical SD/HD variants compete for one slot.
 
 ## How it heals
 
-1. Refresh the public [IPTV-Org index](https://iptv-org.github.io/iptv/index.m3u) and its channel, country and stream metadata. The stream API contributes alternate URLs for known feeds; the published playlist is never imported as a source.
+1. Refresh the public [IPTV-Org index](https://iptv-org.github.io/iptv/index.m3u), its metadata, and the Astro portion of the repo's original [Astro source](https://github.com/adg-cloud/astro). Multiple links for the same Astro channel become mirrors, not duplicate menu entries. The published playlist is never imported as a source.
 2. Probe HLS/DASH through to recognizable media segments, or check the bytes of a direct stream. An HTTP 200, a manifest alone, and unverified ciphertext are not enough. Standard HLS AES-128 is supported only if the playlist supplies an anonymous key and the decrypted segment contains real media. Preserve supported User-Agent and Referer options used to verify playback.
 3. Keep a working primary to avoid unnecessary churn. If it fails, switch to a verified mirror. A bounded state pool retains known candidates across upstream outages and revisits unresponsive hosts with rotating samples. Each probe has a request, byte and elapsed-time budget; concurrency is also capped per host.
 4. Recheck a random sample of the selected playback profiles. If fewer than 90% pass, the new catalog is empty, global coverage falls below 78% of the prior release, or a country with at least 30 feeds falls below 55%, keep the last release and mark the run failed. Check the [Actions run](https://github.com/whizshounen/iptv-world/actions/workflows/self-heal.yml) for the hold reason.
@@ -24,7 +24,7 @@ GitHub Actions targets a three-hour cadence. Scheduled runs can be delayed by Gi
 
 ## Scope
 
-No community reseller bundles, account URLs, DRM license directives, or unclassified source dumps. Only catalog-backed, non-adult, non-retired feeds with supported public HTTP(S) streams are eligible. We do not bypass login, regional restrictions or DRM. A stream checked from the runner may still be geo-blocked locally, off air, encrypted or incompatible with a particular player. Media signature checks are not a full decode or a guarantee of stream rights or uptime.
+No account URLs, DRM license directives, or whole third-party bundles are published. Only catalog-backed streams and the scoped entries from the original Astro source are eligible for the M3U. We do not bypass login, regional restrictions or DRM. A stream checked from the runner may still be geo-blocked locally, off air, encrypted or incompatible with a particular player. Media signature checks are not a full decode or a guarantee of stream rights or uptime.
 
 The old genre view and generated `by-group/` files are replaced by `by-country/`; the `dist/world.m3u` URL is unchanged.
 

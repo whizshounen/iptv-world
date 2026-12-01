@@ -34,6 +34,7 @@ SOURCES = {
     'channels': (catalog.API + 'channels.json', 10_000),
     'countries': (catalog.API + 'countries.json', 100),
     'mirrors': (catalog.API + 'streams.json', 1_000),
+    'astro': (catalog.ASTRO_SOURCE, 5),
 }
 
 
@@ -61,20 +62,20 @@ def fetch_source(kind, source):
         try:
             req = Request(url, headers={'User-Agent': probes.UA_BROWSER})
             with urlopen(req, timeout=25) as response:
-                if urlsplit(response.geturl()).hostname != 'iptv-org.github.io':
+                if urlsplit(response.geturl()).hostname != urlsplit(url).hostname:
                     raise ValueError('unexpected source redirect')
                 body = response.read(16 * 1024 * 1024 + 1)
             if len(body) > 16 * 1024 * 1024:
                 raise ValueError('oversized source')
-            if kind == 'index':
+            if kind in ('index', 'astro'):
                 text = body.decode('utf-8-sig')
                 if not text.startswith('#EXTM3U'):
                     raise ValueError('not an M3U index')
-                rows = list(catalog.index_rows(text))
+                rows = list(catalog.astro_rows(text) if kind == 'astro' else catalog.index_rows(text))
             else:
                 rows = json.loads(body)
             if not isinstance(rows, list) or len(rows) < minimum or (
-                    kind != 'index' and not all(isinstance(row, dict) for row in rows)):
+                    kind not in ('index', 'astro') and not all(isinstance(row, dict) for row in rows)):
                 raise ValueError('bad source shape')
             print(f'[source] {kind}: {len(rows)} rows', flush=True)
             return rows
@@ -109,6 +110,9 @@ def assemble(state, sources, now):
     if not sources['index'] and not old_pool:
         raise HoldBuild('No usable current index or trusted mirror history')
 
+    astro_rows = sources.get('astro') or []
+    astro_meta = {row['id'].casefold(): dict(country='MY', brand='Astro', name=row['name'],
+                 access=row['access'], source='astro') for row in astro_rows}
     pool = {}
     index_keys = set()
     excluded = 0
@@ -118,11 +122,12 @@ def assemble(state, sources, now):
         if key in pool:
             return pool[key]
         old = old_pool.get(key, {})
-        info = meta.get(ident.casefold())
-        # With a fresh catalog, removed IDs are no longer eligible. During a
-        # metadata outage, use only the last trusted record for known IDs.
-        if not info and not meta:
-            info = old.get('meta')
+        info = astro_meta.get(ident.casefold()) or meta.get(ident.casefold())
+        # Use cached Astro labels for the scoped legacy mirrors. Other IDs
+        # still need catalog metadata unless that catalog is unavailable.
+        cached = old.get('meta', {})
+        if not info and (not meta or cached.get('source') == 'astro'):
+            info = cached
         if not info or info.get('excluded') or info['country'] not in countries:
             excluded += 1
             return None
@@ -147,6 +152,12 @@ def assemble(state, sources, now):
             if rec := record(key, channel):
                 index_keys.add(key)
                 add(key, rec, channel, feed, url, ua, ref, logo, 0, now)
+
+    for row in astro_rows:
+        ident = row['id']
+        key = catalog.feed_key(ident, '')
+        if key and (rec := record(key, ident)):
+            add(key, rec, ident, '', row['url'], row['ua'], row['referrer'], row['logo'], 0, now)
 
     for key, old in old_pool.items():
         record(key, key.partition('@')[0])
@@ -249,6 +260,23 @@ def run_checks(profiles, check_one, threads, host_limit=6, phase=''):
     return checks
 
 
+def confirm_astro(pool, alive, threads):
+    """Recheck the Astro profiles separately; the world audit may miss them."""
+    astro = sorted({p for rec in pool.values() if rec['meta'].get('source') == 'astro'
+                    for c in rec['cands'].values() if (p := catalog.profile(c)) in alive})
+    if not astro:
+        return alive
+
+    def work(profile):
+        url, _, ref = profile
+        ua = alive[profile][0]
+        return any(probes.validate_url(url, [ua], referrer=ref or None)[0] for _ in range(2))
+
+    checked = run_checks(astro, work, min(threads, 24))
+    print(f'[astro] {sum(checked.values())}/{len(astro)} playback profiles re-verified', flush=True)
+    return {p: result for p, result in alive.items() if checked.get(p, True)}
+
+
 def probe(pool, now, threads):
     jobs, by_host = {}, defaultdict(list)
     primaries = set()
@@ -276,7 +304,7 @@ def probe(pool, now, threads):
     remaining = [p for key, profiles in rest.items() if key in responsive for p in profiles]
     print(f'[probe] second pass {len(remaining)}; {len(jobs) - len(sample) - len(remaining)} deferred', flush=True)
     results.update(run_checks(remaining, work, threads, phase='second pass'))
-    alive = {p: result for p, result in results.items() if result}
+    alive = confirm_astro(pool, {p: result for p, result in results.items() if result}, threads)
     return alive, {'candidate_profiles': len(jobs), 'probed_profiles': len(results),
                    'verified_profiles': len(alive), 'deferred_profiles': len(jobs) - len(results)}
 
@@ -336,7 +364,8 @@ def audit(candidates, seed, threads, size=AUDIT_SIZE):
 
 def display_name(key, rec, candidate):
     feed = candidate['id'].partition('@')[2]
-    return rec['meta']['name'] + (f' ({feed})' if '@' in key else '')
+    access = rec['meta'].get('access')
+    return rec['meta']['name'] + (f' ({feed})' if '@' in key else '') + (f' [{access}]' if access else '')
 
 
 def m3u_entry(key, rec, candidate, group):
@@ -444,6 +473,8 @@ def rebuild(root, threads):
     stats = dict(metrics, live_channels=len(selected), candidate_feeds=len(pool), primary_switches=switched,
                  duplicate_urls_collapsed=duplicates, country_counts=dict(counts), countries=len(counts),
                  excluded_rows=excluded, audit=audit_stats,
+                 astro_verified_channels=sum(pool[key]['meta'].get('source') == 'astro' for key in selected),
+                 astro_checked_at=checked_at,
                  sources={key: len(rows) if rows is not None else None for key, rows in sources.items()},
                  checked_at=checked_at)
     with tempfile.TemporaryDirectory(prefix='.heal-', dir=root) as tmp:

@@ -50,7 +50,32 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual(entry['tvg-id'], 'X.us')
         self.assertEqual(entry['agent'], 'TestAgent')
         self.assertEqual(entry['referrer'], 'https://site.example/')
-        self.assertFalse(any('omit' in value for value in entry.values()))
+        self.assertTrue(entry['requires_license'])
+        self.assertFalse(any('omit' in value for value in entry.values() if isinstance(value, str)))
+
+    def test_original_astro_input_collapses_mirrors_but_keeps_distinct_ppv_slots(self):
+        playlist = '''#EXTM3U
+###EXTINF:-1 tvg-id="astro316",105 Astro Prima Feed 2
+###EXTVLCOPT:http-user-agent=TestAgent
+###https://example.net/prima2.m3u8
+#EXTINF:-1 tvg-id="astro316",110 Astro Prima Feed 3
+https://example.org/prima3.m3u8
+#EXTINF:-1 tvg-id="astro193",104 Astro Ria
+#KODIPROP:inputstream.adaptive.license_key=ignore
+https://example.net/encrypted.mpd
+#EXTINF:-1 tvg-id="AstroFirst",818 Astro First (PPV)
+https://example.net/ppv1.m3u8
+#EXTINF:-1 tvg-id="AstroFirst",819 Astro First (PPV)
+https://example.org/ppv2.m3u8
+#EXTINF:-1 tvg-id="103.astro",103 Unrelated TV
+https://example.org/unrelated.m3u8
+'''
+        rows = list(catalog.astro_rows(playlist))
+        self.assertEqual([row['id'] for row in rows],
+                         ['Astro316.my', 'Astro316.my', 'AstroFirst818.my', 'AstroFirst819.my'])
+        self.assertEqual([row['access'] for row in rows], ['Subscription', 'Subscription', 'PPV', 'PPV'])
+        self.assertEqual(rows[0]['ua'], 'TestAgent')
+        self.assertEqual(rows[0]['name'], 'Astro Prima')
 
     def test_public_playback_url_policy(self):
         for url in ('http://user:pass@example.test/a', 'https://example.test/live/account/pass/1.m3u8',
@@ -86,6 +111,29 @@ class HealTests(unittest.TestCase):
         self.assertEqual(pool['tv1.my']['meta']['brand'], 'RTM')
         self.assertEqual(countries['MY'], 'Malaysia')
         self.assertEqual(excluded, 3)
+
+    def test_astro_mirror_heals_with_source_unavailable(self):
+        source = sources()
+        source['astro'] = [dict(id='Astro316.my', name='Astro Prima', access='Subscription',
+                               url=url, ua=None, referrer=None, logo='') for url in (PRIMARY, MIRROR)]
+        pool, countries, _ = build.assemble({}, source, NOW)
+        key = 'astro316.my'
+        pool[key]['primary'] = PRIMARY
+        state = dict(version=4, countries=countries, feeds=pool)
+        # Other upstreams are fine. The old Astro metadata must survive even
+        # though this provider's legacy IDs are not part of IPTV-Org.
+        pool, _, _ = build.assemble(state, sources(), NOW + 3600)
+        rec = pool[key]
+        first = {catalog.profile(c): (probes.UA_VLC, 'hls-segment')
+                 for k in (key, 'cna.sg@east') for c in pool[k]['cands'].values()}
+        with patch.object(probes, 'validate_url', side_effect=lambda url, *a, **k: (url == MIRROR, 'hls-segment')):
+            confirmed = build.confirm_astro(pool, first, 2)
+        selected, _ = build.select(pool, confirmed, NOW + 3600)
+        self.assertEqual(selected[key]['url'], MIRROR)
+        self.assertIn('cna.sg@east', selected)
+        self.assertEqual(rec['meta']['country'], 'MY')
+        self.assertEqual(rec['meta']['brand'], 'Astro')
+        self.assertEqual(build.display_name(key, rec, selected[key]), 'Astro Prima [Subscription]')
 
     def test_migrates_only_attributed_live_history(self):
         trusted = 'https://old.example.net/public.m3u8'

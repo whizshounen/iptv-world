@@ -7,6 +7,7 @@ from probes import safe_probe_url
 
 INDEX = 'https://iptv-org.github.io/iptv/index.m3u'
 API = 'https://iptv-org.github.io/api/'
+ASTRO_SOURCE = 'https://raw.githubusercontent.com/adg-cloud/astro/main/astro.m3u'
 ATTR = re.compile(r'([\w-]+)="([^"]*)"')
 EXTINF = re.compile(r'^#EXTINF:(?:(?:"[^"]*")|[^",])*,(.*)$')
 ID = re.compile(r'^[\w+.-]+\.[A-Za-z]{2}$')
@@ -84,6 +85,9 @@ def parse(text_body):
             pending = dict(ATTR.findall(line[:match.start(1)])) if match else None
             if pending is not None:
                 pending['name'] = match[1].strip()
+        elif pending is not None and line.lower().startswith(('#kodiprop:inputstream.adaptive.license_',
+                                                               '#kodiprop:inputstream.adaptive.drm')):
+            pending['requires_license'] = True
         elif pending is not None and line.startswith('#EXTVLCOPT:http-'):
             option, _, value = line.partition('=')
             if option in ('#EXTVLCOPT:http-user-agent', '#EXTVLCOPT:http-referrer'):
@@ -92,6 +96,32 @@ def parse(text_body):
             pending['url'] = line
             yield pending
             pending = None
+
+
+def astro_rows(body):
+    """Restore the original Astro input, limited to Astro TV and its old Trekker slot."""
+    body = re.sub(r'^###(?=https?://)', '', body, flags=re.M | re.I)
+    body = re.sub(r'^###(?=(?:EXTINF|EXTVLCOPT|KODIPROP):)', '#', body, flags=re.M)
+    for entry in parse(body):
+        url = entry['url']
+        if entry.get('requires_license') or not candidate_url(url):
+            continue
+        source_id = entry.get('tvg-id', '').casefold()
+        lcn, sep, name = text(entry['name']).partition(' ')
+        if not sep or not re.fullmatch(r'[0-9]{3,4}', lcn):
+            continue
+        name = re.sub(r'\s+Feed\s+\d+$', '', name, flags=re.I)
+        access = 'Subscription'
+        if source_id == 'astrofirst' and name == 'Astro First (PPV)':
+            ident, name, access = f'AstroFirst{lcn}.my', f'Astro First {lcn}', 'PPV'
+        elif source_id == '551.astro' and name == 'Global Trekker':
+            ident = 'AstroGlobalTrekker.my'
+        elif re.fullmatch(r'astro\d{1,5}', source_id) and name.startswith('Astro '):
+            ident = source_id.title() + '.my'
+        else:
+            continue
+        yield dict(id=ident, name=name, access=access, url=url, ua=entry.get('agent'),
+                   referrer=entry.get('referrer'), logo=entry.get('tvg-logo', ''))
 
 
 def brand_for(name, network='', owners=()):
