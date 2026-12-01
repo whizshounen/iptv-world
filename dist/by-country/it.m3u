@@ -9,16 +9,68 @@ https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/FOODNETWORK/CMAF/index.m3u8
 #EXTINF:-1 tvg-id="NickJr.it@SD" tvg-name="Nick Jr." group-title="Nickelodeon" tvg-logo="https://i.imgur.com/6p3eFgf.png",Nick Jr.
 http://102.129.186.182:81/nick/index.m3u8
-#EXTINF:-1 tvg-id="111TV.it@SD" tvg-name="111 TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/kVREx1Q.png",111 TV
-https://5db313b643fd8.streamlock.net/111/111/playlist.m3u8
+#EXTINF:-1 tvg-id="BeJoykids.it@HD" tvg-name="BeJoy.kids" group-title="Parole di Vita" tvg-logo="https://bejoy.kids/wp-content/uploads/2025/09/Logo_Bejoy.png",BeJoy.kids
+https://stream.paroledivita.org/bejoy.m3u8
+#EXTINF:-1 tvg-id="PeerTVAltoAdige.it@SD" tvg-name="Peer TV Alto Adige" group-title="Peer TV" tvg-logo="https://www.peer.biz/peertv-iptv/peer-tv-alto-adige.png",Peer TV Alto Adige
+https://iptv.peer.biz/live/peertv-it.m3u8
+#EXTINF:-1 tvg-id="PeerTVSouthTyrol.it@SD" tvg-name="Peer TV South Tyrol" group-title="Peer TV" tvg-logo="https://www.peer.biz/peertv-iptv/peer-tv-south-tyrol.png",Peer TV South Tyrol
+https://iptv.peer.biz/live/peertv-en.m3u8
+#EXTINF:-1 tvg-id="PeerTVSudtirol.it@SD" tvg-name="Peer TV Sudtirol" group-title="Peer TV" tvg-logo="https://www.peer.biz/peertv-iptv/peer-tv-suedtirol.png",Peer TV Sudtirol
+https://iptv.peer.biz/live/peertv.m3u8
+#EXTINF:-1 tvg-id="Rai1.it@HD" tvg-name="Rai 1" group-title="Rai" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Rai_1_-_Logo_2016.svg/960px-Rai_1_-_Logo_2016.svg.png",Rai 1
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_uno/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="Rai2.it@HD" tvg-name="Rai 2" group-title="Rai" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Rai_2_-_Logo_2016.svg/960px-Rai_2_-_Logo_2016.svg.png",Rai 2
+http://team-tv.co:81/rai2/index.m3u8
+#EXTINF:-1 tvg-id="Rai3.it@HD" tvg-name="Rai 3" group-title="Rai" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Rai_3_-_Logo_2016.svg/960px-Rai_3_-_Logo_2016.svg.png",Rai 3
+http://team-tv.co:81/rai3/index.m3u8
+#EXTINF:-1 tvg-id="Rai3.it@BISFJK" tvg-name="Rai 3 (BISFJK)" group-title="Rai" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Rai_3_-_Logo_2016.svg/960px-Rai_3_-_Logo_2016.svg.png",Rai 3 (BISFJK)
+https://tgrfriulibis-live.akamaized.net/hls/live/2025579/tgrfriulibis/tgrfriulibis/playlist.m3u8
+#EXTINF:-1 tvg-id="Rai3.it@FriuliVeneziaGiulia" tvg-name="Rai 3 (FriuliVeneziaGiulia)" group-title="Rai" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Rai_3_-_Logo_2016.svg/960px-Rai_3_-_Logo_2016.svg.png",Rai 3 (FriuliVeneziaGiulia)
+https://tgrfriuli-live.akamaized.net/hls/live/2025564/tgrfriuli/tgrfriuli/playlist.m3u8
+#EXTINF:-1 tvg-id="Rai3.it@TrentinoAltoAdigeBolzano" tvg-name="Rai 3 (TrentinoAltoAdigeBolzano)" group-title="Rai" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Rai_3_-_Logo_2016.svg/960px-Rai_3_-_Logo_2016.svg.png",Rai 3 (TrentinoAltoAdigeBolzano)
+https://tgrbolzano-live.akamaized.net/hls/live/2025560/tgrbolzano/tgrbolzano/playlist.m3u8
+#EXTINF:-1 tvg-id="Rai3.it@TrentinoAltoAdigeTrento" tvg-name="Rai 3 (TrentinoAltoAdigeTrento)" group-title="Rai" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Rai_3_-_Logo_2016.svg/960px-Rai_3_-_Logo_2016.svg.png",Rai 3 (TrentinoAltoAdigeTrento)
+https://tgrtrento-live.akamaized.net/hls/live/2025575/tgrtrento/tgrtrento/playlist.m3u8
+#EXTINF:-1 tvg-id="Rai4.it@HD" tvg-name="Rai 4" group-title="Rai" tvg-logo="https://i.imgur.com/sEY21rg.png",Rai 4
+http://team-tv.co:81/rai4/index.m3u8
+#EXTINF:-1 tvg-id="Rai5.it@SD" tvg-name="Rai 5" group-title="Rai" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Rai_5_-_Logo_2017.svg/960px-Rai_5_-_Logo_2017.svg.png",Rai 5
+http://team-tv.co:81/rai5/index.m3u8
+#EXTINF:-1 tvg-id="RaiGulp.it@SD" tvg-name="Rai Gulp" group-title="Rai" tvg-logo="https://i.imgur.com/irAhPJM.png",Rai Gulp
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746953
+#EXTINF:-1 tvg-id="RaiItalia.it@Australia" tvg-name="Rai Italia (Australia)" group-title="Rai" tvg-logo="https://i.imgur.com/1nN4rEP.png",Rai Italia (Australia)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://d3k8wzt41aflvx.cloudfront.net/RAIHD/Live.m3u8
+#EXTINF:-1 tvg-id="RaiItalia.it@EuropeAfrica" tvg-name="Rai Italia (EuropeAfrica)" group-title="Rai" tvg-logo="https://i.imgur.com/1nN4rEP.png",Rai Italia (EuropeAfrica)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://d3k8wzt41aflvx.cloudfront.net/RAIEU/Live.m3u8
+#EXTINF:-1 tvg-id="RaiItalia.it@NorthAmericas" tvg-name="Rai Italia (NorthAmericas)" group-title="Rai" tvg-logo="https://i.imgur.com/1nN4rEP.png",Rai Italia (NorthAmericas)
+http://138.59.177.78:9999/play/a0gf/index.m3u8
+#EXTINF:-1 tvg-id="RaiItalia.it@SouthAmericas" tvg-name="Rai Italia (SouthAmericas)" group-title="Rai" tvg-logo="https://i.imgur.com/1nN4rEP.png",Rai Italia (SouthAmericas)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://d3k8wzt41aflvx.cloudfront.net/RAISA/Live.m3u8
+#EXTINF:-1 tvg-id="RaiMovie.it@HD" tvg-name="Rai Movie" group-title="Rai" tvg-logo="https://i.imgur.com/0FjxXU9.png",Rai Movie
+http://team-tv.co:81/raimovie/index.m3u8
+#EXTINF:-1 tvg-id="RaiNews24.it@HD" tvg-name="Rai News 24" group-title="Rai" tvg-logo="https://i.imgur.com/n2u57y3.png",Rai News 24
+https://d3k8wzt41aflvx.cloudfront.net/RAINEWS24/Live.m3u8
+#EXTINF:-1 tvg-id="RaiStoria.it@SD" tvg-name="Rai Storia" group-title="Rai" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Rai_Storia_-_Logo_2017.svg/960px-Rai_Storia_-_Logo_2017.svg.png",Rai Storia
+http://team-tv.co:81/raistoria/index.m3u8
+#EXTINF:-1 tvg-id="RaiSudtirol.it@SD" tvg-name="Rai Sudtirol" group-title="Rai" tvg-logo="https://i.imgur.com/Z3npd4M.png",Rai Sudtirol
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://wzstreaming.rai.it/TVlive/smil:liveStream.smil/index.m3u8
+#EXTINF:-1 tvg-id="RaiWorldPremium.it@SD" tvg-name="Rai World Premium" group-title="Rai" tvg-logo="https://i.imgur.com/tDuKkh3.png",Rai World Premium
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://d3k8wzt41aflvx.cloudfront.net/RAIP/Live.m3u8
+#EXTINF:-1 tvg-id="7Gold.it@SD" tvg-name="7 Gold" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/7gold.jpg/960px-7gold.jpg",7 Gold
+https://streamcdnr6-dddfac816632463dac50b21109dc1bb3.msvdn.net/live/S58803518/OOZape6Nxp4H/playlist.m3u8
 #EXTINF:-1 tvg-id="12TVParma.it@SD" tvg-name="12 TV Parma" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/mBYxWOg.png",12 TV Parma
 https://5929b138b139d.streamlock.net/12TVParma/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="51RadioTV.it@SD" tvg-name="51 Radio TV" group-title="Other broadcasters" tvg-logo="https://www.51news.it/images/loghi/logo_tv_radio_51news.png",51 Radio TV
 http://wms.shared.streamshow.it/canale51/canale51/playlist.m3u8
-#EXTINF:-1 tvg-id="7Gold.it@SD" tvg-name="7 Gold" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/7gold.jpg/960px-7gold.jpg",7 Gold
-https://streamcdnr6-dddfac816632463dac50b21109dc1bb3.msvdn.net/live/S58803518/OOZape6Nxp4H/playlist.m3u8
 #EXTINF:-1 tvg-id="7080TV.it@SD" tvg-name="70-80 TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/y4kNV3Q.png",70-80 TV
 https://585b674743bbb.streamlock.net/9050/9050/playlist.m3u8
+#EXTINF:-1 tvg-id="111TV.it@SD" tvg-name="111 TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/kVREx1Q.png",111 TV
+https://5db313b643fd8.streamlock.net/111/111/playlist.m3u8
 #EXTINF:-1 tvg-id="A2iTV.it@SD" tvg-name="A2i TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/YlDFir7.jpg",A2i TV
 https://stream.sen-gt.com/A2itv/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="ACISportTV.it@SD" tvg-name="ACI Sport TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/U8cHMOt.png",ACI Sport TV
@@ -112,12 +164,12 @@ https://a-cdn.klowdtv.com/live2/horsetv_720p/playlist.m3u8
 https://59d7d6f47d7fc.streamlock.net/icarotv/icarotv/playlist.m3u8
 #EXTINF:-1 tvg-id="InterTV.it@SD" tvg-name="Inter TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/FUTqh2L.png",Inter TV
 https://d3k8wzt41aflvx.cloudfront.net/INTERTV/Live.m3u8
+#EXTINF:-1 tvg-id="Italia2TV.it@SD" tvg-name="Italia2TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/TDSgG28.png",Italia2TV
+http://wms.shared.streamshow.it/italia2/mp4:italia2/playlist.m3u8
 #EXTINF:-1 tvg-id="Italia1.it@HD" tvg-name="Italia 1" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Italia_1_logo.svg/500px-Italia_1_logo.svg.png",Italia 1
 https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/italia_1/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="Italia2.it@SD" tvg-name="Italia 2" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Logo_Italia2.svg/960px-Logo_Italia2.svg.png",Italia 2
 https://59d7d6f47d7fc.streamlock.net/italia2/italia2/playlist.m3u8
-#EXTINF:-1 tvg-id="Italia2TV.it@SD" tvg-name="Italia2TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/TDSgG28.png",Italia2TV
-http://wms.shared.streamshow.it/italia2/mp4:italia2/playlist.m3u8
 #EXTINF:-1 tvg-id="ItalianFishingTV.it@SD" tvg-name="Italian Fishing TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/qrn6tUO.png",Italian Fishing TV
 https://fms.premio.link/fishingtv/playlist.m3u8
 #EXTINF:-1 tvg-id="Italiana.it@SD" tvg-name="Italiana" group-title="Other broadcasters",Italiana
@@ -133,16 +185,16 @@ https://58f12ffd2447a.streamlock.net/KKTVNapoli/livestream/playlist.m3u8
 https://58f12ffd2447a.streamlock.net/KKMulti/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="LaltroCorriereTV.it@SD" tvg-name="L'altro Corriere TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/05YWVCq.png",L'altro Corriere TV
 https://52ee6512fee4427889eba89957975fa0.msvdn.net/live/S24350460/BEj8ZmQiQ9UG/playlist.m3u8
+#EXTINF:-1 tvg-id="LA7.it@HD" tvg-name="LA7" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/LA7_-_Logo_2011.svg/960px-LA7_-_Logo_2011.svg.png",LA7
+https://d3k8wzt41aflvx.cloudfront.net/LA7HD/Live.m3u8
+#EXTINF:-1 tvg-id="La7Cinema.it@HD" tvg-name="La7 Cinema" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/khPweok.png",La7 Cinema
+http://102.129.186.182:81/la7d/index.m3u8
 #EXTINF:-1 tvg-id="LaCTV.it@SD" tvg-name="La C TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/TF4LKp0.png",La C TV
 https://f5842579ff984c1c98d63b8d789673eb.msvdn.net/live/S47282891/JWjL3xqPf4bX/playlist.m3u8
 #EXTINF:-1 tvg-id="LaNuovaTV.it@SD" tvg-name="La Nuova TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/OHMv86A.png",La Nuova TV
 https://play.video.serverroom.net/lanuovatvbas/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="LaTR3Marsala.it@SD" tvg-name="La TR3 Marsala" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/R4sqZQu.png",La TR3 Marsala
 https://tsw.streamingwebtv24.it:1936/eslife1/eslife1/playlist.m3u8
-#EXTINF:-1 tvg-id="LA7.it@HD" tvg-name="LA7" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/LA7_-_Logo_2011.svg/960px-LA7_-_Logo_2011.svg.png",LA7
-https://d3k8wzt41aflvx.cloudfront.net/LA7HD/Live.m3u8
-#EXTINF:-1 tvg-id="La7Cinema.it@HD" tvg-name="La7 Cinema" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/khPweok.png",La7 Cinema
-http://102.129.186.182:81/la7d/index.m3u8
 #EXTINF:-1 tvg-id="LaCNews24.it@SD" tvg-name="LaC News 24" group-title="Other broadcasters" tvg-logo="https://www.omnys.com/media/news/lac-news24-icona.png",LaC News 24
 https://f5842579ff984c1c98d63b8d789673eb.msvdn.net/live/S27391994/HVvPMzy/playlist.m3u8
 #EXTINF:-1 tvg-id="LazioStyleChannel.it@HD" tvg-name="Lazio Style Channel" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/vDB8HFq.png",Lazio Style Channel
@@ -233,10 +285,10 @@ http://102.129.186.182:81/realtime/index.m3u8
 https://cdn10.streamshow.it/cloud-reggiotv/reggiotv/playlist.m3u8
 #EXTINF:-1 tvg-id="Rete4.it@HD" tvg-name="Rete 4" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Rete_4_-_Logo_2018.svg/500px-Rete_4_-_Logo_2018.svg.png",Rete 4
 https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/rete_4/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="Rete55.it@SD" tvg-name="Rete 55" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/UtS9YLc.png",Rete 55
-https://live1.giocabet.tv/stream/6/index.m3u8
 #EXTINF:-1 tvg-id="Rete8.it@SD" tvg-name="Rete 8" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/jojCxg3.png",Rete 8
 https://64b16f23efbee.streamlock.net/rete8/rete8/playlist.m3u8
+#EXTINF:-1 tvg-id="Rete55.it@SD" tvg-name="Rete 55" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/UtS9YLc.png",Rete 55
+https://live1.giocabet.tv/stream/6/index.m3u8
 #EXTINF:-1 tvg-id="ReteBiellaTV.it@SD" tvg-name="Rete Biella TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/I4OVxIb.png",Rete Biella TV
 https://sb.top-ix.org/retebiella/streaming/playlist.m3u8
 #EXTINF:-1 tvg-id="ReteOro.it@SD" tvg-name="Rete Oro" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/3oYiBSz.png",Rete Oro
@@ -343,6 +395,12 @@ https://d3k8wzt41aflvx.cloudfront.net/TGCOM24/Live.m3u8
 https://5f22d76e220e1.streamlock.net/tltmolise/tltmolise/playlist.m3u8
 #EXTINF:-1 tvg-id="TRSport.it@SD" tvg-name="TR Sport" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ELXmaqg.png",TR Sport
 https://livetr.teleromagna.it/mia/live/playlist.m3u8
+#EXTINF:-1 tvg-id="TV8.it@SD" tvg-name="TV8" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/TV8_logo.svg/500px-TV8_logo.svg.png",TV8
+http://102.129.186.182:81/tv8/index.m3u8
+#EXTINF:-1 tvg-id="tv9Telemaremma.it@HD" tvg-name="tv9 Telemaremma" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/3WAyf6H.png",tv9 Telemaremma
+https://rtmp-live-ingest-us-east-1-universe-dacast-com.akamaized.net/transmuxv1/streams/2095a288-1384-ed2e-5da0-278ccbb72295.m3u8
+#EXTINF:-1 tvg-id="TV2000.it@SD" tvg-name="TV2000" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/it/thumb/0/0d/Logo_tv2000_2015.svg/960px-Logo_tv2000_2015.svg.png",TV2000
+https://hls-live-tv2000.akamaized.net/hls/live/2028510/tv2000/master.m3u8
 #EXTINF:-1 tvg-id="TVCampane1.it@SD" tvg-name="TV Campane 1" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/GsdVpll.png",TV Campane 1
 https://eu1.servers10.com:8081/8032/index.m3u8
 #EXTINF:-1 tvg-id="TVPrato.it@SD" tvg-name="TV Prato" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/72mAJtf.png",TV Prato
@@ -351,12 +409,6 @@ https://live.mariatvcdn.com/tvprato/2db0dd5674586686a867ec52c3aa8e06.sdp/index.m
 https://59d7d6f47d7fc.streamlock.net/tvqui/tvqui/playlist.m3u8
 #EXTINF:-1 tvg-id="TVYesItalia.it@SD" tvg-name="TV Yes Italia" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/3CDxatu.png",TV Yes Italia
 https://stream1.aswifi.it/radioyes/live/index.m3u8
-#EXTINF:-1 tvg-id="TV2000.it@SD" tvg-name="TV2000" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/it/thumb/0/0d/Logo_tv2000_2015.svg/960px-Logo_tv2000_2015.svg.png",TV2000
-https://hls-live-tv2000.akamaized.net/hls/live/2028510/tv2000/master.m3u8
-#EXTINF:-1 tvg-id="TV8.it@SD" tvg-name="TV8" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/TV8_logo.svg/500px-TV8_logo.svg.png",TV8
-http://102.129.186.182:81/tv8/index.m3u8
-#EXTINF:-1 tvg-id="tv9Telemaremma.it@HD" tvg-name="tv9 Telemaremma" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/3WAyf6H.png",tv9 Telemaremma
-https://rtmp-live-ingest-us-east-1-universe-dacast-com.akamaized.net/transmuxv1/streams/2095a288-1384-ed2e-5da0-278ccbb72295.m3u8
 #EXTINF:-1 tvg-id="TVAVicenza.it@SD" tvg-name="TVA Vicenza" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/it/thumb/0/0f/TVA_Vicenza_-_Logo_2018.svg/512px-TVA_Vicenza_-_Logo_2018.svg.png",TVA Vicenza
 http://fms.tvavicenza.it:1935/live/diretta_1/playlist.m3u8
 #EXTINF:-1 tvg-id="UmbriaTV.it@SD" tvg-name="Umbria TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/olJIJ7c.png",Umbria TV
@@ -365,55 +417,3 @@ https://umbriatv.stream.rubidia.it:8083/live/umbriatv/playlist.m3u8
 https://stream6-rai-it.akamaized.net/live/uninettuno/playlist.m3u8
 #EXTINF:-1 tvg-id="Value24TV.it@SD" tvg-name="Value 24 TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/FdEyI96.png",Value 24 TV
 https://5f22d76e220e1.streamlock.net/canale1/canale1/playlist.m3u8
-#EXTINF:-1 tvg-id="BeJoykids.it@HD" tvg-name="BeJoy.kids" group-title="Parole di Vita" tvg-logo="https://bejoy.kids/wp-content/uploads/2025/09/Logo_Bejoy.png",BeJoy.kids
-https://stream.paroledivita.org/bejoy.m3u8
-#EXTINF:-1 tvg-id="PeerTVAltoAdige.it@SD" tvg-name="Peer TV Alto Adige" group-title="Peer TV" tvg-logo="https://www.peer.biz/peertv-iptv/peer-tv-alto-adige.png",Peer TV Alto Adige
-https://iptv.peer.biz/live/peertv-it.m3u8
-#EXTINF:-1 tvg-id="PeerTVSouthTyrol.it@SD" tvg-name="Peer TV South Tyrol" group-title="Peer TV" tvg-logo="https://www.peer.biz/peertv-iptv/peer-tv-south-tyrol.png",Peer TV South Tyrol
-https://iptv.peer.biz/live/peertv-en.m3u8
-#EXTINF:-1 tvg-id="PeerTVSudtirol.it@SD" tvg-name="Peer TV Sudtirol" group-title="Peer TV" tvg-logo="https://www.peer.biz/peertv-iptv/peer-tv-suedtirol.png",Peer TV Sudtirol
-https://iptv.peer.biz/live/peertv.m3u8
-#EXTINF:-1 tvg-id="Rai1.it@HD" tvg-name="Rai 1" group-title="Rai" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Rai_1_-_Logo_2016.svg/960px-Rai_1_-_Logo_2016.svg.png",Rai 1
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_uno/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="Rai2.it@HD" tvg-name="Rai 2" group-title="Rai" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Rai_2_-_Logo_2016.svg/960px-Rai_2_-_Logo_2016.svg.png",Rai 2
-http://team-tv.co:81/rai2/index.m3u8
-#EXTINF:-1 tvg-id="Rai3.it@HD" tvg-name="Rai 3" group-title="Rai" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Rai_3_-_Logo_2016.svg/960px-Rai_3_-_Logo_2016.svg.png",Rai 3
-http://team-tv.co:81/rai3/index.m3u8
-#EXTINF:-1 tvg-id="Rai3.it@BISFJK" tvg-name="Rai 3 (BISFJK)" group-title="Rai" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Rai_3_-_Logo_2016.svg/960px-Rai_3_-_Logo_2016.svg.png",Rai 3 (BISFJK)
-https://tgrfriulibis-live.akamaized.net/hls/live/2025579/tgrfriulibis/tgrfriulibis/playlist.m3u8
-#EXTINF:-1 tvg-id="Rai3.it@FriuliVeneziaGiulia" tvg-name="Rai 3 (FriuliVeneziaGiulia)" group-title="Rai" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Rai_3_-_Logo_2016.svg/960px-Rai_3_-_Logo_2016.svg.png",Rai 3 (FriuliVeneziaGiulia)
-https://tgrfriuli-live.akamaized.net/hls/live/2025564/tgrfriuli/tgrfriuli/playlist.m3u8
-#EXTINF:-1 tvg-id="Rai3.it@TrentinoAltoAdigeBolzano" tvg-name="Rai 3 (TrentinoAltoAdigeBolzano)" group-title="Rai" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Rai_3_-_Logo_2016.svg/960px-Rai_3_-_Logo_2016.svg.png",Rai 3 (TrentinoAltoAdigeBolzano)
-https://tgrbolzano-live.akamaized.net/hls/live/2025560/tgrbolzano/tgrbolzano/playlist.m3u8
-#EXTINF:-1 tvg-id="Rai3.it@TrentinoAltoAdigeTrento" tvg-name="Rai 3 (TrentinoAltoAdigeTrento)" group-title="Rai" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Rai_3_-_Logo_2016.svg/960px-Rai_3_-_Logo_2016.svg.png",Rai 3 (TrentinoAltoAdigeTrento)
-https://tgrtrento-live.akamaized.net/hls/live/2025575/tgrtrento/tgrtrento/playlist.m3u8
-#EXTINF:-1 tvg-id="Rai4.it@HD" tvg-name="Rai 4" group-title="Rai" tvg-logo="https://i.imgur.com/sEY21rg.png",Rai 4
-http://team-tv.co:81/rai4/index.m3u8
-#EXTINF:-1 tvg-id="Rai5.it@SD" tvg-name="Rai 5" group-title="Rai" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Rai_5_-_Logo_2017.svg/960px-Rai_5_-_Logo_2017.svg.png",Rai 5
-http://team-tv.co:81/rai5/index.m3u8
-#EXTINF:-1 tvg-id="RaiGulp.it@SD" tvg-name="Rai Gulp" group-title="Rai" tvg-logo="https://i.imgur.com/irAhPJM.png",Rai Gulp
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
-https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746953
-#EXTINF:-1 tvg-id="RaiItalia.it@Australia" tvg-name="Rai Italia (Australia)" group-title="Rai" tvg-logo="https://i.imgur.com/1nN4rEP.png",Rai Italia (Australia)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://d3k8wzt41aflvx.cloudfront.net/RAIHD/Live.m3u8
-#EXTINF:-1 tvg-id="RaiItalia.it@EuropeAfrica" tvg-name="Rai Italia (EuropeAfrica)" group-title="Rai" tvg-logo="https://i.imgur.com/1nN4rEP.png",Rai Italia (EuropeAfrica)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://d3k8wzt41aflvx.cloudfront.net/RAIEU/Live.m3u8
-#EXTINF:-1 tvg-id="RaiItalia.it@NorthAmericas" tvg-name="Rai Italia (NorthAmericas)" group-title="Rai" tvg-logo="https://i.imgur.com/1nN4rEP.png",Rai Italia (NorthAmericas)
-http://138.59.177.78:9999/play/a0gf/index.m3u8
-#EXTINF:-1 tvg-id="RaiItalia.it@SouthAmericas" tvg-name="Rai Italia (SouthAmericas)" group-title="Rai" tvg-logo="https://i.imgur.com/1nN4rEP.png",Rai Italia (SouthAmericas)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://d3k8wzt41aflvx.cloudfront.net/RAISA/Live.m3u8
-#EXTINF:-1 tvg-id="RaiMovie.it@HD" tvg-name="Rai Movie" group-title="Rai" tvg-logo="https://i.imgur.com/0FjxXU9.png",Rai Movie
-http://team-tv.co:81/raimovie/index.m3u8
-#EXTINF:-1 tvg-id="RaiNews24.it@HD" tvg-name="Rai News 24" group-title="Rai" tvg-logo="https://i.imgur.com/n2u57y3.png",Rai News 24
-https://d3k8wzt41aflvx.cloudfront.net/RAINEWS24/Live.m3u8
-#EXTINF:-1 tvg-id="RaiStoria.it@SD" tvg-name="Rai Storia" group-title="Rai" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Rai_Storia_-_Logo_2017.svg/960px-Rai_Storia_-_Logo_2017.svg.png",Rai Storia
-http://team-tv.co:81/raistoria/index.m3u8
-#EXTINF:-1 tvg-id="RaiSudtirol.it@SD" tvg-name="Rai Sudtirol" group-title="Rai" tvg-logo="https://i.imgur.com/Z3npd4M.png",Rai Sudtirol
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://wzstreaming.rai.it/TVlive/smil:liveStream.smil/index.m3u8
-#EXTINF:-1 tvg-id="RaiWorldPremium.it@SD" tvg-name="Rai World Premium" group-title="Rai" tvg-logo="https://i.imgur.com/tDuKkh3.png",Rai World Premium
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://d3k8wzt41aflvx.cloudfront.net/RAIP/Live.m3u8

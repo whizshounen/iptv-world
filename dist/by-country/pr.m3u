@@ -1,6 +1,12 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="WCLO501.pr@SD" tvg-name="WCLO 50.1" group-title="Nueva Vida TV" tvg-logo="https://publicfiles.fcc.gov/api/manager/download/entity/logo/3255/tv",WCLO 50.1
 https://stream.nuevavidafm.net:3937/live/nuevavidalive.m3u8
+#EXTINF:-1 tvg-id="WELU81.pr@HD" tvg-name="WELU 8.1" group-title="Spanish Independent" tvg-logo="https://i.imgur.com/42UdwD0.png",WELU 8.1
+https://video1.getstreamhosting.com:1936/8226/8226/playlist.m3u8
+#EXTINF:-1 tvg-id="WKAQTV22.pr@HD" tvg-name="WKAQ-TV 2.2" group-title="Spanish Independent" tvg-logo="https://i.imgur.com/TL6xy4y.png",WKAQ-TV 2.2
+https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream2/master.m3u8
+#EXTINF:-1 tvg-id="WXWZLD231.pr@HD" tvg-name="WXWZ-LD 23.1" group-title="Spanish Independent" tvg-logo="https://i.imgur.com/rjmGc9p.png",WXWZ-LD 23.1
+https://5bf8041cb3fed.streamlock.net/mastvpr/mastvpr/playlist.m3u8
 #EXTINF:-1 tvg-id="BoricuaTV.pr@SD" tvg-name="Boricua TV" group-title="Other broadcasters",Boricua TV
 https://2-fss-2.streamhoster.com/pl_138/amlst:201284-1347630/playlist.m3u8
 #EXTINF:-1 tvg-id="BuenaTV.pr@SD" tvg-name="Buena TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/tsajuxi.png",Buena TV
@@ -35,9 +41,3 @@ https://live.11-cdn.com/TeleOnce/3fc63fe00050c646635f16b071cd33e2.sdp/playlist.m
 https://583ed2f226ac2.streamlock.net/theretrochannel/stream/playlist.m3u8
 #EXTINF:-1 tvg-id="WIMNTV.pr@SD" tvg-name="WIMN-TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/5ntmgEg.png",WIMN-TV
 https://video2.getstreamhosting.com:1936/8040/8040/playlist.m3u8
-#EXTINF:-1 tvg-id="WELU81.pr@HD" tvg-name="WELU 8.1" group-title="Spanish Independent" tvg-logo="https://i.imgur.com/42UdwD0.png",WELU 8.1
-https://video1.getstreamhosting.com:1936/8226/8226/playlist.m3u8
-#EXTINF:-1 tvg-id="WKAQTV22.pr@HD" tvg-name="WKAQ-TV 2.2" group-title="Spanish Independent" tvg-logo="https://i.imgur.com/TL6xy4y.png",WKAQ-TV 2.2
-https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream2/master.m3u8
-#EXTINF:-1 tvg-id="WXWZLD231.pr@HD" tvg-name="WXWZ-LD 23.1" group-title="Spanish Independent" tvg-logo="https://i.imgur.com/rjmGc9p.png",WXWZ-LD 23.1
-https://5bf8041cb3fed.streamlock.net/mastvpr/mastvpr/playlist.m3u8

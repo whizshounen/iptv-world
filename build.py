@@ -10,9 +10,11 @@ from collections import Counter, defaultdict, deque
 from datetime import datetime, timezone
 from pathlib import Path
 import random
+import re
 import shutil
 import tempfile
 import time
+import unicodedata
 from urllib.parse import urlsplit
 from urllib.request import Request, urlopen
 
@@ -350,6 +352,12 @@ def m3u_entry(key, rec, candidate, group):
     return '\n'.join(lines + [candidate['url'], ''])
 
 
+def alphabetical(value):
+    folded = unicodedata.normalize('NFKD', value.casefold())
+    plain = ''.join(c for c in folded if not unicodedata.combining(c))
+    return tuple(int(part) if i % 2 else part for i, part in enumerate(re.split(r'([0-9]+)', plain)))
+
+
 def output(path, countries, pool, selected, stats):
     (path / 'by-country').mkdir(parents=True)
     grouped = defaultdict(list)
@@ -360,24 +368,30 @@ def output(path, countries, pool, selected, stats):
     index = []
     with (path / 'world.m3u').open('w', encoding='utf-8') as world:
         world.write(header)
-        for code in sorted(grouped, key=lambda k: (countries[k].casefold(), k)):
+        for code in sorted(grouped, key=lambda k: (alphabetical(countries[k]), k)):
             name = countries[code]
-            items = sorted(grouped[code], key=lambda item: (
-                item[1]['meta']['brand'].casefold(), display_name(*item).casefold(), item[0]))
+            brands = defaultdict(list)
+            # M3U has one flat group field. In the worldwide view this is
+            # strictly the country; a separate playlist shows its brand view.
+            for key, rec, candidate in sorted(grouped[code], key=lambda item: (
+                    alphabetical(display_name(*item)), item[0])):
+                world.write(m3u_entry(key, rec, candidate, name))
+                brand = catalog.country_brand(code, rec['meta']['brand'])
+                brands[brand].append((key, rec, candidate))
             rel = f'by-country/{code.lower()}.m3u'
-            counts = Counter(rec['meta']['brand'] for _, rec, _ in items)
+            brand_order = sorted(brands, key=lambda b: (b == catalog.OTHER_BRAND, alphabetical(b), b))
             with (path / rel).open('w', encoding='utf-8') as one:
                 one.write(header)
-                for key, rec, candidate in items:
-                    brand = rec['meta']['brand']
-                    world.write(m3u_entry(key, rec, candidate, f'{name} > {brand}'))
-                    one.write(m3u_entry(key, rec, candidate, brand))
-            index.append(dict(code=code, name=name, playlist=rel, channels=len(items),
-                              brands=dict(sorted(counts.items(), key=lambda row: row[0].casefold()))))
+                for brand in brand_order:
+                    for key, rec, candidate in brands[brand]:
+                        one.write(m3u_entry(key, rec, candidate, brand))
+            index.append(dict(code=code, name=name, playlist=rel, channels=len(grouped[code]),
+                              brands={b: len(brands[b]) for b in brand_order}))
     if sum(item['channels'] for item in index) != stats['live_channels']:
         raise HoldBuild('Country index does not match global playlist')
     for filename, data in [('index.json', index), ('stats.json', stats)]:
-        (path / filename).write_text(json.dumps(data, ensure_ascii=False, indent=2, sort_keys=True) + '\n', encoding='utf-8')
+        body = json.dumps(data, ensure_ascii=False, indent=2, sort_keys=filename == 'stats.json')
+        (path / filename).write_text(body + '\n', encoding='utf-8')
 
 
 def install(root, stage):

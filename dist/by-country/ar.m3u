@@ -24,10 +24,14 @@ http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8
 #EXTINF:-1 tvg-id="AmericaTV.ar@SD" tvg-name="America TV" group-title="Grupo America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Am%C3%A9rica_TV_%28Nuevo_logo_Junio_2020%29.png/500px-Am%C3%A9rica_TV_%28Nuevo_logo_Junio_2020%29.png",America TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8
-#EXTINF:-1 tvg-id="247CanaldeNoticias.ar@SD" tvg-name="24/7 Canal de Noticias" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/4hDCB1M.png",24/7 Canal de Noticias
-https://panel.host-live.com:19360/cn247tv/cn247tv.m3u8
+#EXTINF:-1 tvg-id="TelefeInternacional.ar@SD" tvg-name="Telefe Internacional" group-title="Telefe" tvg-logo="https://i.imgur.com/HNcCX3h.png",Telefe Internacional
+http://190.108.83.69:8000/play/a08l/index.m3u8
+#EXTINF:-1 tvg-id="Canal9Resistencia.ar@SD" tvg-name="Canal 9 Resistencia" group-title="TV Resistencia S.A.I.F." tvg-logo="https://i.imgur.com/xqgRFpC.png",Canal 9 Resistencia
+http://coninfo.net:1935/9linklivert/smil:9linkmultibr.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="5tv.ar@SD" tvg-name="5tv" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/mSn7ACs.png",5tv
 https://617c5175c970b.streamlock.net:4444/tvcinco/live1/playlist.m3u8
+#EXTINF:-1 tvg-id="247CanaldeNoticias.ar@SD" tvg-name="24/7 Canal de Noticias" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/4hDCB1M.png",24/7 Canal de Noticias
+https://panel.host-live.com:19360/cn247tv/cn247tv.m3u8
 #EXTINF:-1 tvg-id="A24.ar@SD" tvg-name="A24" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/LnXQkIU.png",A24
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 https://g5.vxral-slo.transport.edge-access.net/a12/ngrp:a24-100056_all/playlist.m3u8?sense=true
@@ -51,18 +55,6 @@ https://vivo.solumedia.com:19360/bvnet/bvnet.m3u8
 https://stream.arcast.com.ar/casse/casse/playlist.m3u8
 #EXTINF:-1 tvg-id="Cadena103TV.ar@SD" tvg-name="Cadena103.TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/vBsry35.png",Cadena103.TV
 https://streamlov.alsolnet.com/cadena103/live/playlist.m3u8
-#EXTINF:-1 tvg-id="Canal10Goya.ar@SD" tvg-name="Canal 10 Goya" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/cySdXxP/unnamed-5.png",Canal 10 Goya
-https://tv.streamcasthd.com:3637/live/canal10goyalive.m3u8
-#EXTINF:-1 tvg-id="Canal11delaCosta.ar@SD" tvg-name="Canal 11 de la Costa" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/yYExcq1.jpg",Canal 11 de la Costa
-https://vivo.solumedia.com:19360/dadaproductora/dadaproductora.m3u8
-#EXTINF:-1 tvg-id="Canal11Machagai.ar@SD" tvg-name="Canal 11 Machagai" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/1pXrcdO.jpg",Canal 11 Machagai
-https://srv2.zcast.com.br/machagay/machagay/playlist.m3u8
-#EXTINF:-1 tvg-id="Canal12VenadoTuerto.ar@SD" tvg-name="Canal 12 Venado Tuerto" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/b93YC0V.jpeg",Canal 12 Venado Tuerto
-https://nd106.republicaservers.com:4433/hls/diegologonitv/index.m3u8
-#EXTINF:-1 tvg-id="Canal12Web.ar@SD" tvg-name="Canal 12 Web" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/VYcTRbd.png",Canal 12 Web
-https://nd106.republicaservers.com:4433/c7827.mp4
-#EXTINF:-1 tvg-id="Canal13LaRioja.ar@SD" tvg-name="Canal 13 La Rioja" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/OI97Sgq.png",Canal 13 La Rioja
-http://arcast.net:1935/mp/mp/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal2Gualeguay.ar@SD" tvg-name="Canal 2 Gualeguay" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/TOlncyp.png",Canal 2 Gualeguay
 https://stream.arcast.net:4443/gualeguay/gualeguay/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal2MardelPlata.ar@SD" tvg-name="Canal 2 Mar del Plata" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/wlKFPBW.jpeg",Canal 2 Mar del Plata
@@ -71,13 +63,6 @@ https://tv.streamcasthd.com:3641/live/canal2mdplive.m3u8
 https://nd106.republicaservers.com:4433/hls/canal2misioness/index.m3u8
 #EXTINF:-1 tvg-id="Canal2NexTVRafaela.ar@SD" tvg-name="Canal 2 NexTV Rafaela" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/hgj3CaR.jpeg",Canal 2 NexTV Rafaela
 https://edge.enhdtv.com/nexthd/index.m3u8
-#EXTINF:-1 tvg-id="Canal20VillaMaria.ar@SD" tvg-name="Canal 20 Villa Maria" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/PaQH5JM.png",Canal 20 Villa Maria
-#EXTVLCOPT:http-referrer=https://www.canal20villamaria.com.ar/
-https://stmvideo3.livecastv.com/canal20/canal20/playlist.m3u8
-#EXTINF:-1 tvg-id="Canal21TV.ar@SD" tvg-name="Canal 21 TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Am7yMXg.png",Canal 21 TV
-https://iptv.ixfo.com.ar:30443/c21tv/hd/c21tv/playlist.m3u8
-#EXTINF:-1 tvg-id="Canal26.ar@SD" tvg-name="Canal 26" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Canal_26_logo_%282022%29.svg/500px-Canal_26_logo_%282022%29.svg.png",Canal 26
-https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
 #EXTINF:-1 tvg-id="Canal3Arroyito.ar@SD" tvg-name="Canal 3 Arroyito" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/FHVdMwg.jpeg",Canal 3 Arroyito
 #EXTVLCOPT:http-referrer=https://canal3.cespalarroyito.coop/
 https://envivo.cespalarroyito.coop/live/Canal3Arroyito.m3u8
@@ -105,8 +90,6 @@ https://stmvideo3.livecastv.com/canal4vd/canal4vd/playlist.m3u8
 https://stmv4.voxtvhd.com.br/canal5pueblo/canal5pueblo/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal5SantaFe.ar@SD" tvg-name="Canal 5 Santa Fe" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/WX0esjQ.png",Canal 5 Santa Fe
 https://stream.arcast.com.ar/c5sf/c5sf/playlist.m3u8
-#EXTINF:-1 tvg-id="Canal50Morteros.ar@SD" tvg-name="Canal 50 Morteros" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/IDhgBav.png",Canal 50 Morteros
-https://online.coopmorteros.coop/canal50/vivo.m3u8
 #EXTINF:-1 tvg-id="Canal6Posadas.ar@SD" tvg-name="Canal 6 Posadas" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/OamBiS5.png",Canal 6 Posadas
 https://iptv.ixfo.com.ar:30443/live/c6digital/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal6VientoRecio.ar@SD" tvg-name="Canal 6 Viento Recio" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/liyTNzK.png",Canal 6 Viento Recio
@@ -119,16 +102,37 @@ https://stream.arcast.com.ar/c7nq/ngrp:c7nq_all/playlist.m3u8
 https://vivo.solumedia.com:19360/cooperativa/cooperativa.m3u8
 #EXTINF:-1 tvg-id="Canal7TV.ar@SD" tvg-name="Canal 7 TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/iJMH0UK.png",Canal 7 TV
 https://stream.arcast.com.ar/envivo/castv/playlist.m3u8
+#EXTINF:-1 tvg-id="Canal8MardelPlata.ar@SD" tvg-name="Canal 8 Mar del Plata" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/G7TaQ1L.png",Canal 8 Mar del Plata
+https://canal8mdq.unpocodeawita.workers.dev
+#EXTINF:-1 tvg-id="Canal9Link.ar@SD" tvg-name="Canal 9 Link" group-title="Other broadcasters" tvg-logo="https://audios.radiosnet.com.ar/imgwikidat/img_cuerpo/canal+9+buenos+aires9.jpg",Canal 9 Link
+https://617c5175c970b.streamlock.net:4444/9linklivert/smil:9linkmultibr.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Canal10Goya.ar@SD" tvg-name="Canal 10 Goya" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/cySdXxP/unnamed-5.png",Canal 10 Goya
+https://tv.streamcasthd.com:3637/live/canal10goyalive.m3u8
+#EXTINF:-1 tvg-id="Canal11delaCosta.ar@SD" tvg-name="Canal 11 de la Costa" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/yYExcq1.jpg",Canal 11 de la Costa
+https://vivo.solumedia.com:19360/dadaproductora/dadaproductora.m3u8
+#EXTINF:-1 tvg-id="Canal11Machagai.ar@SD" tvg-name="Canal 11 Machagai" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/1pXrcdO.jpg",Canal 11 Machagai
+https://srv2.zcast.com.br/machagay/machagay/playlist.m3u8
+#EXTINF:-1 tvg-id="Canal12VenadoTuerto.ar@SD" tvg-name="Canal 12 Venado Tuerto" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/b93YC0V.jpeg",Canal 12 Venado Tuerto
+https://nd106.republicaservers.com:4433/hls/diegologonitv/index.m3u8
+#EXTINF:-1 tvg-id="Canal12Web.ar@SD" tvg-name="Canal 12 Web" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/VYcTRbd.png",Canal 12 Web
+https://nd106.republicaservers.com:4433/c7827.mp4
+#EXTINF:-1 tvg-id="Canal13LaRioja.ar@SD" tvg-name="Canal 13 La Rioja" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/OI97Sgq.png",Canal 13 La Rioja
+http://arcast.net:1935/mp/mp/playlist.m3u8
+#EXTINF:-1 tvg-id="Canal20VillaMaria.ar@SD" tvg-name="Canal 20 Villa Maria" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/PaQH5JM.png",Canal 20 Villa Maria
+#EXTVLCOPT:http-referrer=https://www.canal20villamaria.com.ar/
+https://stmvideo3.livecastv.com/canal20/canal20/playlist.m3u8
+#EXTINF:-1 tvg-id="Canal21TV.ar@SD" tvg-name="Canal 21 TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Am7yMXg.png",Canal 21 TV
+https://iptv.ixfo.com.ar:30443/c21tv/hd/c21tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Canal26.ar@SD" tvg-name="Canal 26" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Canal_26_logo_%282022%29.svg/500px-Canal_26_logo_%282022%29.svg.png",Canal 26
+https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
+#EXTINF:-1 tvg-id="Canal50Morteros.ar@SD" tvg-name="Canal 50 Morteros" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/IDhgBav.png",Canal 50 Morteros
+https://online.coopmorteros.coop/canal50/vivo.m3u8
 #EXTINF:-1 tvg-id="Canal79LaCosta.ar@SD" tvg-name="Canal 79 La Costa" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/HYuSqJy.png",Canal 79 La Costa
 https://streamconex.com:19360/lacosta/lacosta.m3u8
 #EXTINF:-1 tvg-id="Canal79Puan.ar@SD" tvg-name="Canal 79 Puan" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/HYuSqJy.png",Canal 79 Puan
 https://streamconex.com:19360/puan/puan.m3u8
 #EXTINF:-1 tvg-id="Canal79VillaMaza.ar@SD" tvg-name="Canal 79 Villa Maza" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/HYuSqJy.png",Canal 79 Villa Maza
 https://streamconex.com:19360/villamaza/villamaza.m3u8
-#EXTINF:-1 tvg-id="Canal8MardelPlata.ar@SD" tvg-name="Canal 8 Mar del Plata" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/G7TaQ1L.png",Canal 8 Mar del Plata
-https://canal8mdq.unpocodeawita.workers.dev
-#EXTINF:-1 tvg-id="Canal9Link.ar@SD" tvg-name="Canal 9 Link" group-title="Other broadcasters" tvg-logo="https://audios.radiosnet.com.ar/imgwikidat/img_cuerpo/canal+9+buenos+aires9.jpg",Canal 9 Link
-https://617c5175c970b.streamlock.net:4444/9linklivert/smil:9linkmultibr.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal99Miramar.ar@SD" tvg-name="Canal 99 Miramar" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/PblsZxz.jpeg",Canal 99 Miramar
 https://vivo.solumedia.com:19360/cardinal/cardinal.m3u8
 #EXTINF:-1 tvg-id="CanalOrbe21.ar@SD" tvg-name="Canal Orbe 21" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/USD6Wn8.png",Canal Orbe 21
@@ -296,7 +300,3 @@ https://stmv6.voxtvhd.com.br/cineclasico/cineclasico/playlist.m3u8
 #EXTINF:-1 tvg-id="XtremaTerror.ar@SD" tvg-name="Xtrema Terror" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/FcaTUym.png",Xtrema Terror
 #EXTVLCOPT:http-referrer=https://xtrematv.com/?p=1456
 https://stmv6.voxtvhd.com.br/cineterror/cineterror/playlist.m3u8
-#EXTINF:-1 tvg-id="TelefeInternacional.ar@SD" tvg-name="Telefe Internacional" group-title="Telefe" tvg-logo="https://i.imgur.com/HNcCX3h.png",Telefe Internacional
-http://190.108.83.69:8000/play/a08l/index.m3u8
-#EXTINF:-1 tvg-id="Canal9Resistencia.ar@SD" tvg-name="Canal 9 Resistencia" group-title="TV Resistencia S.A.I.F." tvg-logo="https://i.imgur.com/xqgRFpC.png",Canal 9 Resistencia
-http://coninfo.net:1935/9linklivert/smil:9linkmultibr.smil/playlist.m3u8

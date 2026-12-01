@@ -121,6 +121,28 @@ class HealTests(unittest.TestCase):
         with self.assertRaisesRegex(build.HoldBuild, 'No verified'):
             build.coverage_guard({}, Counter())
 
+    def test_world_groups_each_country_once_and_country_files_group_brands(self):
+        pool, selected = {}, {}
+        for i, (country, name, brand) in enumerate([
+            ('AU', 'Channel 10', 'ABC Television'), ('AU', 'Channel 2', 'ABC'),
+            ('AU', 'Local One', catalog.OTHER_BRAND), ('AT', 'ORF 1', 'ORF'),
+            ('AU', 'Zed', 'Zed'),
+        ]):
+            key = f'station{i}.{country.lower()}'
+            pool[key] = dict(meta=dict(country=country, name=name, brand=brand), logo='')
+            selected[key] = dict(id=key, url=f'https://example.net/{i}.m3u8',
+                                 ua='', working_ua=probes.UA_VLC, referrer='')
+        with TemporaryDirectory() as tmp:
+            dist = Path(tmp) / 'dist'
+            build.output(dist, {'AT': 'Austria', 'AU': 'Australia'}, pool, selected, {'live_channels': 5})
+            world = list(catalog.parse((dist / 'world.m3u').read_text()))
+            australia = list(catalog.parse((dist / 'by-country/au.m3u').read_text()))
+            self.assertEqual([e['group-title'] for e in world], ['Australia'] * 4 + ['Austria'])
+            self.assertEqual([e['name'] for e in world], ['Channel 2', 'Channel 10', 'Local One', 'Zed', 'ORF 1'])
+            self.assertEqual([e['group-title'] for e in australia], ['ABC', 'ABC', 'Zed', catalog.OTHER_BRAND])
+            index = json.loads((dist / 'index.json').read_text())
+            self.assertEqual(list(index[0]['brands']), ['ABC', 'Zed', catalog.OTHER_BRAND])
+
     def test_probe_falls_back_and_audits_the_working_headers(self):
         def validator(url, uas, *, referrer=None):
             self.assertEqual(referrer, REF)
@@ -142,8 +164,8 @@ class HealTests(unittest.TestCase):
             archive = root / 'state.json.gz'
             build.rebuild(root, 4)
             self.assertIn(PRIMARY, world.read_text())
-            self.assertIn('Malaysia > RTM', world.read_text())
-            self.assertIn('Singapore > Mediacorp', world.read_text())
+            self.assertIn('group-title="Malaysia"', world.read_text())
+            self.assertIn('group-title="Singapore"', world.read_text())
 
             # All upstream sources disappear and a working alternate takes over.
             fetch.return_value = dict.fromkeys(build.SOURCES)

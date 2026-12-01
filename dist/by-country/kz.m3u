@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="NickelodeonCIS.kz@SD" tvg-name="Nickelodeon CIS" group-title="Paramount Global" tvg-logo="https://i.imgur.com/E84jnP8.png",Nickelodeon CIS
+https://stream8.cinerama.uz/1500/playlist.m3u8
 #EXTINF:-1 tvg-id="AbaiTV.kz@SD" tvg-name="Abai TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Nw2R7Dq.png",Abai TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://abaitv-stream.qazcdn.com/abaitv/abaitv/playlist.m3u8
@@ -30,5 +32,3 @@ https://stream.qazcdn.net/ex6r514/silkwaycinema/index.m3u8
 https://live-tdk42kz.cdnvideo.ru/tdk42kz/tdk42kz_720.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Ulytau.kz@SD" tvg-name="Ulytau" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/jTL6TvC.png",Ulytau
 https://ulytau.tv/hls/master.m3u8
-#EXTINF:-1 tvg-id="NickelodeonCIS.kz@SD" tvg-name="Nickelodeon CIS" group-title="Paramount Global" tvg-logo="https://i.imgur.com/E84jnP8.png",Nickelodeon CIS
-https://stream8.cinerama.uz/1500/playlist.m3u8

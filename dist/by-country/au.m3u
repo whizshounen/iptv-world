@@ -5,28 +5,43 @@ https://c.mjh.nz/abc-me.m3u8
 https://c.mjh.nz/abc-kids.m3u8
 #EXTINF:-1 tvg-id="ABCNews.au@Sydney" tvg-name="ABC News (Sydney)" group-title="ABC" tvg-logo="https://i.imgur.com/BrW7gk8.png",ABC News (Sydney)
 https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8
-#EXTINF:-1 tvg-id="ABCTV.au@ACT" tvg-name="ABC TV (ACT)" group-title="ABC Television" tvg-logo="https://i.imgur.com/DPVQSjM.png",ABC TV (ACT)
+#EXTINF:-1 tvg-id="ABCTV.au@ACT" tvg-name="ABC TV (ACT)" group-title="ABC" tvg-logo="https://i.imgur.com/DPVQSjM.png",ABC TV (ACT)
 https://c.mjh.nz/abc-act.m3u8
-#EXTINF:-1 tvg-id="ABCTV.au@NSW" tvg-name="ABC TV (NSW)" group-title="ABC Television" tvg-logo="https://i.imgur.com/DPVQSjM.png",ABC TV (NSW)
+#EXTINF:-1 tvg-id="ABCTV.au@NSW" tvg-name="ABC TV (NSW)" group-title="ABC" tvg-logo="https://i.imgur.com/DPVQSjM.png",ABC TV (NSW)
 https://c.mjh.nz/abc-nsw.m3u8
-#EXTINF:-1 tvg-id="ABCTV.au@NT" tvg-name="ABC TV (NT)" group-title="ABC Television" tvg-logo="https://i.imgur.com/DPVQSjM.png",ABC TV (NT)
+#EXTINF:-1 tvg-id="ABCTV.au@NT" tvg-name="ABC TV (NT)" group-title="ABC" tvg-logo="https://i.imgur.com/DPVQSjM.png",ABC TV (NT)
 https://c.mjh.nz/abc-nt.m3u8
-#EXTINF:-1 tvg-id="ABCTV.au@QLD" tvg-name="ABC TV (QLD)" group-title="ABC Television" tvg-logo="https://i.imgur.com/DPVQSjM.png",ABC TV (QLD)
+#EXTINF:-1 tvg-id="ABCTV.au@QLD" tvg-name="ABC TV (QLD)" group-title="ABC" tvg-logo="https://i.imgur.com/DPVQSjM.png",ABC TV (QLD)
 https://c.mjh.nz/abc-qld.m3u8
-#EXTINF:-1 tvg-id="ABCTV.au@SA" tvg-name="ABC TV (SA)" group-title="ABC Television" tvg-logo="https://i.imgur.com/DPVQSjM.png",ABC TV (SA)
+#EXTINF:-1 tvg-id="ABCTV.au@SA" tvg-name="ABC TV (SA)" group-title="ABC" tvg-logo="https://i.imgur.com/DPVQSjM.png",ABC TV (SA)
 https://c.mjh.nz/abc-sa.m3u8
-#EXTINF:-1 tvg-id="ABCTV.au@TAS" tvg-name="ABC TV (TAS)" group-title="ABC Television" tvg-logo="https://i.imgur.com/DPVQSjM.png",ABC TV (TAS)
+#EXTINF:-1 tvg-id="ABCTV.au@TAS" tvg-name="ABC TV (TAS)" group-title="ABC" tvg-logo="https://i.imgur.com/DPVQSjM.png",ABC TV (TAS)
 https://c.mjh.nz/abc-tas.m3u8
-#EXTINF:-1 tvg-id="ABCTV.au@VIC" tvg-name="ABC TV (VIC)" group-title="ABC Television" tvg-logo="https://i.imgur.com/DPVQSjM.png",ABC TV (VIC)
+#EXTINF:-1 tvg-id="ABCTV.au@VIC" tvg-name="ABC TV (VIC)" group-title="ABC" tvg-logo="https://i.imgur.com/DPVQSjM.png",ABC TV (VIC)
 https://c.mjh.nz/abc-vic.m3u8
-#EXTINF:-1 tvg-id="ABCTV.au@WA" tvg-name="ABC TV (WA)" group-title="ABC Television" tvg-logo="https://i.imgur.com/DPVQSjM.png",ABC TV (WA)
+#EXTINF:-1 tvg-id="ABCTV.au@WA" tvg-name="ABC TV (WA)" group-title="ABC" tvg-logo="https://i.imgur.com/DPVQSjM.png",ABC TV (WA)
 https://c.mjh.nz/abc-wa.m3u8
-#EXTINF:-1 tvg-id="ABCTVPlus.au@Sydney" tvg-name="ABC TV Plus (Sydney)" group-title="ABC Television" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/0/0f/ABC_TV_Plus_logo_2021.svg/500px-ABC_TV_Plus_logo_2021.svg.png",ABC TV Plus (Sydney)
+#EXTINF:-1 tvg-id="ABCTVPlus.au@Sydney" tvg-name="ABC TV Plus (Sydney)" group-title="ABC" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/0/0f/ABC_TV_Plus_logo_2021.svg/500px-ABC_TV_Plus_logo_2021.svg.png",ABC TV Plus (Sydney)
 https://c.mjh.nz/abc-tv-plus.m3u8
 #EXTINF:-1 tvg-id="FoxSportsNews.au@SD" tvg-name="Fox Sports News" group-title="Fox Sports" tvg-logo="https://i.imgur.com/FhMQrJk.png",Fox Sports News
 https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8
 #EXTINF:-1 tvg-id="10Bold.au@Sydney" tvg-name="10 Bold (Sydney)" group-title="Network 10" tvg-logo="https://i.imgur.com/2xglh33.png",10 Bold (Sydney)
 https://dce3793146fef017.mediapackage.us-west-2.amazonaws.com/out/v1/55cdf73af7894775ba6de8f57482b66a/CMAF_HLS/index.m3u8
+#EXTINF:-1 tvg-id="NickJrClub.au@AU" tvg-name="Nick Jr Club (AU)" group-title="Pluto TV" tvg-logo="https://images.pluto.tv/channels/5f121460b73ac6000719fbaf/colorLogoPNG_1748348856602.png",Nick Jr Club (AU)
+#EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
+https://i.mjh.nz/.r/10-nick-jr.m3u8
+#EXTINF:-1 tvg-id="NickToons90s.au@AU" tvg-name="NickToons 90s (AU)" group-title="Pluto TV" tvg-logo="https://images.pluto.tv/channels/64805525536e0c0008a19ca8/colorLogoPNG.png",NickToons 90s (AU)
+#EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
+https://i.mjh.nz/.r/10-nicktoons-90s.m3u8
+#EXTINF:-1 tvg-id="NickToons.au@AU" tvg-name="NickToons (AU)" group-title="Pluto TV" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Nicktoons_Logo_2023.svg/1920px-Nicktoons_Logo_2023.svg.png",NickToons (AU)
+#EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
+https://i.mjh.nz/.r/10-nicktoons.m3u8
+#EXTINF:-1 tvg-id="SkyNewsExtra1.au@SD" tvg-name="Sky News Extra 1" group-title="Sky" tvg-logo="https://i.imgur.com/ZsPb8nL.png",Sky News Extra 1
+https://skynewsau-live.akamaized.net/hls/live/2002689/skynewsau-extra1/master.m3u8
+#EXTINF:-1 tvg-id="SkyNewsExtra2.au@SD" tvg-name="Sky News Extra 2" group-title="Sky" tvg-logo="https://i.imgur.com/ZsPb8nL.png",Sky News Extra 2
+https://skynewsau-live.akamaized.net/hls/live/2002690/skynewsau-extra2/master.m3u8
+#EXTINF:-1 tvg-id="SkyNewsExtra3.au@SD" tvg-name="Sky News Extra 3" group-title="Sky" tvg-logo="https://i.imgur.com/ZsPb8nL.png",Sky News Extra 3
+https://skynewsau-live.akamaized.net/hls/live/2002691/skynewsau-extra3/master.m3u8
 #EXTINF:-1 tvg-id="C31Melbourne.au@SD" tvg-name="C31 Melbourne" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Ge1EutY.png",C31 Melbourne
 https://d1k6kax80wecy5.cloudfront.net/RLnAKY/index.m3u8
 #EXTINF:-1 tvg-id="Channel44.au@SD" tvg-name="Channel 44" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/P2wUGh9.png",Channel 44
@@ -57,18 +72,3 @@ https://636ffd31f0e12.streamlock.net/RacingStream1/RacingStream1/playlist.m3u8
 https://live-hls-7agy.livepush.io/live_abr_cdn/nsitWAl1pTZtwca/emnmZbKZcO8RfwJR/index.m3u8
 #EXTINF:-1 tvg-id="WeatherSpy.au@SD" tvg-name="WeatherSpy" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/GTxN2nH.png",WeatherSpy
 https://jukin-weatherspy-2-au.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="NickJrClub.au@AU" tvg-name="Nick Jr Club (AU)" group-title="Pluto TV" tvg-logo="https://images.pluto.tv/channels/5f121460b73ac6000719fbaf/colorLogoPNG_1748348856602.png",Nick Jr Club (AU)
-#EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
-https://i.mjh.nz/.r/10-nick-jr.m3u8
-#EXTINF:-1 tvg-id="NickToons.au@AU" tvg-name="NickToons (AU)" group-title="Pluto TV" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Nicktoons_Logo_2023.svg/1920px-Nicktoons_Logo_2023.svg.png",NickToons (AU)
-#EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
-https://i.mjh.nz/.r/10-nicktoons.m3u8
-#EXTINF:-1 tvg-id="NickToons90s.au@AU" tvg-name="NickToons 90s (AU)" group-title="Pluto TV" tvg-logo="https://images.pluto.tv/channels/64805525536e0c0008a19ca8/colorLogoPNG.png",NickToons 90s (AU)
-#EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
-https://i.mjh.nz/.r/10-nicktoons-90s.m3u8
-#EXTINF:-1 tvg-id="SkyNewsExtra1.au@SD" tvg-name="Sky News Extra 1" group-title="Sky" tvg-logo="https://i.imgur.com/ZsPb8nL.png",Sky News Extra 1
-https://skynewsau-live.akamaized.net/hls/live/2002689/skynewsau-extra1/master.m3u8
-#EXTINF:-1 tvg-id="SkyNewsExtra2.au@SD" tvg-name="Sky News Extra 2" group-title="Sky" tvg-logo="https://i.imgur.com/ZsPb8nL.png",Sky News Extra 2
-https://skynewsau-live.akamaized.net/hls/live/2002690/skynewsau-extra2/master.m3u8
-#EXTINF:-1 tvg-id="SkyNewsExtra3.au@SD" tvg-name="Sky News Extra 3" group-title="Sky" tvg-logo="https://i.imgur.com/ZsPb8nL.png",Sky News Extra 3
-https://skynewsau-live.akamaized.net/hls/live/2002691/skynewsau-extra3/master.m3u8

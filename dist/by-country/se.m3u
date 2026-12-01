@@ -1,22 +1,12 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="ATGLive.se@SD" tvg-name="ATG Live" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/bPWFXkL.png",ATG Live
-https://kanal75xto-llhls.akamaized.net/live/Data/atg-kanal-15-02a-rr/HLS-Legacy-HL/atg-kanal-15-02a-rr.m3u8
-#EXTINF:-1 tvg-id="DiTV.se@SD" tvg-name="Di TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/zApTDWn.png",Di TV
-https://cdn0-03837-liveedge0.dna.ip-only.net/03837-liveedge0/smil:03837-tx4/playlist.m3u8
-#EXTINF:-1 tvg-id="ExpressenTV.se@SD" tvg-name="Expressen TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ai0BIci.png",Expressen TV
-https://cdn0-03837-liveedge0.dna.ip-only.net/03837-liveedge0/smil:03837-tx2/playlist.m3u8
-#EXTINF:-1 tvg-id="KomalaTV.se@SD" tvg-name="Komala TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/D6KBLB8.png",Komala TV
-https://komhls.wns.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="MiracleChannel.se@SD" tvg-name="Miracle Channel" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/yrt7Rw9.png",Miracle Channel
-https://live.miracleonline.org/hls/miracle1.m3u8
-#EXTINF:-1 tvg-id="2900Happiness.se@DK" tvg-name="2900 Happiness (DK)" group-title="Pluto TV" tvg-logo="https://images.pluto.tv/channels/6720bc6cdaad7f000872a6e2/colorLogoPNG.png",2900 Happiness (DK)
-https://jmp2.uk/plu-6720bc6cdaad7f000872a6e2.m3u8
 #EXTINF:-1 tvg-id="7thHeaven.se@DK" tvg-name="7th Heaven (DK)" group-title="Pluto TV" tvg-logo="https://images.pluto.tv/channels/6728c9c85534bb0008b320a4/colorLogoPNG.png",7th Heaven (DK)
 https://jmp2.uk/plu-6728c9c85534bb0008b320a4.m3u8
 #EXTINF:-1 tvg-id="7thHeaven.se@NO" tvg-name="7th Heaven (NO)" group-title="Pluto TV" tvg-logo="https://images.pluto.tv/channels/6728c9c85534bb0008b320a4/colorLogoPNG.png",7th Heaven (NO)
 https://jmp2.uk/plu-6728ca75529ac9000830ab14.m3u8
 #EXTINF:-1 tvg-id="7thHeaven.se@SE" tvg-name="7th Heaven (SE)" group-title="Pluto TV" tvg-logo="https://images.pluto.tv/channels/6728c9c85534bb0008b320a4/colorLogoPNG.png",7th Heaven (SE)
 https://jmp2.uk/plu-6728cab6e482950008b76d8c.m3u8
+#EXTINF:-1 tvg-id="2900Happiness.se@DK" tvg-name="2900 Happiness (DK)" group-title="Pluto TV" tvg-logo="https://images.pluto.tv/channels/6720bc6cdaad7f000872a6e2/colorLogoPNG.png",2900 Happiness (DK)
+https://jmp2.uk/plu-6720bc6cdaad7f000872a6e2.m3u8
 #EXTINF:-1 tvg-id="AreYouTheOne.se@DK" tvg-name="Are You The One? (DK)" group-title="Pluto TV" tvg-logo="https://images.pluto.tv/channels/61c091c39863900007ac9e8f/colorLogoPNG.png",Are You The One? (DK)
 https://jmp2.uk/plu-61c091c39863900007ac9e8f.m3u8
 #EXTINF:-1 tvg-id="AreYouTheOne.se@NO" tvg-name="Are You The One? (NO)" group-title="Pluto TV" tvg-logo="https://images.pluto.tv/channels/61c091c39863900007ac9e8f/colorLogoPNG.png",Are You The One? (NO)
@@ -515,3 +505,13 @@ https://jmp2.uk/plu-62b9b63d3bbe9000073c0a2d.m3u8
 https://jmp2.uk/plu-62beb7d7fbf54600076abc7b.m3u8
 #EXTINF:-1 tvg-id="Wildfire.se@SE" tvg-name="Wildfire (SE)" group-title="Pluto TV" tvg-logo="https://images.pluto.tv/channels/62b9b63d3bbe9000073c0a2d/colorLogoPNG.png",Wildfire (SE)
 https://jmp2.uk/plu-62beb0de371e6c000775930c.m3u8
+#EXTINF:-1 tvg-id="ATGLive.se@SD" tvg-name="ATG Live" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/bPWFXkL.png",ATG Live
+https://kanal75xto-llhls.akamaized.net/live/Data/atg-kanal-15-02a-rr/HLS-Legacy-HL/atg-kanal-15-02a-rr.m3u8
+#EXTINF:-1 tvg-id="DiTV.se@SD" tvg-name="Di TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/zApTDWn.png",Di TV
+https://cdn0-03837-liveedge0.dna.ip-only.net/03837-liveedge0/smil:03837-tx4/playlist.m3u8
+#EXTINF:-1 tvg-id="ExpressenTV.se@SD" tvg-name="Expressen TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ai0BIci.png",Expressen TV
+https://cdn0-03837-liveedge0.dna.ip-only.net/03837-liveedge0/smil:03837-tx2/playlist.m3u8
+#EXTINF:-1 tvg-id="KomalaTV.se@SD" tvg-name="Komala TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/D6KBLB8.png",Komala TV
+https://komhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="MiracleChannel.se@SD" tvg-name="Miracle Channel" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/yrt7Rw9.png",Miracle Channel
+https://live.miracleonline.org/hls/miracle1.m3u8

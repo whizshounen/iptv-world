@@ -14,6 +14,18 @@ https://ns1.tjmbc.co.kr/live/myStream.sdp/playlist.m3u8
 https://5ee1ec6f32118.streamlock.net/live/livetv/playlist.m3u8
 #EXTINF:-1 tvg-id="HLAODTV.kr@SD" tvg-name="HLAO-DTV" group-title="MBC Chungbuk Corporation" tvg-logo="https://i.imgur.com/uR0gScb.png",HLAO-DTV
 http://211.33.246.4:32954/cj_live/myStream.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="HLCGDTV.kr@SD" tvg-name="HLCG-DTV" group-title="SBS" tvg-logo="https://i.imgur.com/ABdmZMc.png",HLCG-DTV
+http://61.82.49.4:1935/live/_definst_/tv.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="HLDHDTV.kr@SD" tvg-name="HLDH-DTV" group-title="SBS" tvg-logo="https://i.imgur.com/Srsw4Mi.png",HLDH-DTV
+https://vod.ikbc.co.kr/KBCTV/tv/playlist.m3u8
+#EXTINF:-1 tvg-id="HLDPDTV.kr@SD" tvg-name="HLDP-DTV" group-title="SBS" tvg-logo="https://i.imgur.com/BBCoqIf.png",HLDP-DTV
+https://stream.ubc.co.kr/hls/ubctvstream/index.m3u8
+#EXTINF:-1 tvg-id="HLDQDTV.kr@SD" tvg-name="HLDQ-DTV" group-title="SBS" tvg-logo="https://i.imgur.com/byss0Ld.png",HLDQ-DTV
+http://61.85.197.53:1935/jtv_live/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="HLDRDTV.kr@SD" tvg-name="HLDR-DTV" group-title="SBS" tvg-logo="https://i.imgur.com/zVunmpQ.png",HLDR-DTV
+http://1.222.207.80:1935/live/cjbtv/playlist.m3u8
+#EXTINF:-1 tvg-id="HLKJDTV.kr@SD" tvg-name="HLKJ-DTV" group-title="SBS" tvg-logo="https://i.imgur.com/iAz0Psw.png",HLKJ-DTV
+http://123.140.197.22/stream/1/play.m3u8
 #EXTINF:-1 tvg-id="ABN.kr@SD" tvg-name="ABN" group-title="Other broadcasters" tvg-logo="https://www.abn.co.kr/resources/images/logo.png",ABN
 https://vod2.abn.co.kr/IPHONE/abn.m3u8
 #EXTINF:-1 tvg-id="ArirangRadio.kr@SD" tvg-name="Arirang Radio" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/dtfiG9k.png",Arirang Radio
@@ -92,15 +104,3 @@ http://onair.cdn.tvchosun.com/origin1/_definst_/tvchosun_s1/playlist.m3u8
 http://onair2.cdn.tvchosun.com/origin2/_definst_/tvchosun_s3/playlist.m3u8
 #EXTINF:-1 tvg-id="WShopping.kr@SD" tvg-name="W Shopping" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/hfXjVJd.png",W Shopping
 https://liveout.catenoid.net/live-05-wshopping/wshopping_1500k/playlist.m3u8
-#EXTINF:-1 tvg-id="HLCGDTV.kr@SD" tvg-name="HLCG-DTV" group-title="SBS" tvg-logo="https://i.imgur.com/ABdmZMc.png",HLCG-DTV
-http://61.82.49.4:1935/live/_definst_/tv.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="HLDHDTV.kr@SD" tvg-name="HLDH-DTV" group-title="SBS" tvg-logo="https://i.imgur.com/Srsw4Mi.png",HLDH-DTV
-https://vod.ikbc.co.kr/KBCTV/tv/playlist.m3u8
-#EXTINF:-1 tvg-id="HLDPDTV.kr@SD" tvg-name="HLDP-DTV" group-title="SBS" tvg-logo="https://i.imgur.com/BBCoqIf.png",HLDP-DTV
-https://stream.ubc.co.kr/hls/ubctvstream/index.m3u8
-#EXTINF:-1 tvg-id="HLDQDTV.kr@SD" tvg-name="HLDQ-DTV" group-title="SBS" tvg-logo="https://i.imgur.com/byss0Ld.png",HLDQ-DTV
-http://61.85.197.53:1935/jtv_live/myStream/playlist.m3u8
-#EXTINF:-1 tvg-id="HLDRDTV.kr@SD" tvg-name="HLDR-DTV" group-title="SBS" tvg-logo="https://i.imgur.com/zVunmpQ.png",HLDR-DTV
-http://1.222.207.80:1935/live/cjbtv/playlist.m3u8
-#EXTINF:-1 tvg-id="HLKJDTV.kr@SD" tvg-name="HLKJ-DTV" group-title="SBS" tvg-logo="https://i.imgur.com/iAz0Psw.png",HLKJ-DTV
-http://123.140.197.22/stream/1/play.m3u8

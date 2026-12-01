@@ -16,6 +16,10 @@ GENERIC = {'independent', 'infomercials', 'religious', 'weather', 'news', 'educa
 # https://rtmklik.rtm.gov.my/live/tv/tv1
 OTHER_BRAND = 'Other broadcasters'
 NETWORK_OVERRIDES = dict.fromkeys(('beritartm.my', 'okey.my', 'tv1.my', 'tv2.my'), 'RTM')
+BRAND_ALIASES = {
+    ('AU', 'abc television'): 'ABC',
+    ('AU', 'australian broadcasting corporation'): 'ABC',
+}
 OWNER_BRANDS = {
     'AMC Networks Inc.': 'AMC Networks', 'Ho Chi Minh City Television Station': 'HTV',
     'IRIB': 'IRIB', 'MBC Group': 'MBC', 'Persiana Media Group': 'Persiana',
@@ -107,6 +111,10 @@ def brand_for(name, network='', owners=()):
         if len(brands) == 1:
             return brands.pop()
     return OTHER_BRAND
+
+
+def country_brand(country, brand):
+    return BRAND_ALIASES.get((country, brand.casefold()), brand)
 
 
 def feed_key(channel, feed):

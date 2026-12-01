@@ -188,10 +188,10 @@ http://highvolume155.streampartner.nl/adminsrc/adminsrc/playlist.m3u8
 https://videostreams.streekstadcentraal.nl/hls/streekstad_alkmaar/streekstad_alkmaar.m3u8
 #EXTINF:-1 tvg-id="StreekTV.nl@SD" tvg-name="StreekTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/48lkh57.png",StreekTV
 http://cdn22.streampartner.nl/streektv/streektv/playlist.m3u8
-#EXTINF:-1 tvg-id="StudioRheden.nl@SD" tvg-name="Studio Rheden" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/swfxaac.png",Studio Rheden
-https://stream.studiorhedenlive.nl/hlstv/stream.m3u8
 #EXTINF:-1 tvg-id="Studio040TV.nl@SD" tvg-name="Studio040 TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/NBludRL.png",Studio040 TV
 https://d591ovpa48r6h.cloudfront.net/nlpo/clr-nlpo/studio040tv/index.m3u8
+#EXTINF:-1 tvg-id="StudioRheden.nl@SD" tvg-name="Studio Rheden" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/swfxaac.png",Studio Rheden
+https://stream.studiorhedenlive.nl/hlstv/stream.m3u8
 #EXTINF:-1 tvg-id="TVEllef.nl@SD" tvg-name="TV Ellef" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/FaCd2QY.png",TV Ellef
 http://cdn22.streampartner.nl/tvellef/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="TVRain.nl@SD" tvg-name="TV Rain" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Tvrain.svg/960px-Tvrain.svg.png",TV Rain

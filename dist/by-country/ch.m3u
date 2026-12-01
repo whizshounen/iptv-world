@@ -1,4 +1,12 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="wedotvAmor.ch@INT" tvg-name="wedotv Amor (INT)" group-title="wedotv" tvg-logo="https://cdn-01.watch4.com/01/1720621000_wedo-amor_white_logo.png",wedotv Amor (INT)
+https://amg00735-videosolutions-amg00735c15-wedotv-eu-1915.playouts.now.amagi.tv/playlist/amg00735-videosolutionsagfast-wedoamor-wedotveu/playlist.m3u8
+#EXTINF:-1 tvg-id="wedotvBigStories.ch@INT" tvg-name="wedotv Big Stories (INT)" group-title="wedotv" tvg-logo="https://i.imgur.com/6uB2U0y.png",wedotv Big Stories (INT)
+https://amg00735-videosolutionsa-wedobigdocs-ono-0urlz.amagi.tv/playlist/amg00735-videosolutionsa-wedobigdocs-ono/playlist.m3u8
+#EXTINF:-1 tvg-id="wedotvCars.ch@INT" tvg-name="wedotv Cars (INT)" group-title="wedotv" tvg-logo="https://i.imgur.com/tzLxfjw.png",wedotv Cars (INT)
+https://a-cdn.klowdtv.com/live3/cars_720p/playlist.m3u8
+#EXTINF:-1 tvg-id="wedotvMovies.ch@UK" tvg-name="wedotv Movies (UK)" group-title="wedotv" tvg-logo="https://i.imgur.com/GYw6dpI.png",wedotv Movies (UK)
+https://videosolu-w4freemovies-samsunguk-jpmp3.amagi.tv/playlist/videosolu-w4freemovies-samsunguk/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalAlphaJura.ch@SD" tvg-name="Canal Alpha Jura" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/eQ8xHK9.jpg",Canal Alpha Jura
 https://canalalphaju.vedge.infomaniak.com/livecast/ik:canalalphaju/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalAlphaNeuchatel.ch@SD" tvg-name="Canal Alpha Neuchatel" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/eQ8xHK9.jpg",Canal Alpha Neuchatel
@@ -42,11 +50,3 @@ https://vstream-cdn.ch/hls/teleticino.m3u8
 https://livevideo.infomaniak.com/streaming/livecast/tvm3/playlist.m3u8
 #EXTINF:-1 tvg-id="WaterBear.ch@SD" tvg-name="WaterBear" group-title="Other broadcasters" tvg-logo="https://framerusercontent.com/images/41VQQ7F0fYlp1MX1N4Ixog5QnPI.png",WaterBear
 https://amg01415-waterbearnetwor-waterbear-samsunguk-1h0y8.amagi.tv/playlist/amg01415-waterbearnetwor-waterbear-samsunguk/playlist.m3u8
-#EXTINF:-1 tvg-id="wedotvAmor.ch@INT" tvg-name="wedotv Amor (INT)" group-title="wedotv" tvg-logo="https://cdn-01.watch4.com/01/1720621000_wedo-amor_white_logo.png",wedotv Amor (INT)
-https://amg00735-videosolutions-amg00735c15-wedotv-eu-1915.playouts.now.amagi.tv/playlist/amg00735-videosolutionsagfast-wedoamor-wedotveu/playlist.m3u8
-#EXTINF:-1 tvg-id="wedotvBigStories.ch@INT" tvg-name="wedotv Big Stories (INT)" group-title="wedotv" tvg-logo="https://i.imgur.com/6uB2U0y.png",wedotv Big Stories (INT)
-https://amg00735-videosolutionsa-wedobigdocs-ono-0urlz.amagi.tv/playlist/amg00735-videosolutionsa-wedobigdocs-ono/playlist.m3u8
-#EXTINF:-1 tvg-id="wedotvCars.ch@INT" tvg-name="wedotv Cars (INT)" group-title="wedotv" tvg-logo="https://i.imgur.com/tzLxfjw.png",wedotv Cars (INT)
-https://a-cdn.klowdtv.com/live3/cars_720p/playlist.m3u8
-#EXTINF:-1 tvg-id="wedotvMovies.ch@UK" tvg-name="wedotv Movies (UK)" group-title="wedotv" tvg-logo="https://i.imgur.com/GYw6dpI.png",wedotv Movies (UK)
-https://videosolu-w4freemovies-samsunguk-jpmp3.amagi.tv/playlist/videosolu-w4freemovies-samsunguk/playlist.m3u8

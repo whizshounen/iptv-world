@@ -1,6 +1,42 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="NationalGeographic.mx@SD" tvg-name="National Geographic" group-title="National Geographic" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",National Geographic
 http://138.121.15.230:9002/NAT-GEO/index.m3u8
+#EXTINF:-1 tvg-id="Canal26.mx@SD" tvg-name="Canal 26" group-title="RYTA" tvg-logo="https://i.imgur.com/PAvnVN9.png",Canal 26
+https://5fe2654d6127d.streamlock.net/telemetrika3/_definst_/videotelemetrika3/playlist.m3u8
+#EXTINF:-1 tvg-id="Canal5.mx@XETTDT" tvg-name="Canal 5 (XETTDT)" group-title="Televisa" tvg-logo="https://i.imgur.com/cBC2Jre.png",Canal 5 (XETTDT)
+http://45.5.118.152:8000/play/a03i/index.m3u8
+#EXTINF:-1 tvg-id="LasEstrellasLatinAmerica.mx@SD" tvg-name="Las Estrellas Latin America" group-title="Televisa" tvg-logo="https://i.imgur.com/g5ShxZ7.png",Las Estrellas Latin America
+http://15.204.246.24:8080/LasEstrellasHD/index.m3u8
+#EXTINF:-1 tvg-id="Bandamax.mx@SD" tvg-name="Bandamax" group-title="Televisa Networks" tvg-logo="https://i.imgur.com/4DfnOTA.png",Bandamax
+http://181.78.106.127:5000/play/ca064/index.m3u8
+#EXTINF:-1 tvg-id="Golden.mx@Panregional" tvg-name="Golden (Panregional)" group-title="Televisa Networks" tvg-logo="https://i.imgur.com/NNd1lYl.png",Golden (Panregional)
+http://15.204.196.147:22880/RECEPCION-GOLDEN_LAT-FHD/video.m3u8
+#EXTINF:-1 tvg-id="GoldenEdge.mx@Panregional" tvg-name="Golden Edge (Panregional)" group-title="Televisa Networks" tvg-logo="https://i.imgur.com/SlSbcp3.png",Golden Edge (Panregional)
+http://138.121.15.230:9002/GOLDEN-EDGE/index.m3u8
+#EXTINF:-1 tvg-id="GoldenPlus.mx@SD" tvg-name="Golden Plus" group-title="Televisa Networks" tvg-logo="https://i.imgur.com/OOEkyM2.png",Golden Plus
+http://45.5.118.152:8000/play/a03p/index.m3u8
+#EXTINF:-1 tvg-id="GoldenPremier.mx@SD" tvg-name="Golden Premier" group-title="Televisa Networks" tvg-logo="https://i.imgur.com/JMa7jws.png",Golden Premier
+http://200.57.28.141:8540/play/a0ln
+#EXTINF:-1 tvg-id="GoldenPremier2.mx@SD" tvg-name="Golden Premier 2" group-title="Televisa Networks" tvg-logo="https://i.imgur.com/GBlvQBI.png",Golden Premier 2
+http://200.57.28.141:8540/play/a0lo
+#EXTINF:-1 tvg-id="TeleHit.mx@SD" tvg-name="TeleHit" group-title="Televisa Networks" tvg-logo="https://i.imgur.com/NVxHxJn.png",TeleHit
+http://186.148.196.100:8000/play/a01s
+#EXTINF:-1 tvg-id="TlnovelasLatinAmerica.mx@SD" tvg-name="Tlnovelas Latin America" group-title="Televisa Networks" tvg-logo="https://i.imgur.com/Rvm38Mu.png",Tlnovelas Latin America
+http://138.121.15.230:9002/TELENOVELAS/index.m3u8
+#EXTINF:-1 tvg-id="Azteca7.mx@SD" tvg-name="Azteca 7" group-title="Televisión Azteca" tvg-logo="https://i.imgur.com/UtFXjIn.png",Azteca 7
+http://187.245.231.226:8000/play/a0uz/index.m3u8
+#EXTINF:-1 tvg-id="AztecaDeportesNetwork.mx@SD" tvg-name="Azteca Deportes Network" group-title="Televisión Azteca" tvg-logo="https://match-images.icdb.tv/5913207f2494844101287828e87625eb.jpg",Azteca Deportes Network
+https://live-manifest.production-public.tubi.io/live/6bf131c3-d664-424c-93c9-49188a788980/playlist.m3u8
+#EXTINF:-1 tvg-id="AztecaUno.mx@Plus1" tvg-name="Azteca Uno (Plus1)" group-title="Televisión Azteca" tvg-logo="https://i.imgur.com/rRxgBtI.png",Azteca Uno (Plus1)
+https://azt-oo.otteravision.com/out/v1/da53d7d388be437e92bf8f464018eb48/index.m3u8
+#EXTINF:-1 tvg-id="XHGVTDT.mx@SD" tvg-name="XHGV-TDT" group-title="TVMÁS" tvg-logo="https://i.imgur.com/15kcNRb.png",XHGV-TDT
+https://5ca9af4645e15.streamlock.net/rtv/videortv/playlist.m3u8
+#EXTINF:-1 tvg-id="UltraTVPuebla.mx@SD" tvg-name="Ultra TV Puebla" group-title="Ultra FM" tvg-logo="https://www.ultralaradio.mx/sad/imagenes/sucursales/1.png",Ultra TV Puebla
+https://5e50264bd6766.streamlock.net/telemetrika2/smil:telemetrika2.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="UnivisionLatinAmerica.mx@Panregional" tvg-name="Univision Latin America (Panregional)" group-title="Univision" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png",Univision Latin America (Panregional)
+http://138.121.15.230:9002/UNIVISION/index.m3u8
+#EXTINF:-1 tvg-id="VBMediaTV.mx@SD" tvg-name="VB Media TV" group-title="VB MEDIA QUERETARO" tvg-logo="https://i.imgur.com/5qlVblr.png",VB Media TV
+https://capomo01-enitv.eninetworks.com/locales_vbmedia_publico/index.m3u8
 #EXTINF:-1 tvg-id="8NTV.mx@SD" tvg-name="8NTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/7ecgGIG.png",8NTV
 https://60417ddeaf0d9.streamlock.net/ntv/videontv/playlist.m3u8
 #EXTINF:-1 tvg-id="AlcanceTV.mx@SD" tvg-name="Alcance TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/5nYjRlb.png",Alcance TV
@@ -17,6 +53,8 @@ https://s5.mexside.net:1936/lsac/lsac/playlist.m3u8
 https://s5.mexside.net:1936/envio2/envio2/playlist.m3u8
 #EXTINF:-1 tvg-id="CaliforniaMediosTV.mx@SD" tvg-name="California Medios TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/IDvpRNI.png",California Medios TV
 https://s5.mexside.net:1936/medios/medios/playlist.m3u8
+#EXTINF:-1 tvg-id="Canal5TVCozumel.mx@SD" tvg-name="Canal 5 TV Cozumel" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/0nzNMuP.jpeg",Canal 5 TV Cozumel
+https://video0.rogohosting.com:19360/tvcozumel/tvcozumel.m3u8
 #EXTINF:-1 tvg-id="Canal10Durango.mx@SD" tvg-name="Canal 10 Durango" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/H34quHQ.png",Canal 10 Durango
 https://5e50264bd6766.streamlock.net/canal10durango/videocanal10durango/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal22Nacional.mx@SD" tvg-name="Canal 22 Nacional" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/6qiYvhe.png",Canal 22 Nacional
@@ -25,8 +63,6 @@ https://5fc584f3f19c9.streamlock.net/canal22/smil:canal22.smil/playlist.m3u8
 https://5f2c1b0d880e5.streamlock.net/canal33tijuana/videocanal33tijuana/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal44.mx@SD" tvg-name="Canal 44" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/YDp8MlN.png",Canal 44
 https://5e50264bd6766.streamlock.net/canal442/videocanal442/playlist.m3u8
-#EXTINF:-1 tvg-id="Canal5TVCozumel.mx@SD" tvg-name="Canal 5 TV Cozumel" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/0nzNMuP.jpeg",Canal 5 TV Cozumel
-https://video0.rogohosting.com:19360/tvcozumel/tvcozumel.m3u8
 #EXTINF:-1 tvg-id="CanaldelCongreso451.mx@SD" tvg-name="Canal del Congreso 45.1" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/xAC6gQO.png",Canal del Congreso 45.1
 https://ccstreaming.packet.mx/WebRTCAppEE/streams/45.1_kd5oiNTTWO0gEOFc431277834.m3u8
 #EXTINF:-1 tvg-id="CanalOnce.mx@HD" tvg-name="Canal Once" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2b/Canal_Once_logo_2025.png",Canal Once
@@ -170,39 +206,3 @@ https://5ca9af4645e15.streamlock.net/chiapas/videochiapas/playlist.m3u8
 https://tv91.hostingnuclear.com:19360/xhunestv/xhunestv.m3u8
 #EXTINF:-1 tvg-id="XHZHZTDT.mx@SD" tvg-name="XHZHZ-TDT" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/RxhABeK.png",XHZHZ-TDT
 https://5f2c1b0d880e5.streamlock.net/zacatecas/videozacatecas/playlist.m3u8
-#EXTINF:-1 tvg-id="Canal26.mx@SD" tvg-name="Canal 26" group-title="RYTA" tvg-logo="https://i.imgur.com/PAvnVN9.png",Canal 26
-https://5fe2654d6127d.streamlock.net/telemetrika3/_definst_/videotelemetrika3/playlist.m3u8
-#EXTINF:-1 tvg-id="Canal5.mx@XETTDT" tvg-name="Canal 5 (XETTDT)" group-title="Televisa" tvg-logo="https://i.imgur.com/cBC2Jre.png",Canal 5 (XETTDT)
-http://45.5.118.152:8000/play/a03i/index.m3u8
-#EXTINF:-1 tvg-id="LasEstrellasLatinAmerica.mx@SD" tvg-name="Las Estrellas Latin America" group-title="Televisa" tvg-logo="https://i.imgur.com/g5ShxZ7.png",Las Estrellas Latin America
-http://15.204.246.24:8080/LasEstrellasHD/index.m3u8
-#EXTINF:-1 tvg-id="Bandamax.mx@SD" tvg-name="Bandamax" group-title="Televisa Networks" tvg-logo="https://i.imgur.com/4DfnOTA.png",Bandamax
-http://181.78.106.127:5000/play/ca064/index.m3u8
-#EXTINF:-1 tvg-id="Golden.mx@Panregional" tvg-name="Golden (Panregional)" group-title="Televisa Networks" tvg-logo="https://i.imgur.com/NNd1lYl.png",Golden (Panregional)
-http://15.204.196.147:22880/RECEPCION-GOLDEN_LAT-FHD/video.m3u8
-#EXTINF:-1 tvg-id="GoldenEdge.mx@Panregional" tvg-name="Golden Edge (Panregional)" group-title="Televisa Networks" tvg-logo="https://i.imgur.com/SlSbcp3.png",Golden Edge (Panregional)
-http://138.121.15.230:9002/GOLDEN-EDGE/index.m3u8
-#EXTINF:-1 tvg-id="GoldenPlus.mx@SD" tvg-name="Golden Plus" group-title="Televisa Networks" tvg-logo="https://i.imgur.com/OOEkyM2.png",Golden Plus
-http://45.5.118.152:8000/play/a03p/index.m3u8
-#EXTINF:-1 tvg-id="GoldenPremier.mx@SD" tvg-name="Golden Premier" group-title="Televisa Networks" tvg-logo="https://i.imgur.com/JMa7jws.png",Golden Premier
-http://200.57.28.141:8540/play/a0ln
-#EXTINF:-1 tvg-id="GoldenPremier2.mx@SD" tvg-name="Golden Premier 2" group-title="Televisa Networks" tvg-logo="https://i.imgur.com/GBlvQBI.png",Golden Premier 2
-http://200.57.28.141:8540/play/a0lo
-#EXTINF:-1 tvg-id="TeleHit.mx@SD" tvg-name="TeleHit" group-title="Televisa Networks" tvg-logo="https://i.imgur.com/NVxHxJn.png",TeleHit
-http://186.148.196.100:8000/play/a01s
-#EXTINF:-1 tvg-id="TlnovelasLatinAmerica.mx@SD" tvg-name="Tlnovelas Latin America" group-title="Televisa Networks" tvg-logo="https://i.imgur.com/Rvm38Mu.png",Tlnovelas Latin America
-http://138.121.15.230:9002/TELENOVELAS/index.m3u8
-#EXTINF:-1 tvg-id="Azteca7.mx@SD" tvg-name="Azteca 7" group-title="Televisión Azteca" tvg-logo="https://i.imgur.com/UtFXjIn.png",Azteca 7
-http://187.245.231.226:8000/play/a0uz/index.m3u8
-#EXTINF:-1 tvg-id="AztecaDeportesNetwork.mx@SD" tvg-name="Azteca Deportes Network" group-title="Televisión Azteca" tvg-logo="https://match-images.icdb.tv/5913207f2494844101287828e87625eb.jpg",Azteca Deportes Network
-https://live-manifest.production-public.tubi.io/live/6bf131c3-d664-424c-93c9-49188a788980/playlist.m3u8
-#EXTINF:-1 tvg-id="AztecaUno.mx@Plus1" tvg-name="Azteca Uno (Plus1)" group-title="Televisión Azteca" tvg-logo="https://i.imgur.com/rRxgBtI.png",Azteca Uno (Plus1)
-https://azt-oo.otteravision.com/out/v1/da53d7d388be437e92bf8f464018eb48/index.m3u8
-#EXTINF:-1 tvg-id="XHGVTDT.mx@SD" tvg-name="XHGV-TDT" group-title="TVMÁS" tvg-logo="https://i.imgur.com/15kcNRb.png",XHGV-TDT
-https://5ca9af4645e15.streamlock.net/rtv/videortv/playlist.m3u8
-#EXTINF:-1 tvg-id="UltraTVPuebla.mx@SD" tvg-name="Ultra TV Puebla" group-title="Ultra FM" tvg-logo="https://www.ultralaradio.mx/sad/imagenes/sucursales/1.png",Ultra TV Puebla
-https://5e50264bd6766.streamlock.net/telemetrika2/smil:telemetrika2.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="UnivisionLatinAmerica.mx@Panregional" tvg-name="Univision Latin America (Panregional)" group-title="Univision" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png",Univision Latin America (Panregional)
-http://138.121.15.230:9002/UNIVISION/index.m3u8
-#EXTINF:-1 tvg-id="VBMediaTV.mx@SD" tvg-name="VB Media TV" group-title="VB MEDIA QUERETARO" tvg-logo="https://i.imgur.com/5qlVblr.png",VB Media TV
-https://capomo01-enitv.eninetworks.com/locales_vbmedia_publico/index.m3u8

@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="TVRMoldova.md@HD" tvg-name="TVR Moldova" group-title="TVR" tvg-logo="https://i.imgur.com/wDe9gL2.png",TVR Moldova
+https://tvr-moldova.lg.mncdn.com/tvrmoldova/smil:tvrmoldova.smil/chunklist.m3u8
 #EXTINF:-1 tvg-id="HitFM.md@SD" tvg-name="Hit FM" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/QwqM5j6.png",Hit FM
 https://hitfm.nfthost.net/hls/hitfm/live_all/playlist.m3u8
 #EXTINF:-1 tvg-id="Moldova1.md@SD" tvg-name="Moldova 1" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ZbQY56v.png",Moldova 1
@@ -33,5 +35,3 @@ https://tsv.md/stream/hls/tsv-online/index.m3u8
 https://live.unutv.md/hls/unutv/index.m3u8
 #EXTINF:-1 tvg-id="VoceaBasarabieiTV.md@SD" tvg-name="Vocea Basarabiei TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/irP8QLs.png",Vocea Basarabiei TV
 https://media.voceabasarabiei.md/vocea/bitrate_1080p.m3u8
-#EXTINF:-1 tvg-id="TVRMoldova.md@HD" tvg-name="TVR Moldova" group-title="TVR" tvg-logo="https://i.imgur.com/wDe9gL2.png",TVR Moldova
-https://tvr-moldova.lg.mncdn.com/tvrmoldova/smil:tvrmoldova.smil/chunklist.m3u8

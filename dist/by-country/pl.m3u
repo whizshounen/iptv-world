@@ -96,6 +96,28 @@ https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-i
 http://92.114.85.87:8013/play/a008/index.m3u8
 #EXTINF:-1 tvg-id="TeenNick.pl@SD" tvg-name="TeenNick" group-title="Nickelodeon" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/TeenNick_logo_2023_%28outline%29.svg/1280px-TeenNick_logo_2023_%28outline%29.svg.png",TeenNick
 http://92.114.85.87:8010/play/a009/index.m3u8
+#EXTINF:-1 tvg-id="BTB.pl@HD" tvg-name="BTB" group-title="Telewizja BTB" tvg-logo="https://i.imgur.com/U8mcRal.png",BTB
+https://emisja.btb.j00r.us/iptv/session/1/live.m3u8
+#EXTINF:-1 tvg-id="BTBInfo.pl@SD" tvg-name="BTB Info" group-title="Telewizja BTB",BTB Info
+https://emisja2.btb.j00r.us/iptv/session/4/hls.m3u8
+#EXTINF:-1 tvg-id="TVN24.pl@SD" tvg-name="TVN24" group-title="TVN" tvg-logo="https://i.imgur.com/zATBgL6.png",TVN24
+http://91.226.96.110:5555/tvn24/index.m3u8
+#EXTINF:-1 tvg-id="TVN7.pl@SD" tvg-name="TVN 7" group-title="TVN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/TVN7_logo_2021.svg/960px-TVN7_logo_2021.svg.png",TVN 7
+http://91.226.96.110:5555/tvn7/index.m3u8
+#EXTINF:-1 tvg-id="TVNStyle.pl@SD" tvg-name="TVN Style" group-title="TVN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3f/Tvn_style.png",TVN Style
+http://91.226.96.110:5555/tvnstyle/index.m3u8
+#EXTINF:-1 tvg-id="TVNTurbo.pl@SD" tvg-name="TVN Turbo" group-title="TVN" tvg-logo="https://i.imgur.com/4qtR66S.png",TVN Turbo
+http://91.226.96.110:5555/tvnturbo/index.m3u8
+#EXTINF:-1 tvg-id="TVP1.pl@SD" tvg-name="TVP1" group-title="TVP" tvg-logo="https://i.imgur.com/ewpSjBs.png",TVP1
+http://91.226.96.110:5555/tvp1/index.m3u8
+#EXTINF:-1 tvg-id="TVP2.pl@SD" tvg-name="TVP2" group-title="TVP" tvg-logo="https://i.imgur.com/XxCc32B.png",TVP2
+http://46.149.222.219:18002/tvp2hd
+#EXTINF:-1 tvg-id="TVPPolonia.pl@SD" tvg-name="TVP Polonia" group-title="TVP" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/TVP_Polonia_Logo_2020.svg/960px-TVP_Polonia_Logo_2020.svg.png",TVP Polonia
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/tvp_polonia/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="TVPSport.pl@SD" tvg-name="TVP Sport" group-title="TVP" tvg-logo="https://i.imgur.com/JUZDOCO.png",TVP Sport
+http://91.226.96.110:5555/tvpsport/index.m3u8
+#EXTINF:-1 tvg-id="TVPWorld.pl@SD" tvg-name="TVP World" group-title="TVP" tvg-logo="https://i.imgur.com/lB4MgRI.png",TVP World
+https://dash2.antik.sk/live/test_tvp_world/playlist.m3u8
 #EXTINF:-1 tvg-id="4FunDance.pl@SD" tvg-name="4 Fun Dance" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ZEWHe1B.png",4 Fun Dance
 http://92.114.85.87:8018/play/a00k/index.m3u8
 #EXTINF:-1 tvg-id="4FunKids.pl@SD" tvg-name="4 Fun Kids" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/2JO5Y8c.png",4 Fun Kids
@@ -302,25 +324,3 @@ http://92.114.85.87:8010/play/a00a/index.m3u8
 https://str.onnetwork.tv/hls/onnet-358726_hi/index.m3u8
 #EXTINF:-1 tvg-id="WorldBilliards.pl@SD" tvg-name="World Billiards" group-title="Other broadcasters" tvg-logo="https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork/80af06f2-a12e-4406-bd13-b932fd69fffe-width200-quality90.png",World Billiards
 https://9a81dd4ee3884d0dbcacafaf0d81327a.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_BilliardsTV/playlist.m3u8
-#EXTINF:-1 tvg-id="BTB.pl@HD" tvg-name="BTB" group-title="Telewizja BTB" tvg-logo="https://i.imgur.com/U8mcRal.png",BTB
-https://emisja.btb.j00r.us/iptv/session/1/live.m3u8
-#EXTINF:-1 tvg-id="BTBInfo.pl@SD" tvg-name="BTB Info" group-title="Telewizja BTB",BTB Info
-https://emisja2.btb.j00r.us/iptv/session/4/hls.m3u8
-#EXTINF:-1 tvg-id="TVN7.pl@SD" tvg-name="TVN 7" group-title="TVN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/TVN7_logo_2021.svg/960px-TVN7_logo_2021.svg.png",TVN 7
-http://91.226.96.110:5555/tvn7/index.m3u8
-#EXTINF:-1 tvg-id="TVNStyle.pl@SD" tvg-name="TVN Style" group-title="TVN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3f/Tvn_style.png",TVN Style
-http://91.226.96.110:5555/tvnstyle/index.m3u8
-#EXTINF:-1 tvg-id="TVNTurbo.pl@SD" tvg-name="TVN Turbo" group-title="TVN" tvg-logo="https://i.imgur.com/4qtR66S.png",TVN Turbo
-http://91.226.96.110:5555/tvnturbo/index.m3u8
-#EXTINF:-1 tvg-id="TVN24.pl@SD" tvg-name="TVN24" group-title="TVN" tvg-logo="https://i.imgur.com/zATBgL6.png",TVN24
-http://91.226.96.110:5555/tvn24/index.m3u8
-#EXTINF:-1 tvg-id="TVPPolonia.pl@SD" tvg-name="TVP Polonia" group-title="TVP" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/TVP_Polonia_Logo_2020.svg/960px-TVP_Polonia_Logo_2020.svg.png",TVP Polonia
-https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/tvp_polonia/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="TVPSport.pl@SD" tvg-name="TVP Sport" group-title="TVP" tvg-logo="https://i.imgur.com/JUZDOCO.png",TVP Sport
-http://91.226.96.110:5555/tvpsport/index.m3u8
-#EXTINF:-1 tvg-id="TVPWorld.pl@SD" tvg-name="TVP World" group-title="TVP" tvg-logo="https://i.imgur.com/lB4MgRI.png",TVP World
-https://dash2.antik.sk/live/test_tvp_world/playlist.m3u8
-#EXTINF:-1 tvg-id="TVP1.pl@SD" tvg-name="TVP1" group-title="TVP" tvg-logo="https://i.imgur.com/ewpSjBs.png",TVP1
-http://91.226.96.110:5555/tvp1/index.m3u8
-#EXTINF:-1 tvg-id="TVP2.pl@SD" tvg-name="TVP2" group-title="TVP" tvg-logo="https://i.imgur.com/XxCc32B.png",TVP2
-http://46.149.222.219:18002/tvp2hd

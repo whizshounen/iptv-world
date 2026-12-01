@@ -1,12 +1,12 @@
 # IPTV World
 
-A self-healing M3U catalog of public streams grouped by **country → broadcaster brand**. Import the [world playlist](https://raw.githubusercontent.com/whizshounen/iptv-world/main/dist/world.m3u) into an IPTV player such as VLC or IPTVnator:
+A self-healing M3U catalog of public streams, with **one group per country** in the world playlist. Import it into an IPTV player such as VLC or IPTVnator:
 
 ```text
 https://raw.githubusercontent.com/whizshounen/iptv-world/main/dist/world.m3u
 ```
 
-M3U has a flat group field, so the world playlist shows labels like `Malaysia > RTM`. In a **country playlist**, groups show only the brand. For example: [Malaysia](https://raw.githubusercontent.com/whizshounen/iptv-world/main/dist/by-country/my.m3u), [United Kingdom](https://raw.githubusercontent.com/whizshounen/iptv-world/main/dist/by-country/uk.m3u), [United States](https://raw.githubusercontent.com/whizshounen/iptv-world/main/dist/by-country/us.m3u).
+The world playlist lists countries and their channels A–Z. M3U groups are flat; a player cannot infer nested folders from a `Country > Brand` label. For the **brand view**, import a country playlist instead: [Australia](https://raw.githubusercontent.com/whizshounen/iptv-world/main/dist/by-country/au.m3u), [Malaysia](https://raw.githubusercontent.com/whizshounen/iptv-world/main/dist/by-country/my.m3u), [United Kingdom](https://raw.githubusercontent.com/whizshounen/iptv-world/main/dist/by-country/uk.m3u), [United States](https://raw.githubusercontent.com/whizshounen/iptv-world/main/dist/by-country/us.m3u). These sort by brand, then channel name, with unclassified broadcasters last. Players may apply their own sorting.
 
 - [Country and brand index](dist/index.json): country playlist paths and brand counts.
 - [Health report](dist/stats.json): last successful check, coverage, probe counts, failovers and playback audit.
