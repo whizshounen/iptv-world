@@ -5,6 +5,8 @@ https://ardbtv.ardb.com.kh:8443/tv-live/tv-online.m3u8
 https://live-evg2.tv360.metfone.com.kh/livebayontv/bayontvhd.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="CTN.kh@SD" tvg-name="CTN" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/r523kOq.png",CTN
 https://ip.pdtvhd.com/Khmer/streams/CTNHD.m3u8
+#EXTINF:-1 tvg-id="CTV8HD.kh@SD" tvg-name="CTV8 HD" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/yrdr4Po.png",CTV8 HD
+https://ip.pdtvhd.com/Khmer/streams/CTV8HD.m3u8
 #EXTINF:-1 tvg-id="CTV9.kh@SD" tvg-name="CTV 9" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/jgVJt2G.png",CTV 9
 http://43.252.18.195:5080/live/streams/ctv9_hd_playlist.m3u8
 #EXTINF:-1 tvg-id="EACNewsTV.kh@SD" tvg-name="EAC News TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/EuYhS9Z.png",EAC News TV

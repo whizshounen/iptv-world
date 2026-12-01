@@ -19,6 +19,8 @@ https://vcp2.myplaytv.com/anzoateguitv/anzoateguitv/playlist.m3u8
 https://streamtv.as3sport.online:3394/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="AudazTV.ve@SD" tvg-name="Audaz TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/QtCgtZq.jpg",Audaz TV
 https://cloud2.streaminglivehd.com:1936/8264/8264/playlist.m3u8
+#EXTINF:-1 tvg-id="BTATV.ve@SD" tvg-name="BTA TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/vygOosC.png",BTA TV
+https://cloud.fastchannel.es/manifiest/hls/prog9/btatv.m3u8
 #EXTINF:-1 tvg-id="CanalCdelZulia.ve@HD" tvg-name="Canal C del Zulia" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ew44KOZ.png",Canal C del Zulia
 #EXTVLCOPT:http-referrer=https://canalc.vercel.app
 https://calm-forest-3478.cristianbracho904.workers.dev/live/index.m3u8
@@ -58,8 +60,6 @@ https://cdnlive.klicgo.net/maxanime/live/playlist.m3u8
 https://streaming.hostpannel.lat/hls/video_156/index.m3u8
 #EXTINF:-1 tvg-id="PlousTV.ve@SD" tvg-name="Plous TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/OSet4en.png",Plous TV
 https://vcp.myplaytv.com/glowtv/glowtv/playlist.m3u8
-#EXTINF:-1 tvg-id="PortuguesaTelevision.ve@SD" tvg-name="Portuguesa Television" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/jHUSfGz.png",Portuguesa Television
-https://streamtv.intervenhosting.net:3789/live/portutvlive.m3u8
 #EXTINF:-1 tvg-id="PromarTV.ve@SD" tvg-name="PromarTV" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9f/Promar_Television.png",PromarTV
 https://vcp.myplaytv.com/promar/promar/playlist.m3u8
 #EXTINF:-1 tvg-id="ReformaTV.ve@SD" tvg-name="Reforma TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/iZMDddR.png",Reforma TV
@@ -77,7 +77,7 @@ http://45.173.198.59:8080/hls/nginx3.m3u8?tla=
 #EXTINF:-1 tvg-id="Telecentro.ve@SD" tvg-name="Telecentro" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/QtRNfaj.png",Telecentro
 https://streamtv.intervenhosting.net:3531/live/telecentrovelive.m3u8
 #EXTINF:-1 tvg-id="Televen.ve@SD" tvg-name="Televen" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Televen_%282024%29.svg/1920px-Televen_%282024%29.svg.png",Televen
-http://38.134.250.110:8000/play/a02i/index.m3u8
+http://200.59.191.177:8000/play/a00k/index.m3u8
 #EXTINF:-1 tvg-id="TelevisoradeOriente.ve@SD" tvg-name="Televisora de Oriente" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/wFC6Xxq.png",Televisora de Oriente
 https://cloud.fastchannel.es/manifiest/hls/prog9/tvo.m3u8
 #EXTINF:-1 tvg-id="TuTV.ve@SD" tvg-name="Tu TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/OBEmXQF.png",Tu TV

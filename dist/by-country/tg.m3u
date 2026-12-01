@@ -1,6 +1,18 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="ChandelTV.tg@SD" tvg-name="Chandel TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/jQO7dVE.png",Chandel TV
 https://kali.vdopanel.com:3660/live/vj6jlam1rlive.m3u8
+#EXTINF:-1 tvg-id="NWEconomie.tg@SD" tvg-name="NW Economie" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/OmlFQa8.png",NW Economie
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+https://hls.newworldtv.com/nw-economie/video/live.m3u8
+#EXTINF:-1 tvg-id="NWInfo.tg@SD" tvg-name="NW Info" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/UDEY91v.png",NW Info
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+https://hls.newworldtv.com/nw-info/video/live.m3u8
+#EXTINF:-1 tvg-id="NWInfo2.tg@SD" tvg-name="NW Info 2" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/0W4GqFD.png",NW Info 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+https://hls.newworldtv.com/nw-info-2/video/live.m3u8
+#EXTINF:-1 tvg-id="NWMagazine.tg@SD" tvg-name="NW Magazine" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/RZNJZYN.png",NW Magazine
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+https://hls.newworldtv.com/nw-magazine/video/live.m3u8
 #EXTINF:-1 tvg-id="RTJVA.tg@SD" tvg-name="RT JVA" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Ja3HVLB.jpg",RT JVA
 https://cdn140m.panaccess.com/HLS/RTVJA/index.m3u8
 #EXTINF:-1 tvg-id="TelevisionEspoir47.tg@SD" tvg-name="Television Espoir 47" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/utBh0xL.png",Television Espoir 47

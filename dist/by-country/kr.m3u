@@ -24,14 +24,12 @@ https://stream.ubc.co.kr/hls/ubctvstream/index.m3u8
 http://61.85.197.53:1935/jtv_live/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="HLDRDTV.kr@SD" tvg-name="HLDR-DTV" group-title="SBS" tvg-logo="https://i.imgur.com/zVunmpQ.png",HLDR-DTV
 http://1.222.207.80:1935/live/cjbtv/playlist.m3u8
-#EXTINF:-1 tvg-id="HLKJDTV.kr@SD" tvg-name="HLKJ-DTV" group-title="SBS" tvg-logo="https://i.imgur.com/iAz0Psw.png",HLKJ-DTV
-http://123.140.197.22/stream/1/play.m3u8
 #EXTINF:-1 tvg-id="ABN.kr@SD" tvg-name="ABN" group-title="Other broadcasters" tvg-logo="https://www.abn.co.kr/resources/images/logo.png",ABN
 https://vod2.abn.co.kr/IPHONE/abn.m3u8
 #EXTINF:-1 tvg-id="ArirangRadio.kr@SD" tvg-name="Arirang Radio" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/dtfiG9k.png",Arirang Radio
 http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="ArirangTV.kr@HD" tvg-name="Arirang TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Asu5pE9.png",Arirang TV
-https://freem3u.xyz/api/live/play.m3u8?vid=111
+#EXTINF:-1 tvg-id="ArirangTV.kr@SD" tvg-name="Arirang TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Asu5pE9.png",Arirang TV
+http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ArirangUN.kr@SD" tvg-name="Arirang UN" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Jdy3WNm.png",Arirang UN
 https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="BBSTV.kr@SD" tvg-name="BBS TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/01UmXRe.png",BBS TV

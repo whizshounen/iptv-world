@@ -91,14 +91,14 @@
     "code": "AU",
     "name": "Australia",
     "playlist": "by-country/au.m3u",
-    "channels": 34,
+    "channels": 35,
     "brands": {
       "ABC": 12,
       "Fox Sports": 1,
       "Network 10": 1,
       "Pluto TV": 3,
       "Sky": 3,
-      "Other broadcasters": 14
+      "Other broadcasters": 15
     }
   },
   {
@@ -142,9 +142,9 @@
     "code": "BD",
     "name": "Bangladesh",
     "playlist": "by-country/bd.m3u",
-    "channels": 17,
+    "channels": 18,
     "brands": {
-      "Other broadcasters": 17
+      "Other broadcasters": 18
     }
   },
   {
@@ -160,11 +160,11 @@
     "code": "BE",
     "name": "Belgium",
     "playlist": "by-country/be.m3u",
-    "channels": 21,
+    "channels": 22,
     "brands": {
       "Europe by Satellite": 2,
       "Nickelodeon": 1,
-      "Other broadcasters": 18
+      "Other broadcasters": 19
     }
   },
   {
@@ -189,9 +189,8 @@
     "code": "BO",
     "name": "Bolivia",
     "playlist": "by-country/bo.m3u",
-    "channels": 65,
+    "channels": 64,
     "brands": {
-      "Facetas Televisión": 1,
       "Red Uno": 2,
       "RUBI": 3,
       "Other broadcasters": 59
@@ -210,16 +209,16 @@
     "code": "BA",
     "name": "Bosnia and Herzegovina",
     "playlist": "by-country/ba.m3u",
-    "channels": 5,
+    "channels": 6,
     "brands": {
-      "Other broadcasters": 5
+      "Other broadcasters": 6
     }
   },
   {
     "code": "BR",
     "name": "Brazil",
     "playlist": "by-country/br.m3u",
-    "channels": 176,
+    "channels": 175,
     "brands": {
       "Band": 1,
       "CNBC": 1,
@@ -233,7 +232,7 @@
       "SBT": 1,
       "Sistema Brasileiro de Televisão": 1,
       "Stingray": 1,
-      "Other broadcasters": 159
+      "Other broadcasters": 158
     }
   },
   {
@@ -249,7 +248,7 @@
     "code": "BG",
     "name": "Bulgaria",
     "playlist": "by-country/bg.m3u",
-    "channels": 68,
+    "channels": 69,
     "brands": {
       "Bloomberg": 1,
       "Discovery": 1,
@@ -257,46 +256,55 @@
       "Euronews": 1,
       "National Geographic": 2,
       "Nickelodeon": 1,
-      "Other broadcasters": 61
+      "Other broadcasters": 62
     }
   },
   {
     "code": "BF",
     "name": "Burkina Faso",
     "playlist": "by-country/bf.m3u",
-    "channels": 1,
+    "channels": 3,
     "brands": {
-      "Other broadcasters": 1
+      "Other broadcasters": 3
+    }
+  },
+  {
+    "code": "BI",
+    "name": "Burundi",
+    "playlist": "by-country/bi.m3u",
+    "channels": 2,
+    "brands": {
+      "Other broadcasters": 2
     }
   },
   {
     "code": "KH",
     "name": "Cambodia",
     "playlist": "by-country/kh.m3u",
-    "channels": 19,
+    "channels": 20,
     "brands": {
-      "Other broadcasters": 19
+      "Other broadcasters": 20
     }
   },
   {
     "code": "CM",
     "name": "Cameroon",
     "playlist": "by-country/cm.m3u",
-    "channels": 11,
+    "channels": 12,
     "brands": {
-      "Other broadcasters": 11
+      "Other broadcasters": 12
     }
   },
   {
     "code": "CA",
     "name": "Canada",
     "playlist": "by-country/ca.m3u",
-    "channels": 111,
+    "channels": 110,
     "brands": {
       "3ABN": 1,
       "PTC": 1,
       "Stingray": 12,
-      "Other broadcasters": 97
+      "Other broadcasters": 96
     }
   },
   {
@@ -321,21 +329,21 @@
     "code": "CL",
     "name": "Chile",
     "playlist": "by-country/cl.m3u",
-    "channels": 174,
+    "channels": 173,
     "brands": {
       "13Go": 4,
       "EnerGeek": 3,
       "Suyai TV": 2,
-      "Other broadcasters": 165
+      "Other broadcasters": 164
     }
   },
   {
     "code": "CN",
     "name": "China",
     "playlist": "by-country/cn.m3u",
-    "channels": 77,
+    "channels": 78,
     "brands": {
-      "CCTV": 30,
+      "CCTV": 31,
       "CGTN": 9,
       "HBS": 1,
       "Other broadcasters": 37
@@ -360,10 +368,10 @@
     "code": "CR",
     "name": "Costa Rica",
     "playlist": "by-country/cr.m3u",
-    "channels": 49,
+    "channels": 48,
     "brands": {
       "Grupo Multimedios": 1,
-      "Other broadcasters": 48
+      "Other broadcasters": 47
     }
   },
   {
@@ -435,20 +443,21 @@
     "code": "DK",
     "name": "Denmark",
     "playlist": "by-country/dk.m3u",
-    "channels": 5,
+    "channels": 6,
     "brands": {
-      "Other broadcasters": 5
+      "Other broadcasters": 6
     }
   },
   {
     "code": "DO",
     "name": "Dominican Republic",
     "playlist": "by-country/do.m3u",
-    "channels": 194,
+    "channels": 192,
     "brands": {
       "Canal del Sol": 1,
+      "CERTV": 1,
       "Ready TV": 1,
-      "Other broadcasters": 192
+      "Other broadcasters": 189
     }
   },
   {
@@ -466,10 +475,10 @@
     "code": "EG",
     "name": "Egypt",
     "playlist": "by-country/eg.m3u",
-    "channels": 13,
+    "channels": 14,
     "brands": {
       "MBC": 3,
-      "Other broadcasters": 10
+      "Other broadcasters": 11
     }
   },
   {
@@ -514,9 +523,9 @@
     "code": "FI",
     "name": "Finland",
     "playlist": "by-country/fi.m3u",
-    "channels": 16,
+    "channels": 15,
     "brands": {
-      "Other broadcasters": 16
+      "Other broadcasters": 15
     }
   },
   {
@@ -535,8 +544,8 @@
       "Ouest-France": 1,
       "Persiana": 18,
       "Radio Monte Carlo": 1,
-      "TV5MONDE": 6,
-      "Other broadcasters": 136
+      "TV5MONDE": 5,
+      "Other broadcasters": 137
     }
   },
   {
@@ -561,17 +570,17 @@
     "code": "GE",
     "name": "Georgia",
     "playlist": "by-country/ge.m3u",
-    "channels": 13,
+    "channels": 14,
     "brands": {
       "Euronews": 1,
-      "Other broadcasters": 12
+      "Other broadcasters": 13
     }
   },
   {
     "code": "DE",
     "name": "Germany",
     "playlist": "by-country/de.m3u",
-    "channels": 336,
+    "channels": 337,
     "brands": {
       "ARD": 1,
       "Autentic": 4,
@@ -583,28 +592,28 @@
       "Nickelodeon": 1,
       "Pluto TV": 172,
       "RT": 1,
-      "Other broadcasters": 145
+      "Other broadcasters": 146
     }
   },
   {
     "code": "GH",
     "name": "Ghana",
     "playlist": "by-country/gh.m3u",
-    "channels": 6,
+    "channels": 7,
     "brands": {
       "TV3": 1,
-      "Other broadcasters": 5
+      "Other broadcasters": 6
     }
   },
   {
     "code": "GR",
     "name": "Greece",
     "playlist": "by-country/gr.m3u",
-    "channels": 63,
+    "channels": 62,
     "brands": {
       "ERTflix": 1,
       "TRT": 1,
-      "Other broadcasters": 61
+      "Other broadcasters": 60
     }
   },
   {
@@ -629,11 +638,11 @@
     "code": "GT",
     "name": "Guatemala",
     "playlist": "by-country/gt.m3u",
-    "channels": 35,
+    "channels": 34,
     "brands": {
       "Canal Peniel": 2,
       "Radio Maya TGBA": 1,
-      "Other broadcasters": 32
+      "Other broadcasters": 31
     }
   },
   {
@@ -659,34 +668,34 @@
     "code": "HT",
     "name": "Haiti",
     "playlist": "by-country/ht.m3u",
-    "channels": 4,
+    "channels": 5,
     "brands": {
-      "Other broadcasters": 4
+      "Other broadcasters": 5
     }
   },
   {
     "code": "HN",
     "name": "Honduras",
     "playlist": "by-country/hn.m3u",
-    "channels": 44,
+    "channels": 45,
     "brands": {
-      "Other broadcasters": 44
+      "Other broadcasters": 45
     }
   },
   {
     "code": "HK",
     "name": "Hong Kong",
     "playlist": "by-country/hk.m3u",
-    "channels": 4,
+    "channels": 5,
     "brands": {
-      "Other broadcasters": 4
+      "Other broadcasters": 5
     }
   },
   {
     "code": "HU",
     "name": "Hungary",
     "playlist": "by-country/hu.m3u",
-    "channels": 105,
+    "channels": 100,
     "brands": {
       "AMC Networks": 2,
       "Discovery": 1,
@@ -695,7 +704,7 @@
       "Food Network": 1,
       "National Geographic": 2,
       "Nickelodeon": 3,
-      "Other broadcasters": 94
+      "Other broadcasters": 89
     }
   },
   {
@@ -711,10 +720,10 @@
     "code": "IN",
     "name": "India",
     "playlist": "by-country/in.m3u",
-    "channels": 759,
+    "channels": 761,
     "brands": {
       "9X Media": 4,
-      "Aastha": 9,
+      "Aastha": 8,
       "ABP": 6,
       "Asianet": 2,
       "Asianet News": 2,
@@ -730,7 +739,7 @@
       "India Today Group": 3,
       "India TV": 1,
       "iTV Network": 9,
-      "JioStar": 6,
+      "JioStar": 7,
       "Jishu Television's Broadcasting Services": 1,
       "Kalaignar TV": 6,
       "Malayala Manorama Television": 2,
@@ -740,7 +749,6 @@
       "NDTV": 8,
       "Network18": 22,
       "New Generation Media Corporation Private Limited": 3,
-      "Nickelodeon": 1,
       "Odisha Television Network": 5,
       "PTC": 6,
       "Raj": 10,
@@ -753,6 +761,7 @@
       "Sony Sports Network": 1,
       "Star Sports": 1,
       "Sun Gemini": 1,
+      "Sun Surya": 1,
       "SVBC": 4,
       "TCCL": 1,
       "Times Network": 6,
@@ -761,7 +770,7 @@
       "Z": 8,
       "Zee": 16,
       "ZillarBarta Network": 3,
-      "Other broadcasters": 508
+      "Other broadcasters": 510
     }
   },
   {
@@ -772,7 +781,8 @@
     "brands": {
       "Astro": 1,
       "CNBC": 1,
-      "Indonesia Network": 3,
+      "CNN": 1,
+      "Indonesia Network": 2,
       "Jawa Pos Multimedia": 17,
       "Stara TV": 8,
       "Suara Surabaya Media": 1,
@@ -783,10 +793,10 @@
     "code": "IR",
     "name": "Iran",
     "playlist": "by-country/ir.m3u",
-    "channels": 92,
+    "channels": 91,
     "brands": {
       "IRIB": 23,
-      "Other broadcasters": 69
+      "Other broadcasters": 68
     }
   },
   {
@@ -825,7 +835,7 @@
     "code": "IT",
     "name": "Italy",
     "playlist": "by-country/it.m3u",
-    "channels": 201,
+    "channels": 203,
     "brands": {
       "Cartoon Network": 1,
       "Discovery": 2,
@@ -833,8 +843,8 @@
       "Nickelodeon": 1,
       "Parole di Vita": 1,
       "Peer TV": 3,
-      "Rai": 18,
-      "Other broadcasters": 174
+      "Rai": 19,
+      "Other broadcasters": 175
     }
   },
   {
@@ -859,7 +869,7 @@
     "code": "JP",
     "name": "Japan",
     "playlist": "by-country/jp.m3u",
-    "channels": 11,
+    "channels": 10,
     "brands": {
       "ANN/TV Asahi Network": 1,
       "CGN": 1,
@@ -867,26 +877,26 @@
       "NHK": 2,
       "NNN/NNS": 1,
       "TXN Network": 1,
-      "Other broadcasters": 4
+      "Other broadcasters": 3
     }
   },
   {
     "code": "JO",
     "name": "Jordan",
     "playlist": "by-country/jo.m3u",
-    "channels": 16,
+    "channels": 15,
     "brands": {
-      "Other broadcasters": 16
+      "Other broadcasters": 15
     }
   },
   {
     "code": "KZ",
     "name": "Kazakhstan",
     "playlist": "by-country/kz.m3u",
-    "channels": 16,
+    "channels": 15,
     "brands": {
       "Paramount Global": 1,
-      "Other broadcasters": 15
+      "Other broadcasters": 14
     }
   },
   {
@@ -966,9 +976,9 @@
     "code": "LT",
     "name": "Lithuania",
     "playlist": "by-country/lt.m3u",
-    "channels": 11,
+    "channels": 10,
     "brands": {
-      "Other broadcasters": 11
+      "Other broadcasters": 10
     }
   },
   {
@@ -1093,9 +1103,9 @@
     "code": "ME",
     "name": "Montenegro",
     "playlist": "by-country/me.m3u",
-    "channels": 4,
+    "channels": 3,
     "brands": {
-      "Other broadcasters": 4
+      "Other broadcasters": 3
     }
   },
   {
@@ -1122,9 +1132,9 @@
     "code": "MM",
     "name": "Myanmar",
     "playlist": "by-country/mm.m3u",
-    "channels": 7,
+    "channels": 15,
     "brands": {
-      "Other broadcasters": 7
+      "Other broadcasters": 15
     }
   },
   {
@@ -1235,9 +1245,9 @@
     "code": "OM",
     "name": "Oman",
     "playlist": "by-country/om.m3u",
-    "channels": 4,
+    "channels": 5,
     "brands": {
-      "Other broadcasters": 4
+      "Other broadcasters": 5
     }
   },
   {
@@ -1264,10 +1274,10 @@
     "code": "PA",
     "name": "Panama",
     "playlist": "by-country/pa.m3u",
-    "channels": 16,
+    "channels": 15,
     "brands": {
       "Tropical Moon": 1,
-      "Other broadcasters": 15
+      "Other broadcasters": 14
     }
   },
   {
@@ -1283,18 +1293,19 @@
     "code": "PY",
     "name": "Paraguay",
     "playlist": "by-country/py.m3u",
-    "channels": 63,
+    "channels": 64,
     "brands": {
-      "Other broadcasters": 63
+      "Other broadcasters": 64
     }
   },
   {
     "code": "PE",
     "name": "Peru",
     "playlist": "by-country/pe.m3u",
-    "channels": 152,
+    "channels": 153,
     "brands": {
       "Canal 21": 1,
+      "Caracol Comunicaciones": 1,
       "Grupo ATV": 1,
       "Grupo Onda": 1,
       "Nativa TV": 1,
@@ -1314,7 +1325,7 @@
     "code": "PL",
     "name": "Poland",
     "playlist": "by-country/pl.m3u",
-    "channels": 152,
+    "channels": 149,
     "brands": {
       "A+E Networks EMEA": 1,
       "AMC Networks": 2,
@@ -1333,29 +1344,29 @@
       "Telewizja BTB": 2,
       "TVN": 4,
       "TVP": 5,
-      "Other broadcasters": 97
+      "Other broadcasters": 94
     }
   },
   {
     "code": "PT",
     "name": "Portugal",
     "playlist": "by-country/pt.m3u",
-    "channels": 36,
+    "channels": 38,
     "brands": {
       "CNN": 1,
       "Nickelodeon": 1,
-      "Other broadcasters": 34
+      "Other broadcasters": 36
     }
   },
   {
     "code": "PR",
     "name": "Puerto Rico",
     "playlist": "by-country/pr.m3u",
-    "channels": 20,
+    "channels": 19,
     "brands": {
       "Nueva Vida TV": 1,
       "Spanish Independent": 3,
-      "Other broadcasters": 16
+      "Other broadcasters": 15
     }
   },
   {
@@ -1383,51 +1394,49 @@
     "code": "RO",
     "name": "Romania",
     "playlist": "by-country/ro.m3u",
-    "channels": 194,
+    "channels": 184,
     "brands": {
-      "AMC GLOBAL MEDIA": 1,
       "AMC Networks": 2,
       "Antena Group": 6,
       "Antena TV Group": 3,
-      "Clever Group": 2,
+      "Clever Group": 3,
       "Discovery": 1,
-      "Disney": 2,
+      "Disney": 1,
       "Euronews": 1,
-      "Food Network": 1,
       "FTV": 1,
       "HBO": 3,
       "National Geographic": 2,
       "Nickelodeon": 3,
       "RCS-RDS": 1,
       "TVR": 8,
-      "Other broadcasters": 157
+      "Other broadcasters": 149
     }
   },
   {
     "code": "RU",
     "name": "Russia",
     "playlist": "by-country/ru.m3u",
-    "channels": 276,
+    "channels": 289,
     "brands": {
       "3ABN": 1,
       "MTV": 1,
       "Nickelodeon": 1,
       "RT": 2,
       "Taurer": 1,
-      "TvikselTV": 3,
+      "TvikselTV": 2,
       "VGTRK": 22,
       "Viasat": 2,
       "ВГТРК": 8,
-      "Other broadcasters": 235
+      "Other broadcasters": 249
     }
   },
   {
     "code": "RW",
     "name": "Rwanda",
     "playlist": "by-country/rw.m3u",
-    "channels": 7,
+    "channels": 6,
     "brands": {
-      "Other broadcasters": 7
+      "Other broadcasters": 6
     }
   },
   {
@@ -1494,15 +1503,14 @@
     "code": "SG",
     "name": "Singapore",
     "playlist": "by-country/sg.m3u",
-    "channels": 20,
+    "channels": 18,
     "brands": {
       "Animax": 1,
       "Aniplus": 1,
-      "Cartoon Network": 2,
+      "Cartoon Network": 1,
       "CNA": 1,
-      "CNBC": 1,
-      "HBO": 4,
-      "Other broadcasters": 10
+      "HBO": 3,
+      "Other broadcasters": 11
     }
   },
   {
@@ -1557,12 +1565,12 @@
     "code": "KR",
     "name": "South Korea",
     "playlist": "by-country/kr.m3u",
-    "channels": 51,
+    "channels": 50,
     "brands": {
       "Korean Broadcasting System": 1,
       "MBC": 5,
       "MBC Chungbuk Corporation": 1,
-      "SBS": 6,
+      "SBS": 5,
       "Other broadcasters": 38
     }
   },
@@ -1570,7 +1578,7 @@
     "code": "ES",
     "name": "Spain",
     "playlist": "by-country/es.m3u",
-    "channels": 166,
+    "channels": 163,
     "brands": {
       "3Cat": 4,
       "AMC Networks": 1,
@@ -1583,7 +1591,7 @@
       "Love TV": 1,
       "News 360": 1,
       "TVE": 13,
-      "Other broadcasters": 135
+      "Other broadcasters": 132
     }
   },
   {
@@ -1629,10 +1637,10 @@
     "code": "CH",
     "name": "Switzerland",
     "playlist": "by-country/ch.m3u",
-    "channels": 26,
+    "channels": 25,
     "brands": {
       "wedotv": 4,
-      "Other broadcasters": 22
+      "Other broadcasters": 21
     }
   },
   {
@@ -1679,19 +1687,19 @@
     "code": "TH",
     "name": "Thailand",
     "playlist": "by-country/th.m3u",
-    "channels": 59,
+    "channels": 60,
     "brands": {
       "MCOT": 1,
-      "Other broadcasters": 58
+      "Other broadcasters": 59
     }
   },
   {
     "code": "TG",
     "name": "Togo",
     "playlist": "by-country/tg.m3u",
-    "channels": 3,
+    "channels": 7,
     "brands": {
-      "Other broadcasters": 3
+      "Other broadcasters": 7
     }
   },
   {
@@ -1716,14 +1724,14 @@
     "code": "TR",
     "name": "Turkiye",
     "playlist": "by-country/tr.m3u",
-    "channels": 118,
+    "channels": 122,
     "brands": {
       "Bloomberg": 1,
       "Cartoon Network": 1,
       "CNBC": 1,
       "CNN": 1,
-      "TRT": 11,
-      "Other broadcasters": 103
+      "TRT": 12,
+      "Other broadcasters": 106
     }
   },
   {
@@ -1774,13 +1782,13 @@
     "code": "UK",
     "name": "United Kingdom",
     "playlist": "by-country/uk.m3u",
-    "channels": 159,
+    "channels": 156,
     "brands": {
       "40media Group": 7,
       "A+E Networks EMEA": 1,
-      "AMC Networks International UK": 4,
-      "BBC": 19,
-      "Cartoon Network": 7,
+      "AMC Networks International UK": 3,
+      "BBC": 18,
+      "Cartoon Network": 6,
       "CNBC": 2,
       "Frecuencia Musical": 1,
       "IUOAMC": 1,
@@ -1789,16 +1797,16 @@
       "Muslim Television Ahmadiyya International": 4,
       "PBS": 1,
       "Sky": 1,
-      "Viasat World": 3,
+      "Viasat World": 4,
       "Zee": 3,
-      "Other broadcasters": 102
+      "Other broadcasters": 101
     }
   },
   {
     "code": "US",
     "name": "United States",
     "playlist": "by-country/us.m3u",
-    "channels": 1726,
+    "channels": 1773,
     "brands": {
       "3ABN": 8,
       "ABC": 35,
@@ -1810,13 +1818,13 @@
       "Bloomberg": 11,
       "Botflix": 2,
       "Cable News Network": 7,
-      "Cartoon Network": 5,
+      "Cartoon Network": 7,
       "CBS Entertainment": 21,
       "CBS News": 2,
       "CBS News and Stations": 13,
       "CBS Sports": 2,
       "CW": 2,
-      "Discovery": 7,
+      "Discovery": 8,
       "Disney": 2,
       "ESPN": 6,
       "Ethnic": 1,
@@ -1824,10 +1832,10 @@
       "FilmRise": 2,
       "FloSports": 2,
       "Food Network": 2,
-      "Fox": 31,
+      "Fox": 30,
       "Fox Sports": 1,
       "FX Channels": 1,
-      "HBO": 6,
+      "HBO": 8,
       "IFC": 2,
       "LLBN": 9,
       "Local": 1,
@@ -1852,7 +1860,7 @@
       "Whiplash": 5,
       "Willow": 2,
       "YTA TV/Outside TV": 1,
-      "Other broadcasters": 887
+      "Other broadcasters": 930
     }
   },
   {
@@ -1897,16 +1905,16 @@
     "code": "VN",
     "name": "Vietnam",
     "playlist": "by-country/vn.m3u",
-    "channels": 79,
+    "channels": 72,
     "brands": {
       "CầnThơ TV": 3,
       "HTV": 10,
       "ON Sports": 3,
       "TVB": 1,
       "Vinh Long TV": 5,
-      "VTV": 12,
+      "VTV": 11,
       "VTVcab": 4,
-      "Other broadcasters": 41
+      "Other broadcasters": 35
     }
   },
   {
