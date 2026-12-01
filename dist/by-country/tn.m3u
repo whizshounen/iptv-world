@@ -1,0 +1,9 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="ElWatania1.tn@SD" tvg-name="El Watania 1" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/gNr2V14.png",El Watania 1
+https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/chunklist.m3u8
+#EXTINF:-1 tvg-id="ElWatania2.tn@SD" tvg-name="El Watania 2" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/kgkrD3V.png",El Watania 2
+https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/playlist.m3u8?DVR
+#EXTINF:-1 tvg-id="ElyssaTV.tn@HD" tvg-name="Elyssa TV" group-title="Other broadcasters" tvg-logo="https://tv.elyssatv.com/logo.png",Elyssa TV
+https://tv.elyssatv.com/live/master.m3u8
+#EXTINF:-1 tvg-id="MosaiqueFM.tn@SD" tvg-name="Mosaique FM" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/GDUykah.png",Mosaique FM
+https://webcam.mosaiquefm.net/mosatv/_definst_/studio/playlist.m3u8?DVR

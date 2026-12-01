@@ -1,0 +1,39 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="BestofDanceTV.ee@SD" tvg-name="Best of Dance TV" group-title="Other broadcasters" tvg-logo="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/dt-logo-ARVwXaV7R0NW1kmXYBxN0OA78sD706.png",Best of Dance TV
+https://m1b2.worldcast.tv/dancetelevisionone/dancetelevisionone.m3u8
+#EXTINF:-1 tvg-id="CTVDlaCiebieTV.ee@SD" tvg-name="CTV Dla Ciebie TV" group-title="Other broadcasters" tvg-logo="https://ukrtvr.org/images/%D0%A1%D1%83%D0%BF%D1%83%D1%82%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D0%B5/CTV%20-%20Dla%20Ciebie%20TV.png",CTV Dla Ciebie TV
+http://90.183.52.46:4000/play/a065/index.m3u8
+#EXTINF:-1 tvg-id="DanceTVAlgorhythm.ee@SD" tvg-name="DanceTV Algorhythm" group-title="Other broadcasters",DanceTV Algorhythm
+https://m2b2.worldcast.tv:7443/dancetelevisionfour/dancetelevisionfour.m3u8
+#EXTINF:-1 tvg-id="DanceTVDeepHouseDistrict.ee@SD" tvg-name="DanceTV Deep House District" group-title="Other broadcasters" tvg-logo="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/dhd-logo-GjMR8ITxgPd9PDBLDf0I87dajJTZnb.png",DanceTV Deep House District
+https://m1b2.worldcast.tv/dancetelevisiontwo/dancetelevisiontwo.m3u8
+#EXTINF:-1 tvg-id="DanceTVHouseFloor.ee@SD" tvg-name="DanceTV House Floor" group-title="Other broadcasters" tvg-logo="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/hf-logo-uDcW7mhXn7bEtZ18czXFyZDlhj8ayX.png",DanceTV House Floor
+https://m2b2.worldcast.tv:7443/dancetelevisionfive/dancetelevisionfive.m3u8
+#EXTINF:-1 tvg-id="DanceTVTechnoWarehouse.ee@SD" tvg-name="DanceTV Techno Warehouse" group-title="Other broadcasters" tvg-logo="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/tw-logo-dqofMpknglzhuurr3HkwtzR7cqGZHj.png",DanceTV Techno Warehouse
+https://m2b2.worldcast.tv:7443/dancetelevisionthree/dancetelevisionthree.m3u8
+#EXTINF:-1 tvg-id="ETV.ee@SD" tvg-name="ETV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/5URjPgG.png",ETV
+https://sb.err.ee/live/etv.m3u8
+#EXTINF:-1 tvg-id="ETV2.ee@SD" tvg-name="ETV 2" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/fUjGHDa.png",ETV 2
+https://sb.err.ee/live/etv2.m3u8
+#EXTINF:-1 tvg-id="ETVPlus.ee@SD" tvg-name="ETV+" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a2/ETV%2B_logo.png",ETV+
+https://sb.err.ee/live/etvpluss.m3u8
+#EXTINF:-1 tvg-id="LifeTV.ee@SD" tvg-name="Life TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/JhrTB82.png",Life TV
+http://lifetv.bitflip.ee/live/stream1_1/index.m3u8
+#EXTINF:-1 tvg-id="OTV.ee@SD" tvg-name="OTV" group-title="Other broadcasters" tvg-logo="https://web02.antik.sk/assets/img/channels/5c4e6aadc3255df82fedf3221570cdb5.svg",OTV
+http://88.212.7.14/live/otv/playlist.m3u8
+#EXTINF:-1 tvg-id="Riigikogu.ee@SD" tvg-name="Riigikogu" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/dJRGDt2.png",Riigikogu
+https://router.euddn.net/862366dd346d6b6392d5231546f3d179/smil:rk_live_1.smil/playlist.m3u8?c=8005
+#EXTINF:-1 tvg-id="TBNBaltia.ee@SD" tvg-name="TBN Baltia" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/rKBaK56.png",TBN Baltia
+http://dc.tbnbaltia.eu:8088/dvr/rewind-21600.m3u8
+#EXTINF:-1 tvg-id="VantageDance.ee@HD" tvg-name="Vantage Dance" group-title="Other broadcasters" tvg-logo="https://vantagetv.ee/vantage_dance.png",Vantage Dance
+https://hls.lulzy.eu/vdance_1080/index.m3u8
+#EXTINF:-1 tvg-id="VantageBase.ee@SD" tvg-name="Vantage Base" group-title="Vantage Television" tvg-logo="https://vantagetv.eu/vantage_base.png",Vantage Base
+https://hls.lulzy.eu/vbase_1080/index.m3u8
+#EXTINF:-1 tvg-id="VantageClassic.ee@HD" tvg-name="Vantage Classic" group-title="Vantage Television" tvg-logo="https://vantagetv.ee/vantage_classic.png",Vantage Classic
+https://hls.lulzy.eu/vclassic_1080/index.m3u8
+#EXTINF:-1 tvg-id="VantageMusic.ee@HD" tvg-name="Vantage Music" group-title="Vantage Television" tvg-logo="https://vantagetv.ee/vantage_music.png",Vantage Music
+https://hls.lulzy.eu/vmusic_1080/index.m3u8
+#EXTINF:-1 tvg-id="VantageMusic.ee@UK" tvg-name="Vantage Music (UK)" group-title="Vantage Television" tvg-logo="https://vantagetv.ee/vantage_music.png",Vantage Music (UK)
+https://hls.vantagetv.co.uk/vmusicuk_stream/index.m3u8
+#EXTINF:-1 tvg-id="VantageRock.ee@HD" tvg-name="Vantage Rock" group-title="Vantage Television" tvg-logo="https://vantagetv.ee/vantage_rock.png",Vantage Rock
+https://hls.vantagetv.ee/vrock_stream/index.m3u8

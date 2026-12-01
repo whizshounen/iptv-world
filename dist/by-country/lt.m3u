@@ -1,0 +1,24 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="2TV.lt@SD" tvg-name="2TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/sZUIhGc.png",2TV
+https://lnk5511.bstrm.net/live/687e3ff1679c8d4d68fab6c5/hd/manifest.mpd
+#EXTINF:-1 tvg-id="DelfiTV.lt@SD" tvg-name="Delfi TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/IFoHP5M.png",Delfi TV
+https://s1.dcdn.lt/live/televizija/playlist.m3u8
+#EXTINF:-1 tvg-id="InfoTV.lt@SD" tvg-name="Info TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/EjQtIpM.png",Info TV
+https://lnk5511.bstrm.net/live/687e3fd2679c8d4d68fab65b/hd/manifest.mpd
+#EXTINF:-1 tvg-id="LietuvosRytasTV.lt@SD" tvg-name="Lietuvos Rytas TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/5wpxVI0.png",Lietuvos Rytas TV
+https://live.lietuvosryto.tv/live/hls/eteris.m3u8
+#EXTINF:-1 tvg-id="LRTKlasika.lt@SD" tvg-name="LRT Klasika" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Fa8Vhu0.png",LRT Klasika
+https://stream-live.lrt.lt/klasika/master.m3u8
+#EXTINF:-1 tvg-id="LRTLituanica.lt@SD" tvg-name="LRT Lituanica" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/LRT_Lituanica_Logo_2022.svg/960px-LRT_Lituanica_Logo_2022.svg.png",LRT Lituanica
+https://stream-live.lrt.lt/lituanica/master.m3u8
+#EXTINF:-1 tvg-id="LRTOpus.lt@SD" tvg-name="LRT Opus" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/oLuZTMH.png",LRT Opus
+https://stream-live.lrt.lt/opus/master.m3u8
+#EXTINF:-1 tvg-id="LRTRadijas.lt@SD" tvg-name="LRT Radijas" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/gYoaqju.png",LRT Radijas
+https://stream-live.lrt.lt/radijas/master.m3u8
+#EXTINF:-1 tvg-id="M1.lt@SD" tvg-name="M-1" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/gb4NmNHT/M1-2025.png",M-1
+https://m-1.data.lt/m-1/smil:m-1.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="PowerHitRadio.lt@SD" tvg-name="Power Hit Radio" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/GOlQbfC.png",Power Hit Radio
+https://cdnlb.tvplayhome.lt/live/eds/PWR_LTU_Live/GO3_LIVE_HLS/PWR_LTU_Live.m3u8
+#EXTINF:-1 tvg-id="TV1.lt@SD" tvg-name="TV1" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/KLWDcFy.png",TV1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+https://lnk5511.bstrm.net/live/687e3fa8679c8d4d68fab5dd/hd/manifest.mpd

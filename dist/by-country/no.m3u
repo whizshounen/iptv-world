@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="CanalMotor.no@SD" tvg-name="Canal Motor" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/nCAt3QN.png",Canal Motor
+https://digicom.hls.iptvdc.com/canalmotor/index.m3u8
+#EXTINF:-1 tvg-id="NRK1.no@SD" tvg-name="NRK1" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/9tj8ds7.png",NRK1
+http://185.19.191.171:8090/NRK1/index.m3u8
+#EXTINF:-1 tvg-id="TVOstfold.no@SD" tvg-name="TV Ostfold" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/HHxGQGD/TVO-kanalbanner-page-0002-1-removebg-preview-300x94.png",TV Ostfold
+https://streamnorge.com:8088/hls/tvo.m3u8

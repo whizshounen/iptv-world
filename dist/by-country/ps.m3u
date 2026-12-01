@@ -1,0 +1,39 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="AjyalTV.ps@SD" tvg-name="Ajyal TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/i6Y7beR.jpg",Ajyal TV
+http://htvajyal.mada.ps:8888/ajyal/index.m3u8
+#EXTINF:-1 tvg-id="AlMadina.ps@SD" tvg-name="Al Madina" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/NVOeM3P.png",Al Madina
+https://streaming.zaytonatube.com:8081/AlMadinatv/almadina21/index.m3u8
+#EXTINF:-1 tvg-id="AlNajahNews.ps@SD" tvg-name="Al Najah News" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/c2bwn4G.png",Al Najah News
+https://streaming.najah.edu:8443/hls/AlNajah.m3u8
+#EXTINF:-1 tvg-id="FalastiniTV.ps@SD" tvg-name="Falastini TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/6B3Cims.png",Falastini TV
+https://rp.tactivemedia.com/palestiniantv_source/live/playlist.m3u8
+#EXTINF:-1 tvg-id="HolyQuranRadioNablus.ps@SD" tvg-name="Holy Quran Radio Nablus" group-title="Other broadcasters" tvg-logo="https://quran-radio.com/assets/images/site/quran-radio-logo-h-rtl.png",Holy Quran Radio Nablus
+http://streaming.zaytonatube.com:8080/holyquran/holyquran/video.m3u8
+#EXTINF:-1 tvg-id="MaanTV.ps@SD" tvg-name="Ma'an TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/hRFa03k.png",Ma'an TV
+https://htvmada.mada.ps:4443/maannews/index.m3u8
+#EXTINF:-1 tvg-id="MusawaChannel.ps@SD" tvg-name="Musawa Channel" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/GB2Q9kl.png",Musawa Channel
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.131 Safari/537.36
+https://pbc.furrera.ps/musawahd/index.m3u8
+#EXTINF:-1 tvg-id="PalestineMubasher.ps@SD" tvg-name="Palestine Mubasher" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/68llVTZ.png",Palestine Mubasher
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.131 Safari/537.36
+https://pbc.furrera.ps/palestinelivehd/index.m3u8
+#EXTINF:-1 tvg-id="PalestineSatelliteChannel.ps@SD" tvg-name="Palestine Satellite Channel" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/4B5FvmX.png",Palestine Satellite Channel
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.131 Safari/537.36
+https://pbc.furrera.ps/palestinehd/index.m3u8
+#EXTINF:-1 tvg-id="PalestineToday.ps@SD" tvg-name="Palestine Today" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/BS8XXug.png",Palestine Today
+https://live.paltodaytv.com/paltv/live/playlist.m3u8
+#EXTINF:-1 tvg-id="QudsunaTV.ps@HD" tvg-name="Qudsuna TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/rzRs0ed.png",Qudsuna TV
+https://qudsunatv-live.cdnnew.com/qudsunatv/qudsuna.m3u8
+#EXTINF:-1 tvg-id="RadioAlbaladTV.ps@SD" tvg-name="Radio Albalad TV" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/71/Nothing_whitespace_blank.png",Radio Albalad TV
+http://streaming.zaytonatube.com:8080/radioalbalad/radioalbalad/playlist.m3u8
+#EXTINF:-1 tvg-id="RajeenTV.ps@SD" tvg-name="Rajeen TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/6Cx22ya.png",Rajeen TV
+https://mn-nl.mncdn.com/palabroad/live/playlist.m3u8
+#EXTINF:-1 tvg-id="SerajTV.ps@SD" tvg-name="Seraj TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/1d25a9Q.png",Seraj TV
+#EXTVLCOPT:http-referrer=https://www.alaqsanet.news/
+https://43869de4e1a0d641.servers.dvcloud.tv/hls/al_aqsa_channel/6udfi7v8a3eof6nlps6e9ovfrs65c7l7.m3u8
+#EXTINF:-1 tvg-id="ShababFM.ps@SD" tvg-name="Shabab FM" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/4Cyz4Bn.png",Shabab FM
+https://streaming.zaytonatube.com:8081/ShababFM/shabab/index.m3u8
+#EXTINF:-1 tvg-id="WatarTV.ps@SD" tvg-name="Watar TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/jdr22Sk.jpeg",Watar TV
+http://htvint.mada.ps:8889/orient/index.m3u8
+#EXTINF:-1 tvg-id="WattanTV.ps@SD" tvg-name="Wattan TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/sf2A9vT.png",Wattan TV
+https://htvmada.mada.ps:4443/wattan/index.m3u8

@@ -1,0 +1,31 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="TLPlus.sv@HD" tvg-name="TL+" group-title="Grupo TL+" tvg-logo="https://tlmas.elektamedia.com/assets/imgs/logo.png",TL+
+https://cdn.40mediagroup.com/live/c7eds/TLMasSV/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 tvg-id="AgapeTV.sv@SD" tvg-name="Agape TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/DsGmrnc.png",Agape TV
+https://5fc584f3f19c9.streamlock.net/agape/smil:agape.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Canal10.sv@SD" tvg-name="Canal 10" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/y2ppMnY.png",Canal 10
+https://5ca3e84a76d30.streamlock.net/tves/videotves/playlist.m3u8
+#EXTINF:-1 tvg-id="Canal11TuTV.sv@SD" tvg-name="Canal 11 TuTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/itqQEux.png",Canal 11 TuTV
+https://stream.giostreaming.app/canal11/canal11.m3u8
+#EXTINF:-1 tvg-id="ElCaminoTV.sv@SD" tvg-name="El Camino TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ZSktjGB.png",El Camino TV
+https://5d32e2b9b7eed.streamlock.net:4443/ectv/ectv/playlist.m3u8
+#EXTINF:-1 tvg-id="JFVTV.sv@SD" tvg-name="JFV TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/SrmI6nU.jpeg",JFV TV
+https://2nbyj587d53k-hls-live.5centscdn.com/09/25b94ec89b2aa708c3c4ad0014b09845.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="JosueTV.sv@SD" tvg-name="Josue TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/LNWGe1D.jpg",Josue TV
+https://videoserver.tmcreativos.com:19360/abbftuhxxs/abbftuhxxs.m3u8
+#EXTINF:-1 tvg-id="MegavisionCanal19.sv@SD" tvg-name="Megavision Canal 19" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b8/Canal_19%27s_logo_%28Second_Era%29_in_2002.png",Megavision Canal 19
+http://45.167.1.138:8000/play/a02b
+#EXTINF:-1 tvg-id="MegavisionCanal21.sv@SD" tvg-name="Megavision Canal 21" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/HbdYU9k.png",Megavision Canal 21
+https://mgvchannel21-ioriver-cdn.encoders.immergo.tv/master.m3u8
+#EXTINF:-1 tvg-id="RTVCanal57.sv@SD" tvg-name="RTV Canal 57" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/tnOGWqL.png",RTV Canal 57
+https://stream.giostreaming.app/rtvcanal57/rtvcanal57.m3u8
+#EXTINF:-1 tvg-id="SolTV.sv@SD" tvg-name="SolTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/jaBxxpt.png",SolTV
+https://videostream.shockmedia.com.ar/hls/canalsoltv/canalsoltv.m3u8
+#EXTINF:-1 tvg-id="TVCRET.sv@SD" tvg-name="TV CRET" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ChonoKb.png",TV CRET
+https://radiocret.net:8082/hls/tvcret.m3u8
+#EXTINF:-1 tvg-id="TVGetsemani.sv@SD" tvg-name="TV Getsemani" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/C9SJCcE.jpg",TV Getsemani
+https://serversv.com:8080/hls/tvgetsemani.m3u8
+#EXTINF:-1 tvg-id="TVLeondeJuda.sv@SD" tvg-name="TV Leon de Juda" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ZUCppwi.png",TV Leon de Juda
+https://6110f70ea8d0e.streamlock.net/1838/1838/playlist.m3u8
+#EXTINF:-1 tvg-id="TVOCanal23.sv@SD" tvg-name="TVO Canal 23" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/nsXXEUZ.png",TVO Canal 23
+http://168.196.127.137:6001/play/a080/index.m3u8

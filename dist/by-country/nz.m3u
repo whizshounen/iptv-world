@@ -1,0 +1,15 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="Firstlight.nz@SD" tvg-name="Firstlight" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/gtDROeT.png",Firstlight
+https://uni01rtmp.tulix.tv/firstlight/firstlight.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="KordiaTV.nz@SD" tvg-name="Kordia TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/BQ0qWzX.png",Kordia TV
+https://ptvlive.kordia.net.nz/out/v1/3fc2254c865a457c8d7fbbce227a2aae/index.m3u8
+#EXTINF:-1 tvg-id="ParliamentTV.nz@SD" tvg-name="Parliament TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/2aHW4q7.png",Parliament TV
+https://ptvlive.kordia.net.nz/out/v1/daf20b9a9ec5449dadd734e50ce52b74/index.m3u8
+#EXTINF:-1 tvg-id="TeReo.nz@SD" tvg-name="Te Reo" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/3CNvYUN.png",Te Reo
+https://i.mjh.nz/.r/te-reo.m3u8
+#EXTINF:-1 tvg-id="WairarapaTV.nz@SD" tvg-name="Wairarapa TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/xm4KBwE.png",Wairarapa TV
+https://stream.wairarapatv.co.nz/Broadband_High/playlist.m3u8
+#EXTINF:-1 tvg-id="WhakaataMaori.nz@SD" tvg-name="Whakaata Maori" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/oT3PrHZ.png",Whakaata Maori
+https://i.mjh.nz/.r/maori-tv.m3u8
+#EXTINF:-1 tvg-id="HGTV.nz@SD" tvg-name="HGTV" group-title="Sky Free" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/HGTV_US_Logo_2015.svg/960px-HGTV_US_Logo_2015.svg.png",HGTV
+https://mediapackage-sky-hgtv-source.fullscreen.nz/index.m3u8

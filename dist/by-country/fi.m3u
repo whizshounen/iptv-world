@@ -1,0 +1,34 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="Eveo.fi@SD" tvg-name="Eveo" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/fFIq7tY.png",Eveo
+https://live-fi.tvkaista.net/eveo/live.m3u8?hd=true
+#EXTINF:-1 tvg-id="Hero.fi@SD" tvg-name="Hero" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/4t5JQLY.png",Hero
+https://live-fi.tvkaista.net/hero/live.m3u8?hd=true
+#EXTINF:-1 tvg-id="HimlenTV7.fi@SD" tvg-name="Himlen TV7" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/k8a7KNn.png",Himlen TV7
+https://vod.tv7.fi/tv7-se/smil:tv7-se.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Jim.fi@SD" tvg-name="Jim" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/PkMgY0K.png",Jim
+https://live-fi.tvkaista.net/jim/live.m3u8?hd=true
+#EXTINF:-1 tvg-id="JRTVJarviradio.fi@SD" tvg-name="JRTV Jarviradio" group-title="Other broadcasters" tvg-logo="https://jarviradio.fi/jrtv2/wp-content/uploads/2022/01/jrtv1.jpg",JRTV Jarviradio
+https://streamer.radiotaajuus.fi/memfs/47f113bf-04ea-493b-a9d4-52945fd9db31.m3u8
+#EXTINF:-1 tvg-id="Liv.fi@SD" tvg-name="Liv" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/k6NsXBj.png",Liv
+https://live-fi.tvkaista.net/liv/live.m3u8?hd=true
+#EXTINF:-1 tvg-id="NarTV.fi@SD" tvg-name="Nar-TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Ht5yePq.png",Nar-TV
+https://streaming.nartv.fi/live/ngrp:NAR_TV.stream_all/playlist.m3u8
+#EXTINF:-1 tvg-id="NavahangTV.fi@SD" tvg-name="Navahang TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/YteKXJy.png",Navahang TV
+https://hls.navahang.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="Nelonen.fi@SD" tvg-name="Nelonen" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/BFbCyfY.png",Nelonen
+https://live-fi.tvkaista.net/nelonen/live.m3u8
+#EXTINF:-1 tvg-id="OnniTV.fi@SD" tvg-name="Onni TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Vba4jUk.png",Onni TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+https://onnitv.digitacdn.net/live/ott/onnitv/playlist.m3u8
+#EXTINF:-1 tvg-id="STARChannel.fi@SD" tvg-name="STAR Channel" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png",STAR Channel
+https://live-fi.tvkaista.net/star-channel/live.m3u8
+#EXTINF:-1 tvg-id="TaevasTV7.fi@SD" tvg-name="Taevas TV7" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/usXedIj.png",Taevas TV7
+https://vod.tv7.fi/tv7-ee/smil:tv7-ee.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TaivasTV7.fi@SD" tvg-name="Taivas TV7" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/JyJNiXy.png",Taivas TV7
+https://vod.tv7.fi/tv7-fi/smil:tv7-fi.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="YleTeemaFem.fi@SD" tvg-name="Yle Teema & Fem" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Yle_Teema_%26_Fem.svg/960px-Yle_Teema_%26_Fem.svg.png",Yle Teema & Fem
+https://yletvworld.akamaized.net/hls/live/622547/yletvteemafemw/index.m3u8
+#EXTINF:-1 tvg-id="YleTV1.fi@SD" tvg-name="Yle TV1" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/6yXZwUL.png",Yle TV1
+https://yletvworld.akamaized.net/hls/live/622540/yletv1w/index.m3u8
+#EXTINF:-1 tvg-id="YleTV2.fi@SD" tvg-name="Yle TV2" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/4xkc6PL.png",Yle TV2
+https://yletvworld.akamaized.net/hls/live/622541/yletv2w/index.m3u8

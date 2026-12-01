@@ -1,86 +1,102 @@
 name: self-heal
 
-# Self-healing loop: rebuilds the playlist from live sources, re-probes every
-# stream, drops whatever died, swaps in known-good mirrors, commits the result.
-# Runs in the cloud, so it keeps healing with your PC off.
-
 on:
   schedule:
-    - cron: "0 */3 * * *"   # every 3 hours
+    - cron: '17 */3 * * *'
   workflow_dispatch:
+  pull_request:
+    paths:
+      - '*.py'
+      - 'tests/**'
+      - '.github/workflows/self-heal.yml'
   push:
     branches: [main]
     paths:
-      - build.py
-      - .github/workflows/self-heal.yml
+      - '*.py'
+      - 'tests/**'
+      - '.github/workflows/self-heal.yml'
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
-  group: self-heal
+  group: self-heal-${{ github.event_name == 'pull_request' && github.event.pull_request.number || github.ref }}
   cancel-in-progress: false
 
 jobs:
-  heal:
+  tests:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
     steps:
-      - uses: actions/checkout@v4
-
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7.0.1
         with:
-          python-version: "3.12"
+          persist-credentials: false
+      - uses: actions/setup-python@v7.1.0
+        with:
+          python-version: '3.12'
+      - run: python3 -m unittest discover -s tests -v
 
-      - name: Snapshot previous build as a source, then clear dist
-        run: |
-          if [ -f dist/world.m3u ]; then cp dist/world.m3u prev.m3u; fi
-          rm -rf dist
-
-      - name: Unit tests
-        run: python3 -m unittest discover -s tests -v
-
-      - name: Rebuild + deeply probe every stream
+  heal:
+    if: github.event_name != 'pull_request'
+    needs: tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7.1.0
+        with:
+          python-version: '3.12'
+      - name: Re-probe, audit and stage a release
         env:
-          THREADS: "300"
+          THREADS: '200'
         run: python3 build.py
-
-      - name: Random media-segment quality gate
-        run: python3 verify.py dist/world.m3u 100
-
-      - name: Report
+      - name: Report and summary
         run: |
           python3 - <<'PY' >> "$GITHUB_STEP_SUMMARY"
           import json
-          s = json.load(open("dist/stats.json"))
-          print("### self-heal report")
-          print(f"- live channels: **{s['live_channels']}** / {s['total_channels']} known")
-          print(f"- working urls in pool: {s['live_urls']}")
-          print(f"- duplicate urls collapsed: {s.get('dupes_collapsed', 0)}")
-          print(f"- groups: {s['groups']}")
+          from pathlib import Path
+          s = json.loads(Path('dist/stats.json').read_text())
+          print('### IPTV world probe results')
+          print(f"- {s['live_channels']:,} verified feeds across {s['countries']} countries/territories")
+          print(f"- {s['primary_switches']:,} primary failovers/changes")
+          print(f"- {s['verified_profiles']:,}/{s['probed_profiles']:,} candidate playback profiles verified; {s['deferred_profiles']:,} deferred")
+          print(f"- Playback recheck: {s['audit']['passed']}/{s['audit']['checked']}")
+          print('- Sources: ' + ', '.join(f'{key}: {value if value is not None else "unavailable"}' for key, value in s['sources'].items()))
           PY
+      - uses: actions/upload-artifact@v7.0.2
+        with:
+          name: verified-playlists
+          path: |
+            dist/
+            state.json.gz
+          if-no-files-found: error
+          retention-days: 3
 
-      - name: Commit healed playlist (rolling single commit)
+  publish:
+    if: github.ref == 'refs/heads/main'
+    needs: heal
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/download-artifact@v8.0.2
+        with:
+          name: verified-playlists
+          path: release
+      - name: Publish without rewriting history
         run: |
           set -euo pipefail
-          git config user.name  "iptv-self-heal bot"
-          git config user.email "bot@users.noreply.github.com"
-          git add -A dist
-          # Persist the compressed candidate history: previously-working mirrors
-          # remain available to heal when upstream sources temporarily omit them.
-          git add -f state.json.gz
-          if git diff --cached --quiet; then
-            echo "no playlist change this run"
-            exit 0
-          fi
-          MSG=$(python3 -c "import json;s=json.load(open('dist/stats.json'));print(f\"heal: {s['live_channels']} live channels\")")
-          MSG="$MSG @ $(date -u +%FT%TZ)"
-          # ~4MB of playlist per run would be ~10GB/year of git history, so the
-          # bot folds its own commit instead of appending. Code commits (anything
-          # not starting with "heal:") are never amended.
-          LAST=$(git log -1 --pretty=%s)
-          case "$LAST" in
-            heal:*) git commit --amend -q -m "$MSG" ;;
-            *)      git commit -q -m "$MSG" ;;
-          esac
-          git push --force-with-lease
+          test -s release/dist/world.m3u
+          test -s release/state.json.gz
+          rm -rf dist
+          mv release/dist dist
+          mv release/state.json.gz state.json.gz
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A dist state.json.gz
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'heal: refresh verified playlists'
+          # Reject a stale build if main advanced; the new revision gets its own heal.
+          git push origin HEAD:refs/heads/main

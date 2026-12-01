@@ -1,0 +1,10 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="AlMasarTV.ly@SD" tvg-name="Al Masar TV" group-title="Other broadcasters" tvg-logo="https://play-lh.googleusercontent.com/FHPrsr391mPFqKfTq6ZdvWPZNVfsZeTAVQ8rjQF-NosnRdNipUy5xa43RWkiF4tGcQU",Al Masar TV
+https://starmenajo.com/hls/almasar/index.m3u8
+#EXTINF:-1 tvg-id="LibyaAlWataniya.ly@SD" tvg-name="Libya Al Wataniya" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/KSUny9D.jpeg",Libya Al Wataniya
+https://cdn-globecast.akamaized.net/live/eds/libya_al_watanya/hls_roku/index.m3u8
+#EXTINF:-1 tvg-id="TanasuhTV.ly@HD" tvg-name="Tanasuh TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/iBAhM2v.png",Tanasuh TV
+https://kilolink.pulsarstarsolutions.com/live/smil:tanasuhtv.smil/manifest.m3u8
+#EXTINF:-1 tvg-id="WasatTV.ly@SD" tvg-name="Wasat TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/f9pL2NE.png",Wasat TV
+#EXTVLCOPT:http-referrer=https://alwasat.ly/
+https://alwasattv.hibridcdn.net/alwasattv/alwasat_abr/playlist.m3u8

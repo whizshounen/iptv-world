@@ -1,0 +1,23 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="CoolTV.mk@SD" tvg-name="Cool TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/2tFrjUz.png",Cool TV
+https://stream.nasatv.com.mk/cooltv/hls/cooltv_live.m3u8
+#EXTINF:-1 tvg-id="FolkTV.mk@SD" tvg-name="Folk TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/4b9aZ9P.png",Folk TV
+https://stream.nasatv.com.mk/folktv/hls/folktv_live.m3u8
+#EXTINF:-1 tvg-id="JazzTV.mk@SD" tvg-name="Jazz TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/CbQlSFX.png",Jazz TV
+https://stream.nasatv.com.mk/jazztv/hls/jazztv_live.m3u8
+#EXTINF:-1 tvg-id="Kanal8.mk@HD" tvg-name="Kanal 8" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Jpbqb3N.png",Kanal 8
+https://tv.kanal8.mk/live/kanal8.m3u8
+#EXTINF:-1 tvg-id="LoveTV.mk@SD" tvg-name="Love TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/B8iaejQ.png",Love TV
+https://stream.nasatv.com.mk/lovetv/hls/lovetv_live.m3u8
+#EXTINF:-1 tvg-id="NasaTV.mk@SD" tvg-name="Nasa TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/9rB4VZy.png",Nasa TV
+https://stream.nasatv.com.mk/hls/nasatv_live.m3u8
+#EXTINF:-1 tvg-id="RockTV.mk@SD" tvg-name="Rock TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Y9miDQo.png",Rock TV
+https://stream.nasatv.com.mk/rocktv/hls/rocktv_live.m3u8
+#EXTINF:-1 tvg-id="Sitel.mk@SD" tvg-name="Sitel" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/pdobwKt.png",Sitel
+https://teve.mk/tvstanici/s1/playlist.m3u8
+#EXTINF:-1 tvg-id="SkyFolkTV.mk@SD" tvg-name="Sky Folk TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ya5xpUL.png",Sky Folk TV
+https://eu.live.skyfolk.mk/live.m3u8
+#EXTINF:-1 tvg-id="TopEstradaTV.mk@SD" tvg-name="TopEstrada TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/0Dh1FJZ.png",TopEstrada TV
+http://live.topestrada.com/live/topestrada/playlist.m3u8
+#EXTINF:-1 tvg-id="TVZdravkin.mk@SD" tvg-name="TV Zdravkin" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/w4rRUNQ.png",TV Zdravkin
+http://zdravkin.hugo.mk:1935/live/zdravkin/playlist.m3u8

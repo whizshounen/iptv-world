@@ -1,0 +1,21 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="AlSouriyaTV.sy@HD" tvg-name="Al-Souriya TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/8FILgXT.jpeg",Al-Souriya TV
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-souriya-tv/e3150760fa5fd62776225433b8c3d406/index.m3u8
+#EXTINF:-1 tvg-id="AlalamNewsChannelSyria.sy@SD" tvg-name="Alalam News Channel Syria" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/WQKYPKD.png",Alalam News Channel Syria
+http://live2.alalam.ir/alalam.m3u8
+#EXTINF:-1 tvg-id="AlikhbariaSyria.sy@SD" tvg-name="Alikhbaria Syria" group-title="Other broadcasters" tvg-logo="https://alikhbariah.com/wp-content/themes/alekhbariah-custom-theme/img/logo.webp",Alikhbaria Syria
+http://185.9.2.18/chid_423/index.m3u8
+#EXTINF:-1 tvg-id="Althania.sy@SD" tvg-name="Althania" group-title="Other broadcasters" tvg-logo="https://www.althania.tv/themes/custom/althania/assets/images/stv-logo.svg",Althania
+https://live.kwikmotion.com/syriatv02live/syriatv02.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="HalabTodayTV.sy@SD" tvg-name="Halab Today TV" group-title="Other broadcasters" tvg-logo="https://pbs.twimg.com/profile_images/1779495135841075200/aPINrLwe_400x400.png",Halab Today TV
+https://halabtoday-live.lg.mncdn.com/halabtoday/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="RojavaTV.sy@SD" tvg-name="Rojava TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/42noysO.png",Rojava TV
+https://hlspackager.akamaized.net/live/DB/ROJAVA_HD/HLS/ROJAVA_HD.m3u8
+#EXTINF:-1 tvg-id="RonahiTV.sy@SD" tvg-name="Ronahi TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/JSvJpD8.png",Ronahi TV
+https://hlspackager.akamaized.net/live/DB/RONAHI_TV/HLS/RONAHI_TV.m3u8
+#EXTINF:-1 tvg-id="SyriaTV.sy@SD" tvg-name="Syria TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/FjuVuXF.jpeg",Syria TV
+https://live.kwikmotion.com/syriatvlive/syriatv.smil/playlist_dvr.m3u8
+#EXTINF:-1 tvg-id="WelatTV.sy@HD" tvg-name="Welat TV" group-title="Other broadcasters",Welat TV
+https://stream.badinan.xyz/welat/tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Prime.sy@HD" tvg-name="Prime" group-title="Prime" tvg-logo="https://prime1tv.com/wp-content/uploads/2025/12/7-1.png",Prime
+https://cdn.bestream.io/prime/prime.m3u8
