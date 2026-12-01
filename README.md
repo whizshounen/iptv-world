@@ -10,6 +10,7 @@ The world playlist lists countries and their channels A–Z. M3U groups are flat
 
 - [Country and brand index](dist/index.json): country playlist paths and brand counts.
 - [Health report](dist/stats.json): last successful check, coverage, probe counts, failovers and playback audit.
+- [Malaysia → Astro: subscription guide](dist/subscriptions.md): shows which listings require an Astro subscription and links to the official guides and Astro GO. This is separate from the M3U because playback requires an eligible account and Astro’s app or web player. The healer refreshes the official lineup, checks guide links, and keeps the last checked list when Astro’s site cannot be reached.
 - Country means the broadcaster's home country or territory in the upstream catalog, not where a stream can be watched. Channels without a known network appear under `Other broadcasters`. Distinct regional, language and timeshift feeds stay separate; technical SD/HD variants compete for one slot.
 
 ## How it heals

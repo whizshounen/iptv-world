@@ -156,7 +156,11 @@ class HealTests(unittest.TestCase):
 
     def test_multi_run_failover_source_outage_hold_and_recovery(self):
         current = {PRIMARY, SINGAPORE}
+        astro = dict(status='current', checked_at='2026-12-01T00:00:00+00:00', channels=[dict(
+            id='193', name='Astro Ria', guide_url='https://www.astro.com.my/content/channels/Astro-Ria-193',
+            guide_verified=True)])
         with TemporaryDirectory() as tmp, patch.object(build, 'fetch_sources', return_value=sources()) as fetch, \
+                patch.object(build.subscriptions, 'refresh', return_value=astro) as subscription_refresh, \
                 patch.object(probes, 'verified_profile', side_effect=lambda url, uas, **kw: (
                     next(iter(uas)) if url in current else None, 'hls-segment')):
             root = Path(tmp)
@@ -166,6 +170,8 @@ class HealTests(unittest.TestCase):
             self.assertIn(PRIMARY, world.read_text())
             self.assertIn('group-title="Malaysia"', world.read_text())
             self.assertIn('group-title="Singapore"', world.read_text())
+            self.assertIn('Astro Ria', (root / 'dist/subscriptions.md').read_text())
+            subscription_refresh.return_value = dict(astro, status='stale')
 
             # All upstream sources disappear and a working alternate takes over.
             fetch.return_value = dict.fromkeys(build.SOURCES)
@@ -179,8 +185,11 @@ class HealTests(unittest.TestCase):
             self.assertIn(b'http-referrer=https://watch.example.net/', healed)
             stats = json.loads((root / 'dist/stats.json').read_text())
             self.assertEqual(stats['primary_switches'], 1)
+            self.assertEqual(subscription_refresh.call_args.args[0], astro)
             with gzip.open(archive, 'rt') as f:
-                self.assertEqual(json.load(f)['feeds']['tv1.my']['primary'], MIRROR)
+                saved = json.load(f)
+            self.assertEqual(saved['feeds']['tv1.my']['primary'], MIRROR)
+            self.assertEqual(saved['subscriptions']['status'], 'stale')
 
             # Empty output is held; neither the playlist nor state is replaced.
             current.clear()

@@ -20,6 +20,7 @@ from urllib.request import Request, urlopen
 
 import catalog
 import probes
+import subscriptions
 
 ROOT = Path(__file__).resolve().parent
 STATE_VERSION = 4
@@ -358,7 +359,7 @@ def alphabetical(value):
     return tuple(int(part) if i % 2 else part for i, part in enumerate(re.split(r'([0-9]+)', plain)))
 
 
-def output(path, countries, pool, selected, stats):
+def output(path, countries, pool, selected, stats, *, subscription_state=None):
     (path / 'by-country').mkdir(parents=True)
     grouped = defaultdict(list)
     for key, candidate in selected.items():
@@ -389,6 +390,16 @@ def output(path, countries, pool, selected, stats):
                               brands={b: len(brands[b]) for b in brand_order}))
     if sum(item['channels'] for item in index) != stats['live_channels']:
         raise HoldBuild('Country index does not match global playlist')
+    if subscription_state is not None:
+        (path / subscriptions.GUIDE_FILE).write_text(
+            subscriptions.markdown(subscription_state, alphabetical), encoding='utf-8')
+        for item in index:
+            if item['code'] == 'MY':
+                item['subscriptions'] = {'Astro': {
+                    'access': 'subscription', 'channel_count': len(subscription_state['channels']),
+                    'guide': subscriptions.GUIDE_FILE, 'status': subscription_state['status'],
+                }}
+                break
     for filename, data in [('index.json', index), ('stats.json', stats)]:
         body = json.dumps(data, ensure_ascii=False, indent=2, sort_keys=filename == 'stats.json')
         (path / filename).write_text(body + '\n', encoding='utf-8')
@@ -428,16 +439,19 @@ def rebuild(root, threads):
     switched = sum(pool[key]['primary'] not in ('', c['url']) for key, c in selected.items())
     for key, c in selected.items():
         pool[key]['primary'] = c['url']
+    checked_at = datetime.fromtimestamp(now, timezone.utc).isoformat()
+    subscription_state = subscriptions.refresh(state.get('subscriptions', {}), datetime.now(timezone.utc).isoformat())
     stats = dict(metrics, live_channels=len(selected), candidate_feeds=len(pool), primary_switches=switched,
                  duplicate_urls_collapsed=duplicates, country_counts=dict(counts), countries=len(counts),
                  excluded_rows=excluded, audit=audit_stats,
                  sources={key: len(rows) if rows is not None else None for key, rows in sources.items()},
-                 checked_at=datetime.fromtimestamp(now, timezone.utc).isoformat())
+                 checked_at=checked_at)
     with tempfile.TemporaryDirectory(prefix='.heal-', dir=root) as tmp:
         stage = Path(tmp)
-        output(stage / 'dist', countries, pool, selected, stats)
+        output(stage / 'dist', countries, pool, selected, stats, subscription_state=subscription_state)
         with gzip.open(stage / 'state.json.gz', 'wt', encoding='utf-8', compresslevel=5) as f:
-            json.dump(dict(version=STATE_VERSION, countries=countries, feeds=pool, stats=stats), f,
+            json.dump(dict(version=STATE_VERSION, countries=countries, feeds=pool, stats=stats,
+                           subscriptions=subscription_state), f,
                       ensure_ascii=False, separators=(',', ':'), sort_keys=True)
         install(root, stage)
     print(f'[out] {len(selected)} verified feeds, {len(counts)} countries, {len(alive)} verified profiles', flush=True)
