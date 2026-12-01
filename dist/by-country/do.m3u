@@ -102,6 +102,8 @@ https://183.giatvcdn.com/ssh101/ssh101/ctv8hd/playlist.m3u8
 https://host.streamingnation.live/p/3588/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="CromTV.do@SD" tvg-name="CromTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/jk1lkOV.png",CromTV
 https://fox.hostlagarto.com:8081/cromtv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="CTTCanal49.do@SD" tvg-name="CTT Canal 49" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/jsi4qVb.jpg",CTT Canal 49
+https://cdnfox.hostlagarto.com/cct49/index.m3u8
 #EXTINF:-1 tvg-id="CVVisionTV.do@SD" tvg-name="CV Vision TV" group-title="Other broadcasters" tvg-logo="https://dominicanchannels.com/wp-content/uploads/ccviison-1.png",CV Vision TV
 https://eu1.servers10.com:8081/8128/index.m3u8
 #EXTINF:-1 tvg-id="DeUltimoMinutoTV.do@SD" tvg-name="De Ultimo Minuto TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/6ML2z17.png",De Ultimo Minuto TV
@@ -114,6 +116,8 @@ https://fox.hostlagarto.com:8081/deltatv50/tracks-v1a1/mono.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:152.0) Gecko/20100101 Firefox/152.0
 #EXTVLCOPT:http-referrer=https://telemicro.com.do/players/15tv/index_pc.php
 https://live2.telemicro.com.do/live/digital15cast_1080p/playlist.m3u8
+#EXTINF:-1 tvg-id="DigitalVision63.do@SD" tvg-name="Digital Vision 63" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/FQkLIMR.png",Digital Vision 63
+https://ss2.tvrdomi.com:1936/digitalvision/digitalvision/playlist.m3u8
 #EXTINF:-1 tvg-id="Ecovision.do@SD" tvg-name="Ecovision" group-title="Other broadcasters" tvg-logo="https://imgur.com/Y4ahiYu.png",Ecovision
 https://streaming.grupomediosdelnorte.com:19360/ecovision/ecovision.m3u8
 #EXTINF:-1 tvg-id="ElNuevoDiarioTV.do@SD" tvg-name="El Nuevo Diario TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/yjuTl6N.png",El Nuevo Diario TV
