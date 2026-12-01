@@ -1,0 +1,31 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="Belarus1.by@HD" tvg-name="Belarus-1" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/sUD9t5j.png",Belarus-1
+https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus1.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Belarus2.by@HD" tvg-name="Belarus-2" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/BpEHpPS.png",Belarus-2
+https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus2.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Belarus24.by@HD" tvg-name="Belarus-24" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/BP7tY6F.png",Belarus-24
+https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus24.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Belarus3.by@HD" tvg-name="Belarus-3" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/JkcDycn.png",Belarus-3
+https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus3.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Belarus4.by@Gomel" tvg-name="Belarus-4 (Gomel)" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/XNkQrMr.png",Belarus-4 (Gomel)
+https://live.dc.beltelecom.by/trkgomel/trkgomel.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="Belarus4.by@Vitebsk" tvg-name="Belarus-4 (Vitebsk)" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/XNkQrMr.png",Belarus-4 (Vitebsk)
+https://ngtrk.dc.beltelecom.by/vtv/bt4.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="Belarus5.by@SD" tvg-name="Belarus-5" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/NJsRFud.png",Belarus-5
+https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus5.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="FirstMusicChannel.by@SD" tvg-name="First Music Channel" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/YdyFJrl.png",First Music Channel
+http://rtmp.one.by:1300
+#EXTINF:-1 tvg-id="FirstMusicChannelRussia.by@SD" tvg-name="First Music Channel Russia" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/rEo7nR1.png",First Music Channel Russia
+http://rtmp.one.by:2300
+#EXTINF:-1 tvg-id="PerviyInformationniy.by@HD" tvg-name="Perviy Informationniy" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/eIiXRAI.png",Perviy Informationniy
+https://ngtrk.dc.beltelecom.by/ngtrk/smil:informacionnyy.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="RadioMir.by@SD" tvg-name="Radio Mir" group-title="Other broadcasters" tvg-logo="https://pbs.twimg.com/profile_images/1902997619724480512/jY6I1qIH_400x400.jpg",Radio Mir
+https://stream1.dc.beltelecom.by/radiomir/studio.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="SportTV.by@SD" tvg-name="Sport TV" group-title="Other broadcasters" tvg-logo="https://www.beltelecom.by/sites/default/files/styles/200200/public/tv-channels/2025-10/sporttv.png",Sport TV
+http://media1.skifnet.by/sporttv/index.m3u8
+#EXTINF:-1 tvg-id="STV.by@HD" tvg-name="STV" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%B1%D0%B5%D0%BB%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%C2%AB%D0%A1%D0%A2%D0%92%C2%BB.svg/960px-%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%B1%D0%B5%D0%BB%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%C2%AB%D0%A1%D0%A2%D0%92%C2%BB.svg.png",STV
+https://ctv.dc.beltelecom.by/ctv/ctv.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="Vitebsk.by@SD" tvg-name="Vitebsk" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/qr26qQn.png",Vitebsk
+https://live.dc.beltelecom.by/vtv/vitebsk.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="VoyenTV.by@SD" tvg-name="VoyenTV" group-title="Other broadcasters" tvg-logo="https://beltelecom.by/sites/default/files/2026-02/img-news-btk-new-channel-voentv_0.png",VoyenTV
+http://media1.skifnet.by/voentv/index.m3u8

@@ -1,0 +1,19 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="CMCTV.hr@SD" tvg-name="CMC TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/FCb7Ag2.png",CMC TV
+https://stream.cmctv.hr:49998/cmc/live.m3u8
+#EXTINF:-1 tvg-id="DiadoraTV.hr@SD" tvg-name="Diadora TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/qZzsASl.png",Diadora TV
+https://diadoratv.stream/live/diadora/playlist.m3u8
+#EXTINF:-1 tvg-id="KlapeiTambureTV.hr@SD" tvg-name="Klape i Tambure TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/sKj3dgc.png",Klape i Tambure TV
+https://stream.cmctv.hr:49998/kit/live.m3u8
+#EXTINF:-1 tvg-id="RadioTelevizijaBanovina.hr@SD" tvg-name="Radio Televizija Banovina" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/gCFgC5D.png",Radio Televizija Banovina
+https://pool.alter-media.hr:1936/live/myStream/playlist.m3u8?DVR=
+#EXTINF:-1 tvg-id="SBTV.hr@SD" tvg-name="SBTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/MIampxZ.png",SBTV
+https://live.leveex.hr/hls/live.m3u8
+#EXTINF:-1 tvg-id="ShiftTV.hr@SD" tvg-name="Shift TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/mudXVT8.png",Shift TV
+https://hls.shift.tv/live/shifttv/playlist.m3u8
+#EXTINF:-1 tvg-id="STV.hr@SD" tvg-name="STV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Z3yRl17.png",STV
+http://89.201.163.244:8080/hls/hdmi.m3u8
+#EXTINF:-1 tvg-id="TVJadran.hr@SD" tvg-name="TV Jadran" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/UWMHnOG.png",TV Jadran
+https://tvjadran.stream.agatin.hr:3412/live/tvjadranlive.m3u8
+#EXTINF:-1 tvg-id="TVNova.hr@SD" tvg-name="TV Nova" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/gFjJ7YB.png",TV Nova
+https://stream.agatin.hr:3727/live/tvnovalive.m3u8

@@ -1,0 +1,9 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="FUSIONTV.mq@SD" tvg-name="FUSION TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/WMrYEgH.png",FUSION TV
+https://edge20.vedge.infomaniak.com/livecast/ik:fusiontv/manifest.m3u8
+#EXTINF:-1 tvg-id="IdentiteTeleCaraibes.mq@SD" tvg-name="Identite Tele Caraibes" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Atsf6Cd.png",Identite Tele Caraibes
+https://vdo2.pro-fhi.net:3769/stream/play.m3u8
+#EXTINF:-1 tvg-id="TeleZoukla.mq@SD" tvg-name="Tele Zoukla" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/lWYKgPC.png",Tele Zoukla
+https://vdo.pro-fhi.net:3228/stream/play.m3u8
+#EXTINF:-1 tvg-id="ZitataTV.mq@SD" tvg-name="Zitata TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/KJmefse.png",Zitata TV
+https://live.zitata.tv/direct-hls/playlist.m3u8

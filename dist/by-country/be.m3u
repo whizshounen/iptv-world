@@ -1,0 +1,47 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="EbS.be@SD" tvg-name="EbS" group-title="Europe by Satellite" tvg-logo="https://i.imgur.com/DIIRPNN.png",EbS
+https://streams.prd.commavservices.eu/live/ebs/index.m3u8
+#EXTINF:-1 tvg-id="EbSPlus.be@SD" tvg-name="EbS+" group-title="Europe by Satellite" tvg-logo="https://i.imgur.com/7V012zQ.png",EbS+
+https://streams.prd.commavservices.eu/live/ebsplus/index.m3u8
+#EXTINF:-1 tvg-id="NickelodeonFlanders.be@SD" tvg-name="Nickelodeon Flanders" group-title="Nickelodeon" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Nickelodeon_2009_logo.svg/960px-Nickelodeon_2009_logo.svg.png",Nickelodeon Flanders
+http://93.92.17.139:9981/stream/channelid/788918401?profile=pass
+#EXTINF:-1 tvg-id="ACTV.be@SD" tvg-name="ACTV" group-title="Other broadcasters" tvg-logo="https://files.catbox.moe/8v2y8m.png",ACTV
+https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/4db788c7/index.m3u8
+#EXTINF:-1 tvg-id="ATV.be@SD" tvg-name="ATV" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/ATV_Belgium_logo.svg/960px-ATV_Belgium_logo.svg.png",ATV
+https://live.zendzend.com/mpegts/29375_107244/media_mpegts_0.m3u8
+#EXTINF:-1 tvg-id="Bouke.be@SD" tvg-name="Bouke" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/STLavel.png",Bouke
+https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/e1ccc6aa/index.m3u8
+#EXTINF:-1 tvg-id="BX1.be@SD" tvg-name="BX1" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/0OkSa6c.png",BX1
+https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/7ec67c8d/index.m3u8
+#EXTINF:-1 tvg-id="FunVision.be@SD" tvg-name="Fun Vision" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/AhkKr7Y.png",Fun Vision
+https://funradiovisionhd.vedge.infomaniak.com/livecast/ik:funradiovisionhd/manifest.m3u8
+#EXTINF:-1 tvg-id="JapanimTV.be@SD" tvg-name="JapanimTV" group-title="Other broadcasters" tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/6b97e19f-4243-4d48-b794-ff8cf54d795f-profile_image-300x300.png",JapanimTV
+https://foxkidstv.be:3369/stream/play.m3u8
+#EXTINF:-1 tvg-id="Klara.be@SD" tvg-name="Klara" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/YdDkSJW/VRT-Klara-2020-svg.png",Klara
+https://live.vrtcdn.be/groupb/live/9c429b62-e160-417a-b438-cdf985bcd352/live.isml/.m3u8
+#EXTINF:-1 tvg-id="LaUne.be@SD" tvg-name="La Une" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/jMwZp7z.png",La Une
+http://41.205.93.154/LA-UNE/index.m3u8
+#EXTINF:-1 tvg-id="Matele.be@SD" tvg-name="Matele" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/rw72POr.png",Matele
+https://live.matele.be/hls/live.m3u8
+#EXTINF:-1 tvg-id="MNM.be@SD" tvg-name="MNM" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/L4cD18H.png",MNM
+https://live.vrtcdn.be/groupa/live/1718328a-5c53-410d-87ec-d8db68124cfc/live.isml/.m3u8
+#EXTINF:-1 tvg-id="Notele.be@SD" tvg-name="Notele" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/fGS55nR.png",Notele
+https://streaming01.divercom.be/notele_live/direct.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="Radio1.be@SD" tvg-name="Radio 1" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/pwCs0YY/512px-VRT-Radio-1-logo-svg.png",Radio 1
+https://live.vrtcdn.be/groupa/live/3c3a12b5-093d-4a19-ae1f-3e775433286e/live.isml/.m3u8
+#EXTINF:-1 tvg-id="Radio2.be@SD" tvg-name="Radio 2" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/47mc8nJ/VRT-Radio-2-2022-svg.png",Radio 2
+https://live.vrtcdn.be/groupa/live/66a9668e-b37b-4de2-878e-0218563b2dd2/live.isml/.m3u8
+#EXTINF:-1 tvg-id="SterkTV.be@SD" tvg-name="Sterk TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/bIheNAI.png",Sterk TV
+https://hlspackager.akamaized.net/live/DB/STERK_TV/HLS/STERK_TV.m3u8
+#EXTINF:-1 tvg-id="StuBru.be@SD" tvg-name="StuBru" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/y0TcsXw/512px-VRT-Stu-Bru-logo-svg.png",StuBru
+https://live.vrtcdn.be/groupb/live/450aa9d1-7173-47f3-aaaa-9701426f8ddd/live.isml/.m3u8
+#EXTINF:-1 tvg-id="TeleMB.be@SD" tvg-name="Tele MB" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/XAggjM4.png",Tele MB
+https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/d14f1e64/index.m3u8
+#EXTINF:-1 tvg-id="Telesambre.be@SD" tvg-name="Telesambre" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/TuIAkA3.png",Telesambre
+https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/2f00284b/index.m3u8
+#EXTINF:-1 tvg-id="Tipik.be@SD" tvg-name="Tipik" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/LKLjnrp.png",Tipik
+http://41.205.93.154/TIPIK/index.m3u8
+#EXTINF:-1 tvg-id="TVLux.be@SD" tvg-name="TV Lux" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ljbdWkC.png",TV Lux
+https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/764748cd/index.m3u8
+#EXTINF:-1 tvg-id="WTV.be@SD" tvg-name="WTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/wvKe8mi.png",WTV
+https://wtvlive.b-cdn.net/playlist.m3u8

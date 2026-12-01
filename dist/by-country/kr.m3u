@@ -1,0 +1,106 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="KBSWorld.kr@SD" tvg-name="KBS World" group-title="Korean Broadcasting System" tvg-logo="https://i.imgur.com/7DqgELX.png",KBS World
+#EXTVLCOPT:http-referrer=https://cinerama.uz/
+https://stream8.cinerama.uz/1448/playlist.m3u8
+#EXTINF:-1 tvg-id="HLAMDTV.kr@SD" tvg-name="HLAM-DTV" group-title="MBC" tvg-logo="https://i.imgur.com/5oraHc0.png",HLAM-DTV
+http://vod.mpmbc.co.kr:1935/live/encoder-tv/playlist.m3u8
+#EXTINF:-1 tvg-id="HLANDTV.kr@SD" tvg-name="HLAN-DTV" group-title="MBC" tvg-logo="https://i.imgur.com/lthyx2P.png",HLAN-DTV
+https://stream.chmbc.co.kr/TV/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="HLATDTV.kr@SD" tvg-name="HLAT-DTV" group-title="MBC" tvg-logo="https://i.imgur.com/3VSuYsn.png",HLAT-DTV
+https://5c3639aa99149.streamlock.net/live_TV/tv/playlist.m3u8
+#EXTINF:-1 tvg-id="HLCQDTV.kr@SD" tvg-name="HLCQ-DTV" group-title="MBC" tvg-logo="https://i.imgur.com/HCbvAiM.png",HLCQ-DTV
+https://ns1.tjmbc.co.kr/live/myStream.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="HLCTDTV.kr@SD" tvg-name="HLCT-DTV" group-title="MBC" tvg-logo="https://i.imgur.com/LlYQR8m.png",HLCT-DTV
+https://5ee1ec6f32118.streamlock.net/live/livetv/playlist.m3u8
+#EXTINF:-1 tvg-id="HLAODTV.kr@SD" tvg-name="HLAO-DTV" group-title="MBC Chungbuk Corporation" tvg-logo="https://i.imgur.com/uR0gScb.png",HLAO-DTV
+http://211.33.246.4:32954/cj_live/myStream.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="ABN.kr@SD" tvg-name="ABN" group-title="Other broadcasters" tvg-logo="https://www.abn.co.kr/resources/images/logo.png",ABN
+https://vod2.abn.co.kr/IPHONE/abn.m3u8
+#EXTINF:-1 tvg-id="ArirangRadio.kr@SD" tvg-name="Arirang Radio" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/dtfiG9k.png",Arirang Radio
+http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="ArirangTV.kr@HD" tvg-name="Arirang TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Asu5pE9.png",Arirang TV
+https://freem3u.xyz/api/live/play.m3u8?vid=111
+#EXTINF:-1 tvg-id="ArirangUN.kr@SD" tvg-name="Arirang UN" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Jdy3WNm.png",Arirang UN
+https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="BBSTV.kr@SD" tvg-name="BBS TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/01UmXRe.png",BBS TV
+http://bbstv.clouducs.com:1935/bbstv-live/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="BTNTV.kr@SD" tvg-name="BTN TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/sOoS7RQ.png",BTN TV
+https://btn.nowcdn.co.kr/btn/btnlive2m/playlist.m3u8
+#EXTINF:-1 tvg-id="CJOnStyle.kr@SD" tvg-name="CJ OnStyle" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/JiSfEBv.png",CJ OnStyle
+https://live-ch1.cjonstyle.net/cjmalllive/stream2/playlist.m3u8
+#EXTINF:-1 tvg-id="CJOnStylePlus.kr@SD" tvg-name="CJ OnStyle+" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/OYmOL20.png",CJ OnStyle+
+https://live-ch2.cjonstyle.net/cjosplus/live2/playlist.m3u8
+#EXTINF:-1 tvg-id="EBS1TV.kr@SD" tvg-name="EBS 1TV" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/EBS_1TV_Logo.svg/960px-EBS_1TV_Logo.svg.png",EBS 1TV
+https://ebsonair.ebs.co.kr/ebs1familypc/familypc1m/playlist.m3u8
+#EXTINF:-1 tvg-id="EBS2TV.kr@SD" tvg-name="EBS 2TV" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/EBS_2TV_Logo.svg/960px-EBS_2TV_Logo.svg.png",EBS 2TV
+https://ebsonair.ebs.co.kr/ebs2familypc/familypc1m/playlist.m3u8
+#EXTINF:-1 tvg-id="EBSEnglish.kr@SD" tvg-name="EBS English" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/5wLJzb0.png",EBS English
+https://ebsonair.ebs.co.kr/plus3familypc/familypc1m/playlist.m3u8
+#EXTINF:-1 tvg-id="EBSKids.kr@SD" tvg-name="EBS Kids" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/62oo8Bx.png",EBS Kids
+https://ebsonair.ebs.co.kr/ebsufamilypc/familypc1m/playlist.m3u8
+#EXTINF:-1 tvg-id="EBSPlus1.kr@SD" tvg-name="EBS Plus 1" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/aCeuhon.png",EBS Plus 1
+https://ebsonair.ebs.co.kr/plus1familypc/familypc1m/playlist.m3u8
+#EXTINF:-1 tvg-id="EBSPlus2.kr@SD" tvg-name="EBS Plus 2" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/pllIMGi.png",EBS Plus 2
+https://ebsonair.ebs.co.kr/plus2familypc/familypc1m/playlist.m3u8
+#EXTINF:-1 tvg-id="FGTV.kr@SD" tvg-name="FGTV" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/crxz0fd/yfgc-hearder-logo.png",FGTV
+https://fgtvlive.fgtv.com/smil:fgtv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="GCN.kr@SD" tvg-name="GCN" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/yzwtMOC.png",GCN
+http://liveko24-manminglobal3.ktcdn.co.kr/liveko24/gcnko_1300k.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="GongyoungHomeShopping.kr@SD" tvg-name="Gongyoung Home Shopping" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/YL3rpd7.png",Gongyoung Home Shopping
+https://etv.publichs.com/live5.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="GSMyShop.kr@SD" tvg-name="GS My Shop" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ETPQwui.png",GS My Shop
+https://gstv-myshop.gsshop.com/myshop_hd/myshop_hd.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="GSShop.kr@SD" tvg-name="GS Shop" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/F7QDbEy.png",GS Shop
+https://gstv-gsshop.gsshop.com/gsshop_hd/gsshop_hd.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="GugakTV.kr@SD" tvg-name="Gugak TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Ey7Htm8.png",Gugak TV
+https://mgugaklive.nowcdn.co.kr/gugakvideo/gugakvideo.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="GugbangTV.kr@SD" tvg-name="Gugbang TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/f1tz5fg.png",Gugbang TV
+http://mediaworks.dema.mil.kr:1935/live_edge/cudo.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="HomeShopping.kr@SD" tvg-name="Home & Shopping" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/IcexRXG.png",Home & Shopping
+https://s28.qtcdn.co.kr/media/liveM3U8/idx/518045142/enc/1860408350/playlist.m3u8
+#EXTINF:-1 tvg-id="HyundaiHomeShopping.kr@SD" tvg-name="Hyundai Home Shopping" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/NJpECmq.png",Hyundai Home Shopping
+https://livejj.hyundaihmall.com:8443/live/ngrp:hmall.stream_pc/playlist.m3u8
+#EXTINF:-1 tvg-id="HyundaiHomeShoppingPlusShop.kr@SD" tvg-name="Hyundai Home Shopping + Shop" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/DoNOuZE.png",Hyundai Home Shopping + Shop
+https://dtvstreaming.hyundaihmall.com/newcjp3/_definst_/newcjpstream.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="KCTV.kr@SD" tvg-name="KCTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/IHkZpaI.png",KCTV
+http://119.77.96.184:1935/chn05/chn05/playlist.m3u8
+#EXTINF:-1 tvg-id="KTV.kr@SD" tvg-name="KTV" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/WkrLDJW/Screenshot-20230714-135036-removebg-preview.png",KTV
+https://hlive.ktv.go.kr/live/klive_h.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="LotteHomeShopping.kr@SD" tvg-name="Lotte Home Shopping" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/dJeNehc.png",Lotte Home Shopping
+https://pchlslivesw.lotteimall.com/live/livestream/lotteimalllive_mp4.m3u8
+#EXTINF:-1 tvg-id="LotteOneTV.kr@SD" tvg-name="Lotte OneTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/bXe7tYE.png",Lotte OneTV
+https://onetvhlslive.lotteimall.com/lotteonetvlive/lotteonetvlive.mp4.m3u8
+#EXTINF:-1 tvg-id="NBS.kr@SD" tvg-name="NBS" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/pOSroOE.png",NBS
+https://media.joycorp.co.kr:4443/live/ngrp:live_all/playlist.m3u8
+#EXTINF:-1 tvg-id="NHTV.kr@SD" tvg-name="NHTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/DfECkgB.png",NHTV
+http://nonghyup.flive.skcdn.com/nonghyup/_definst_/nhlive/playlist.m3u8
+#EXTINF:-1 tvg-id="OUN.kr@SD" tvg-name="OUN" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/7s6JtcU.png",OUN
+https://live.knou.ac.kr/knou1/live1/playlist.m3u8
+#EXTINF:-1 tvg-id="RUTCTV.kr@SD" tvg-name="RUTC TV" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/yPDhKBp/rutc-logo.jpg",RUTC TV
+http://d26sxnc75smwvh.cloudfront.net/livehttporigin/rutclive_720p2.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="ShinsegaeTVShopping.kr@SD" tvg-name="Shinsegae TV Shopping" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Hq3yjqA.png",Shinsegae TV Shopping
+https://liveout.catenoid.net/live-02-shinsegaetvshopping/shinsegaetvshopping_720p/playlist.m3u8
+#EXTINF:-1 tvg-id="ShoppingNT.kr@SD" tvg-name="Shopping NT" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/BgbJp5X.png",Shopping NT
+https://live.shoppingntmall.com/live/10011.m3u8
+#EXTINF:-1 tvg-id="TBSTV.kr@SD" tvg-name="TBS TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/iOnWS6V.png",TBS TV
+https://cdntv.tbs.seoul.kr/tbs/tbs_tv_web.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TVChosun.kr@SD" tvg-name="TV Chosun" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/62EwaCG.png",TV Chosun
+#EXTVLCOPT:http-referrer=http://broadcast.tvchosun.com/onair/on.cstv
+http://onair.cdn.tvchosun.com/origin1/_definst_/tvchosun_s1/playlist.m3u8
+#EXTINF:-1 tvg-id="TVChosun2.kr@SD" tvg-name="TV Chosun 2" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Ev5JoBJ.png",TV Chosun 2
+#EXTVLCOPT:http-referrer=http://broadcast.tvchosun.com/onair/on2.cstv
+http://onair2.cdn.tvchosun.com/origin2/_definst_/tvchosun_s3/playlist.m3u8
+#EXTINF:-1 tvg-id="WShopping.kr@SD" tvg-name="W Shopping" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/hfXjVJd.png",W Shopping
+https://liveout.catenoid.net/live-05-wshopping/wshopping_1500k/playlist.m3u8
+#EXTINF:-1 tvg-id="HLCGDTV.kr@SD" tvg-name="HLCG-DTV" group-title="SBS" tvg-logo="https://i.imgur.com/ABdmZMc.png",HLCG-DTV
+http://61.82.49.4:1935/live/_definst_/tv.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="HLDHDTV.kr@SD" tvg-name="HLDH-DTV" group-title="SBS" tvg-logo="https://i.imgur.com/Srsw4Mi.png",HLDH-DTV
+https://vod.ikbc.co.kr/KBCTV/tv/playlist.m3u8
+#EXTINF:-1 tvg-id="HLDPDTV.kr@SD" tvg-name="HLDP-DTV" group-title="SBS" tvg-logo="https://i.imgur.com/BBCoqIf.png",HLDP-DTV
+https://stream.ubc.co.kr/hls/ubctvstream/index.m3u8
+#EXTINF:-1 tvg-id="HLDQDTV.kr@SD" tvg-name="HLDQ-DTV" group-title="SBS" tvg-logo="https://i.imgur.com/byss0Ld.png",HLDQ-DTV
+http://61.85.197.53:1935/jtv_live/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="HLDRDTV.kr@SD" tvg-name="HLDR-DTV" group-title="SBS" tvg-logo="https://i.imgur.com/zVunmpQ.png",HLDR-DTV
+http://1.222.207.80:1935/live/cjbtv/playlist.m3u8
+#EXTINF:-1 tvg-id="HLKJDTV.kr@SD" tvg-name="HLKJ-DTV" group-title="SBS" tvg-logo="https://i.imgur.com/iAz0Psw.png",HLKJ-DTV
+http://123.140.197.22/stream/1/play.m3u8

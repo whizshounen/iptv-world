@@ -1,0 +1,13 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="ARB24.az@SD" tvg-name="ARB 24" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/mtvIFyq.png",ARB 24
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://tvstream.az/
+https://az.tvstream.az/hls/stream5/stream.m3u8
+#EXTINF:-1 tvg-id="AyazTV.az@SD" tvg-name="Ayaz TV" group-title="Other broadcasters" tvg-logo="https://www.ayaztv.com/storage/assets/site_logo.png",Ayaz TV
+https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/720p/720p.m3u8
+#EXTINF:-1 tvg-id="AzTV.az@SD" tvg-name="Az TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/snBMMeH.png",Az TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://tvstream.az/
+https://az.tvstream.az/hls/stream9/index.m3u8
+#EXTINF:-1 tvg-id="KanalS.az@SD" tvg-name="Kanal S" group-title="Other broadcasters" tvg-logo="https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Kanal%20S.png",Kanal S
+https://lives.atv.az:5443/KANAL-S/streams/kanals.m3u8

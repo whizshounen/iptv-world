@@ -1,0 +1,23 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="CGNTVChinese.tw@SD" tvg-name="CGNTV Chinese" group-title="CGN" tvg-logo="https://i.imgur.com/bPoPAbR.png",CGNTV Chinese
+https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8
+#EXTINF:-1 tvg-id="BeautifulLifeTV.tw@SD" tvg-name="Beautiful Life TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/hkwcBM9.png",Beautiful Life TV
+https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8
+#EXTINF:-1 tvg-id="DaliTV.tw@SD" tvg-name="Dali TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/pFIMLsA.png",Dali TV
+http://www.dalitv.com.tw:4568/live/dali/index.m3u8
+#EXTINF:-1 tvg-id="Good2.tw@SD" tvg-name="Good 2" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/YxFRoft.png",Good 2
+https://live.streamingfast.net/osmflivech2.m3u8
+#EXTINF:-1 tvg-id="GoodTV.tw@SD" tvg-name="Good TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/k28Kc3o.png",Good TV
+https://live.streamingfast.net/osmflivech1.m3u8
+#EXTINF:-1 tvg-id="SupremeMasterTV.tw@SD" tvg-name="Supreme Master TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/kFMHayP.png",Supreme Master TV
+https://lbs-us1.suprememastertv.com/720p.m3u8
+#EXTINF:-1 tvg-id="TaiwanIndigenousTV.tw@SD" tvg-name="Taiwan Indigenous TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/QqIdVqz.png",Taiwan Indigenous TV
+https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
+#EXTINF:-1 tvg-id="TTVNews.tw@SD" tvg-name="TTV News" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/AfkK0gv.png",TTV News
+https://live.wcetv.com/hls/master-ttvnews.m3u8
+#EXTINF:-1 tvg-id="WXTV.tw@SD" tvg-name="WXTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/s8tiTeb.png",WXTV
+https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
+#EXTINF:-1 tvg-id="HakkaTV.tw@SD" tvg-name="Hakka TV" group-title="Taiwan Broadcasting System" tvg-logo="https://i.imgur.com/1CdGSbU.png",Hakka TV
+https://h5cul1yar48um3t.wcetv.com/hls/hakkatv.m3u8
+#EXTINF:-1 tvg-id="TVBSAsia.tw@SD" tvg-name="TVBS-Asia" group-title="TVBS" tvg-logo="https://i.imgur.com/4S1rkhm.png",TVBS-Asia
+http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
