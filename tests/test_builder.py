@@ -125,15 +125,18 @@ class HealTests(unittest.TestCase):
         def validator(url, uas, *, referrer=None):
             self.assertEqual(referrer, REF)
             return uas == [probes.UA_BROWSER], 'hls-segment'
-        with patch.object(probes, 'validate_url', side_effect=validator):
+        with patch.object(probes, 'verified_profile', return_value=(probes.UA_BROWSER, 'hls-segment')) as detect, \
+                patch.object(probes, 'validate_url', side_effect=validator):
             self.assertEqual(build.check((PRIMARY, 'FailedAgent', REF)), (probes.UA_BROWSER, 'hls-segment'))
+            detect.assert_called_once_with(PRIMARY, ('FailedAgent', probes.UA_VLC, probes.UA_BROWSER), referrer=REF)
             stats = build.audit([dict(url=PRIMARY, working_ua=probes.UA_BROWSER, referrer=REF)], 0, 1)
             self.assertEqual(stats, {'checked': 1, 'passed': 1})
 
     def test_multi_run_failover_source_outage_hold_and_recovery(self):
         current = {PRIMARY, SINGAPORE}
         with TemporaryDirectory() as tmp, patch.object(build, 'fetch_sources', return_value=sources()) as fetch, \
-                patch.object(probes, 'validate_url', side_effect=lambda url, *a, **k: (url in current, 'hls-segment')):
+                patch.object(probes, 'verified_profile', side_effect=lambda url, uas, **kw: (
+                    next(iter(uas)) if url in current else None, 'hls-segment')):
             root = Path(tmp)
             world = root / 'dist/world.m3u'
             archive = root / 'state.json.gz'
@@ -176,7 +179,7 @@ class HealTests(unittest.TestCase):
     def test_failed_audit_never_creates_a_replacement(self):
         with TemporaryDirectory() as tmp, patch.object(build, 'fetch_sources', return_value=sources()), \
                 patch.object(build, 'audit', side_effect=build.HoldBuild('audit failed')), \
-                patch.object(probes, 'validate_url', return_value=(True, 'hls-segment')):
+                patch.object(probes, 'verified_profile', return_value=(probes.UA_VLC, 'hls-segment')):
             root = Path(tmp)
             with self.assertRaisesRegex(build.HoldBuild, 'audit failed'):
                 build.rebuild(root, 4)

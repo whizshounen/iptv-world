@@ -6,8 +6,10 @@ import http.client
 import ipaddress
 import math
 import re
+import shutil
 import socket
 import ssl
+import subprocess
 import time
 import urllib.error
 import urllib.request
@@ -22,11 +24,13 @@ UA_BROWSER = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
               "(KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36")
 
 TIMEOUT = 8
+_PROBE_WINDOW = 18  # Stop starting requests after this elapsed time across all UAs.
 _MANIFEST_LIMIT = 128 * 1024
 _MEDIA_LIMIT = 16 * 1024
 _INITIAL_LIMIT = 4096
 _REQUESTS_PER_UA = 16
 _MAX_UAS = 3
+_OPENSSL = shutil.which('openssl')
 _NETWORK_ERRORS = (OSError, ValueError, http.client.HTTPException)
 
 
@@ -310,6 +314,7 @@ def media_payload(body, ctype):
 class _Resource(NamedTuple):
     url: str
     span: tuple[int, int] | None = None
+    encryption: tuple[str, int] | None = None
 
 
 def _uint(text):
@@ -346,7 +351,9 @@ def _hls_candidates(lines, base):
     variants, audio = [], []
     segments = []
     pending = byte_range = previous = None
-    gap = encrypted = False
+    gap = unsupported = False
+    key_uri = key_iv = None
+    sequence = 0
     for line in lines:
         if line.startswith("#EXT-X-STREAM-INF:"):
             pending = "variant"
@@ -358,8 +365,22 @@ def _hls_candidates(lines, base):
                     audio.append(url)
         elif line.startswith("#EXTINF:"):
             pending = "segment" if _HLS_DURATION.match(line) else None
+        elif line.startswith("#EXT-X-MEDIA-SEQUENCE:"):
+            try:
+                sequence = _uint(line.partition(":")[2])
+            except ValueError:
+                return [], []
         elif line.startswith("#EXT-X-KEY:"):
-            encrypted = line.partition(":")[2] != "METHOD=NONE"
+            attrs = dict(_HLS_ATTR.findall(line.partition(":")[2]))
+            method = attrs.get('METHOD')
+            key_uri = key_iv = None
+            unsupported = method != 'NONE'
+            if method == 'AES-128' and attrs.get('KEYFORMAT', '"identity"') == '"identity"':
+                uri, iv = attrs.get('URI', ''), attrs.get('IV')
+                if uri.startswith('"') and uri.endswith('"') and (iv is None or re.fullmatch(r'0[xX][a-fA-F0-9]{1,32}', iv)):
+                    key_uri = _resolve(base, uri[1:-1])
+                    key_iv = int(iv, 16) if iv else None
+                    unsupported = key_uri is None
         elif line.startswith("#EXT-X-BYTERANGE:"):
             byte_range = line.partition(":")[2]
         elif line == "#EXT-X-GAP":
@@ -385,12 +406,15 @@ def _hls_candidates(lines, base):
                             if not length:
                                 raise ValueError("empty HLS byte range")
                             span = first, first + length - 1
-                        resource = _Resource(url, span)
-                        if not gap and not encrypted:
+                        encryption = ((key_uri, sequence if key_iv is None else key_iv)
+                                      if key_uri else None)
+                        resource = _Resource(url, span, encryption)
+                        if not gap and not unsupported and not (span and encryption):
                             segments.append(resource)
                     except ValueError:
                         pass
                 previous = resource
+                sequence += 1
             pending = byte_range = None
             gap = False
     # Keep some fallback airtime for a different variant/leaf, and try both ends
@@ -640,13 +664,15 @@ def dash_segment_urls(body, final_url):
 
 
 class _Attempt:
-    def __init__(self, ua, referrer):
+    def __init__(self, ua, referrer, deadline):
         self.ua = ua
         self.referrer = {"referrer": referrer} if referrer is not None else {}
         self.remaining = _REQUESTS_PER_UA
+        self.deadline = deadline
+        self.keys = {}
 
     def fetch(self, url, limit, span=None):
-        if not self.remaining or not safe_probe_url(url):
+        if not self.remaining or time.monotonic() >= self.deadline or not safe_probe_url(url):
             return None
         self.remaining -= 1
         try:
@@ -671,8 +697,34 @@ class _Attempt:
         return (*initial, _INITIAL_LIMIT)
 
     def media(self, resource):
+        key = None
+        if resource.encryption:
+            if not _OPENSSL:
+                return False
+            url, iv = resource.encryption
+            if url not in self.keys:
+                result = self.fetch(url, 17)
+                self.keys[url] = result[0] if result and len(result[0]) == 16 else None
+            key = self.keys[url]
+            if key is None:
+                return False
         result = self.fetch(resource.url, _MEDIA_LIMIT, resource.span)
-        return result is not None and media_payload(result[0], result[2])
+        if result is None:
+            return False
+        body, _, mime = result
+        if key is not None:
+            # The playlist explicitly provides an anonymous identity AES-128
+            # key, as for any normal HLS player. Never request DRM licenses.
+            size = len(body) // 16 * 16
+            if not size:
+                return False
+            command = [_OPENSSL, 'enc', '-d', '-aes-128-cbc', '-nopad', '-K', key.hex(), '-iv', f'{iv:032x}']
+            try:
+                body = subprocess.run(command, input=body[:size], capture_output=True,
+                                      check=True, timeout=2).stdout
+            except (OSError, subprocess.SubprocessError):
+                return False
+        return media_payload(body, mime)
 
     def hls(self, url, response):
         pending = deque([(url, 0, response)])
@@ -704,47 +756,53 @@ class _Attempt:
 _MPD_START = re.compile(br"<(?:[\w.-]+:)?MPD(?:\s|/?>)")
 
 
-def validate_url(url, uas, *, referrer=None):
-    """Probe up to three UAs with an optional validated HTTP(S) Referer.
-
-    Return (ok, reason) with stable reasons that never include URLs or errors.
-    """
+def verified_profile(url, uas, *, referrer=None):
+    """Return (working user agent or None, stable reason), with a shared time budget."""
     if not safe_probe_url(url):
-        return False, "invalid probe URL"
+        return None, "invalid probe URL"
     try:
         _check_referrer(referrer)
     except ValueError:
-        return False, "invalid probe referrer"
+        return None, "invalid probe referrer"
     last = "unavailable"
     seen = set()
+    deadline = time.monotonic() + _PROBE_WINDOW
     for ua in uas:
-        if not isinstance(ua, str) or ua in seen:
+        if time.monotonic() >= deadline:
+            break
+        if not isinstance(ua, str) or not ua or ua in seen:
             continue
         seen.add(ua)
-        attempt = _Attempt(ua, referrer)
+        attempt = _Attempt(ua, referrer, deadline)
         response = attempt.fetch(url, _INITIAL_LIMIT)
         if response is not None:
             body, final, ctype = response
             mime = (ctype or "").partition(";")[0].strip().lower()
             if media_payload(body, ctype):
-                return True, "raw-media"
+                return ua, "raw-media"
             if _hls_lines(body, _INITIAL_LIMIT) is not None or "mpegurl" in mime:
                 if attempt.hls(url, response):
-                    return True, "hls-segment"
+                    return ua, "hls-segment"
                 last = "HLS segments unavailable"
             elif (mime == "application/dash+xml" or _MPD_START.search(body[:_INITIAL_LIMIT])
                   or urlsplit(final).path.lower().endswith(".mpd")):
                 manifest = attempt.manifest(url, response)
                 for resource in _dash_resources(manifest[0], manifest[1])[:8]:
                     if attempt.media(resource):
-                        return True, "dash-segment"
+                        return ua, "dash-segment"
                 last = "DASH segments unavailable"
             elif len(body) == _INITIAL_LIMIT and (body.startswith(b"ID3") or body[4:8] in (b"ftyp", b"styp", b"moof", b"sidx")):
                 if attempt.media(_Resource(final)):
-                    return True, "raw-media"
+                    return ua, "raw-media"
                 last = "non-media response"
             else:
                 last = "non-media response"
         if len(seen) >= _MAX_UAS:
             break
-    return False, last
+    return None, last
+
+
+def validate_url(url, uas, *, referrer=None):
+    """Return (verified, reason); use verified_profile when the chosen UA is needed."""
+    ua, reason = verified_profile(url, uas, referrer=referrer)
+    return ua is not None, reason

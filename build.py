@@ -12,6 +12,7 @@ from pathlib import Path
 import random
 import shutil
 import tempfile
+import time
 from urllib.parse import urlsplit
 from urllib.request import Request, urlopen
 
@@ -204,19 +205,16 @@ def assemble(state, sources, now):
 
 def check(profile, preferred=''):
     url, explicit, ref = profile
-    uas = dict.fromkeys(ua for ua in (explicit, preferred, probes.UA_VLC, probes.UA_BROWSER) if ua)
-    for ua in uas:
-        ok, kind = probes.validate_url(url, [ua], referrer=ref or None)
-        if ok:
-            return ua, kind
-    return None
+    uas = tuple(dict.fromkeys(ua for ua in (explicit, preferred, probes.UA_VLC, probes.UA_BROWSER) if ua))
+    ua, kind = probes.verified_profile(url, uas, referrer=ref or None)
+    return (ua, kind) if ua else None
 
 
 def host(url):
     return urlsplit(url).hostname or ''
 
 
-def run_checks(profiles, check_one, threads, host_limit=6):
+def run_checks(profiles, check_one, threads, host_limit=6, phase=''):
     """Use bounded global and per-host concurrency without blocking worker slots."""
     queues = defaultdict(deque)
     for profile in profiles:
@@ -224,6 +222,7 @@ def run_checks(profiles, check_one, threads, host_limit=6):
     ready = deque(queues)
     running = Counter()
     checks = {}
+    next_report = time.monotonic() + 60
     with cf.ThreadPoolExecutor(max_workers=threads) as ex:
         pending = {}
         while ready or pending:
@@ -241,6 +240,9 @@ def run_checks(profiles, check_one, threads, host_limit=6):
                     ready.append(key)
                 running[key] -= 1
                 checks[profile] = task.result()
+            if phase and time.monotonic() >= next_report:
+                print(f'[probe] {phase}: {len(checks)}/{len(profiles)} checked', flush=True)
+                next_report = time.monotonic() + 60
     return checks
 
 
@@ -266,11 +268,11 @@ def probe(pool, now, threads):
     print(f'[probe] {len(jobs)} profiles on {len(by_host)} hosts; first pass {len(sample)}', flush=True)
     def work(p):
         return check(p, jobs[p])
-    results = run_checks(sample, work, threads)
+    results = run_checks(sample, work, threads, phase='first pass')
     responsive = {host(p[0]) for p, result in results.items() if result}
     remaining = [p for key, profiles in rest.items() if key in responsive for p in profiles]
     print(f'[probe] second pass {len(remaining)}; {len(jobs) - len(sample) - len(remaining)} deferred', flush=True)
-    results.update(run_checks(remaining, work, threads))
+    results.update(run_checks(remaining, work, threads, phase='second pass'))
     alive = {p: result for p, result in results.items() if result}
     return alive, {'candidate_profiles': len(jobs), 'probed_profiles': len(results),
                    'verified_profiles': len(alive), 'deferred_profiles': len(jobs) - len(results)}

@@ -15,8 +15,8 @@ M3U has a flat group field, so the world playlist shows labels like `Malaysia > 
 ## How it heals
 
 1. Refresh the public [IPTV-Org index](https://iptv-org.github.io/iptv/index.m3u) and its channel, country and stream metadata. The stream API contributes alternate URLs for known feeds; the published playlist is never imported as a source.
-2. Probe HLS/DASH through to recognizable media segments, or check the bytes of a direct stream. An HTTP 200, an HTML page, or a manifest alone is not enough. Preserve supported User-Agent and Referer options used to verify playback.
-3. Keep a working primary to avoid unnecessary churn. If it fails, switch to a verified mirror. A bounded state pool retains known candidates across upstream outages and revisits unresponsive hosts with rotating samples.
+2. Probe HLS/DASH through to recognizable media segments, or check the bytes of a direct stream. An HTTP 200, a manifest alone, and unverified ciphertext are not enough. Standard HLS AES-128 is supported only if the playlist supplies an anonymous key and the decrypted segment contains real media. Preserve supported User-Agent and Referer options used to verify playback.
+3. Keep a working primary to avoid unnecessary churn. If it fails, switch to a verified mirror. A bounded state pool retains known candidates across upstream outages and revisits unresponsive hosts with rotating samples. Each probe has a request, byte and elapsed-time budget; concurrency is also capped per host.
 4. Recheck a random sample of the selected playback profiles. If fewer than 90% pass, the new catalog is empty, global coverage falls below 78% of the prior release, or a country with at least 30 feeds falls below 55%, keep the last release and mark the run failed. Check the [Actions run](https://github.com/whizshounen/iptv-world/actions/workflows/self-heal.yml) for the hold reason.
 
 GitHub Actions targets a three-hour cadence. Scheduled runs can be delayed by GitHub. A successful run publishes the complete release in a normal Git commit; a failed or stale run cannot overwrite it.
@@ -35,4 +35,4 @@ python3 build.py --root /tmp/iptv-preview --threads 120
 python3 verify.py /tmp/iptv-preview/dist/world.m3u 100
 ```
 
-Requires Python 3.12+ and no third-party packages. `--root` keeps the preview's candidate state and outputs apart from the checkout. Run without it to rebuild `dist/` and `state.json.gz` locally. The tests cover primary failure, cached mirror failover during upstream loss, rejection of a bad release, and recovery after the outage.
+Requires Python 3.12+ and no Python packages. Install OpenSSL if you want to verify HLS with standard AES-128 transport encryption; otherwise those candidates are skipped. `--root` keeps the preview's candidate state and outputs apart from the checkout. Run without it to rebuild `dist/` and `state.json.gz` locally. The tests cover primary failure, cached mirror failover during upstream loss, rejection of a bad release, and recovery after the outage.

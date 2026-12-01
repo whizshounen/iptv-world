@@ -1,6 +1,7 @@
 import base64
 import io
 import ssl
+import subprocess
 import unittest
 import urllib.error
 import zlib
@@ -165,6 +166,47 @@ class ManifestTests(unittest.TestCase):
         self.assertEqual(probes.validate_url(root, ["session", "segment"]), (False, "HLS segments unavailable"))
         self.assertEqual(probes.validate_url(root, ["mixed"]), (True, "hls-segment"))
         self.assertEqual([c.args[0] for c in fetch.call_args_list], [root, root, root, ORIGIN + "clear.m4s"])
+
+    @unittest.skipUnless(probes._OPENSSL, 'OpenSSL is required for standard HLS AES-128')
+    def test_identity_aes128_requires_public_key_and_recognizable_plaintext(self):
+        root, key_url, segment = (ORIGIN + p for p in ('encrypted.m3u8', 'key', 'media.ts'))
+        key = b'TV test key 1234'
+        iv = 258
+        cipher = subprocess.run([probes._OPENSSL, 'enc', '-e', '-aes-128-cbc', '-nopad',
+                                 '-K', key.hex(), '-iv', f'{iv:032x}'],
+                                input=TS[:len(TS) // 16 * 16], capture_output=True, check=True).stdout
+        self.assertFalse(probes.media_payload(cipher, 'video/mp2t'))
+        preamble = b'#EXTM3U\n#EXT-X-MEDIA-SEQUENCE:258\n#EXT-X-KEY:METHOD=AES-128,URI="key"'
+        media = b'\n#EXTINF:6,\nmedia.ts\n'
+        self.mock_fetch({
+            root: (preamble + media, None, HLS),
+            (root, 'explicit'): (preamble + b',IV=0x102,KEYFORMAT="identity"' + media, None, HLS),
+            (root, 'drm'): (preamble + b',KEYFORMAT="com.example.drm"' + media, None, HLS),
+            key_url: (key, None, 'application/octet-stream'),
+            (key_url, 'wrong'): (b'X' * 16, None, 'application/octet-stream'),
+            (key_url, 'html'): (HTML, None, 'text/html'),
+            segment: (cipher, None, 'video/mp2t'),
+        })
+        for agent in ('implicit', 'explicit'):
+            self.assertEqual(probes.validate_url(root, [agent]), (True, 'hls-segment'))
+        for agent in ('wrong', 'html', 'drm'):
+            self.assertFalse(probes.validate_url(root, [agent])[0])
+
+    def test_elapsed_budget_spans_variant_and_user_agent_fallback(self):
+        root = ORIGIN + 'media.m3u8'
+        clock = [0]
+
+        def slow_fetch(url, *_args, **_kwargs):
+            clock[0] += 10
+            if url == root:
+                return b'#EXTM3U\n#EXTINF:6,\nfirst.ts\n#EXTINF:6,\nlast.ts\n', root, HLS
+            raise OSError('slow failed segment')
+
+        with patch.object(probes.time, 'monotonic', side_effect=lambda: clock[0]), \
+                patch.object(probes, 'request_bytes', side_effect=slow_fetch) as fetch:
+            self.assertFalse(probes.validate_url(root, ['FirstAgent', 'SecondAgent'])[0])
+        self.assertEqual([call.args[:2] for call in fetch.call_args_list],
+                         [(root, 'FirstAgent'), (ORIGIN + 'last.ts', 'FirstAgent')])
 
     def test_hls_cyclic_master_is_only_fetched_once(self):
         root = ORIGIN + "index.m3u8"
