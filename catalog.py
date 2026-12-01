@@ -8,6 +8,31 @@ from probes import safe_probe_url
 INDEX = 'https://iptv-org.github.io/iptv/index.m3u'
 API = 'https://iptv-org.github.io/api/'
 ASTRO_SOURCE = 'https://raw.githubusercontent.com/adg-cloud/astro/main/astro.m3u'
+# Direct, anonymous HLS, checked by decoding the video. MYTV's free channel
+# catalog: https://co3y6iwoio.tenbytecdn.com/api/v1/public/channels
+# AWANI is a separately verified feed, not a documented first-party endpoint:
+# https://github.com/iptv-org/iptv/issues/9802
+MY_PUBLIC = [
+    ('AstroAwani.my', 'Astro Awani', 'Astro', 'Malay / English',
+     'https://d2idp3hzkhjpih.cloudfront.net/out/v1/4b85d9c2bf97413eb0c9fd875599b837/index.m3u8'),
+    ('BernamaTV.my', 'Bernama TV', 'Bernama', '',
+     'https://cuwf8jayq1.tenbytecdn.com/live/bernama/playlist.m3u8'),
+    ('SukanPlus.my', 'Sukan+', 'RTM', '',
+     'https://0pnspbp7iq.tenbytecdn.com/live/sukanrtm/playlist.m3u8'),
+    ('TVAlHijrah.my', 'TV AlHijrah', 'TV AlHijrah', '',
+     'https://cuwf8jayq1.tenbytecdn.com/live/tvalhijrah/playlist.m3u8'),
+    ('BorneoTV.my', 'Borneo TV', 'Borneo TV', '',
+     'https://cuwf8jayq1.tenbytecdn.com/live/borneotv/playlist.m3u8'),
+    ('MySports.my', 'MySports', 'MYTV', '',
+     'https://cuwf8jayq1.tenbytecdn.com/live/mysport/playlist.m3u8'),
+    ('SiaraTV.my', 'Siara TV', 'Siara TV', '',
+     'https://cuwf8jayq1.tenbytecdn.com/live/siaratv/playlist.m3u8'),
+    ('TVIKIM.my', 'TV IKIM', 'IKIM', '',
+     'https://cuwf8jayq1.tenbytecdn.com/live/tvikim/playlist.m3u8'),
+]
+# Expected programming, not a claim about every program or audio track.
+ASTRO_LANGUAGES = {'astro193.my': 'Malay', 'astro316.my': 'Malay', 'astro301.my': 'Malay',
+                   'astro400.my': 'Indonesian', 'astro401.my': 'Indonesian', 'astro158.my': 'Chinese'}
 ATTR = re.compile(r'([\w-]+)="([^"]*)"')
 EXTINF = re.compile(r'^#EXTINF:(?:(?:"[^"]*")|[^",])*,(.*)$')
 ID = re.compile(r'^[\w+.-]+\.[A-Za-z]{2}$')

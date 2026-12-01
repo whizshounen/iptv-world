@@ -18,6 +18,7 @@ import unicodedata
 from urllib.parse import urlsplit
 from urllib.request import Request, urlopen
 
+import astro_quality
 import catalog
 import probes
 import subscriptions
@@ -88,7 +89,7 @@ def fetch_source(kind, source):
 def fetch_sources():
     with cf.ThreadPoolExecutor(max_workers=len(SOURCES)) as ex:
         tasks = {key: ex.submit(fetch_source, key, source) for key, source in SOURCES.items()}
-        return {key: task.result() for key, task in tasks.items()}
+        return dict({key: task.result() for key, task in tasks.items()}, my_public=catalog.MY_PUBLIC)
 
 
 def assemble(state, sources, now):
@@ -111,8 +112,12 @@ def assemble(state, sources, now):
         raise HoldBuild('No usable current index or trusted mirror history')
 
     astro_rows = sources.get('astro') or []
-    astro_meta = {row['id'].casefold(): dict(country='MY', brand='Astro', name=row['name'],
-                 access=row['access'], source='astro') for row in astro_rows}
+    my_public = sources.get('my_public') or []
+    my_media = {row['id'].casefold(): dict(country='MY', brand='Astro', name=row['name'],
+                access=row['access'], source='astro', language=catalog.ASTRO_LANGUAGES.get(row['id'].casefold()))
+                for row in astro_rows}
+    my_media.update({ident.casefold(): dict(country='MY', brand=brand, name=name,
+                     language=language, source='my-public') for ident, name, brand, language, _ in my_public})
     pool = {}
     index_keys = set()
     excluded = 0
@@ -122,11 +127,11 @@ def assemble(state, sources, now):
         if key in pool:
             return pool[key]
         old = old_pool.get(key, {})
-        info = astro_meta.get(ident.casefold()) or meta.get(ident.casefold())
+        info = my_media.get(ident.casefold()) or meta.get(ident.casefold())
         # Use cached Astro labels for the scoped legacy mirrors. Other IDs
         # still need catalog metadata unless that catalog is unavailable.
         cached = old.get('meta', {})
-        if not info and (not meta or cached.get('source') == 'astro'):
+        if not info and (not meta or cached.get('source') in ('astro', 'my-public')):
             info = cached
         if not info or info.get('excluded') or info['country'] not in countries:
             excluded += 1
@@ -137,6 +142,9 @@ def assemble(state, sources, now):
 
     def add(key, rec, channel, feed, url, ua, ref, logo, rank, seen):
         if not catalog.candidate_url(url):
+            return
+        if rec['meta'].get('source') == 'astro' and (
+                rec['meta'].get('access') == 'PPV' or (key, host(url)) in astro_quality.WRONG_CHANNELS):
             return
         if logo and catalog.is_http_logo(logo):
             rec['logo'] = logo
@@ -158,6 +166,11 @@ def assemble(state, sources, now):
         key = catalog.feed_key(ident, '')
         if key and (rec := record(key, ident)):
             add(key, rec, ident, '', row['url'], row['ua'], row['referrer'], row['logo'], 0, now)
+
+    for ident, _, _, _, url in my_public:
+        key = catalog.feed_key(ident, '')
+        if key and (rec := record(key, ident)):
+            add(key, rec, ident, '', url, None, None, '', 0, now)
 
     for key, old in old_pool.items():
         record(key, key.partition('@')[0])
@@ -260,21 +273,24 @@ def run_checks(profiles, check_one, threads, host_limit=6, phase=''):
     return checks
 
 
-def confirm_astro(pool, alive, threads):
-    """Recheck the Astro profiles separately; the world audit may miss them."""
-    astro = sorted({p for rec in pool.values() if rec['meta'].get('source') == 'astro'
+def confirm_malaysia(pool, alive, threads):
+    """Decode the restored Astro and new Malaysian sources, not just prefixes."""
+    local = sorted({p for rec in pool.values() if rec['meta'].get('source') in ('astro', 'my-public')
                     for c in rec['cands'].values() if (p := catalog.profile(c)) in alive})
-    if not astro:
+    if not local:
         return alive
+    if not astro_quality.available():
+        raise HoldBuild('Install FFmpeg (including ffprobe) and Tesseract to audit Malaysian video')
 
     def work(profile):
         url, _, ref = profile
         ua = alive[profile][0]
-        return any(probes.validate_url(url, [ua], referrer=ref or None)[0] for _ in range(2))
+        return astro_quality.verify(url, ua, ref or None)
 
-    checked = run_checks(astro, work, min(threads, 24))
-    print(f'[astro] {sum(checked.values())}/{len(astro)} playback profiles re-verified', flush=True)
-    return {p: result for p, result in alive.items() if checked.get(p, True)}
+    checked = run_checks(local, work, min(threads, 16), host_limit=3)
+    reasons = Counter(reason for _, reason in checked.values())
+    print(f'[my-tv] content audit: {dict(sorted(reasons.items()))}', flush=True)
+    return {p: result for p, result in alive.items() if p not in checked or checked[p][0]}
 
 
 def probe(pool, now, threads):
@@ -304,7 +320,7 @@ def probe(pool, now, threads):
     remaining = [p for key, profiles in rest.items() if key in responsive for p in profiles]
     print(f'[probe] second pass {len(remaining)}; {len(jobs) - len(sample) - len(remaining)} deferred', flush=True)
     results.update(run_checks(remaining, work, threads, phase='second pass'))
-    alive = confirm_astro(pool, {p: result for p, result in results.items() if result}, threads)
+    alive = confirm_malaysia(pool, {p: result for p, result in results.items() if result}, threads)
     return alive, {'candidate_profiles': len(jobs), 'probed_profiles': len(results),
                    'verified_profiles': len(alive), 'deferred_profiles': len(jobs) - len(results)}
 
@@ -364,8 +380,10 @@ def audit(candidates, seed, threads, size=AUDIT_SIZE):
 
 def display_name(key, rec, candidate):
     feed = candidate['id'].partition('@')[2]
+    language = rec['meta'].get('language')
     access = rec['meta'].get('access')
-    return rec['meta']['name'] + (f' ({feed})' if '@' in key else '') + (f' [{access}]' if access else '')
+    return (rec['meta']['name'] + (f' ({feed})' if '@' in key else '')
+            + (f' [{language}]' if language else '') + (f' [{access}]' if access else ''))
 
 
 def m3u_entry(key, rec, candidate, group):
@@ -473,7 +491,8 @@ def rebuild(root, threads):
     stats = dict(metrics, live_channels=len(selected), candidate_feeds=len(pool), primary_switches=switched,
                  duplicate_urls_collapsed=duplicates, country_counts=dict(counts), countries=len(counts),
                  excluded_rows=excluded, audit=audit_stats,
-                 astro_verified_channels=sum(pool[key]['meta'].get('source') == 'astro' for key in selected),
+                 astro_verified_channels=sum(pool[key]['meta']['country'] == 'MY'
+                     and pool[key]['meta']['brand'] == 'Astro' for key in selected),
                  astro_checked_at=checked_at,
                  sources={key: len(rows) if rows is not None else None for key, rows in sources.items()},
                  checked_at=checked_at)

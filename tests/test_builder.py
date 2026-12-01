@@ -126,14 +126,29 @@ class HealTests(unittest.TestCase):
         rec = pool[key]
         first = {catalog.profile(c): (probes.UA_VLC, 'hls-segment')
                  for k in (key, 'cna.sg@east') for c in pool[k]['cands'].values()}
-        with patch.object(probes, 'validate_url', side_effect=lambda url, *a, **k: (url == MIRROR, 'hls-segment')):
-            confirmed = build.confirm_astro(pool, first, 2)
+        with patch.object(build.astro_quality, 'available', return_value=True), patch.object(
+                build.astro_quality, 'verify', side_effect=lambda url, *a: (url == MIRROR, 'decoded television')):
+            confirmed = build.confirm_malaysia(pool, first, 2)
         selected, _ = build.select(pool, confirmed, NOW + 3600)
         self.assertEqual(selected[key]['url'], MIRROR)
         self.assertIn('cna.sg@east', selected)
         self.assertEqual(rec['meta']['country'], 'MY')
         self.assertEqual(rec['meta']['brand'], 'Astro')
-        self.assertEqual(build.display_name(key, rec, selected[key]), 'Astro Prima [Subscription]')
+        self.assertEqual(build.display_name(key, rec, selected[key]), 'Astro Prima [Malay] [Subscription]')
+
+    def test_astro_excludes_ppv_and_reviewed_wrong_channel_routes(self):
+        s = sources()
+        wrong = 'https://caonima.898757.xyz/not-the-claimed-channel.m3u8'
+        s['astro'] = [dict(id=ident, name=name, access=access, url=url, ua=None, referrer=None, logo='')
+                      for ident, name, access, url in [('AstroFirst818.my', 'Astro First 818', 'PPV', PRIMARY),
+                      ('Astro536.my', 'Astro Premier League', 'Subscription', wrong),
+                      ('Astro536.my', 'Astro Premier League', 'Subscription', MIRROR)]]
+        s['my_public'] = [('AstroAwani.my', 'Astro Awani', 'Astro', 'Malay / English', BAD)]
+        pool, _, _ = build.assemble({}, s, NOW)
+        self.assertNotIn('astrofirst818.my', pool)
+        self.assertEqual(set(pool['astro536.my']['cands']), {MIRROR})
+        self.assertEqual(pool['astroawani.my']['meta']['source'], 'my-public')
+        self.assertNotIn('access', pool['astroawani.my']['meta'])
 
     def test_migrates_only_attributed_live_history(self):
         trusted = 'https://old.example.net/public.m3u8'

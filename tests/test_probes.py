@@ -303,6 +303,17 @@ class ManifestTests(unittest.TestCase):
         self.assertEqual(probes.validate_url(root, ["VLC"]), (True, "dash-segment"))
         self.assertEqual([c.args[0] for c in fetch.call_args_list], [root, ORIGIN + "clear.mp4"])
 
+    def test_dash_clear_subtitles_and_audio_do_not_prove_protected_video(self):
+        mpd = b'''<MPD><Period>
+        <AdaptationSet contentType="video"><ContentProtection schemeIdUri="test-drm"/>
+          <Representation><BaseURL>video.mp4</BaseURL></Representation></AdaptationSet>
+        <AdaptationSet contentType="text">
+          <Representation codecs="stpp"><BaseURL>subs.mp4</BaseURL></Representation></AdaptationSet>
+        <AdaptationSet mimeType="audio/mp4">
+          <Representation><BaseURL>audio.mp4</BaseURL></Representation></AdaptationSet>
+        </Period></MPD>'''
+        self.assertEqual(probes.dash_segment_urls(mpd, ORIGIN + 'manifest.mpd'), [])
+
     def test_dash_rejects_truncated_xml_dtd_and_non_mpd_xml(self):
         root = ORIGIN + "manifest.mpd"
         for body in (HTML, b"<html><MPD/></html>", b"<MPD><Period>" + b" " * probes._MANIFEST_LIMIT,

@@ -1,11 +1,11 @@
 {
-  "astro_checked_at": "2026-12-01T14:41:21+00:00",
-  "astro_verified_channels": 21,
+  "astro_checked_at": "2026-12-01T15:11:33+00:00",
+  "astro_verified_channels": 5,
   "audit": {
     "checked": 100,
     "passed": 99
   },
-  "candidate_feeds": 11370,
+  "candidate_feeds": 11362,
   "candidate_profiles": 16167,
   "checked_at": "2026-12-01T14:41:21+00:00",
   "countries": 171,
@@ -117,7 +117,7 @@
     "MT": 2,
     "MV": 5,
     "MX": 104,
-    "MY": 26,
+    "MY": 17,
     "MZ": 4,
     "NA": 1,
     "NC": 1,
@@ -185,7 +185,13 @@
   "deferred_profiles": 1699,
   "duplicate_urls_collapsed": 1,
   "excluded_rows": 70,
-  "live_channels": 8330,
+  "live_channels": 8321,
+  "malaysia_content_audit": {
+    "candidate_profiles": 28,
+    "deferred_profiles": 0,
+    "probed_profiles": 28,
+    "verified_profiles": 12
+  },
   "primary_switches": 27,
   "probed_profiles": 14468,
   "sources": {
@@ -193,7 +199,8 @@
     "channels": 31983,
     "countries": 250,
     "index": 11590,
-    "mirrors": 19415
+    "mirrors": 19415,
+    "my_public": 8
   },
   "verified_profiles": 11098
 }

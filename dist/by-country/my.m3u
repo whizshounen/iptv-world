@@ -1,67 +1,26 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="Astro487.my" tvg-name="Astro Arena Bola 2 [Subscription]" group-title="Astro" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroArenaBola2_2024.png",Astro Arena Bola 2 [Subscription]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-http://tv.cloudcdn.me/live.ts?channelId=133063&uid=10223&deviceMac=00:1A:79:07:07:43
-#EXTINF:-1 tvg-id="Astro486.my" tvg-name="Astro Arena Bola [Subscription]" group-title="Astro" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroArenaBola_2024.png",Astro Arena Bola [Subscription]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-http://tv.cloudcdn.me/live.ts?channelId=133062&uid=10223&deviceMac=00:1A:79:07:07:43
-#EXTINF:-1 tvg-id="Astro400.my" tvg-name="Astro Aura [Subscription]" group-title="Astro" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroAura_2024.png",Astro Aura [Subscription]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-http://tv.cloudcdn.me/live.ts?channelId=132149&uid=10223&deviceMac=00:1A:79:07:07:43
+#EXTINF:-1 tvg-id="Astro400.my" tvg-name="Astro Aura [Indonesian] [Subscription]" group-title="Astro" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroAura_2024.png",Astro Aura [Indonesian] [Subscription]
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://caonima.898757.xyz/l/yrruPgbidmacT578NEmL-tus8ziNd8w03-hse3Q0htaVrHNjOe8N4xhvXCqYuGET/index.m3u8
+#EXTINF:-1 tvg-id="AstroAwani.my" tvg-name="Astro Awani [Malay / English]" group-title="Astro",Astro Awani [Malay / English]
+https://d2idp3hzkhjpih.cloudfront.net/out/v1/4b85d9c2bf97413eb0c9fd875599b837/index.m3u8
 #EXTINF:-1 tvg-id="Astro386.my" tvg-name="Astro Ceria [Subscription]" group-title="Astro" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroCeria_2024.png",Astro Ceria [Subscription]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 http://caonima.898757.xyz/l/EJWtETiQxoYmyLzLzYDxJ-SRexUp92soh4BvTwLOu4WmjAI5qbtH2vAwgkZo7fDF/index.m3u8
-#EXTINF:-1 tvg-id="Astro301.my" tvg-name="Astro Citra [Subscription]" group-title="Astro" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroCitra_2024.png",Astro Citra [Subscription]
+#EXTINF:-1 tvg-id="Astro301.my" tvg-name="Astro Citra [Malay] [Subscription]" group-title="Astro" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroCitra_2024.png",Astro Citra [Malay] [Subscription]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 https://caonima.898757.xyz/l/x5esZkfqVtxnedIFic83IJoo2kYRt-hYUrLQgajAVjki5J9cazI-914cWU6OKuX4/index.m3u8
-#EXTINF:-1 tvg-id="AstroFirst810.my" tvg-name="Astro First 810 [PPV]" group-title="Astro" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroFirst_2024.png",Astro First 810 [PPV]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-http://154.73.52.233:8000/play/a00r/index.m3u8
-#EXTINF:-1 tvg-id="AstroFirst811.my" tvg-name="Astro First 811 [PPV]" group-title="Astro" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroFirst_2024.png",Astro First 811 [PPV]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-http://tv.cloudcdn.me/live.ts?channelId=93753&uid=10223&deviceMac=00:1A:79:07:07:43
-#EXTINF:-1 tvg-id="AstroFirst819.my" tvg-name="Astro First 819 [PPV]" group-title="Astro" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroFirst_2024.png",Astro First 819 [PPV]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://p4kp.rjmbts.workers.dev/353.m3u8
-#EXTINF:-1 tvg-id="AstroFirst820.my" tvg-name="Astro First 820 [PPV]" group-title="Astro" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroFirst_2024.png",Astro First 820 [PPV]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://p4kp.rjmbts.workers.dev/22124.m3u8
-#EXTINF:-1 tvg-id="AstroFirst821.my" tvg-name="Astro First 821 [PPV]" group-title="Astro" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroFirst_2024.png",Astro First 821 [PPV]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://cdn.qd.je/163189.php?id=lhyp
-#EXTINF:-1 tvg-id="AstroFirst822.my" tvg-name="Astro First 822 [PPV]" group-title="Astro" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroFirst_2024.png",Astro First 822 [PPV]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://freem3u.xyz/api/live/play.m3u8?vid=9901
-#EXTINF:-1 tvg-id="AstroFirst825.my" tvg-name="Astro First 825 [PPV]" group-title="Astro" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroFirst_2024.png",Astro First 825 [PPV]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://8.fast.hidns.vip/163189/lhdy
-#EXTINF:-1 tvg-id="AstroFirst826.my" tvg-name="Astro First 826 [PPV]" group-title="Astro" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroFirst_2024.png",Astro First 826 [PPV]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://a28dc5e3f24c4a8da3a67c68be729c2c.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-59-HIYAH-PLEX/mt/plex/59/hls/master/playlist.m3u8
-#EXTINF:-1 tvg-id="Astro543.my" tvg-name="Astro Grandstand [Subscription]" group-title="Astro" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroGrandstand_2024.png",Astro Grandstand [Subscription]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-http://tv.cloudcdn.me/live.ts?channelId=93741&uid=10223&deviceMac=00:1A:79:07:07:43
-#EXTINF:-1 tvg-id="Astro537.my" tvg-name="Astro Premier League 2 [Subscription]" group-title="Astro" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPremierLeague2_2024.png",Astro Premier League 2 [Subscription]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-http://tv.cloudcdn.me/live.ts?channelId=93740&uid=10223&deviceMac=00:1A:79:07:07:43
-#EXTINF:-1 tvg-id="Astro536.my" tvg-name="Astro Premier League [Subscription]" group-title="Astro" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroPremierLeague_2024.png",Astro Premier League [Subscription]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://caonima.898757.xyz/l/q6lm-x2ktue5_nD7dKn0meftPcbvr97hQ4GQB7YzocKcXbPRQPriK2Yo3V9EWXqv/index.m3u8
-#EXTINF:-1 tvg-id="Astro316.my" tvg-name="Astro Prima [Subscription]" group-title="Astro" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPrima_2024.png",Astro Prima [Subscription]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-http://31.42.176.223/live.ts?channelId=93734&uid=10223&deviceMac=00:1A:79:07:07:43
-#EXTINF:-1 tvg-id="Astro158.my" tvg-name="Astro QJ [Subscription]" group-title="Astro" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroQJ_2024.png",Astro QJ [Subscription]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-http://31.42.176.223/live.ts?channelId=133055&uid=10223&deviceMac=00:1A:79:07:07:43
-#EXTINF:-1 tvg-id="Astro401.my" tvg-name="Astro Rania [Subscription]" group-title="Astro" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroRania_2024.png",Astro Rania [Subscription]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-http://tv.cloudcdn.me/live.ts?channelId=132151&uid=10223&deviceMac=00:1A:79:07:07:43
-#EXTINF:-1 tvg-id="Astro193.my" tvg-name="Astro Ria [Subscription]" group-title="Astro" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroRia_2024.png",Astro Ria [Subscription]
+#EXTINF:-1 tvg-id="Astro193.my" tvg-name="Astro Ria [Malay] [Subscription]" group-title="Astro" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroRia_2024.png",Astro Ria [Malay] [Subscription]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 https://caonima.898757.xyz/l/_RDQVlllAbO5Fr7dbnErXnBW8huomKGHCi3a9e4opr-bujUFzABbGvgExeDMcuqf/index.m3u8
-#EXTINF:-1 tvg-id="AstroGlobalTrekker.my" tvg-name="Global Trekker [Subscription]" group-title="Astro" tvg-logo="http://linear-poster.astro.com.my/prod/logo/Global-Trekker_190x80_TV-Guide.png",Global Trekker [Subscription]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-http://tv.cloudcdn.me/live.ts?channelId=133053&uid=10223&deviceMac=00:1A:79:07:07:43
+#EXTINF:-1 tvg-id="BernamaTV.my" tvg-name="Bernama TV" group-title="Bernama",Bernama TV
+https://cuwf8jayq1.tenbytecdn.com/live/bernama/playlist.m3u8
+#EXTINF:-1 tvg-id="BorneoTV.my" tvg-name="Borneo TV" group-title="Borneo TV",Borneo TV
+https://cuwf8jayq1.tenbytecdn.com/live/borneotv/playlist.m3u8
+#EXTINF:-1 tvg-id="TVIKIM.my" tvg-name="TV IKIM" group-title="IKIM",TV IKIM
+https://cuwf8jayq1.tenbytecdn.com/live/tvikim/playlist.m3u8
+#EXTINF:-1 tvg-id="MySports.my" tvg-name="MySports" group-title="MYTV",MySports
+https://cuwf8jayq1.tenbytecdn.com/live/mysport/playlist.m3u8
 #EXTINF:-1 tvg-id="BeritaRTM.my@SD" tvg-name="Berita RTM" group-title="RTM" tvg-logo="https://i.imgur.com/1Xzxsgl.png",Berita RTM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://rtm-player.glueapi.io/
@@ -70,6 +29,8 @@ https://d25tgymtnqzu8s.cloudfront.net/smil:berita/playlist.m3u8?id=5
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://rtm-player.glueapi.io/
 https://d25tgymtnqzu8s.cloudfront.net/smil:okey/playlist.m3u8?id=3
+#EXTINF:-1 tvg-id="SukanPlus.my" tvg-name="Sukan+" group-title="RTM",Sukan+
+https://0pnspbp7iq.tenbytecdn.com/live/sukanrtm/playlist.m3u8
 #EXTINF:-1 tvg-id="TV1.my@SD" tvg-name="TV1" group-title="RTM" tvg-logo="https://i.imgur.com/wSyPmiY.png",TV1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://d25tgymtnqzu8s.cloudfront.net/smil:tv1/manifest.mpd
@@ -77,5 +38,9 @@ https://d25tgymtnqzu8s.cloudfront.net/smil:tv1/manifest.mpd
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://rtm-player.glueapi.io/
 https://d25tgymtnqzu8s.cloudfront.net/smil:tv2/playlist.m3u8?id=2
+#EXTINF:-1 tvg-id="SiaraTV.my" tvg-name="Siara TV" group-title="Siara TV",Siara TV
+https://cuwf8jayq1.tenbytecdn.com/live/siaratv/playlist.m3u8
+#EXTINF:-1 tvg-id="TVAlHijrah.my" tvg-name="TV AlHijrah" group-title="TV AlHijrah",TV AlHijrah
+https://cuwf8jayq1.tenbytecdn.com/live/tvalhijrah/playlist.m3u8
 #EXTINF:-1 tvg-id="MaahTV.my@SD" tvg-name="Maah TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/FkyueH6.png",Maah TV
 https://hls.maahtv.live/hls/stream.m3u8

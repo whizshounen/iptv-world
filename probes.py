@@ -26,6 +26,7 @@ UA_BROWSER = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
 TIMEOUT = 8
 _PROBE_WINDOW = 18  # Stop starting requests after this elapsed time across all UAs.
 _MANIFEST_LIMIT = 128 * 1024
+_MAX_READ = 1_000_000  # Only the scoped video audit requests more than a probe prefix.
 _MEDIA_LIMIT = 16 * 1024
 _INITIAL_LIMIT = 4096
 _REQUESTS_PER_UA = 16
@@ -131,7 +132,7 @@ def _open_response(url, headers, deadline):
 def _request_range(url, ua, limit, span=None, *, referrer=None):
     if not safe_probe_url(url):
         raise ValueError("invalid probe URL")
-    if not isinstance(limit, int) or not 1 <= limit <= _MANIFEST_LIMIT:
+    if not isinstance(limit, int) or not 1 <= limit <= _MAX_READ:
         raise ValueError("invalid probe byte limit")
     if not isinstance(ua, str) or not ua or len(ua) > 1024 or not ua.isascii() or re.search(r"[\x00-\x1f\x7f]", ua):
         raise ValueError("invalid probe user agent")
@@ -591,6 +592,14 @@ def _dash_list_sources(entries, live):
             yield uri, span
 
 
+def _dash_kind(node):
+    kind = node.get('contentType', '').casefold() or node.get('mimeType', '').split('/')[0].casefold()
+    codecs = node.get('codecs', '').casefold()
+    if kind in ('text', 'subtitle', 'subtitles') or codecs.startswith(('stpp', 'wvtt')):
+        return 'text'
+    return kind
+
+
 def _dash_resources(body, final_url):
     if (not safe_probe_url(final_url) or len(body) > _MANIFEST_LIMIT or b"\0" in body
             or re.search(br"<!\s*(?:DOCTYPE|ENTITY)\b", body, re.I)):
@@ -611,14 +620,19 @@ def _dash_resources(body, final_url):
         if _children(period, "ContentProtection"):
             continue
         elapsed = _live_elapsed(root, period_start)
-        for adapt in _children(period, "AdaptationSet"):
-            if _children(adapt, "ContentProtection"):
+        adaptations = _children(period, 'AdaptationSet')
+        has_video = any(_dash_kind(n) == 'video' for adapt in adaptations
+                        for n in [adapt, *_children(adapt, 'Representation')])
+        for adapt in adaptations:
+            if _children(adapt, 'ContentProtection') or _dash_kind(adapt) == 'text':
                 continue
-            for rep in _children(adapt, "Representation"):
+            for rep in _children(adapt, 'Representation'):
                 checked += 1
                 if checked > 64:
                     return result
-                if _children(rep, "ContentProtection"):
+                kind = _dash_kind(rep) or _dash_kind(adapt)
+                if (_children(rep, 'ContentProtection') or kind == 'text'
+                        or (has_video and kind == 'audio')):
                     continue
                 nodes = (root, period, adapt, rep)
                 bases = _dash_bases(nodes, final_url)
