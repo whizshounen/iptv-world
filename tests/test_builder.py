@@ -136,6 +136,20 @@ class HealTests(unittest.TestCase):
         self.assertEqual(rec['meta']['brand'], 'Astro')
         self.assertEqual(build.display_name(key, rec, selected[key]), 'Astro Prima [Malay] [Subscription]')
 
+    def test_excluded_malaysian_channel_cannot_return_from_history_or_upstream(self):
+        s = sources()
+        channel = 'MYTVFreeMovies.my'
+        s['my_public'] = [(channel, 'Free Movies', 'MYTV', '', BAD)]
+        with patch.object(catalog, 'MY_CHANNEL_EXCLUSIONS', set()):
+            old_pool, countries, _ = build.assemble({}, s, NOW)
+        self.assertIn(channel.casefold(), old_pool)
+        state = dict(version=4, countries=countries, feeds=old_pool)
+        s['my_public'] = []
+        s['channels'].append(dict(id=channel, name='Free Movies', country='MY'))
+        s['index'].append((channel, 'HD', BAD, None, None, '', 'Free Movies'))
+        pool, _, _ = build.assemble(state, s, NOW + 60)
+        self.assertEqual(set(pool), {'tv1.my', 'cna.sg@east'})
+
     def test_rtm_aura_and_astro_aura_are_distinct(self):
         s = sources()
         s['astro'] = [dict(id='Astro400.my', name='Astro Aura', access='Subscription',

@@ -25,8 +25,6 @@ MY_PUBLIC = [
      'https://cuwf8jayq1.tenbytecdn.com/live/borneotv/playlist.m3u8'),
     ('MySports.my', 'MySports', 'MYTV', '',
      'https://cuwf8jayq1.tenbytecdn.com/live/mysport/playlist.m3u8'),
-    ('MYTVFreeMovies.my', 'Free Movies', 'MYTV', '',
-     'https://cuwf8jayq1.tenbytecdn.com/live/freemovies/playlist.m3u8'),
     ('SiaraTV.my', 'Siara TV', 'Siara TV', '',
      'https://cuwf8jayq1.tenbytecdn.com/live/siaratv/playlist.m3u8'),
     ('TVIKIM.my', 'TV IKIM', 'IKIM', '',
@@ -53,6 +51,8 @@ MY_PUBLIC += [
         ('Snap', 'Snap', 'snap', 24099),
     )
 ]
+# Explicit removals must not return from cached history or the upstream index.
+MY_CHANNEL_EXCLUSIONS = {'mytvfreemovies.my'}
 MY_PUBLIC_REFERRERS = {'TVSPlus.my': 'https://tvs-player.glueapi.io/'}
 MY_PUBLIC_MIRRORS = {
     'SelangorTV.my': ('https://cuwf8jayq1.tenbytecdn.com/live/selangortv/playlist.m3u8',),

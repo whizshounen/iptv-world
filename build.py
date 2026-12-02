@@ -124,6 +124,9 @@ def assemble(state, sources, now):
 
     def record(key, ident):
         nonlocal excluded
+        if ident.casefold() in catalog.MY_CHANNEL_EXCLUSIONS:
+            excluded += 1
+            return None
         if key in pool:
             return pool[key]
         old = old_pool.get(key, {})
