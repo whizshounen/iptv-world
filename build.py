@@ -170,7 +170,9 @@ def assemble(state, sources, now):
     for ident, _, _, _, url in my_public:
         key = catalog.feed_key(ident, '')
         if key and (rec := record(key, ident)):
-            add(key, rec, ident, '', url, None, None, '', 0, now)
+            add(key, rec, ident, '', url, None, catalog.MY_PUBLIC_REFERRERS.get(ident), '', 0, now)
+            for mirror in catalog.MY_PUBLIC_MIRRORS.get(ident, ()):
+                add(key, rec, ident, '', mirror, None, None, '', 1, now)
 
     for key, old in old_pool.items():
         record(key, key.partition('@')[0])

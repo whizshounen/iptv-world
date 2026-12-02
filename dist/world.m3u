@@ -8110,6 +8110,8 @@ https://cuwf8jayq1.tenbytecdn.com/live/mysport/playlist.m3u8
 https://d25tgymtnqzu8s.cloudfront.net/smil:okey/playlist.m3u8?id=3
 #EXTINF:-1 tvg-id="RTMRoll.my" tvg-name="Roll" group-title="Malaysia",Roll
 https://d1sq2slp9afh7o.cloudfront.net/smil:roll/playlist.m3u8?id=24095
+#EXTINF:-1 tvg-id="SelangorTV.my" tvg-name="SelangorTV" group-title="Malaysia",SelangorTV
+https://dedm91s0p00ib.cloudfront.net/smil:selangor/playlist.m3u8?id=1
 #EXTINF:-1 tvg-id="SiaraTV.my" tvg-name="Siara TV" group-title="Malaysia",Siara TV
 https://cuwf8jayq1.tenbytecdn.com/live/siaratv/playlist.m3u8
 #EXTINF:-1 tvg-id="RTMSnap.my" tvg-name="Snap" group-title="Malaysia",Snap
@@ -8127,6 +8129,9 @@ https://d25tgymtnqzu8s.cloudfront.net/smil:tv2/playlist.m3u8?id=2
 https://cuwf8jayq1.tenbytecdn.com/live/tvalhijrah/playlist.m3u8
 #EXTINF:-1 tvg-id="TVIKIM.my" tvg-name="TV IKIM" group-title="Malaysia",TV IKIM
 https://cuwf8jayq1.tenbytecdn.com/live/tvikim/playlist.m3u8
+#EXTINF:-1 tvg-id="TVSPlus.my" tvg-name="TVS+" group-title="Malaysia",TVS+
+#EXTVLCOPT:http-referrer=https://tvs-player.glueapi.io/
+https://d2eiz814z6ai4n.cloudfront.net/smil:tvsplus/playlist.m3u8?id=111
 #EXTINF:-1 tvg-id="Channel13.mv@SD" tvg-name="Channel 13" group-title="Maldives" tvg-logo="https://i.imgur.com/lR5jUSU.jpeg",Channel 13
 https://sunplay-cdn.bitratelabs.com/live/local-channel-fhd/ch13-28754fda0a7f338e8fccfe7206ab9be8_1080p/index.m3u8
 #EXTINF:-1 tvg-id="MMTV.mv@SD" tvg-name="MMTV" group-title="Maldives" tvg-logo="https://i.imgur.com/21tpl5b.png",MMTV

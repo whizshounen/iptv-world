@@ -146,6 +146,28 @@ class HealTests(unittest.TestCase):
         self.assertEqual(pool['rtmaura.my']['meta']['name'], 'Aura (RTM)')
         self.assertEqual(pool['astro400.my']['meta']['brand'], 'Astro')
 
+    def test_regional_stream_headers_and_verified_fallback(self):
+        s = sources()
+        s['my_public'] = [row for row in catalog.MY_PUBLIC if row[0] in ('TVSPlus.my', 'SelangorTV.my')]
+        pool, _, _ = build.assemble({}, s, NOW)
+        tvs = pool['tvsplus.my']
+        (candidate,) = tvs['cands'].values()
+        self.assertEqual(candidate['referrer'], 'https://tvs-player.glueapi.io/')
+        candidate['working_ua'] = probes.UA_VLC
+        self.assertIn('#EXTVLCOPT:http-referrer=https://tvs-player.glueapi.io/\n',
+                      build.m3u_entry('tvsplus.my', tvs, candidate, 'TVS'))
+        self.assertNotIn('tvs.my', pool)
+
+        selangor = pool['selangortv.my']
+        primary, fallback = sorted(selangor['cands'].values(), key=lambda c: c['rank'])
+        ok = (probes.UA_VLC, 'hls-segment')
+        alive = {catalog.profile(c): ok for c in (primary, fallback)}
+        selected, _ = build.select(pool, alive, NOW)
+        self.assertEqual(selected['selangortv.my'], primary)
+        del alive[catalog.profile(primary)]
+        selected, _ = build.select(pool, alive, NOW)
+        self.assertEqual(selected['selangortv.my'], fallback)
+
     def test_astro_excludes_ppv_and_reviewed_wrong_channel_routes(self):
         s = sources()
         wrong = 'https://caonima.898757.xyz/not-the-claimed-channel.m3u8'

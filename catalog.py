@@ -31,6 +31,12 @@ MY_PUBLIC = [
      'https://cuwf8jayq1.tenbytecdn.com/live/siaratv/playlist.m3u8'),
     ('TVIKIM.my', 'TV IKIM', 'IKIM', '',
      'https://cuwf8jayq1.tenbytecdn.com/live/tvikim/playlist.m3u8'),
+    # https://mediaselangor.com/livetv
+    ('SelangorTV.my', 'SelangorTV', 'Media Selangor', '',
+     'https://dedm91s0p00ib.cloudfront.net/smil:selangor/playlist.m3u8?id=1'),
+    # https://www.tvsinspire.my/en/watch/tvsplus — distinct from TVS channel 122.
+    ('TVSPlus.my', 'TVS+', 'TVS', '',
+     'https://d2eiz814z6ai4n.cloudfront.net/smil:tvsplus/playlist.m3u8?id=111'),
 ]
 # RTMKlik's live FAST channels. The official player supplies the HLS URLs via
 # https://rtm-cav.glueapi.io/prod/content-asset-view-cache?idContent=24100
@@ -47,6 +53,10 @@ MY_PUBLIC += [
         ('Snap', 'Snap', 'snap', 24099),
     )
 ]
+MY_PUBLIC_REFERRERS = {'TVSPlus.my': 'https://tvs-player.glueapi.io/'}
+MY_PUBLIC_MIRRORS = {
+    'SelangorTV.my': ('https://cuwf8jayq1.tenbytecdn.com/live/selangortv/playlist.m3u8',),
+}
 # Expected programming, not a claim about every program or audio track.
 ASTRO_LANGUAGES = {'astro193.my': 'Malay', 'astro316.my': 'Malay', 'astro301.my': 'Malay',
                    'astro400.my': 'Indonesian', 'astro401.my': 'Indonesian', 'astro158.my': 'Chinese'}
