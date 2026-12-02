@@ -23,6 +23,8 @@ http://190.181.61.93:8000/play/a00g/index.m3u8
 https://master.tucableip.com/audiokisstv/index.m3u8
 #EXTINF:-1 tvg-id="AYNITV.bo@SD" tvg-name="AYNI TV" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/SPCkBR8/ayni-tv-bo.png",AYNI TV
 https://edge.enhdtv.com/aynitv/index.m3u8
+#EXTINF:-1 tvg-id="BoliviaPuntoTV.bo@SD" tvg-name="Bolivia Punto TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/8sQw9Aj.png",Bolivia Punto TV
+https://183.giatvcdn.com/ssh101/ssh101/bolivia2027/chunks.m3u8
 #EXTINF:-1 tvg-id="BoliviaTV.bo@SD" tvg-name="Bolivia TV" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8a/BTV_logo_2026.png",Bolivia TV
 http://190.181.61.93:8000/play/a001/index.m3u8
 #EXTINF:-1 tvg-id="Bolivision.bo@LaPaz" tvg-name="Bolivision (LaPaz)" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/75/Bolivisi%C3%B3n2025.png",Bolivision (LaPaz)
@@ -33,6 +35,8 @@ http://190.181.61.93:8000/play/a00k/index.m3u8
 https://stmv1.voxtvhd.com.br/vavizacli/vavizacli/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalGuiaABE.bo@SD" tvg-name="Canal Guia ABE" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/NAvMyZK.png",Canal Guia ABE
 http://190.181.61.93:8000/play/a00q/index.m3u8
+#EXTINF:-1 tvg-id="CEACOMTV.bo@SD" tvg-name="CEACOM TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/hutdRfk.png",CEACOM TV
+https://eu1.servers10.com:8081/ceacom/index.m3u8
 #EXTINF:-1 tvg-id="CineramaTelevision.bo@SD" tvg-name="Cinerama Television" group-title="Other broadcasters" tvg-logo="https://play-lh.googleusercontent.com/RJ49IeJve4VPALBXqrqJGeAYOEoLQIZZ4zWwtJhofisng6ZYwGemZ-VXCx9ZQ-u7fw",Cinerama Television
 https://tv.cineramatvbo.com/hls/stream.m3u8
 #EXTINF:-1 tvg-id="CoralTV.bo@SD" tvg-name="Coral TV" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/xDrc5MD/CORALTv.png",Coral TV
@@ -92,6 +96,10 @@ https://59d39900ebfb8.streamlock.net/rytqrolive/rytqrolive/playlist.m3u8
 https://edge.enhdtv.com/sigloxxi/index.m3u8
 #EXTINF:-1 tvg-id="SolTV.bo@SD" tvg-name="Sol TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/2m8PVpA.png",Sol TV
 https://edge.enhdtv.com/soltv/index.m3u8
+#EXTINF:-1 tvg-id="SPCCanal15.bo@SD" tvg-name="SPC Canal 15" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/8GzjELt.jpeg",SPC Canal 15
+https://183.giatvcdn.com/giatv/giatv-1762252013SPC/1762252013SPC/playlist.m3u8
+#EXTINF:-1 tvg-id="SucremantaTV.bo@SD" tvg-name="Sucremanta TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/noN0Yhe.png",Sucremanta TV
+https://183.giatvcdn.com/ssh101/ssh101/ok2026/playlist.m3u8
 #EXTINF:-1 tvg-id="TELE6.bo@SD" tvg-name="TELE 6" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/p7tt72X.png",TELE 6
 https://183.giatvcdn.com/ssh101/ssh101/tele6/playlist.m3u8
 #EXTINF:-1 tvg-id="TLEstrella.bo@SD" tvg-name="TL Estrella" group-title="Other broadcasters",TL Estrella
@@ -114,6 +122,8 @@ http://190.181.61.93:8000/play/1913/index.m3u8
 http://190.181.61.93:8000/play/1910/index.m3u8
 #EXTINF:-1 tvg-id="Unitel.bo@SantaCruz" tvg-name="Unitel (SantaCruz)" group-title="Other broadcasters" tvg-logo="https://integraciones.unitel.bo/v25/resources/unitel/images/png/logo-unitel-2026.png",Unitel (SantaCruz)
 http://190.181.61.93:8000/play/1909/index.m3u8
+#EXTINF:-1 tvg-id="UnivalleTelevision.bo@SD" tvg-name="Univalle Television" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/qgrWDIs.png",Univalle Television
+https://master.tucableip.com/univalletv/playlist.m3u8
 #EXTINF:-1 tvg-id="UPEATV.bo@SD" tvg-name="UPEA TV" group-title="Other broadcasters" tvg-logo="https://tvadmin.upea.bo/storage/imagenes_institucion/imagen_institucion_66cd025754fcb.png",UPEA TV
 http://190.181.61.93:8000/play/a00h/index.m3u8
 #EXTINF:-1 tvg-id="VosTV.bo@SD" tvg-name="Vos TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Cm1Xjeq.png",Vos TV

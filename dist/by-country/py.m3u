@@ -10,6 +10,7 @@ https://video.hostingcaaguazu.com:19360/altmedia/altmedia.m3u8
 #EXTINF:-1 tvg-id="AmericaParaguay.py@SD" tvg-name="America Paraguay" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/0COKxet.png",America Paraguay
 https://america-live.argosworkspace.com/america/index.m3u8
 #EXTINF:-1 tvg-id="BrunoMasiTV.py@SD" tvg-name="Bruno Masi TV" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/QFmyjZN/unnamed-1.png",Bruno Masi TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://rds3.desdeparaguay.net/brunomasitv/brunomasitv/playlist.m3u8
 #EXTINF:-1 tvg-id="CADTV.py@SD" tvg-name="CAD TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/lafmmRa.jpeg",CAD TV
 https://videoserver.tmcreativos.com:19360/dcsajkpvrh/dcsajkpvrh.m3u8
@@ -29,6 +30,8 @@ https://video.hostingcaaguazu.com:19360/cosmostv/cosmostv.m3u8
 #EXTINF:-1 tvg-id="DelReyTV.py@SD" tvg-name="Del Rey TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Zjxvg9u.jpeg",Del Rey TV
 #EXTVLCOPT:http-referrer=https://tvonline.com.py/
 https://video.hostingcaaguazu.com:19360/delreytv/delreytv.m3u8
+#EXTINF:-1 tvg-id="DismarRadioTV.py@SD" tvg-name="Dismar Radio TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/KOuxdMD.png",Dismar Radio TV
+https://rds3.desdeparaguay.net/dismartv/dismartv/playlist.m3u8
 #EXTINF:-1 tvg-id="E40.py@SD" tvg-name="E40" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/0RypDUY.png",E40
 #EXTVLCOPT:http-referrer=https://www.estacion40.com.py/
 https://copacotf.desdeparaguay.net/e40tv/e40tv_py_alta/playlist.m3u8?admin=tvaccion
@@ -47,8 +50,6 @@ https://www.desde-paraguay.com/mega.m3u8
 #EXTINF:-1 tvg-id="MonumentalTV.py@SD" tvg-name="Monumental TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/kEcOYML.png",Monumental TV
 #EXTVLCOPT:http-referrer=https://www.monumental.com.py/
 https://copacogen.desdeparaguay.net/monumentaltv/monumentaltv_alta/playlist.m3u8?admin=tvaccion
-#EXTINF:-1 tvg-id="NandejaraNeeTV.py@SD" tvg-name="Nandejara Ne'e TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/VFxuBdL.jpg",Nandejara Ne'e TV
-https://copacogen.desdeparaguay.net/nandejaraneetv/nandejaraneetv/playlist.m3u8?admin=tvaccion
 #EXTINF:-1 tvg-id="Nanduti.py@SD" tvg-name="Nanduti" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/AsuVsLa.png",Nanduti
 https://nanduti.b-cdn.net/720p.m3u8
 #EXTINF:-1 tvg-id="NextHD.py@SD" tvg-name="Next HD" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/c2rF3SS.png",Next HD

@@ -5,6 +5,8 @@ https://tvdatta.com:3578/live/antenaunolive.m3u8
 http://205.235.6.29:8000/play/a0wp/index.m3u8
 #EXTINF:-1 tvg-id="AmericaEstereoGuayaquil.ec@SD" tvg-name="America Estereo Guayaquil" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/gUqKymM.png",America Estereo Guayaquil
 https://video.makrodigital.com/americaestereoguayaquil/americaestereoguayaquil/playlist.m3u8
+#EXTINF:-1 tvg-id="AmericaEstereoIbarra.ec@SD" tvg-name="America Estereo Ibarra" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/gUqKymM.png",America Estereo Ibarra
+https://video.makrodigital.com/americaestereoibarra/americaestereoibarra/playlist.m3u8
 #EXTINF:-1 tvg-id="AmericaEstereoQuito.ec@SD" tvg-name="America Estereo Quito" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/gUqKymM.png",America Estereo Quito
 https://video.makrodigital.com/americaestereoquito/americaestereoquito/playlist.m3u8
 #EXTINF:-1 tvg-id="AmericaEstereoTulcan.ec@SD" tvg-name="America Estereo Tulcan" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/gUqKymM.png",America Estereo Tulcan
@@ -93,6 +95,8 @@ https://play.once.net.ec/telerama/live.tv/538.m3u8
 https://video.compuwebecuador.com:3067/live/tvcolorlive.m3u8
 #EXTINF:-1 tvg-id="TVLegislativa.ec@SD" tvg-name="TV Legislativa" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/3Y6Lp5l.png",TV Legislativa
 https://streamingav.asambleanacional.gob.ec/hls/stream.m3u8
+#EXTINF:-1 tvg-id="TVUniversalEcuador.ec@SD" tvg-name="TV Universal Ecuador" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/TIsk5zN.png",TV Universal Ecuador
+https://cdn.mycloudstream.io/hls/live/broadcast/uwcedjt2/index.m3u8
 #EXTINF:-1 tvg-id="TVC.ec@SD" tvg-name="TVC" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/zhdIwlm.png",TVC
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 http://157.100.248.242:8080/TVCHD/index.m3u8
