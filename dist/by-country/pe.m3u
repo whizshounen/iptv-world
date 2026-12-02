@@ -1,8 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="Canal21Huancayo.pe@HD" tvg-name="Canal 21 Huancayo" group-title="Canal 21" tvg-logo="https://i.imgur.com/Kfdkm06.png",Canal 21 Huancayo
 https://play.agenciastreaming.com:8081/tvwanka/tracks-v1/index.fmp4.m3u8
-#EXTINF:-1 tvg-id="LaTremendaTV.pe@TDT62" tvg-name="La Tremenda TV (TDT62)" group-title="Caracol Comunicaciones" tvg-logo="https://i.pinimg.com/736x/46/24/d3/4624d356bfdaa6254c2597f686108841.jpg",La Tremenda TV (TDT62)
-https://iptv.latremenda.pe/LaTremendaTv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="GlobalTV.pe@SD" tvg-name="Global TV" group-title="Grupo ATV" tvg-logo="https://i.imgur.com/yuEou9C.png",Global TV
 http://190.93.224.42/GLOBAL/index.m3u8
 #EXTINF:-1 tvg-id="ONDADIGITAL.pe@SD" tvg-name="ONDA DIGITAL" group-title="Grupo Onda" tvg-logo="https://i.imgur.com/3R2emx7.jpg",ONDA DIGITAL
@@ -31,6 +29,8 @@ https://live-evg8.tv360.bitel.com.pe/bitel/aunoSRT/playlist.m3u8
 https://cloudpro.servidoresdestream.com:8081/8010/index.m3u8
 #EXTINF:-1 tvg-id="AsiriTV.pe@SD" tvg-name="AsiriTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/7bGVFBa.png",AsiriTV
 https://video2.lhdserver.es/asiritv/live.m3u8
+#EXTINF:-1 tvg-id="AtlantisRadioTV.pe@SD" tvg-name="Atlantis Radio TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/1eB9roP.png",Atlantis Radio TV
+https://live-evg8.tv360.bitel.com.pe/bitel/atlantisSRT/playlist.m3u8
 #EXTINF:-1 tvg-id="ATV.pe@SD" tvg-name="ATV" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/ATV_Peru_2025.svg/1920px-ATV_Peru_2025.svg.png",ATV
 http://190.93.224.42/ATV/index.m3u8
 #EXTINF:-1 tvg-id="ATVSur.pe@SD" tvg-name="ATV Sur" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/LnyVa5H.png",ATV Sur
@@ -65,12 +65,16 @@ https://live-evg11.tv360.bitel.com.pe/bitel/mastvSRT/playlist.m3u8
 http://190.108.91.206:9050/play/a0bd/index.m3u8
 #EXTINF:-1 tvg-id="CasmaTV.pe@SD" tvg-name="Casma TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/42aE0nm.jpeg",Casma TV
 https://live-evg7.tv360.bitel.com.pe/bitel/casmatvSRT-TRA/playlist.m3u8
+#EXTINF:-1 tvg-id="CharapaTV.pe@SD" tvg-name="Charapa TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/tFRmMkf.png",Charapa TV
+https://live-evg10.tv360.bitel.com.pe/bitel/charapatvSRT/playlist.m3u8
 #EXTINF:-1 tvg-id="Chikitoonz.pe@SD" tvg-name="Chikitoonz" group-title="Other broadcasters" tvg-logo="https://chikitoonz.com/site/wp-content/uploads/2024/08/logochikitoonz2.png",Chikitoonz
 http://45.70.201.81:8000/play/a00p/index.m3u8
 #EXTINF:-1 tvg-id="Conecta2TV.pe@SD" tvg-name="Conecta2TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/W6FDUwt.png",Conecta2TV
 https://live.obslivestream.com/conecta2/index.m3u8
 #EXTINF:-1 tvg-id="CRTelevision.pe@SD" tvg-name="CR Television" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/oxycMeA.png",CR Television
 https://live.obslivestream.com/crtvmux/index.m3u8
+#EXTINF:-1 tvg-id="Cultura24.pe@SD" tvg-name="Cultura 24" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/h0LxXsx.png",Cultura 24
+https://www.opencaster.com/resources/hls_stream/cultura24.m3u8
 #EXTINF:-1 tvg-id="CVNTV.pe@SD" tvg-name="CVN TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/QF5VUcy.png",CVN TV
 https://7.innovatestream.pe:19360/cvntumbes/cvntumbes.m3u8
 #EXTINF:-1 tvg-id="DacTV.pe@SD" tvg-name="Dac TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/g4pZ3ZW.jpeg",Dac TV
@@ -101,6 +105,8 @@ http://45.70.201.81:8000/play/a019/index.m3u8
 http://190.93.224.42/JUSTICIA-TV/index.m3u8
 #EXTINF:-1 tvg-id="Karibena.pe@SD" tvg-name="Karibena" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/cgHjg1e.png",Karibena
 https://iptv-pe-x-7-g3s-video.egostreaming.pe/karibenatv_685a-pe-a5676-584412/index.fmp4.m3u8
+#EXTINF:-1 tvg-id="KoraTV.pe@SD" tvg-name="Kora TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ahBYv4x.png",Kora TV
+https://s3.tvdatta.com:3700/live/jjrtvlive.m3u8
 #EXTINF:-1 tvg-id="L1Max.pe@SD" tvg-name="L1 Max" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/2fziU2B.png",L1 Max
 http://190.93.224.42/LIGA-1-MAX/index.m3u8
 #EXTINF:-1 tvg-id="LaFabulosaTV.pe@SD" tvg-name="La Fabulosa TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/GjME5H0.png",La Fabulosa TV
@@ -115,6 +121,10 @@ http://45.171.108.253:8888/LATINA/index.m3u8
 https://dai.google.com/linear/hls/event/oYQGDqEGTmGdHE_fz9oLlg/master.m3u8
 #EXTINF:-1 tvg-id="LiderTV.pe@SD" tvg-name="Lider TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/naZXUdR.jpeg",Lider TV
 https://chankillo.agenciastreaming.com/lidertv/index.m3u8
+#EXTINF:-1 tvg-id="MasterTV.pe@SD" tvg-name="Master TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/K2ZimRv.png",Master TV
+https://live-evg5.tv360.bitel.com.pe/bitel/mastertvSRT/playlist.m3u8
+#EXTINF:-1 tvg-id="MediaTV.pe@SD" tvg-name="Media TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/BAaR5T5.png",Media TV
+https://live-evg5.tv360.bitel.com.pe/bitel/mediatv/playlist.m3u8
 #EXTINF:-1 tvg-id="MegaTVJaen.pe@SD" tvg-name="Mega TV Jaen" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/zK1YcpJ.png",Mega TV Jaen
 https://live-evg5.tv360.bitel.com.pe/bitel/megatv/playlist.m3u8
 #EXTINF:-1 tvg-id="MetropolitanadelCuzco.pe@SD" tvg-name="Metropolitana del Cuzco" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/0B04qgM.png",Metropolitana del Cuzco
@@ -232,6 +242,10 @@ https://live-evg11.tv360.bitel.com.pe/bitel/turbomixSRT/playlist.m3u8
 https://s2.tvdatta.com:3687/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="TVCosmos.pe@SD" tvg-name="TV Cosmos" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/nr4ctt4.png",TV Cosmos
 https://videoserver.tmcreativos.com:19360/tvcosmos/tvcosmos.m3u8
+#EXTINF:-1 tvg-id="TVMAR.pe@SD" tvg-name="TV MAR" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/VXvbNjT.png",TV MAR
+https://live-evg11.tv360.bitel.com.pe/bitel/tvmarSRT/playlist.m3u8
+#EXTINF:-1 tvg-id="TVMAX.pe@SD" tvg-name="TV MAX" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/JFBpDJ1.jpeg",TV MAX
+https://live-evg8.tv360.bitel.com.pe/bitel/nexSRT_TRA/playlist.m3u8
 #EXTINF:-1 tvg-id="TVNorteChiclayo.pe@SD" tvg-name="TV Norte Chiclayo" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/0fg6m2L.png",TV Norte Chiclayo
 https://live-evg5.tv360.bitel.com.pe/bitel/tvnorte/playlist.m3u8
 #EXTINF:-1 tvg-id="TVPeru.pe@SD" tvg-name="TV Peru" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/6io0IrX.png",TV Peru

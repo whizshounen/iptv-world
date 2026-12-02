@@ -1,6 +1,8 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="WCLO501.pr@SD" tvg-name="WCLO 50.1" group-title="Nueva Vida TV" tvg-logo="https://publicfiles.fcc.gov/api/manager/download/entity/logo/3255/tv",WCLO 50.1
 https://stream.nuevavidafm.net:3937/live/nuevavidalive.m3u8
+#EXTINF:-1 tvg-id="WELU81.pr@HD" tvg-name="WELU 8.1" group-title="Spanish Independent" tvg-logo="https://i.imgur.com/42UdwD0.png",WELU 8.1
+https://video1.getstreamhosting.com:1936/8226/8226/playlist.m3u8
 #EXTINF:-1 tvg-id="WKAQTV22.pr@HD" tvg-name="WKAQ-TV 2.2" group-title="Spanish Independent" tvg-logo="https://i.imgur.com/TL6xy4y.png",WKAQ-TV 2.2
 https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream2/master.m3u8
 #EXTINF:-1 tvg-id="WXWZLD231.pr@HD" tvg-name="WXWZ-LD 23.1" group-title="Spanish Independent" tvg-logo="https://i.imgur.com/rjmGc9p.png",WXWZ-LD 23.1
