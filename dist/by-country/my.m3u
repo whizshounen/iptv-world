@@ -19,16 +19,32 @@ https://cuwf8jayq1.tenbytecdn.com/live/bernama/playlist.m3u8
 https://cuwf8jayq1.tenbytecdn.com/live/borneotv/playlist.m3u8
 #EXTINF:-1 tvg-id="TVIKIM.my" tvg-name="TV IKIM" group-title="IKIM",TV IKIM
 https://cuwf8jayq1.tenbytecdn.com/live/tvikim/playlist.m3u8
+#EXTINF:-1 tvg-id="MYTVFreeMovies.my" tvg-name="Free Movies" group-title="MYTV",Free Movies
+https://cuwf8jayq1.tenbytecdn.com/live/freemovies/playlist.m3u8
 #EXTINF:-1 tvg-id="MySports.my" tvg-name="MySports" group-title="MYTV",MySports
 https://cuwf8jayq1.tenbytecdn.com/live/mysport/playlist.m3u8
+#EXTINF:-1 tvg-id="RTMApetito.my" tvg-name="Apetito" group-title="RTM",Apetito
+https://d1sq2slp9afh7o.cloudfront.net/smil:apetito/playlist.m3u8?id=24100
+#EXTINF:-1 tvg-id="RTMAura.my" tvg-name="Aura (RTM)" group-title="RTM",Aura (RTM)
+https://d1sq2slp9afh7o.cloudfront.net/smil:aura/playlist.m3u8?id=24102
 #EXTINF:-1 tvg-id="BeritaRTM.my@SD" tvg-name="Berita RTM" group-title="RTM" tvg-logo="https://i.imgur.com/1Xzxsgl.png",Berita RTM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://rtm-player.glueapi.io/
 https://d25tgymtnqzu8s.cloudfront.net/smil:berita/playlist.m3u8?id=5
+#EXTINF:-1 tvg-id="RTMFitrah.my" tvg-name="Fitrah" group-title="RTM",Fitrah
+https://d1sq2slp9afh7o.cloudfront.net/smil:fitrah/playlist.m3u8?id=24103
+#EXTINF:-1 tvg-id="RTMJR.my" tvg-name="JR." group-title="RTM",JR.
+https://d1sq2slp9afh7o.cloudfront.net/smil:jr/playlist.m3u8?id=24104
+#EXTINF:-1 tvg-id="RTMLead.my" tvg-name="Lead" group-title="RTM",Lead
+https://d1sq2slp9afh7o.cloudfront.net/smil:lead/playlist.m3u8?id=24101
 #EXTINF:-1 tvg-id="Okey.my@SD" tvg-name="Okey" group-title="RTM" tvg-logo="https://i.imgur.com/V2jREQ5.png",Okey
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://rtm-player.glueapi.io/
 https://d25tgymtnqzu8s.cloudfront.net/smil:okey/playlist.m3u8?id=3
+#EXTINF:-1 tvg-id="RTMRoll.my" tvg-name="Roll" group-title="RTM",Roll
+https://d1sq2slp9afh7o.cloudfront.net/smil:roll/playlist.m3u8?id=24095
+#EXTINF:-1 tvg-id="RTMSnap.my" tvg-name="Snap" group-title="RTM",Snap
+https://d1sq2slp9afh7o.cloudfront.net/smil:snap/playlist.m3u8?id=24099
 #EXTINF:-1 tvg-id="SukanPlus.my" tvg-name="Sukan+" group-title="RTM",Sukan+
 https://0pnspbp7iq.tenbytecdn.com/live/sukanrtm/playlist.m3u8
 #EXTINF:-1 tvg-id="TV1.my@SD" tvg-name="TV1" group-title="RTM" tvg-logo="https://i.imgur.com/wSyPmiY.png",TV1

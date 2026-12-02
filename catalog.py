@@ -25,10 +25,27 @@ MY_PUBLIC = [
      'https://cuwf8jayq1.tenbytecdn.com/live/borneotv/playlist.m3u8'),
     ('MySports.my', 'MySports', 'MYTV', '',
      'https://cuwf8jayq1.tenbytecdn.com/live/mysport/playlist.m3u8'),
+    ('MYTVFreeMovies.my', 'Free Movies', 'MYTV', '',
+     'https://cuwf8jayq1.tenbytecdn.com/live/freemovies/playlist.m3u8'),
     ('SiaraTV.my', 'Siara TV', 'Siara TV', '',
      'https://cuwf8jayq1.tenbytecdn.com/live/siaratv/playlist.m3u8'),
     ('TVIKIM.my', 'TV IKIM', 'IKIM', '',
      'https://cuwf8jayq1.tenbytecdn.com/live/tvikim/playlist.m3u8'),
+]
+# RTMKlik's live FAST channels. The official player supplies the HLS URLs via
+# https://rtm-cav.glueapi.io/prod/content-asset-view-cache?idContent=24100
+MY_PUBLIC += [
+    (f'RTM{ident}.my', name, 'RTM', '',
+     f'https://d1sq2slp9afh7o.cloudfront.net/smil:{slug}/playlist.m3u8?id={content_id}')
+    for ident, name, slug, content_id in (
+        ('Apetito', 'Apetito', 'apetito', 24100),
+        ('Aura', 'Aura (RTM)', 'aura', 24102),
+        ('Fitrah', 'Fitrah', 'fitrah', 24103),
+        ('JR', 'JR.', 'jr', 24104),
+        ('Lead', 'Lead', 'lead', 24101),
+        ('Roll', 'Roll', 'roll', 24095),
+        ('Snap', 'Snap', 'snap', 24099),
+    )
 ]
 # Expected programming, not a claim about every program or audio track.
 ASTRO_LANGUAGES = {'astro193.my': 'Malay', 'astro316.my': 'Malay', 'astro301.my': 'Malay',

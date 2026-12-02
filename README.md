@@ -10,7 +10,7 @@ The world playlist lists countries and their channels A–Z. M3U groups are flat
 
 - [Country and brand index](dist/index.json): country playlist paths and brand counts.
 - [Health report](dist/stats.json): last successful check, coverage, probe counts, failovers and playback audit.
-- [Malaysia playlist](https://raw.githubusercontent.com/whizshounen/iptv-world/main/dist/by-country/my.m3u): Astro and public Malaysian channels, including verified feeds from [MYTV / Mana-Mana](https://mana2.my/). Astro relays carry a `[Subscription]` label; unreliable PPV slots are excluded. A language label describes the station's usual programming, not every broadcast. The [official Astro guide](dist/subscriptions.md) covers additional channels available via Astro GO; web pages are not treated as streams.
+- [Malaysia playlist](https://raw.githubusercontent.com/whizshounen/iptv-world/main/dist/by-country/my.m3u): Astro and public Malaysian channels, including verified feeds from [RTMKlik](https://rtmklik.rtm.gov.my/) and [MYTV / Mana-Mana](https://mana2.my/). Astro relays carry a `[Subscription]` label; unreliable PPV slots are excluded. A language label describes the station's usual programming, not every broadcast. The [Malaysia coverage audit](docs/malaysia-coverage.md) records missing stations and official viewing options without putting web pages in the M3U.
 - Country means the broadcaster's home country or territory in the upstream catalog, not where a stream can be watched. Channels without a known network appear under `Other broadcasters`. Distinct regional, language and timeshift feeds stay separate; technical SD/HD variants compete for one slot.
 
 ## How it heals

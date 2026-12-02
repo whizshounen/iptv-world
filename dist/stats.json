@@ -5,7 +5,7 @@
     "checked": 100,
     "passed": 97
   },
-  "candidate_feeds": 11362,
+  "candidate_feeds": 11370,
   "candidate_profiles": 16157,
   "checked_at": "2026-12-01T15:14:42+00:00",
   "countries": 172,
@@ -118,7 +118,7 @@
     "MT": 2,
     "MV": 5,
     "MX": 104,
-    "MY": 17,
+    "MY": 25,
     "MZ": 4,
     "NA": 1,
     "NC": 1,
@@ -186,7 +186,14 @@
   "deferred_profiles": 1650,
   "duplicate_urls_collapsed": 0,
   "excluded_rows": 70,
-  "live_channels": 8373,
+  "live_channels": 8381,
+  "malaysia_expansion_audit": {
+    "candidate_profiles": 8,
+    "checked_at": "2026-12-02T08:42:43.839876+00:00",
+    "deferred_profiles": 0,
+    "probed_profiles": 8,
+    "verified_profiles": 8
+  },
   "primary_switches": 11,
   "probed_profiles": 14507,
   "sources": {
@@ -195,7 +202,7 @@
     "countries": 250,
     "index": 11590,
     "mirrors": 19415,
-    "my_public": 8
+    "my_public": 16
   },
   "verified_profiles": 11175
 }

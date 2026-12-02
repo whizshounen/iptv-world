@@ -136,6 +136,16 @@ class HealTests(unittest.TestCase):
         self.assertEqual(rec['meta']['brand'], 'Astro')
         self.assertEqual(build.display_name(key, rec, selected[key]), 'Astro Prima [Malay] [Subscription]')
 
+    def test_rtm_aura_and_astro_aura_are_distinct(self):
+        s = sources()
+        s['astro'] = [dict(id='Astro400.my', name='Astro Aura', access='Subscription',
+                           url=PRIMARY, ua=None, referrer=None, logo='')]
+        s['my_public'] = [row for row in catalog.MY_PUBLIC if row[0] == 'RTMAura.my']
+        pool, _, _ = build.assemble({}, s, NOW)
+        self.assertEqual(pool['rtmaura.my']['meta']['brand'], 'RTM')
+        self.assertEqual(pool['rtmaura.my']['meta']['name'], 'Aura (RTM)')
+        self.assertEqual(pool['astro400.my']['meta']['brand'], 'Astro')
+
     def test_astro_excludes_ppv_and_reviewed_wrong_channel_routes(self):
         s = sources()
         wrong = 'https://caonima.898757.xyz/not-the-claimed-channel.m3u8'
