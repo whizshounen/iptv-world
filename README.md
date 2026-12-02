@@ -1,12 +1,12 @@
 # IPTV World
 
-A self-healing M3U catalog of public streams, with **one group per country** in the world playlist. Import it into an IPTV player such as VLC or IPTVnator:
+A self-healing M3U catalog of public streams, with **Movies and Sports first, then one group per country** in the world playlist. Import it into an IPTV player such as VLC or IPTVnator:
 
 ```text
 https://raw.githubusercontent.com/whizshounen/iptv-world/main/dist/world.m3u
 ```
 
-The world playlist lists countries and their channels A–Z. M3U groups are flat; a player cannot infer nested folders from a `Country > Brand` label. For the **brand view**, import a country playlist instead: [Australia](https://raw.githubusercontent.com/whizshounen/iptv-world/main/dist/by-country/au.m3u), [Malaysia](https://raw.githubusercontent.com/whizshounen/iptv-world/main/dist/by-country/my.m3u), [United Kingdom](https://raw.githubusercontent.com/whizshounen/iptv-world/main/dist/by-country/uk.m3u), [United States](https://raw.githubusercontent.com/whizshounen/iptv-world/main/dist/by-country/us.m3u). These sort by brand, then channel name, with unclassified broadcasters last. Players may apply their own sorting.
+The world playlist opens with the `Movies` and `Sports` groups, then puts `Malaysia` first and lists the remaining countries and their channels A–Z. M3U groups are flat; a player cannot infer nested folders from a `Country > Brand` label. For the **brand view**, import a country playlist instead: [Australia](https://raw.githubusercontent.com/whizshounen/iptv-world/main/dist/by-country/au.m3u), [Malaysia](https://raw.githubusercontent.com/whizshounen/iptv-world/main/dist/by-country/my.m3u), [United Kingdom](https://raw.githubusercontent.com/whizshounen/iptv-world/main/dist/by-country/uk.m3u), [United States](https://raw.githubusercontent.com/whizshounen/iptv-world/main/dist/by-country/us.m3u). These sort by brand, then channel name, with unclassified broadcasters last. Players may apply their own sorting.
 
 - [Country and brand index](dist/index.json): country playlist paths and brand counts.
 - [Health report](dist/stats.json): last successful check, coverage, probe counts, failovers and playback audit.
@@ -15,7 +15,7 @@ The world playlist lists countries and their channels A–Z. M3U groups are flat
 
 ## Movies and Sports — English / Malay
 
-- [Movies + Sports](https://raw.githubusercontent.com/whizshounen/iptv-world/main/dist/by-category/en-ms.m3u): one playlist with two groups in your player.
+- [Movies + Sports](https://raw.githubusercontent.com/whizshounen/iptv-world/main/dist/by-category/en-ms.m3u): one playlist with two groups in your player. The same two groups are also at the very top of `world.m3u`, followed by Malaysia.
 - [Movies only](https://raw.githubusercontent.com/whizshounen/iptv-world/main/dist/by-category/movies.m3u) · [Sports only](https://raw.githubusercontent.com/whizshounen/iptv-world/main/dist/by-category/sports.m3u) · [Channel counts](dist/by-category/index.json).
 
 These are worldwide, separately curated linear channels with English or Malay programming, not individual films, one-off matches, or a copy of World filtered by channel names. The sports lineup includes live events, highlights, replays and sports news. A language label describes the feed's usual programming; broadcasts and ads can vary, and some feeds are restricted by region.

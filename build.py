@@ -414,7 +414,7 @@ def alphabetical(value):
     return tuple(int(part) if i % 2 else part for i, part in enumerate(re.split(r'([0-9]+)', plain)))
 
 
-def output(path, countries, pool, selected, stats, *, subscription_state=None):
+def output(path, countries, pool, selected, stats, *, subscription_state=None, category_rows=None):
     (path / 'by-country').mkdir(parents=True)
     grouped = defaultdict(list)
     for key, candidate in selected.items():
@@ -424,7 +424,10 @@ def output(path, countries, pool, selected, stats, *, subscription_state=None):
     index = []
     with (path / 'world.m3u').open('w', encoding='utf-8') as world:
         world.write(header)
-        for code in sorted(grouped, key=lambda k: (alphabetical(countries[k]), k)):
+        if category_rows:
+            for name, rows in category_rows.items():
+                world.write(''.join(rows))
+        for code in sorted(grouped, key=lambda k: (k != 'MY', alphabetical(countries[k]), k)):
             name = countries[code]
             brands = defaultdict(list)
             # M3U has one flat group field. In the worldwide view this is
@@ -485,7 +488,7 @@ def refresh_categories(path, previous_dist, source_path, threads):
             raise HoldBuild(f'{genres.GROUPS[cat]} coverage dropped to {count}/{baseline[cat]}; '
                             'keeping last good release')
     dest.mkdir(parents=True)
-    index, entries = [], []
+    index, entries, rows_by_name = [], [], {}
     for cat, name in genres.GROUPS.items():
         rows = [m3u_entry(*item, name) for item in sorted(grouped[cat], key=lambda item: (
             alphabetical(display_name(*item)), item[0]))]
@@ -493,11 +496,12 @@ def refresh_categories(path, previous_dist, source_path, threads):
         (dest / filename).write_text('#EXTM3U\n' + ''.join(rows), encoding='utf-8')
         index.append(dict(name=name, playlist=filename, channels=len(rows)))
         entries.extend(rows)
+        rows_by_name[name] = rows
     (dest / 'en-ms.m3u').write_text('#EXTM3U\n' + ''.join(entries), encoding='utf-8')
     (dest / 'index.json').write_text(json.dumps(index, indent=2) + '\n', encoding='utf-8')
     counts = {row['name']: row['channels'] for row in index}
     print(f'[categories] {counts} ({len(alive)}/{len(jobs)} live profiles)', flush=True)
-    return counts
+    return counts, rows_by_name
 
 
 def install(root, stage):
@@ -546,9 +550,12 @@ def rebuild(root, threads, *, genre_source=None):
                  checked_at=checked_at)
     with tempfile.TemporaryDirectory(prefix='.heal-', dir=root) as tmp:
         stage = Path(tmp)
+        category_rows = None
         if genre_source is not None:
-            stats['category_counts'] = refresh_categories(stage / 'dist', root / 'dist', genre_source, threads)
-        output(stage / 'dist', countries, pool, selected, stats, subscription_state=subscription_state)
+            stats['category_counts'], category_rows = refresh_categories(
+                stage / 'dist', root / 'dist', genre_source, threads)
+        output(stage / 'dist', countries, pool, selected, stats,
+               subscription_state=subscription_state, category_rows=category_rows)
         with gzip.open(stage / 'state.json.gz', 'wt', encoding='utf-8', compresslevel=5) as f:
             json.dump(dict(version=STATE_VERSION, countries=countries, feeds=pool, stats=stats,
                            subscriptions=subscription_state), f,

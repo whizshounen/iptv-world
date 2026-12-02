@@ -57,8 +57,12 @@ class CategoryTests(unittest.TestCase):
             tmp = Path(tmp)
             old, new, source = tmp / 'old', tmp / 'new', tmp / 'category.json'
             source.write_text(json.dumps(rows()))
-            counts = build.refresh_categories(old, tmp / 'missing', source, 2)
+            counts, category_rows = build.refresh_categories(old, tmp / 'missing', source, 2)
             self.assertEqual(counts, {'Movies': 1, 'Sports': 1})
+            self.assertEqual(list(category_rows), ['Movies', 'Sports'])
+            self.assertEqual(
+                [e['url'] for rows in category_rows.values() for e in catalog.parse(''.join(rows))],
+                [MOVIE, SPORT])
             path = 'by-category/en-ms.m3u'
             old_m3u = (old / path).read_text()
             self.assertEqual([e['url'] for e in catalog.parse(old_m3u)], [MOVIE, SPORT])

@@ -1,5 +1,31 @@
 [
   {
+    "code": "MY",
+    "name": "Malaysia",
+    "playlist": "by-country/my.m3u",
+    "channels": 26,
+    "brands": {
+      "Astro": 6,
+      "Bernama": 1,
+      "Borneo TV": 1,
+      "IKIM": 1,
+      "Media Selangor": 1,
+      "MYTV": 1,
+      "RTM": 12,
+      "Siara TV": 1,
+      "TV AlHijrah": 1,
+      "Other broadcasters": 1
+    },
+    "subscriptions": {
+      "Astro": {
+        "access": "subscription",
+        "channel_count": 37,
+        "guide": "subscriptions.md",
+        "status": "current"
+      }
+    }
+  },
+  {
     "code": "AF",
     "name": "Afghanistan",
     "playlist": "by-country/af.m3u",
@@ -987,32 +1013,6 @@
     "channels": 11,
     "brands": {
       "Other broadcasters": 11
-    }
-  },
-  {
-    "code": "MY",
-    "name": "Malaysia",
-    "playlist": "by-country/my.m3u",
-    "channels": 26,
-    "brands": {
-      "Astro": 6,
-      "Bernama": 1,
-      "Borneo TV": 1,
-      "IKIM": 1,
-      "Media Selangor": 1,
-      "MYTV": 1,
-      "RTM": 12,
-      "Siara TV": 1,
-      "TV AlHijrah": 1,
-      "Other broadcasters": 1
-    },
-    "subscriptions": {
-      "Astro": {
-        "access": "subscription",
-        "channel_count": 37,
-        "guide": "subscriptions.md",
-        "status": "current"
-      }
     }
   },
   {

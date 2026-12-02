@@ -252,6 +252,30 @@ class HealTests(unittest.TestCase):
             index = json.loads((dist / 'index.json').read_text())
             self.assertEqual(list(index[0]['brands']), ['ABC', 'Zed', catalog.OTHER_BRAND])
 
+    def test_world_leads_with_categories_then_malaysia(self):
+        pool, selected = {}, {}
+        names = {'AT': 'Austria', 'MY': 'Malaysia', 'SG': 'Singapore'}
+        for i, (code, name) in enumerate(names.items()):
+            key = f'station{i}'
+            pool[key] = dict(meta=dict(country=code, name=name, brand='Test'), logo='')
+            selected[key] = dict(id=key, url=f'https://example.net/{i}.m3u8',
+                                 ua='', working_ua=probes.UA_VLC, referrer='')
+        category_rows = {
+            'Movies': ['#EXTINF:-1 tvg-id="m" tvg-name="Film" group-title="Movies",Film\n'
+                       'https://example.net/movie.m3u8\n'],
+            'Sports': ['#EXTINF:-1 tvg-id="s" tvg-name="Sukan" group-title="Sports",Sukan\n'
+                       'https://example.net/sport.m3u8\n'],
+        }
+        with TemporaryDirectory() as tmp:
+            dist = Path(tmp) / 'dist'
+            build.output(dist, names, pool, selected, {'live_channels': 3},
+                         category_rows=category_rows)
+            world = list(catalog.parse((dist / 'world.m3u').read_text()))
+            self.assertEqual([e['group-title'] for e in world],
+                             ['Movies', 'Sports', 'Malaysia', 'Austria', 'Singapore'])
+            index = json.loads((dist / 'index.json').read_text())
+            self.assertEqual([item['code'] for item in index], ['MY', 'AT', 'SG'])
+
     def test_probe_falls_back_and_audits_the_working_headers(self):
         def validator(url, uas, *, referrer=None):
             self.assertEqual(referrer, REF)
