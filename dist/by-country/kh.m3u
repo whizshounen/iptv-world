@@ -5,8 +5,6 @@ https://ardbtv.ardb.com.kh:8443/tv-live/tv-online.m3u8
 https://live-evg2.tv360.metfone.com.kh/livebayontv/bayontvhd.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="CTN.kh@SD" tvg-name="CTN" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/r523kOq.png",CTN
 https://ip.pdtvhd.com/Khmer/streams/CTNHD.m3u8
-#EXTINF:-1 tvg-id="CTV8HD.kh@SD" tvg-name="CTV8 HD" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/yrdr4Po.png",CTV8 HD
-https://ip.pdtvhd.com/Khmer/streams/CTV8HD.m3u8
 #EXTINF:-1 tvg-id="CTV9.kh@SD" tvg-name="CTV 9" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/jgVJt2G.png",CTV 9
 http://43.252.18.195:5080/live/streams/ctv9_hd_playlist.m3u8
 #EXTINF:-1 tvg-id="EACNewsTV.kh@SD" tvg-name="EAC News TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/EuYhS9Z.png",EAC News TV
@@ -17,8 +15,6 @@ https://iptv.ebc.edu.kh/iptv/channel/1.m3u8
 https://iptv.ebc.edu.kh/iptv/channel/2.m3u8
 #EXTINF:-1 tvg-id="FreshNews.kh@SD" tvg-name="Fresh News" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/bV6sawt.png",Fresh News
 http://streaming-android.freshnewsasia.tv:1935/live/ngrp:myStream_all/playlist.m3u8
-#EXTINF:-1 tvg-id="iTVHD.kh@SD" tvg-name="iTV HD" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/qIPvw8N.jpg",iTV HD
-https://ip.pdtvhd.com/Khmer/streams/ITVHD.m3u8
 #EXTINF:-1 tvg-id="MSJTV.kh@SD" tvg-name="MSJ TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/TilslGU.png",MSJ TV
 https://live.msjtv.com/live/streams/playlist.m3u8
 #EXTINF:-1 tvg-id="NTV.kh@SD" tvg-name="NTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/SoBhuIb.png",NTV
@@ -31,11 +27,7 @@ https://live.sangkemtv.com/memfs/sangkem.m3u8
 https://seatv.netlinkbroadcaster.com/hls/test.m3u8
 #EXTINF:-1 tvg-id="TownTV.kh@SD" tvg-name="Town TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/9fUGvVG.png",Town TV
 https://stream.pdtvhd.com/LiveApp/streams/Townfullhd.m3u8
-#EXTINF:-1 tvg-id="TV5Cambodia.kh@SD" tvg-name="TV5 Cambodia" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/iMZLyoX.png",TV5 Cambodia
-https://ip.pdtvhd.com/Khmer/streams/CTV5.m3u8
 #EXTINF:-1 tvg-id="TVK.kh@SD" tvg-name="TVK" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/5hPxjcl.png",TVK
 https://live.kh.malimarcdn.com/live/tvk.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="TVK2.kh@SD" tvg-name="TVK 2" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/L36ptO2.png",TVK 2
 https://live.kh.malimarcdn.com/live/tvk2.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="WikiTV.kh@SD" tvg-name="Wiki TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/rnV0Ui1.png",Wiki TV
-https://stream.wikitv.asia/live/ngrp:myStream_all/playlist.m3u8

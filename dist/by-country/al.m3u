@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="A2CNN.al@SD" tvg-name="A2 CNN" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/TgO3Lzi.png",A2 CNN
+https://livea2cnn.digicom.al/live/smil:a2cnnweb.stream.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AlbKanaleMusicTV.al@HD" tvg-name="AlbKanale Music TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/JdKxscs.png",AlbKanale Music TV
 https://albportal.net/albkanalemusic.m3u8
 #EXTINF:-1 tvg-id="CNA.al@SD" tvg-name="CNA" group-title="Other broadcasters" tvg-logo="https://codeit.al/wp-content/uploads/2020/08/cna.png",CNA
