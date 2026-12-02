@@ -20,6 +20,7 @@ from urllib.request import Request, urlopen
 
 import astro_quality
 import catalog
+import genres
 import probes
 import subscriptions
 
@@ -30,6 +31,7 @@ HISTORY_TTL = 30 * 86400
 AUDIT_SIZE = 100
 MIN_COVERAGE = 0.78
 MIN_MAJOR_COUNTRY_COVERAGE = 0.55
+MIN_CATEGORY_COVERAGE = 0.55
 SOURCES = {
     'index': (catalog.INDEX, 1_000),
     'channels': (catalog.API + 'channels.json', 10_000),
@@ -235,10 +237,11 @@ def assemble(state, sources, now):
     return pool, countries, excluded
 
 
-def check(profile, preferred=''):
+def check(profile, preferred='', *, live_only=False):
     url, explicit, ref = profile
     uas = tuple(dict.fromkeys(ua for ua in (explicit, preferred, probes.UA_VLC, probes.UA_BROWSER) if ua))
-    ua, kind = probes.verified_profile(url, uas, referrer=ref or None)
+    options = {'live_only': True} if live_only else {}
+    ua, kind = probes.verified_profile(url, uas, referrer=ref or None, **options)
     return (ua, kind) if ua else None
 
 
@@ -457,6 +460,46 @@ def output(path, countries, pool, selected, stats, *, subscription_state=None):
         (path / filename).write_text(body + '\n', encoding='utf-8')
 
 
+def refresh_categories(path, previous_dist, source_path, threads):
+    """Only reviewed routes can enter the genre views, independently of World."""
+    try:
+        pool, groups = genres.load(source_path)
+    except (OSError, ValueError) as exc:
+        raise HoldBuild(f'Could not load category sources: {exc}') from exc
+    if set(groups.values()) != set(genres.GROUPS):
+        raise HoldBuild('Category sources must contain both Movies and Sports')
+    dest = path / 'by-category'
+    previous = previous_dist / 'by-category' / 'en-ms.m3u'
+    baseline = genres.seed_primaries(pool, groups, previous)
+    jobs = sorted({catalog.profile(c) for rec in pool.values() for c in rec['cands'].values()})
+    results = run_checks(jobs, lambda p: check(p, live_only=True), min(threads, 32),
+                         host_limit=4, phase='movies/sports')
+    alive = {p: result for p, result in results.items() if result}
+    selected, _ = select(pool, alive, int(time.time()))
+    grouped = defaultdict(list)
+    for key, c in selected.items():
+        grouped[groups[key]].append((key, pool[key], c))
+    for cat in genres.GROUPS:
+        count = len(grouped[cat])
+        if not count or count < baseline[cat] * MIN_CATEGORY_COVERAGE:
+            raise HoldBuild(f'{genres.GROUPS[cat]} coverage dropped to {count}/{baseline[cat]}; '
+                            'keeping last good release')
+    dest.mkdir(parents=True)
+    index, entries = [], []
+    for cat, name in genres.GROUPS.items():
+        rows = [m3u_entry(*item, name) for item in sorted(grouped[cat], key=lambda item: (
+            alphabetical(display_name(*item)), item[0]))]
+        filename = f'{cat}.m3u'
+        (dest / filename).write_text('#EXTM3U\n' + ''.join(rows), encoding='utf-8')
+        index.append(dict(name=name, playlist=filename, channels=len(rows)))
+        entries.extend(rows)
+    (dest / 'en-ms.m3u').write_text('#EXTM3U\n' + ''.join(entries), encoding='utf-8')
+    (dest / 'index.json').write_text(json.dumps(index, indent=2) + '\n', encoding='utf-8')
+    counts = {row['name']: row['channels'] for row in index}
+    print(f'[categories] {counts} ({len(alive)}/{len(jobs)} live profiles)', flush=True)
+    return counts
+
+
 def install(root, stage):
     """Replace only after all gates pass, preserving old files on I/O error."""
     dist = root / 'dist'
@@ -474,7 +517,7 @@ def install(root, stage):
         raise
 
 
-def rebuild(root, threads):
+def rebuild(root, threads, *, genre_source=None):
     now = int(datetime.now(timezone.utc).timestamp())
     state = load_state(root / 'state.json.gz')
     sources = fetch_sources()
@@ -503,6 +546,8 @@ def rebuild(root, threads):
                  checked_at=checked_at)
     with tempfile.TemporaryDirectory(prefix='.heal-', dir=root) as tmp:
         stage = Path(tmp)
+        if genre_source is not None:
+            stats['category_counts'] = refresh_categories(stage / 'dist', root / 'dist', genre_source, threads)
         output(stage / 'dist', countries, pool, selected, stats, subscription_state=subscription_state)
         with gzip.open(stage / 'state.json.gz', 'wt', encoding='utf-8', compresslevel=5) as f:
             json.dump(dict(version=STATE_VERSION, countries=countries, feeds=pool, stats=stats,
@@ -521,7 +566,7 @@ def main():
         parser.error('--threads must be positive')
     args.root.mkdir(parents=True, exist_ok=True)
     try:
-        rebuild(args.root, args.threads)
+        rebuild(args.root, args.threads, genre_source=ROOT / 'genre-sources.json')
     except HoldBuild as exc:
         print(f'[hold] {exc}', flush=True)
         return 1

@@ -600,7 +600,7 @@ def _dash_kind(node):
     return kind
 
 
-def _dash_resources(body, final_url):
+def _dash_resources(body, final_url, *, live_only=False):
     if (not safe_probe_url(final_url) or len(body) > _MANIFEST_LIMIT or b"\0" in body
             or re.search(br"<!\s*(?:DOCTYPE|ENTITY)\b", body, re.I)):
         return []
@@ -612,6 +612,8 @@ def _dash_resources(body, final_url):
         return []
     periods = list(_periods(root))
     live = root.get("type") == "dynamic"
+    if live_only and not live:
+        return []
     if live:
         periods.reverse()
     result = []
@@ -740,7 +742,7 @@ class _Attempt:
                 return False
         return media_payload(body, mime)
 
-    def hls(self, url, response):
+    def hls(self, url, response, *, live_only=False):
         pending = deque([(url, 0, response)])
         seen, tried = set(), set()
         while pending and self.remaining:
@@ -754,9 +756,12 @@ class _Attempt:
             body, final, _, limit = manifest
             seen.add(final)
             lines = _hls_lines(body, limit)
-            if lines is None:
+            if lines is None or (live_only and any(
+                    line in ('#EXT-X-ENDLIST', '#EXT-X-PLAYLIST-TYPE:VOD') for line in lines)):
                 continue
             playlists, segments = _hls_candidates(lines, final)
+            if live_only and not any(line.startswith('#EXT-X-TARGETDURATION:') for line in lines):
+                segments = []
             for resource in segments:
                 if resource not in tried:
                     tried.add(resource)
@@ -770,7 +775,7 @@ class _Attempt:
 _MPD_START = re.compile(br"<(?:[\w.-]+:)?MPD(?:\s|/?>)")
 
 
-def verified_profile(url, uas, *, referrer=None):
+def verified_profile(url, uas, *, referrer=None, live_only=False):
     """Return (working user agent or None, stable reason), with a shared time budget."""
     if not safe_probe_url(url):
         return None, "invalid probe URL"
@@ -792,20 +797,20 @@ def verified_profile(url, uas, *, referrer=None):
         if response is not None:
             body, final, ctype = response
             mime = (ctype or "").partition(";")[0].strip().lower()
-            if media_payload(body, ctype):
+            if not live_only and media_payload(body, ctype):
                 return ua, "raw-media"
             if _hls_lines(body, _INITIAL_LIMIT) is not None or "mpegurl" in mime:
-                if attempt.hls(url, response):
+                if attempt.hls(url, response, live_only=live_only):
                     return ua, "hls-segment"
                 last = "HLS segments unavailable"
             elif (mime == "application/dash+xml" or _MPD_START.search(body[:_INITIAL_LIMIT])
                   or urlsplit(final).path.lower().endswith(".mpd")):
                 manifest = attempt.manifest(url, response)
-                for resource in _dash_resources(manifest[0], manifest[1])[:8]:
+                for resource in _dash_resources(manifest[0], manifest[1], live_only=live_only)[:8]:
                     if attempt.media(resource):
                         return ua, "dash-segment"
                 last = "DASH segments unavailable"
-            elif len(body) == _INITIAL_LIMIT and (body.startswith(b"ID3") or body[4:8] in (b"ftyp", b"styp", b"moof", b"sidx")):
+            elif not live_only and len(body) == _INITIAL_LIMIT and (body.startswith(b"ID3") or body[4:8] in (b"ftyp", b"styp", b"moof", b"sidx")):
                 if attempt.media(_Resource(final)):
                     return ua, "raw-media"
                 last = "non-media response"

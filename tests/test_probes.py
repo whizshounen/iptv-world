@@ -93,6 +93,29 @@ class ManifestTests(unittest.TestCase):
         ])
         self.assertTrue(all(c.kwargs == {"referrer": referrer} for c in fetch.call_args_list))
 
+    def test_live_only_rejects_playable_vod_and_raw_media(self):
+        closed = ORIGIN + 'ended.m3u8'
+        vod = ORIGIN + 'vod.m3u8'
+        live = ORIGIN + 'live.m3u8'
+        media = ORIGIN + 'segment.ts'
+        playlist = b'#EXTM3U\n#EXT-X-TARGETDURATION:6\n#EXTINF:6,\nsegment.ts\n'
+        self.mock_fetch({closed: (playlist + b'#EXT-X-ENDLIST\n', None, HLS),
+                         vod: (playlist + b'#EXT-X-PLAYLIST-TYPE:VOD\n', None, HLS),
+                         live: (playlist, None, HLS), media: (TS, None, 'video/mp2t')})
+        for url in (closed, vod, media):
+            self.assertIsNotNone(probes.verified_profile(url, ['VLC'])[0])
+            self.assertIsNone(probes.verified_profile(url, ['VLC'], live_only=True)[0])
+        self.assertEqual(probes.verified_profile(live, ['VLC'], live_only=True), ('VLC', 'hls-segment'))
+
+    def test_live_only_rejects_static_dash(self):
+        root = ORIGIN + 'manifest.mpd'
+        self.mock_fetch({root: (b'<MPD type="static"><Period><AdaptationSet contentType="video">'
+                               b'<Representation id="r"><BaseURL>video.mp4</BaseURL></Representation>'
+                               b'</AdaptationSet></Period></MPD>', None, DASH),
+                         ORIGIN + 'video.mp4': (FRAGMENT, None, 'video/mp4')})
+        self.assertEqual(probes.verified_profile(root, ['VLC']), ('VLC', 'dash-segment'))
+        self.assertIsNone(probes.verified_profile(root, ['VLC'], live_only=True)[0])
+
     def test_hls_alternate_audio_after_video_variant_fails(self):
         root = ORIGIN + "radio.m3u8"
         fetch = self.mock_fetch({

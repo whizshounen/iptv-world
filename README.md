@@ -13,21 +13,29 @@ The world playlist lists countries and their channels A–Z. M3U groups are flat
 - [Malaysia playlist](https://raw.githubusercontent.com/whizshounen/iptv-world/main/dist/by-country/my.m3u): Astro and public Malaysian channels, including verified feeds from [RTMKlik](https://rtmklik.rtm.gov.my/) and [MYTV / Mana-Mana](https://mana2.my/). Astro relays carry a `[Subscription]` label; unreliable PPV slots are excluded. A language label describes the station's usual programming, not every broadcast. The [Malaysia coverage audit](docs/malaysia-coverage.md) records missing stations and official viewing options without putting web pages in the M3U.
 - Country means the broadcaster's home country or territory in the upstream catalog, not where a stream can be watched. Channels without a known network appear under `Other broadcasters`. Distinct regional, language and timeshift feeds stay separate; technical SD/HD variants compete for one slot.
 
+## Movies and Sports — English / Malay
+
+- [Movies + Sports](https://raw.githubusercontent.com/whizshounen/iptv-world/main/dist/by-category/en-ms.m3u): one playlist with two groups in your player.
+- [Movies only](https://raw.githubusercontent.com/whizshounen/iptv-world/main/dist/by-category/movies.m3u) · [Sports only](https://raw.githubusercontent.com/whizshounen/iptv-world/main/dist/by-category/sports.m3u) · [Channel counts](dist/by-category/index.json).
+
+These are worldwide, separately curated linear channels with English or Malay programming, not individual films, one-off matches, or a copy of World filtered by channel names. The sports lineup includes live events, highlights, replays and sports news. A language label describes the feed's usual programming; broadcasts and ads can vary, and some feeds are restricted by region.
+
 ## How it heals
 
 1. Refresh the public [IPTV-Org index](https://iptv-org.github.io/iptv/index.m3u), its metadata, and the Astro portion of the repo's original [Astro source](https://github.com/adg-cloud/astro). Multiple links for the same Astro channel become mirrors, not duplicate menu entries. The published playlist is never imported as a source.
 2. Probe HLS/DASH through to recognizable media segments, or check the bytes of a direct stream. An HTTP 200, a manifest alone, subtitles on a protected DASH presentation, and unverified ciphertext are not enough. Standard HLS AES-128 is supported only if the playlist supplies an anonymous key and the decrypted segment contains real media. Preserve supported User-Agent and Referer options used to verify playback.
    - Restored Astro relays and the additional Malaysian feeds also need a live HLS playlist, decodable moving video, and an audio track. The build checks for offline or preview slates and blocks specific routes found carrying the wrong station. Sampling cannot guarantee the programme, language, or channel identity remains unchanged all day.
 3. Keep a working primary to avoid unnecessary churn. If it fails, switch to a verified mirror. A bounded state pool retains known candidates across upstream outages and revisits unresponsive hosts with rotating samples. Each probe has a request, byte and elapsed-time budget; concurrency is also capped per host.
-4. Recheck a random sample of the selected playback profiles. If fewer than 90% pass, the new catalog is empty, global coverage falls below 78% of the prior release, or a country with at least 30 feeds falls below 55%, keep the last release and mark the run failed. Check the [Actions run](https://github.com/whizshounen/iptv-world/actions/workflows/self-heal.yml) for the hold reason.
+4. Recheck a random sample of the selected playback profiles. If fewer than 90% pass, the new catalog is empty, global coverage falls below 78% of the prior release, or a country with at least 30 feeds falls below 55%, keep the last release and mark the run failed. A Movies or Sports list that goes empty or falls below 55% of its prior reviewed lineup also holds the release. Check the [Actions run](https://github.com/whizshounen/iptv-world/actions/workflows/self-heal.yml) for the hold reason.
+5. Re-probe the reviewed [category routes](genre-sources.json) for live HLS/DASH and real media segments. Keep one URL per station; prefer its last working URL and switch to a reviewed alternate when needed. The review list records the station, expected feed language, and a broadcaster or distributor reference.
 
 GitHub Actions targets a three-hour cadence. Scheduled runs can be delayed by GitHub. A successful run publishes the complete release in a normal Git commit; a failed or stale run cannot overwrite it.
 
 ## Scope
 
-No account URLs, DRM license directives, or whole third-party bundles are published. Only catalog-backed streams and the scoped entries from the original Astro source are eligible for the M3U. We do not bypass login, regional restrictions or DRM. A stream checked from the runner may still be geo-blocked locally, off air, encrypted or incompatible with a particular player. Media signature checks are not a full decode or a guarantee of stream rights or uptime.
+No account URLs, DRM license directives, or whole third-party bundles are published. The country views use catalog-backed streams and scoped Astro entries; the category views use a separately reviewed set of broadcaster and distributor feeds. We do not bypass login, regional restrictions or DRM. A stream checked from the runner may still be geo-blocked locally, off air, encrypted or incompatible with a particular player. Media signature checks are not a full decode or a guarantee of stream rights or uptime.
 
-The old genre view and generated `by-group/` files are replaced by `by-country/`; the `dist/world.m3u` URL is unchanged.
+Country files are under `by-country/` and category files are under `by-category/`. The `dist/world.m3u` URL and its country grouping are unchanged.
 
 ## Run and test
 

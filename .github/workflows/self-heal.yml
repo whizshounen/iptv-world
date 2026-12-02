@@ -7,12 +7,14 @@ on:
   pull_request:
     paths:
       - '*.py'
+      - 'genre-sources.json'
       - 'tests/**'
       - '.github/workflows/self-heal.yml'
   push:
     branches: [main]
     paths:
       - '*.py'
+      - 'genre-sources.json'
       - 'tests/**'
       - '.github/workflows/self-heal.yml'
 
@@ -68,6 +70,7 @@ jobs:
           print(f"- {s['primary_switches']:,} primary failovers/changes")
           print(f"- {s['verified_profiles']:,}/{s['probed_profiles']:,} candidate playback profiles verified; {s['deferred_profiles']:,} deferred")
           print(f"- Playback recheck: {s['audit']['passed']}/{s['audit']['checked']}")
+          print('- English/Malay: ' + ', '.join(f'{name}: {count}' for name, count in s['category_counts'].items()))
           print('- Sources: ' + ', '.join(f'{key}: {value if value is not None else "unavailable"}' for key, value in s['sources'].items()))
           PY
       - uses: actions/upload-artifact@v7.0.2
@@ -95,6 +98,7 @@ jobs:
         run: |
           set -euo pipefail
           test -s release/dist/world.m3u
+          test -s release/dist/by-category/en-ms.m3u
           test -s release/state.json.gz
           rm -rf dist
           mv release/dist dist
