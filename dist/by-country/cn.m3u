@@ -97,10 +97,14 @@ https://stream2.jlntv.cn/baicheng1/sd/live.m3u8
 http://go.bkpcp.top/mg/bjws
 #EXTINF:-1 tvg-id="BreadTV.cn@SD" tvg-name="Bread TV" group-title="Other broadcasters" tvg-logo="https://bread-tv.com/uploads/allimg/241202/9_1836542371.png",Bread TV
 https://video.bread-tv.com:8091/hls-live24/online/index.m3u8
+#EXTINF:-1 tvg-id="ChaozhouPublicChannel.cn@SD" tvg-name="Chaozhou Public Channel" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/8YIrgB7.png",Chaozhou Public Channel
+http://113.64.146.48:1688/hls/4/index.m3u8
 #EXTINF:-1 tvg-id="ChifengComprehensiveNewsChanel.cn@SD" tvg-name="Chifeng Comprehensive News Chanel" group-title="Other broadcasters" tvg-logo="https://www.tvchinese.net/uploads/tv/cfxwzhpd.jpg",Chifeng Comprehensive News Chanel
 http://play1-qk.nmtv.cn/live/1735546697341033.m3u8
 #EXTINF:-1 tvg-id="ChuxiongNewsChannel.cn@SD" tvg-name="Chuxiong News Channel" group-title="Other broadcasters" tvg-logo="https://www.tvchinese.net/uploads/tv/chuxiongtv.jpg",Chuxiong News Channel
 http://hwapi.yntv.net/ew265l/848y54.m3u8
+#EXTINF:-1 tvg-id="CNDFilmDiscoveryChannel.cn@SD" tvg-name="CND Film Discovery Channel" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/2FJfPDx.png",CND Film Discovery Channel
+http://38.75.136.137:98/gslb/dsdqpub/fxzl.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="CNDFilmMiddleSchoolChannel.cn@SD" tvg-name="CND Film Middle School Channel" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/4uG8HsQ.png",CND Film Middle School Channel
 http://live-play.zxstv.com.cn/zhongxuesheng/zhongxuesheng.m3u8
 #EXTINF:-1 tvg-id="DongguanComprehensiveNewsChannel.cn@SD" tvg-name="Dongguan Comprehensive News Channel" group-title="Other broadcasters" tvg-logo="https://www.tvchinese.net/uploads/tv/dgtv1.jpg",Dongguan Comprehensive News Channel
@@ -126,7 +130,6 @@ https://stream.jmtv.com.cn/xwzh/sd/live.m3u8?_upt=341f4b8e1791883036
 #EXTINF:-1 tvg-id="KangbaTV.cn@SD" tvg-name="Kangba TV" group-title="Other broadcasters" tvg-logo="https://www.tvchinese.net/uploads/tv/kangbatv.jpg",Kangba TV
 http://110.185.237.164:8888/hls/30/index.m3u8
 #EXTINF:-1 tvg-id="LanzhouComprehensiveNewsChannel.cn@SD" tvg-name="Lanzhou Comprehensive News Channel" group-title="Other broadcasters",Lanzhou Comprehensive News Channel
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://liveplus.lzr.com.cn/xwzh/HD/live.m3u8
 #EXTINF:-1 tvg-id="LanzhouCultureTourismChannel.cn@SD" tvg-name="Lanzhou Culture & Tourism Channel" group-title="Other broadcasters" tvg-logo="https://www.tvchinese.net/uploads/tv/lanzhou.jpg",Lanzhou Culture & Tourism Channel
 https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8
@@ -135,6 +138,8 @@ https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8
 https://cdn4.skygo.mn/live/disk1/NeigMGL/HLSv3-FTA/NeigMGL.m3u8
 #EXTINF:-1 tvg-id="NeiMonggolTV2MongolianCultureChannel.cn@SD" tvg-name="Nei Monggol TV 2 Mongolian Culture Channel" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/kpsjahG.png",Nei Monggol TV 2 Mongolian Culture Channel
 http://play1-qk.nmtv.cn/live/1769652109096027.m3u8
+#EXTINF:-1 tvg-id="QinghaiTV.cn@SD" tvg-name="Qinghai TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Nyuxo8S.png",Qinghai TV
+https://hls-qhmh.lanzhousobey.cn/qhmh/mhds.m3u8
 #EXTINF:-1 tvg-id="SipingTV.cn@SD" tvg-name="Siping TV" group-title="Other broadcasters" tvg-logo="https://www.tvchinese.net/uploads/tv/sptv1.jpg",Siping TV
 http://stream2.jlntv.cn/sptv/sd/live.m3u8?_upt=f27750421743154598
 #EXTINF:-1 tvg-id="TonghuaTV.cn@SD" tvg-name="Tonghua TV" group-title="Other broadcasters" tvg-logo="https://www.tvchinese.net/uploads/tv/thtv1.jpg",Tonghua TV
@@ -157,7 +162,5 @@ https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
 https://srs.iybtv.cn/video/YBTV11/index.m3u8
 #EXTINF:-1 tvg-id="YichangSanxiaGeneralChannel.cn@SD" tvg-name="Yichang Sanxia General Channel" group-title="Other broadcasters" tvg-logo="https://www.tvchinese.net/uploads/tv/ycsxggpd.jpg",Yichang Sanxia General Channel
 https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8
-#EXTINF:-1 tvg-id="YichangSanxiaTravelLifeChannel.cn@SD" tvg-name="Yichang Sanxia Travel & Life Channel" group-title="Other broadcasters" tvg-logo="https://www.tvchinese.net/uploads/tv/ycsxlysh.jpg",Yichang Sanxia Travel & Life Channel
-https://liveplay.ycrmt.cn/sxgd/lysh.m3u8
 #EXTINF:-1 tvg-id="YunnanSatelliteTV.cn@SD" tvg-name="Yunnan Satellite TV" group-title="Other broadcasters" tvg-logo="https://www.tvchinese.net/uploads/tv/yunnantv.jpg",Yunnan Satellite TV
 https://h5cul1yar48um3t.wcetv.com/hls/yunnantv.m3u8

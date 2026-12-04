@@ -26,8 +26,6 @@ https://avers.pp.ua/hls/efir.m3u8
 https://ext.cdn.nashnet.tv/228.0.0.136/index.m3u8
 #EXTINF:-1 tvg-id="Channel5.ua@SD" tvg-name="Channel 5" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/a9JJXPk.png",Channel 5
 https://api-tv.ipnet.ua/api/v1/manifest/2118742539.m3u8
-#EXTINF:-1 tvg-id="Channel7Ukraine.ua@SD" tvg-name="Channel 7 Ukraine" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/9Ll0BIo.png",Channel 7 Ukraine
-https://cdn15.live-tv.cloud/ua_infinitas_tv/7tvod-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="Channel8.ua@SD" tvg-name="Channel 8" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/6Sr5vJD.png",Channel 8
 #EXTVLCOPT:http-user-agent=curl/8.16.0
 https://ext.cdn.nashnet.tv/228.0.0.138/index.m3u8
@@ -161,6 +159,8 @@ https://stream.rai.ua/rai/stream.m3u8
 https://twitch.n4ri.xyz/tv7kharkov/index.m3u8
 #EXTINF:-1 tvg-id="TVA.ua@SD" tvg-name="TVA" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/PtTQ5lv.png",TVA
 http://hls.cdn.ua/tva.ua_live/livestream/chunklist_w396178779.m3u8
+#EXTINF:-1 tvg-id="UTravel.ua@SD" tvg-name="U Travel" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/U_Travel.svg/1920px-U_Travel.svg.png",U Travel
+http://194.213.121.1:4321/udp/228.0.0.42:1234
 #EXTINF:-1 tvg-id="ViasatExplore.ua@SD" tvg-name="Viasat Explore" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/RBqKj6R.png",Viasat Explore
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://live.tvstitch.com/

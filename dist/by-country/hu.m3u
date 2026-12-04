@@ -55,8 +55,6 @@ https://cloudfront41.lexanetwork.com:1344/relay01/livestream002.sdp/playlist.m3u
 https://stream.iptvservice.eu/hls/balatontv.m3u8
 #EXTINF:-1 tvg-id="BudapestEuropaTelevizio.hu@SD" tvg-name="Budapest Europa Televizio" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/CqqWtzo.png",Budapest Europa Televizio
 https://cloudfront44.lexanetwork.com:1344/freerelay/bpetv.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="CityTV.hu@SD" tvg-name="City TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/u0AKhzj.png",City TV
-https://citytv.hu/playlist.m3u8
 #EXTINF:-1 tvg-id="DikhTV.hu@SD" tvg-name="Dikh TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/aAcORTL.png",Dikh TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/dikh/index.m3u8
@@ -75,6 +73,8 @@ http://88.212.7.14/live/film4_hun/index.m3u8
 #EXTINF:-1 tvg-id="FilmCafe.hu@Hungary" tvg-name="Film Cafe (Hungary)" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/jaKRnzU.png",Film Cafe (Hungary)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.7.14/live/film_cafe/index.m3u8
+#EXTINF:-1 tvg-id="FilmCafe.hu@Romania" tvg-name="Film Cafe (Romania)" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/jaKRnzU.png",Film Cafe (Romania)
+https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/cofyfilm/usergendxn8lzrnd.m3u8
 #EXTINF:-1 tvg-id="FilmPlus.hu@SD" tvg-name="Film+" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/OWqzJyy.png",Film+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/film_plus_hun_atk/index.m3u8
@@ -110,8 +110,6 @@ http://rtmp1.40e.hu:8000/live/ktv.m3u8
 http://88.212.7.14/live/kolyokklub_atk/index.m3u8
 #EXTINF:-1 tvg-id="KomaromiTelevizio.hu@SD" tvg-name="Komaromi Televizio" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/DifVZkz.png",Komaromi Televizio
 https://cloudfront44.lexanetwork.com:1344/relay01/HDE017.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="LiceumTV.hu@SD" tvg-name="Liceum TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Hf122ZD.png",Liceum TV
-http://193.225.32.62:8890/live.m3u8
 #EXTINF:-1 tvg-id="LifeTV.hu@SD" tvg-name="Life TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/3znYv1N.png",Life TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.7.14/live/lifetv/index.m3u8
@@ -150,8 +148,6 @@ http://88.212.7.14/live/moziverzum/index.m3u8
 http://88.212.7.14/live/test_muzsika_hungary_1200_atk/playlist.m3u8
 #EXTINF:-1 tvg-id="OroszlanyiVarosiTelevizio.hu@SD" tvg-name="Oroszlanyi Varosi Televizio" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/P0fxUH5.png",Oroszlanyi Varosi Televizio
 https://cloudfront44.lexanetwork.com:1344/relay01/broadcast002.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="OrszaggyulesOGYplenaris.hu@SD" tvg-name="Orszaggyules: OGY plenaris" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/hbblRpZ.png",Orszaggyules: OGY plenaris
-https://plenaris.parlament.hu:446/edgelive/smil:mkogyplen.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="OxygenMusic.hu@HD" tvg-name="Oxygen Music" group-title="Other broadcasters" tvg-logo="https://oxygenmusic.hu/static/media/logo.png",Oxygen Music
 https://oxygenmusic.hu:2443/hls/oxygenmusic.m3u8
 #EXTINF:-1 tvg-id="OzdiVarosiTV.hu@SD" tvg-name="Ozdi Varosi TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/t0Aq3UD.png",Ozdi Varosi TV

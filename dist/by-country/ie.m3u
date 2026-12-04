@@ -1,12 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="SkyNews.ie@SD" tvg-name="Sky News" group-title="Sky" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1404.png",Sky News
 https://dash4.antik.sk/live/test_skynews/playlist.m3u8
-#EXTINF:-1 tvg-id="SkySportsNews.ie@SD" tvg-name="Sky Sports News" group-title="Sky" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1314.png",Sky Sports News
-http://92.118.39.47:8081/skyarena/index.m3u8
-#EXTINF:-1 tvg-id="Cula4.ie@SD" tvg-name="Cula4" group-title="TG4" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Cula4_Purple_2022_%281%29.svg/960px-Cula4_Purple_2022_%281%29.svg.png",Cula4
-#EXTVLCOPT:http-user-agent=Win64
-#EXTVLCOPT:http-referrer=https://www.cula4.com
-http://41.180.140.146:4200/bysid/2106
 #EXTINF:-1 tvg-id="F1Channel.ie@US" tvg-name="F1 Channel (US)" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/cjXzWsI.png",F1 Channel (US)
 https://amg12058-c15studio-amg12058c1-lg-us-5787.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="RTEjr.ie@SD" tvg-name="RTEjr" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/E3jxqu9.png",RTEjr

@@ -11,10 +11,6 @@ https://mediaserver.abnvideos.com/streams/abnsat.m3u8
 https://65f16f0fdfc51.streamlock.net/afarinTV/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="AlIraqia.iq@SD" tvg-name="Al Iraqia" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/8qQouTW.jpg",Al Iraqia
 https://imn-live.esite-lab.com/hls/iraqia-general.m3u8
-#EXTINF:-1 tvg-id="AlIraqiaNews.iq@SD" tvg-name="Al Iraqia News" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/feQTXeZ.jpg",Al Iraqia News
-https://imn-live.esite-lab.com/hls/iraqia-news.m3u8
-#EXTINF:-1 tvg-id="AlIraqiaSport.iq@SD" tvg-name="Al Iraqia Sport" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/DrrlxTO.png",Al Iraqia Sport
-https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8
 #EXTINF:-1 tvg-id="AlRasheedTV.iq@SD" tvg-name="Al Rasheed TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ltyRjPK.png",Al Rasheed TV
 https://media1.livaat.com/static/AL-RASHEED-HD/playlist.m3u8
 #EXTINF:-1 tvg-id="AlSharqiya.iq@SD" tvg-name="Al Sharqiya" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/mJIG5IV.png",Al Sharqiya
@@ -39,6 +35,9 @@ https://app-live.org/live/3268334b/index.m3u8
 #EXTINF:-1 tvg-id="AnwarTV2.iq@SD" tvg-name="Anwar TV2" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/yHZXPcn.png",Anwar TV2
 #EXTVLCOPT:http-referrer=https://odysee.com/
 https://cloud.odysee.live/content/f92670235a1ce2bce4cf77671cc4dcc2188baa1d/master.m3u8
+#EXTINF:-1 tvg-id="AVAMedia.iq@HD" tvg-name="AVA Media" group-title="Other broadcasters" tvg-logo="https://github.com/user-attachments/assets/a9259f18-b9f2-4aa0-86f0-8fba1f343e69",AVA Media
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+http://hlspackager.akamaized.net/live/DB/AVA_TV/HLS/AVA_TV-avc1_2500000=10002,mp4a_128000=20000.m3u8
 #EXTINF:-1 tvg-id="AvarTV.iq@HD" tvg-name="Avar TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/JazFBkW.jpeg",Avar TV
 https://avr.host247.net/live/AvarTv/playlist.m3u8
 #EXTINF:-1 tvg-id="BeitolAbbasTVChannel.iq@SD" tvg-name="BeitolAbbas TV Channel" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/s8PfUQy.png",BeitolAbbas TV Channel

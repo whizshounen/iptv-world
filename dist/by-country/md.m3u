@@ -1,6 +1,10 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="TVRMoldova.md@HD" tvg-name="TVR Moldova" group-title="TVR" tvg-logo="https://i.imgur.com/wDe9gL2.png",TVR Moldova
 https://tvr-moldova.lg.mncdn.com/tvrmoldova/smil:tvrmoldova.smil/chunklist.m3u8
+#EXTINF:-1 tvg-id="AgroTVMoldova.md@SD" tvg-name="Agro TV Moldova" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/yY2RhEB.png",Agro TV Moldova
+https://live.agrotv.md/hls/agrotv/index.m3u8
+#EXTINF:-1 tvg-id="BusuiocTV.md@SD" tvg-name="Busuioc TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/CQtfBPu.png",Busuioc TV
+https://live.busuioctv.md/hls/busuioctv/index.m3u8
 #EXTINF:-1 tvg-id="HitFM.md@SD" tvg-name="Hit FM" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/QwqM5j6.png",Hit FM
 https://hitfm.nfthost.net/hls/hitfm/live_all/playlist.m3u8
 #EXTINF:-1 tvg-id="Moldova1.md@SD" tvg-name="Moldova 1" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ZbQY56v.png",Moldova 1

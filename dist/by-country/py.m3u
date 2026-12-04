@@ -1,8 +1,12 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="5DiasTV.py@SD" tvg-name="5Dias TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/AX25tmv.png",5Dias TV
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/13.m3u8
 #EXTINF:-1 tvg-id="A24Paraguay.py@SD" tvg-name="A24 Paraguay" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/XWBmjBk.png",A24 Paraguay
 https://a24-live.argosworkspace.com/a24/index.m3u8
 #EXTINF:-1 tvg-id="ABCTVParaguay.py@SD" tvg-name="ABC-TV Paraguay" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/OqfBMGy.png",ABC-TV Paraguay
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/7.m3u8
+#EXTINF:-1 tvg-id="AGRFMTV.py@SD" tvg-name="AGR FM TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/tg6EjTU.png",AGR FM TV
+https://tigocloud.desdeparaguay.net/agrtv/agrtv/playlist.m3u8
 #EXTINF:-1 tvg-id="AlcanceFMPLAYTV.py@SD" tvg-name="Alcance FM PLAY TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ymcWecA.png",Alcance FM PLAY TV
 https://video.wilohosting.com:19360/alcancefmtv/alcancefmtv.m3u8
 #EXTINF:-1 tvg-id="AltMediaTV.py@SD" tvg-name="Alt Media TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/YkOgWMc.png",Alt Media TV
@@ -18,6 +22,9 @@ https://videoserver.tmcreativos.com:19360/dcsajkpvrh/dcsajkpvrh.m3u8
 https://tvmaxsa.com.py/hls/FB-430927919930380-0-AbzjnbAzAIR0NaFg.m3u8
 #EXTINF:-1 tvg-id="Canal8CCProducciones.py@SD" tvg-name="Canal 8 C&C Producciones" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/SVj5fjg.jpg",Canal 8 C&C Producciones
 https://video.hostingcaaguazu.com:19360/canal8cvs/canal8cvs.m3u8
+#EXTINF:-1 tvg-id="Canal8VisionTV.py@SD" tvg-name="Canal 8 Vision TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/mKju6hk.png",Canal 8 Vision TV
+#EXTVLCOPT:http-referrer=https://www.visioncomunicaciones.com.py/
+https://tigocloudgen.desdeparaguay.net/satelitaltv/satelitaltv/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalGuapa.py@SD" tvg-name="Canal Guapa" group-title="Other broadcasters" tvg-logo="https://canalguapa.tv/guapa-isologo.png",Canal Guapa
 https://guapa-live.argosworkspace.com/guapa/index.m3u8
 #EXTINF:-1 tvg-id="CanalPro.py@SD" tvg-name="Canal Pro" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/h7qelDq.png",Canal Pro
@@ -37,11 +44,8 @@ https://rds3.desdeparaguay.net/dismartv/dismartv/playlist.m3u8
 https://copacotf.desdeparaguay.net/e40tv/e40tv_py_alta/playlist.m3u8?admin=tvaccion
 #EXTINF:-1 tvg-id="Gen.py@SD" tvg-name="Gen" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/vEMnZF4.png",Gen
 https://tv.mitvparaguay.com/hls?origin=https%3A//www.gen.com.py&referer=https%3A//gentv.desdepylabs.com/External/gentv&type=hls&url=https%3A%2F%2Fcopacogen.desdeparaguay.net%2Fgentv%2Fgentv_py_baja%2Fchunklist_w2016222336.m3u8%3Fk%3D6de8e821fe4afa30bafdeab37d3d09300b830f37e1c3a1499ce23c9220df2ba8%26exp%3D1794402945
-#EXTINF:-1 tvg-id="GOTV.py@SD" tvg-name="GO TV" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/jkvYVyz/Captura.png",GO TV
-https://rds3.desdeparaguay.net/gotv/gotv/playlist.m3u8
-#EXTINF:-1 tvg-id="HEiNow.py@SD" tvg-name="HEi Now" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/oMHiGRN.png",HEi Now
-#EXTVLCOPT:http-referrer=https://www.heinow.com.py/
-https://copacogen.desdeparaguay.net/heitv/heitv_py_alta/playlist.m3u8?admin=nacion
+#EXTINF:-1 tvg-id="InvasivaTV.py@SD" tvg-name="Invasiva TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/R9E6jEC.png",Invasiva TV
+https://tv-omega-nine.vercel.app/hls/live.m3u8
 #EXTINF:-1 tvg-id="Latele.py@SD" tvg-name="Latele" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Qcf6Qev.png",Latele
 #EXTVLCOPT:http-referrer=https://www.latele.com.py/en-vivo
 https://copacotf.desdeparaguay.net/latele/latele_py_alta/playlist.m3u8?admin=tvaccion
@@ -54,13 +58,17 @@ https://www.desde-paraguay.com/mega.m3u8
 https://copacogen.desdeparaguay.net/monumentaltv/monumentaltv_alta/playlist.m3u8?admin=tvaccion
 #EXTINF:-1 tvg-id="NandejaraNeeTV.py@SD" tvg-name="Nandejara Ne'e TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/VFxuBdL.jpg",Nandejara Ne'e TV
 https://copacogen.desdeparaguay.net/nandejaraneetv/nandejaraneetv/playlist.m3u8?admin=tvaccion
-#EXTINF:-1 tvg-id="Nanduti.py@SD" tvg-name="Nanduti" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/AsuVsLa.png",Nanduti
-https://nanduti.b-cdn.net/720p.m3u8
 #EXTINF:-1 tvg-id="NextHD.py@SD" tvg-name="Next HD" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/c2rF3SS.png",Next HD
 https://live.enhdtv.com:19360/nexthd/nexthd.m3u8
 #EXTINF:-1 tvg-id="NPY.py@SD" tvg-name="NPY" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/pUEkaiW.png",NPY
 #EXTVLCOPT:http-referrer=https://www.npy.com.py/
 https://copacogen.desdeparaguay.net/npy/npy_py_alta/playlist.m3u8?admin=tvaccion
+#EXTINF:-1 tvg-id="OasisTV.py@SD" tvg-name="Oasis TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/u9umNKp.jpeg",Oasis TV
+https://video.hostingcaaguazu.com:19360/oasistv/oasistv.m3u8
+#EXTINF:-1 tvg-id="OccidentalTV.py@SD" tvg-name="Occidental TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/8IRBA9h.png",Occidental TV
+https://video.wilohosting.com:19360/occidentaltv/occidentaltv.m3u8
+#EXTINF:-1 tvg-id="OviedoTV.py@SD" tvg-name="Oviedo TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/6OlfgSQ.png",Oviedo TV
+https://video.wilohosting.com:19360/oviedotv/oviedotv.m3u8
 #EXTINF:-1 tvg-id="ParaguayTV.py@SD" tvg-name="Paraguay TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/TWnTZ3c.png",Paraguay TV
 https://stream.paraguaytv.gov.py/memfs/bbe36fed-9b49-4d1d-adaa-4bd6d1b2e386.m3u8
 #EXTINF:-1 tvg-id="Paravision.py@SD" tvg-name="Paravision" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/yd9Dw2G.png",Paravision
@@ -74,12 +82,14 @@ https://copacoradios.desdeparaguay.net/productivatv/productivatv_baja/playlist.m
 https://tvdatta.com:3041/live/colmenarlive.m3u8
 #EXTINF:-1 tvg-id="RadioGuairaTV.py@SD" tvg-name="Radio Guaira TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/kLanG1t.jpeg",Radio Guaira TV
 https://tvdatta.com:3991/live/guairatvlive.m3u8
-#EXTINF:-1 tvg-id="RadioSanCristobal887FM.py@SD" tvg-name="Radio San Cristobal 88.7 FM" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/zaJhBdj.png",Radio San Cristobal 88.7 FM
-https://video.wilohosting.com:19360/sancristobalfm/sancristobalfm.m3u8
 #EXTINF:-1 tvg-id="RadioTVElArcadelPacto.py@SD" tvg-name="Radio TV El Arca del Pacto" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Oq0i3Rb.png",Radio TV El Arca del Pacto
 https://video.wilohosting.com:19360/radiotvelarcadelpacto/radiotvelarcadelpacto.m3u8
+#EXTINF:-1 tvg-id="RBTV.py@SD" tvg-name="RB TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/EMFAFX0.png",RB TV
+https://video.hostingcaaguazu.com:19360/rbtv/rbtv.m3u8
 #EXTINF:-1 tvg-id="RCCTV.py@SD" tvg-name="RCC TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/sd9iOIh.png",RCC TV
 https://copacoradios.desdeparaguay.net/rcctv/rcctv/playlist.m3u8?admin=nacion
+#EXTINF:-1 tvg-id="RedDigital.py@SD" tvg-name="Red Digital" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/3jj0MQP.jpg",Red Digital
+https://video.hostingcaaguazu.com:19360/reddigitalsanpedro/reddigitalsanpedro.m3u8
 #EXTINF:-1 tvg-id="RedInteriorTV.py@SD" tvg-name="Red Interior TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/z89GLCw.png",Red Interior TV
 https://video.wilohosting.com:19360/redinteriortv/redinteriortv.m3u8
 #EXTINF:-1 tvg-id="RegionalTVYaguaron.py@SD" tvg-name="Regional TV Yaguaron" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/iL5JnSy.jpeg",Regional TV Yaguaron
@@ -99,14 +109,16 @@ http://45.170.130.224:8000/play/a036/index.m3u8?hls
 https://copacotf.desdeparaguay.net/telefuturo/telefuturo_py_alta/playlist.m3u8
 #EXTINF:-1 tvg-id="Trece.py@SD" tvg-name="Trece" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/cgIv5QK.png",Trece
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/82.m3u8
-#EXTINF:-1 tvg-id="TVAire.py@SD" tvg-name="TV Aire" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/7gHFKPZ.png",TV Aire
-https://video.hostingcaaguazu.com:19360/tvairepy/tvairepy.m3u8
+#EXTINF:-1 tvg-id="Tropicalia939FM.py@SD" tvg-name="Tropicalia 93.9 FM" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/oMML5Ue.png",Tropicalia 93.9 FM
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/67.m3u8
 #EXTINF:-1 tvg-id="TVCamara.py@SD" tvg-name="TV Camara" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/8Jl0h8F.jpeg",TV Camara
 http://45.170.130.224:8000/play/a03x/index.m3u8?hls
 #EXTINF:-1 tvg-id="TVCanindeyu.py@SD" tvg-name="TV Canindeyu" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/cateqjx.jpeg",TV Canindeyu
 https://video.hostingcaaguazu.com:19360/tvcanindeyu/tvcanindeyu.m3u8
 #EXTINF:-1 tvg-id="Unicanal.py@SD" tvg-name="Unicanal" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/cgTD2TW.png",Unicanal
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/72.m3u8
+#EXTINF:-1 tvg-id="UnionTV.py@SD" tvg-name="Union TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/No9YzNC.png",Union TV
+https://tigocloud.desdeparaguay.net/800tv/800tv/playlist.m3u8
 #EXTINF:-1 tvg-id="UniRadioTV.py@SD" tvg-name="UniRadio TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Co3YrU0.png",UniRadio TV
 https://video.hostingcaaguazu.com:19360/uniradiotv/uniradiotv.m3u8
 #EXTINF:-1 tvg-id="VenusMedia.py@SD" tvg-name="Venus Media" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/XwmUbfp.png",Venus Media

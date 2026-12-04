@@ -1,10 +1,6 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="1KZNTV.za@SD" tvg-name="1KZN TV" group-title="Other broadcasters" tvg-logo="https://admango.cdn.mangomolo.com/analytics/uploads/188/6544bebaae.jpg",1KZN TV
-https://cdn.freevisiontv.co.za/sttv/smil:1kzn.stream.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="BOKTV.za@SD" tvg-name="BOKTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/mcNjuuO.png",BOKTV
 https://livestream2.bokradio.co.za/hls/Bok5c.m3u8
-#EXTINF:-1 tvg-id="CapeTownTV.za@SD" tvg-name="Cape Town TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Y8FK1Kk.png",Cape Town TV
-https://cdn.freevisiontv.co.za/sttv/smil:ctv.stream.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="FaithAfrica.za@SD" tvg-name="Faith Africa" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/yAZE7aU.png",Faith Africa
 https://faithnow-hls.secdn.net/faithnow-holland-channel/play/FaithAfrica.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="HomebaseTV.za@SD" tvg-name="Homebase TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/MaLNfJG.png",Homebase TV
@@ -21,11 +17,5 @@ https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_012/Stream/playlist.m3u
 https://sabctretalh.cdn.mangomolo.com/lehae/smil:lehae.stream.smil/master.m3u8
 #EXTINF:-1 tvg-id="SABCNews.za@SD" tvg-name="SABC News" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/liLta8j.png",SABC News
 https://sabconetanw.cdn.mangomolo.com/news/smil:news.stream.smil/master.m3u8
-#EXTINF:-1 tvg-id="SowetoTV.za@SD" tvg-name="Soweto TV" group-title="Other broadcasters" tvg-logo="https://admango.cdn.mangomolo.com/analytics/uploads/188/654228e5b5.jpg",Soweto TV
-https://cdn.freevisiontv.co.za/sttv/smil:soweto.stream.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="TshwaneTV.za@SD" tvg-name="Tshwane TV" group-title="Other broadcasters" tvg-logo="https://admango.cdn.mangomolo.com/analytics/uploads/188/654a3ec660.png",Tshwane TV
-https://cdn.freevisiontv.co.za/sttv/smil:tshwane.stream.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="TVBRICSAfrica.za@SD" tvg-name="TV BRICS Africa" group-title="Other broadcasters" tvg-logo="https://admango.cdn.mangomolo.com/analytics/uploads/188/666abcee75.jpeg",TV BRICS Africa
-https://cdn.freevisiontv.co.za/sttv/smil:brics.stream.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="WildEarth.za@SD" tvg-name="WildEarth" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Vhv5gjN.png",WildEarth
 https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8

@@ -11,21 +11,13 @@ http://caonima.898757.xyz/l/EJWtETiQxoYmyLzLzYDxJ-SRexUp92soh4BvTwLOu4WmjAI5qbtH
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 https://caonima.898757.xyz/l/x5esZkfqVtxnedIFic83IJoo2kYRt-hYUrLQgajAVjki5J9cazI-914cWU6OKuX4/index.m3u8
 #EXTINF:-1 tvg-id="Astro401.my" tvg-name="Astro Rania [Indonesian] [Subscription]" group-title="Astro" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroRania_2024.png",Astro Rania [Indonesian] [Subscription]
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 http://caonima.898757.xyz/l/oi0hDfG1h3wi4ceA2VVgo64vpu66fYXOVoMx5Hd4T24FhB2WIGKLKkFqy00UX6p3/index.m3u8
 #EXTINF:-1 tvg-id="Astro193.my" tvg-name="Astro Ria [Malay] [Subscription]" group-title="Astro" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroRia_2024.png",Astro Ria [Malay] [Subscription]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 https://caonima.898757.xyz/l/_RDQVlllAbO5Fr7dbnErXnBW8huomKGHCi3a9e4opr-bujUFzABbGvgExeDMcuqf/index.m3u8
-#EXTINF:-1 tvg-id="BernamaTV.my" tvg-name="Bernama TV" group-title="Bernama",Bernama TV
-https://cuwf8jayq1.tenbytecdn.com/live/bernama/playlist.m3u8
-#EXTINF:-1 tvg-id="BorneoTV.my" tvg-name="Borneo TV" group-title="Borneo TV",Borneo TV
-https://cuwf8jayq1.tenbytecdn.com/live/borneotv/playlist.m3u8
-#EXTINF:-1 tvg-id="TVIKIM.my" tvg-name="TV IKIM" group-title="IKIM",TV IKIM
-https://cuwf8jayq1.tenbytecdn.com/live/tvikim/playlist.m3u8
 #EXTINF:-1 tvg-id="SelangorTV.my" tvg-name="SelangorTV" group-title="Media Selangor",SelangorTV
 https://dedm91s0p00ib.cloudfront.net/smil:selangor/playlist.m3u8?id=1
-#EXTINF:-1 tvg-id="MySports.my" tvg-name="MySports" group-title="MYTV",MySports
-https://cuwf8jayq1.tenbytecdn.com/live/mysport/playlist.m3u8
 #EXTINF:-1 tvg-id="RTMApetito.my" tvg-name="Apetito" group-title="RTM",Apetito
 https://d1sq2slp9afh7o.cloudfront.net/smil:apetito/playlist.m3u8?id=24100
 #EXTINF:-1 tvg-id="RTMAura.my" tvg-name="Aura (RTM)" group-title="RTM",Aura (RTM)
@@ -48,8 +40,6 @@ https://d25tgymtnqzu8s.cloudfront.net/smil:okey/playlist.m3u8?id=3
 https://d1sq2slp9afh7o.cloudfront.net/smil:roll/playlist.m3u8?id=24095
 #EXTINF:-1 tvg-id="RTMSnap.my" tvg-name="Snap" group-title="RTM",Snap
 https://d1sq2slp9afh7o.cloudfront.net/smil:snap/playlist.m3u8?id=24099
-#EXTINF:-1 tvg-id="SukanPlus.my" tvg-name="Sukan+" group-title="RTM",Sukan+
-https://0pnspbp7iq.tenbytecdn.com/live/sukanrtm/playlist.m3u8
 #EXTINF:-1 tvg-id="TV1.my@SD" tvg-name="TV1" group-title="RTM" tvg-logo="https://i.imgur.com/wSyPmiY.png",TV1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://d25tgymtnqzu8s.cloudfront.net/smil:tv1/manifest.mpd
@@ -57,9 +47,5 @@ https://d25tgymtnqzu8s.cloudfront.net/smil:tv1/manifest.mpd
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://rtm-player.glueapi.io/
 https://d25tgymtnqzu8s.cloudfront.net/smil:tv2/playlist.m3u8?id=2
-#EXTINF:-1 tvg-id="SiaraTV.my" tvg-name="Siara TV" group-title="Siara TV",Siara TV
-https://cuwf8jayq1.tenbytecdn.com/live/siaratv/playlist.m3u8
-#EXTINF:-1 tvg-id="TVAlHijrah.my" tvg-name="TV AlHijrah" group-title="TV AlHijrah",TV AlHijrah
-https://cuwf8jayq1.tenbytecdn.com/live/tvalhijrah/playlist.m3u8
 #EXTINF:-1 tvg-id="MaahTV.my@SD" tvg-name="Maah TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/FkyueH6.png",Maah TV
 https://hls.maahtv.live/hls/stream.m3u8
