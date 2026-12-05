@@ -162,6 +162,10 @@ http://88.212.15.50/live/test_travel_channel_hd_hevc/playlist.m3u8
 http://88.212.15.50/live/test_barrandov/playlist.m3u8
 #EXTINF:-1 tvg-id="TVBrno1.cz@SD" tvg-name="TV Brno 1" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/8Xm3WSn.png",TV Brno 1
 https://stream.polar.cz/tvbrno1/tvbrno1live-1/playlist.m3u8
+#EXTINF:-1 tvg-id="TVNoe.cz@SD" tvg-name="TV Noe" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Noe-logo-2016.png/500px-Noe-logo-2016.png",TV Noe
+https://n105.quickmedia.tv/noetv/live/noetv/Ifd4_1_4/chunks_dvr_timeshift-0-7200.m3u8
+#EXTINF:-1 tvg-id="TVNoePlus.cz@SD" tvg-name="TV Noe+" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/p4FtFUl.png",TV Noe+
+https://n105.quickmedia.tv/noetvplus/live/noetvplus/Shz3_1_1/chunks_dvr_timeshift-0-7200.m3u8
 #EXTINF:-1 tvg-id="UpNetwork.cz@SD" tvg-name="Up Network" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/cwlHDjh.png",Up Network
 https://dash.antik.sk/live/test_upnetwork/playlist.m3u8
 #EXTINF:-1 tvg-id="UTV.cz@SD" tvg-name="UTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ulfeIwM.png",UTV
