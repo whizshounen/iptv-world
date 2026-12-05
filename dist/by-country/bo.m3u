@@ -3,6 +3,8 @@
 https://master.tucableip.com/ftvhd/index.m3u8
 #EXTINF:-1 tvg-id="PTV.bo@SD" tvg-name="PTV" group-title="Paceñísima de Televisión" tvg-logo="https://i.imgur.com/vPvR7dX.png",PTV
 https://tv3.bitstreaming.net/hls/ptv-bolivia.m3u8
+#EXTINF:-1 tvg-id="PAT.bo@SantaCruz" tvg-name="PAT (SantaCruz)" group-title="Red PAT" tvg-logo="https://i.imgur.com/4A7R2Jt.png",PAT (SantaCruz)
+http://186.33.57.100:8000/play/a1vm/index.m3u8
 #EXTINF:-1 tvg-id="RedUno.bo@LaPaz" tvg-name="Red Uno (LaPaz)" group-title="Red Uno",Red Uno (LaPaz)
 http://190.181.61.93:8000/play/a003/index.m3u8
 #EXTINF:-1 tvg-id="RedUno.bo@SantaCruz" tvg-name="Red Uno (SantaCruz)" group-title="Red Uno",Red Uno (SantaCruz)
@@ -21,6 +23,8 @@ https://stv2.boliviaplay.com.bo/hls/stream.m3u8
 https://master.tucableip.com/ascontenido/index.m3u8
 #EXTINF:-1 tvg-id="AsiesmiPuebloTV.bo@SD" tvg-name="Asi es mi Pueblo TV" group-title="Other broadcasters" tvg-logo="https://canales.asplurtv.com/logo_asitv.png",Asi es mi Pueblo TV
 http://190.181.61.93:8000/play/a00g/index.m3u8
+#EXTINF:-1 tvg-id="ATB.bo@LaPaz" tvg-name="ATB (LaPaz)" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4c/Logo_de_ATB_Bolivia_desde_2026..png",ATB (LaPaz)
+http://186.33.57.100:8000/play/a2sm/index.m3u8
 #EXTINF:-1 tvg-id="Audiokiss.bo@SD" tvg-name="Audiokiss" group-title="Other broadcasters" tvg-logo="https://www.audiokiss.com/audiokiss/wp-content/uploads/sites/4/2021/02/Audio_kiss800-768x405.png",Audiokiss
 https://master.tucableip.com/audiokisstv/index.m3u8
 #EXTINF:-1 tvg-id="AYNITV.bo@SD" tvg-name="AYNI TV" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/SPCkBR8/ayni-tv-bo.png",AYNI TV
@@ -51,6 +55,8 @@ https://master.tucableip.com/dmoda/index.m3u8
 https://master.tucableip.com/eldebertv/index.m3u8
 #EXTINF:-1 tvg-id="EnVivoTV.bo@SD" tvg-name="En Vivo TV" group-title="Other broadcasters" tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/d3971ef0-0005-4a40-a152-390ce681a7a7-profile_image-150x150.png",En Vivo TV
 http://190.181.61.93:8000/play/1520/index.m3u8
+#EXTINF:-1 tvg-id="EntelGolPlus.bo@SD" tvg-name="Entel Gol+" group-title="Other broadcasters" tvg-logo="https://www.entel.bo/activos/assets/images/icons/icoENTGOL.png",Entel Gol+
+http://186.33.57.100:8000/play/a2il/index.m3u8
 #EXTINF:-1 tvg-id="F10HD.bo@SD" tvg-name="F10 HD" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/OEsT0KN.png",F10 HD
 https://tv2.bitstreaming.net:3235/multi_live/play.m3u8
 #EXTINF:-1 tvg-id="FAPTV.bo@SD" tvg-name="FAP TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/jZ7g58e.png",FAP TV
@@ -66,14 +72,10 @@ https://ares.disfrutaenlared.com:1936/exitosa/exitosa/playlist.m3u8
 #EXTINF:-1 tvg-id="PalenqueTV.bo@SD" tvg-name="Palenque TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/wAIBvaO.png",Palenque TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 http://190.181.61.93:8000/play/a009/index.m3u8
-#EXTINF:-1 tvg-id="PIMEDIATV.bo@SD" tvg-name="PI MEDIA TV" group-title="Other broadcasters" tvg-logo="https://pimediatv.weebly.com/uploads/1/2/8/7/12877343/published/pigran.png",PI MEDIA TV
-https://183.giatvcdn.com/ssh101/ssh101/bolivianews/playlist.m3u8
 #EXTINF:-1 tvg-id="PlusTLT.bo@SD" tvg-name="Plus TLT" group-title="Other broadcasters" tvg-logo="https://plustlt.tv/wp-content/uploads/2026/07/cropped-PLUSTLT_LOGO-2.png",Plus TLT
 http://190.181.61.93:8000/play/a007/index.m3u8
 #EXTINF:-1 tvg-id="PoderdeDiosTV.bo@SD" tvg-name="Poder de Dios TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/jUfRz3L.png",Poder de Dios TV
 https://s3.tvdatta.com:3846/live/poderdedioslive.m3u8
-#EXTINF:-1 tvg-id="RATelevision.bo@SD" tvg-name="RA Television" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/dDg3jbh.jpeg",RA Television
-https://183.giatvcdn.com/ssh101/ssh101/ratvbol/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioCentro.bo@SD" tvg-name="Radio Centro" group-title="Other broadcasters" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/574/radio-centro-fm.e939fb1e.png",Radio Centro
 https://streamlov.alsolnet.com/grupocentrobo/live/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioClasicaTV.bo@SD" tvg-name="Radio Clasica TV" group-title="Other broadcasters" tvg-logo="https://radioclasicapotosi.com/players/nexoplayer/assets/logo.png",Radio Clasica TV
@@ -90,6 +92,8 @@ https://edge.enhdtv.com/redamerica/index.m3u8
 https://ares.disfrutaenlared.com:1936/redcctv/redcctv/playlist.m3u8
 #EXTINF:-1 tvg-id="RedTVShop.bo@SD" tvg-name="Red TV Shop" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/I7yB176.png",Red TV Shop
 https://master.tucableip.com/redtvshop/index.m3u8
+#EXTINF:-1 tvg-id="RedADvenirTV.bo@SD" tvg-name="RedADvenir TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/WGkMt2j.png",RedADvenir TV
+http://186.33.57.100:8000/play/a2q0/index.m3u8
 #EXTINF:-1 tvg-id="RedADvenirTV.bo@KSCE" tvg-name="RedADvenir TV (KSCE)" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/970zAEn.png",RedADvenir TV (KSCE)
 https://2-fss-2.streamhoster.com/pl_120/200226-1449024-1/playlist.m3u8
 #EXTINF:-1 tvg-id="RTP.bo@SD" tvg-name="RTP" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/14/Rtpbolivia2021.png",RTP
@@ -98,8 +102,6 @@ http://190.181.61.93:8000/play/a00n/index.m3u8
 https://59d39900ebfb8.streamlock.net/rytqrolive/rytqrolive/playlist.m3u8
 #EXTINF:-1 tvg-id="SigloXXITV.bo@SD" tvg-name="Siglo XXI TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/d1N2WzD.png",Siglo XXI TV
 https://edge.enhdtv.com/sigloxxi/index.m3u8
-#EXTINF:-1 tvg-id="SolTV.bo@SD" tvg-name="Sol TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/2m8PVpA.png",Sol TV
-https://edge.enhdtv.com/soltv/index.m3u8
 #EXTINF:-1 tvg-id="SPCCanal15.bo@SD" tvg-name="SPC Canal 15" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/8GzjELt.jpeg",SPC Canal 15
 https://183.giatvcdn.com/giatv/giatv-1762252013SPC/1762252013SPC/playlist.m3u8
 #EXTINF:-1 tvg-id="SucremantaTV.bo@SD" tvg-name="Sucremanta TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/noN0Yhe.png",Sucremanta TV
@@ -108,12 +110,16 @@ https://183.giatvcdn.com/ssh101/ssh101/ok2026/playlist.m3u8
 https://video01.brascast.com/juan6318/juan6318/playlist.m3u8
 #EXTINF:-1 tvg-id="TELE6.bo@SD" tvg-name="TELE 6" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/p7tt72X.png",TELE 6
 https://183.giatvcdn.com/ssh101/ssh101/tele6/playlist.m3u8
+#EXTINF:-1 tvg-id="TigoSports.bo@SD" tvg-name="Tigo Sports" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png",Tigo Sports
+http://186.33.57.100:8000/play/a27r/index.m3u8
 #EXTINF:-1 tvg-id="TLEstrella.bo@SD" tvg-name="TL Estrella" group-title="Other broadcasters",TL Estrella
 https://edge.enhdtv.com/teleestrella/index.m3u8
 #EXTINF:-1 tvg-id="TVLatina.bo@SD" tvg-name="TV Latina" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/V6wxEdh.png",TV Latina
 https://castv10.plugstreaming.com:19360/redtv/redtv.m3u8
 #EXTINF:-1 tvg-id="TVOFF.bo@SD" tvg-name="TV OFF" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/vBe1GgI.png",TV OFF
 https://edge.enhdtv.com/tvoff/index.m3u8
+#EXTINF:-1 tvg-id="TVShowOruro.bo@SD" tvg-name="TV Show Oruro" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/nnsYJCq/IMG-20210731-094609.png",TV Show Oruro
+http://tv.istbolivia.com:1935/tvshow/tvshow/playlist.m3u8
 #EXTINF:-1 tvg-id="TVUniversitaria.bo@SD" tvg-name="TV Universitaria" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/p5IqKnB.png",TV Universitaria
 http://190.181.61.93:8000/play/a006/index.m3u8
 #EXTINF:-1 tvg-id="TVUSucre.bo@SD" tvg-name="TVU Sucre" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/7c0b4Y4.png",TVU Sucre
@@ -126,6 +132,8 @@ http://190.181.61.93:8000/play/1913/index.m3u8
 http://190.181.61.93:8000/play/1910/index.m3u8
 #EXTINF:-1 tvg-id="Unitel.bo@SantaCruz" tvg-name="Unitel (SantaCruz)" group-title="Other broadcasters" tvg-logo="https://integraciones.unitel.bo/v25/resources/unitel/images/png/logo-unitel-2026.png",Unitel (SantaCruz)
 http://190.181.61.93:8000/play/1909/index.m3u8
+#EXTINF:-1 tvg-id="Unitel.bo@Tarija" tvg-name="Unitel (Tarija)" group-title="Other broadcasters" tvg-logo="https://integraciones.unitel.bo/v25/resources/unitel/images/png/logo-unitel-2026.png",Unitel (Tarija)
+https://edge.enhdtv.com/global/index.m3u8
 #EXTINF:-1 tvg-id="UnivalleTelevision.bo@SD" tvg-name="Univalle Television" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/qgrWDIs.png",Univalle Television
 https://master.tucableip.com/univalletv/playlist.m3u8
 #EXTINF:-1 tvg-id="UPEATV.bo@SD" tvg-name="UPEA TV" group-title="Other broadcasters" tvg-logo="https://tvadmin.upea.bo/storage/imagenes_institucion/imagen_institucion_66cd025754fcb.png",UPEA TV

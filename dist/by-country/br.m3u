@@ -15,6 +15,8 @@ http://181.78.197.59:8000/play/a07n/index.m3u8
 http://186.219.52.187/cnt/index.m3u8
 #EXTINF:-1 tvg-id="CanalFDR.br@SD" tvg-name="Canal FDR" group-title="Rede Futura" tvg-logo="https://i.imgur.com/7SE4CkE.png",Canal FDR
 https://v-us-01.wisestream.io/memfs/e4ade538-7924-4359-81ef-b9d4dd229e91.m3u8
+#EXTINF:-1 tvg-id="RedeImpactoGospelTV.br@HD" tvg-name="Rede Impacto Gospel TV" group-title="Rede Impacto Gospel" tvg-logo="https://redeimpactogospel.com/assets/logo-512.png",Rede Impacto Gospel TV
+https://radiosnet.site/hls/redeimpactogospeltv/redeimpactogospeltv.m3u8
 #EXTINF:-1 tvg-id="TVSimCachoeiro.br@SD" tvg-name="TV Sim Cachoeiro" group-title="Rede SIM" tvg-logo="https://i.imgur.com/t5oUK3C.png",TV Sim Cachoeiro
 https://5cf4a2c2512a2.streamlock.net/8104/8104/playlist.m3u8
 #EXTINF:-1 tvg-id="TVSimSaoMateus.br@SD" tvg-name="TV Sim Sao Mateus" group-title="Rede SIM" tvg-logo="https://i.imgur.com/t5oUK3C.png",TV Sim Sao Mateus
@@ -48,11 +50,15 @@ https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
 https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8
 #EXTINF:-1 tvg-id="AratuOn.br@SD" tvg-name="Aratu On" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Ht4jCab.png",Aratu On
 https://cdn.live.br1.jmvstream.com/w/LVW-9359/LVW9359_XSyReL0QVf/playlist.m3u8
+#EXTINF:-1 tvg-id="Arte1.br@SD" tvg-name="Arte 1" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Ivnk7A6.png",Arte 1
+http://170.83.16.50/ARTE_1/index.m3u8
 #EXTINF:-1 tvg-id="AWTV.br@HD" tvg-name="AWTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/2tdMyef.png",AWTV
 #EXTVLCOPT:http-referrer=https://awtv.com.br
 https://awtv.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="AXN.br@SD" tvg-name="AXN" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png",AXN
 http://170.83.16.50/AXN/index.m3u8
+#EXTINF:-1 tvg-id="BandSports.br@SD" tvg-name="Band Sports" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/EuPvzJe.png",Band Sports
+http://170.83.16.50/BAND_SPORTS/index.m3u8
 #EXTINF:-1 tvg-id="BandNews.br@SD" tvg-name="BandNews" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/0jVZBFp/u8ya-iw-R-400x400.jpg",BandNews
 http://170.83.16.50/BAND_NEWS/index.m3u8
 #EXTINF:-1 tvg-id="BemMaisTV.br@HD" tvg-name="Bem Mais TV" group-title="Other broadcasters" tvg-logo="https://bemmaistv.com.br/wp-content/uploads/2025/08/0LASAmOtt4-150x150.jpg",Bem Mais TV
@@ -141,6 +147,8 @@ https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8
 https://video01.brascast.com/d92ebb4f/d92ebb4f/playlist.m3u8
 #EXTINF:-1 tvg-id="JovemPanNews.br@SD" tvg-name="Jovem Pan News" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Jovem_Pan_logo_2018.svg/960px-Jovem_Pan_logo_2018.svg.png",Jovem Pan News
 http://186.219.52.187/jp_news/index.m3u8
+#EXTINF:-1 tvg-id="KpopTVPlay.br@SD" tvg-name="KpopTV Play" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Tf0vweF.png",KpopTV Play
+https://live.kpoptv.top/cdn/index.m3u8
 #EXTINF:-1 tvg-id="Lke.br@SD" tvg-name="L!ke" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/chHsCzB.png",L!ke
 https://cnl-cl.otteravision.com/cnl/cl_h265/cl_h265.m3u8
 #EXTINF:-1 tvg-id="LamoreRockShowWebTV.br@SD" tvg-name="Lamore Rock Show WebTV" group-title="Other broadcasters" tvg-logo="https://www.lamorerockshowwebtv.com.br/wp-content/uploads/2024/11/logo_rockshow.avif",Lamore Rock Show WebTV
@@ -274,7 +282,7 @@ http://tvgrandenatalhd.duckdns.org:8080/hls/live.m3u8
 #EXTINF:-1 tvg-id="TVGuara.br@SD" tvg-name="TV Guara" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/8PErNBT.png",TV Guara
 https://video02.logicahost.com.br/tvguara23/tvguara23/playlist.m3u8
 #EXTINF:-1 tvg-id="TVGuarapari.br@SD" tvg-name="TV Guarapari" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/eDNzwK0.png",TV Guarapari
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://tvguarapari.com/
 https://video.welltecnologia.com.br/tvguarapari/tvguarapari/playlist.m3u8
 #EXTINF:-1 tvg-id="TVJustica.br@SD" tvg-name="TV Justica" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/rOQKiMO.png",TV Justica

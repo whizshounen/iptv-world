@@ -71,6 +71,8 @@ http://213.91.179.28:8000/play/a045
 #EXTINF:-1 tvg-id="DiemaFamily.bg@SD" tvg-name="Diema Family" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/SgNVY4d.png",Diema Family
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://213.91.179.28:8000/play/a047
+#EXTINF:-1 tvg-id="DiemaSport.bg@SD" tvg-name="Diema Sport" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/NFsWTVp.png",Diema Sport
+https://cdn.bulgariatv.workers.dev/diemasport.m3u8
 #EXTINF:-1 tvg-id="DSTV.bg@SD" tvg-name="DSTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/YMgzzkf.png",DSTV
 http://46.249.95.140:8081/hls/data.m3u8
 #EXTINF:-1 tvg-id="EKids.bg@SD" tvg-name="EKids" group-title="Other broadcasters",EKids
@@ -97,6 +99,8 @@ https://streamer1.streamhost.org/salive/GMIlcbgM/playlist.m3u8
 https://cdn-eu-west-prod-ingest-infra-dacast-com.akamaized.net/df7ffb5d-c132-47c2-9bf4-3adaa96fdf5a/index.m3u8
 #EXTINF:-1 tvg-id="MagicTV.bg@SD" tvg-name="Magic TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/n7bcrrp.png",Magic TV
 https://bss1.neterra.tv/magictv/magictv.m3u8
+#EXTINF:-1 tvg-id="MaxOne.bg@SD" tvg-name="Max One" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/74/Logo_of_MAXOne.png",Max One
+http://92.247.25.42:11175/
 #EXTINF:-1 tvg-id="MaxSport1.bg@SD" tvg-name="Max Sport 1" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/0ohnpql.png",Max Sport 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36x
 http://213.91.179.28:8000/play/a0as

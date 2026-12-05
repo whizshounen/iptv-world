@@ -24,8 +24,6 @@ https://vod.ikbc.co.kr/KBCTV/tv/playlist.m3u8
 https://stream.ubc.co.kr/hls/ubctvstream/index.m3u8
 #EXTINF:-1 tvg-id="HLDQDTV.kr@SD" tvg-name="HLDQ-DTV" group-title="SBS" tvg-logo="https://i.imgur.com/byss0Ld.png",HLDQ-DTV
 http://61.85.197.53:1935/jtv_live/myStream/playlist.m3u8
-#EXTINF:-1 tvg-id="HLDRDTV.kr@SD" tvg-name="HLDR-DTV" group-title="SBS" tvg-logo="https://i.imgur.com/zVunmpQ.png",HLDR-DTV
-http://1.222.207.80:1935/live/cjbtv/playlist.m3u8
 #EXTINF:-1 tvg-id="HLKJDTV.kr@SD" tvg-name="HLKJ-DTV" group-title="SBS" tvg-logo="https://i.imgur.com/iAz0Psw.png",HLKJ-DTV
 http://123.140.197.22/stream/1/play.m3u8
 #EXTINF:-1 tvg-id="ABN.kr@SD" tvg-name="ABN" group-title="Other broadcasters" tvg-logo="https://www.abn.co.kr/resources/images/logo.png",ABN
@@ -72,8 +70,6 @@ https://mgugaklive.nowcdn.co.kr/gugakvideo/gugakvideo.stream/playlist.m3u8
 http://mediaworks.dema.mil.kr:1935/live_edge/cudo.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="HomeShopping.kr@SD" tvg-name="Home & Shopping" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/IcexRXG.png",Home & Shopping
 https://s28.qtcdn.co.kr/media/liveM3U8/idx/518045142/enc/1860408350/playlist.m3u8
-#EXTINF:-1 tvg-id="HyundaiHomeShopping.kr@SD" tvg-name="Hyundai Home Shopping" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/NJpECmq.png",Hyundai Home Shopping
-https://livejj.hyundaihmall.com:8443/live/ngrp:hmall.stream_pc/playlist.m3u8
 #EXTINF:-1 tvg-id="HyundaiHomeShoppingPlusShop.kr@SD" tvg-name="Hyundai Home Shopping + Shop" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/DoNOuZE.png",Hyundai Home Shopping + Shop
 https://dtvstreaming.hyundaihmall.com/newcjp3/_definst_/newcjpstream.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="KCTV.kr@SD" tvg-name="KCTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/IHkZpaI.png",KCTV
