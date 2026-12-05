@@ -3,21 +3,9 @@
 https://live-stream.dvb.no/hls/stream_src/index.m3u8
 #EXTINF:-1 tvg-id="FortuneTV.mm@SD" tvg-name="Fortune TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/MM5evnD.png",Fortune TV
 http://103.215.194.93:8282/hls/fortunetv/vmix.m3u8
-#EXTINF:-1 tvg-id="HluttawSD.mm@SD" tvg-name="Hluttaw S & D" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Gffq8ks.png",Hluttaw S & D
+#EXTINF:-1 tvg-id="MRTVNews.mm@SD" tvg-name="MRTV News" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/5eK8Bc4.png",MRTV News
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
-https://mrtvott.com/cache/MRTV-HLUTTAW/master.m3u8
-#EXTINF:-1 tvg-id="MRTV.mm@SD" tvg-name="MRTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/uyv7oJH.png",MRTV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
-https://mrtvott.com/cache/MRTV-HD/master.m3u8
-#EXTINF:-1 tvg-id="MRTVEntertainment.mm@SD" tvg-name="MRTV Entertainment" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/c9q6oT0.png",MRTV Entertainment
-https://mrtvott.com/cache/MRTV-Ent-HD/master.m3u8
-#EXTINF:-1 tvg-id="MRTVFarmer.mm@SD" tvg-name="MRTV Farmer" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/f4PWvrW.jpg",MRTV Farmer
-https://mrtvott.com/cache/MRTV-FARMER/master.m3u8
-#EXTINF:-1 tvg-id="MRTVNRC.mm@SD" tvg-name="MRTV NRC" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/5aLFslk.jpg",MRTV NRC
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
-https://mrtvott.com/cache/MRTV-NRC-HD/master.m3u8
-#EXTINF:-1 tvg-id="MRTVSports.mm@SD" tvg-name="MRTV Sports" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/cFTR4kC.png",MRTV Sports
-https://mrtvott.com/cache/MRTV-SPORT/master.m3u8
+https://mrtvott.com/cache/MRTV-NEWS-HD/master.m3u8
 #EXTINF:-1 tvg-id="MWD.mm@SD" tvg-name="MWD" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/zyTQG9F.png",MWD
 http://203.81.84.130/hls/mwd/index.m3u8
 #EXTINF:-1 tvg-id="MWDDocumentary.mm@SD" tvg-name="MWD Documentary" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/4XV7cjU.png",MWD Documentary
@@ -26,5 +14,3 @@ http://203.81.84.130/hls/mwd_document/index.m3u8
 http://203.81.84.130/hls/mwd_movie/index.m3u8
 #EXTINF:-1 tvg-id="MWDVariety.mm@SD" tvg-name="MWD Variety" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/wb3Ku8X.png",MWD Variety
 http://203.81.84.130/hls/mwd_variety/index.m3u8
-#EXTINF:-1 tvg-id="MyanmarInternationalTV.mm@SD" tvg-name="Myanmar International TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ClmWqE5.png",Myanmar International TV
-https://mrtvott.com/cache/MITV/master.m3u8

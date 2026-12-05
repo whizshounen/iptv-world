@@ -1,16 +1,11 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="TV3.gh@SD" tvg-name="TV3" group-title="TV3" tvg-logo="https://i.imgur.com/8t967Hq.png",TV3
 https://cdn.adesaplus.com/TV3/index.m3u8
-#EXTINF:-1 tvg-id="AmenuveveTV.gh@SD" tvg-name="Amenuveve TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/dnnwFvd.png",Amenuveve TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
-https://sankofasoftcloudstream.site/live/amenuvevetv/index.m3u8
 #EXTINF:-1 tvg-id="APTV.gh@SD" tvg-name="AP TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Oky18bX.png",AP TV
 https://59nyqg8elwap-hls-live.5centscdn.com/APTV/85c20905211659d143febd7c32592ee0.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="GTV.gh@SD" tvg-name="GTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/5cFLWKO.png",GTV
 #EXTVLCOPT:http-referrer=https://liveghanatv.com/
 https://g2qd3exjy7an-hls-live.5centscdn.com/gtvghana/ghanaweb.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="LixdofTV.gh@SD" tvg-name="Lixdof TV" group-title="Other broadcasters" tvg-logo="https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Lixdof%20TV.jpeg",Lixdof TV
-https://2nbyjq47d53k-hls-live.5centscdn.com/Lixdofmultimedia/f55247a8bae691deb0ae56982af2d6bf.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="PentTV.gh@SD" tvg-name="Pent TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Jw6d3dR.png",Pent TV
 https://playlist.dacast.com/live/a72117af-d78e-7ffe-7c12-1af6cd4a8483-live-42172a86-494b-a866-498f-dbaff4b5e3c0/master.m3u8
 #EXTINF:-1 tvg-id="ResurrectionTV.gh@SD" tvg-name="Resurrection TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/IncyJW8.png",Resurrection TV
