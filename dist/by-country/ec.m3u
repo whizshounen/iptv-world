@@ -3,6 +3,8 @@
 https://tvdatta.com:3578/live/antenaunolive.m3u8
 #EXTINF:-1 tvg-id="MakroDigitalTelevision.ec@SD" tvg-name="MakroDigital Television" group-title="MakroDigital Television" tvg-logo="https://makrodigitaltelevision.com/logo.jpg",MakroDigital Television
 http://205.235.6.29:8000/play/a0wp/index.m3u8
+#EXTINF:-1 tvg-id="AmericaEstereoGuayaquil.ec@SD" tvg-name="America Estereo Guayaquil" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/gUqKymM.png",America Estereo Guayaquil
+https://video.makrodigital.com/americaestereoguayaquil/americaestereoguayaquil/playlist.m3u8
 #EXTINF:-1 tvg-id="AmericaEstereoIbarra.ec@SD" tvg-name="America Estereo Ibarra" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/gUqKymM.png",America Estereo Ibarra
 https://video.makrodigital.com/americaestereoibarra/americaestereoibarra/playlist.m3u8
 #EXTINF:-1 tvg-id="AmericaEstereoQuito.ec@SD" tvg-name="America Estereo Quito" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/gUqKymM.png",America Estereo Quito
@@ -67,10 +69,6 @@ https://live.tvcontrolcp.com:1936/puruwatv/puruwatv/playlist.m3u8
 https://cloudvideo.servers10.com:8081/8154/index.m3u8
 #EXTINF:-1 tvg-id="RadioCuencaEstereo.ec@SD" tvg-name="Radio Cuenca Estereo" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/qZzSOeU.png",Radio Cuenca Estereo
 https://eu1.servers10.com:8081/8074/index.m3u8
-#EXTINF:-1 tvg-id="RadioMonumentalTV.ec@SD" tvg-name="Radio Monumental TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/a97MaV2.png",Radio Monumental TV
-https://cloud37.ecuatel.com/monumentaltv/live/manifest.m3u8
-#EXTINF:-1 tvg-id="RedTVEVentanas.ec@SD" tvg-name="Red TVE Ventanas" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Pzf2ZAW.png",Red TVE Ventanas
-https://s2.tvdatta.com:3825/live/redtvelive.m3u8
 #EXTINF:-1 tvg-id="RTRTV.ec@SD" tvg-name="RTRTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/dvP2yqB.png",RTRTV
 https://tv3ecuador.site/hls/stream/index.m3u8
 #EXTINF:-1 tvg-id="RTS.ec@SD" tvg-name="RTS" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/PML8cJA.png",RTS

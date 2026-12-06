@@ -35,7 +35,6 @@ http://212.200.230.50:1935/RTV/rtv1/playlist.m3u8
 #EXTINF:-1 tvg-id="RTV2.rs@SD" tvg-name="RTV 2" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/skpr66t.png",RTV 2
 http://212.200.230.50:1935/RTV/rtv2/playlist.m3u8
 #EXTINF:-1 tvg-id="RTVNoviPazar.rs@SD" tvg-name="RTV Novi Pazar" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/NpyRVyC.png",RTV Novi Pazar
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://tv.rtvnp.rs/stream.m3u8
 #EXTINF:-1 tvg-id="SandzakTV.rs@SD" tvg-name="Sandzak TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/lm9Fgsp.png",Sandzak TV
 https://streaming.iptv.nextfiber.rs/nxt004/master.m3u8
@@ -59,6 +58,7 @@ https://live.jefimija.eu/hls/stream.m3u8
 #EXTINF:-1 tvg-id="TVKragujevac.rs@SD" tvg-name="TV Kragujevac" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/j0UMFNs.png",TV Kragujevac
 https://edge-rs-03.maksnet.tv/rtvkg/uzivo/playlist.m3u8
 #EXTINF:-1 tvg-id="TVPanon.rs@SD" tvg-name="TV Panon" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/9ZKA4Gx.png",TV Panon
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://stream2.nmih.hu:4102/live.m3u8
 #EXTINF:-1 tvg-id="TVPiKanal.rs@SD" tvg-name="TV Pi Kanal" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/8ugnFa3.png",TV Pi Kanal
 https://stream.pikanal.rs/pikanal/pgm.m3u8

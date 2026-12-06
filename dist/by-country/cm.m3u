@@ -22,3 +22,5 @@ http://connectiktv.ddns.net:5000/mytvchannel/@mytvchannel/playlist.m3u8
 http://connectiktv.ddns.net:5000/playtv/@playtv/playlist.m3u8
 #EXTINF:-1 tvg-id="PLEXTV.cm@SD" tvg-name="PLEX TV" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/H4VktvG/Plex-TV-237.jpg",PLEX TV
 http://connectiktv.ddns.net:5000/plextv/@plextv/playlist.m3u8
+#EXTINF:-1 tvg-id="TR24Television.cm@SD" tvg-name="TR24 Television" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/fQrBY1M/tr24-telepack.jpg",TR24 Television
+https://stream.it-innov.com/tr24/index.m3u8
