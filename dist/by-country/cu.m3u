@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="CanalCaribe.cu@SD" tvg-name="Canal Caribe" group-title="ICRT" tvg-logo="https://i.imgur.com/CV5Rz35.png",Canal Caribe
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://teveo.cu/
-https://cdn.teveo.cu/live/video/A36pWmuWvZBQskuZ/ngrp:CKZ3s6Wuv4gDjndG.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="CubavisionInternacional.cu@SD" tvg-name="Cubavision Internacional" group-title="ICRT" tvg-logo="https://i.imgur.com/0ZHm9f6.png",Cubavision Internacional
 http://90.183.52.46:4000/play/a04a/index.m3u8
 #EXTINF:-1 tvg-id="PrensaLatinaTV.cu@SD" tvg-name="Prensa Latina TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/jbm2S9O.jpg",Prensa Latina TV
