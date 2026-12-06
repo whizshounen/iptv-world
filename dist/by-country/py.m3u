@@ -5,12 +5,8 @@ http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/13.m3u8
 https://a24-live.argosworkspace.com/a24/index.m3u8
 #EXTINF:-1 tvg-id="ABCTVParaguay.py@SD" tvg-name="ABC-TV Paraguay" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/OqfBMGy.png",ABC-TV Paraguay
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/7.m3u8
-#EXTINF:-1 tvg-id="AGRFMTV.py@SD" tvg-name="AGR FM TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/tg6EjTU.png",AGR FM TV
-https://tigocloud.desdeparaguay.net/agrtv/agrtv/playlist.m3u8
 #EXTINF:-1 tvg-id="AlcanceFMPLAYTV.py@SD" tvg-name="Alcance FM PLAY TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ymcWecA.png",Alcance FM PLAY TV
 https://video.wilohosting.com:19360/alcancefmtv/alcancefmtv.m3u8
-#EXTINF:-1 tvg-id="AltMediaTV.py@SD" tvg-name="Alt Media TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/YkOgWMc.png",Alt Media TV
-https://video.hostingcaaguazu.com:19360/altmedia/altmedia.m3u8
 #EXTINF:-1 tvg-id="AmericaParaguay.py@SD" tvg-name="America Paraguay" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/0COKxet.png",America Paraguay
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/83.m3u8
 #EXTINF:-1 tvg-id="BrunoMasiTV.py@SD" tvg-name="Bruno Masi TV" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/QFmyjZN/unnamed-1.png",Bruno Masi TV
@@ -66,6 +62,8 @@ https://live.enhdtv.com:19360/nexthd/nexthd.m3u8
 #EXTINF:-1 tvg-id="NPY.py@SD" tvg-name="NPY" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/pUEkaiW.png",NPY
 #EXTVLCOPT:http-referrer=https://www.npy.com.py/
 https://copacogen.desdeparaguay.net/npy/npy_py_alta/playlist.m3u8?admin=tvaccion
+#EXTINF:-1 tvg-id="OasisTV.py@SD" tvg-name="Oasis TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/u9umNKp.jpeg",Oasis TV
+https://video.hostingcaaguazu.com:19360/oasistv/oasistv.m3u8
 #EXTINF:-1 tvg-id="OccidentalTV.py@SD" tvg-name="Occidental TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/8IRBA9h.png",Occidental TV
 https://video.wilohosting.com:19360/occidentaltv/occidentaltv.m3u8
 #EXTINF:-1 tvg-id="ParaguayTV.py@SD" tvg-name="Paraguay TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/TWnTZ3c.png",Paraguay TV
@@ -112,6 +110,8 @@ http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/67.m3u8
 https://video.hostingcaaguazu.com:19360/tvairepy/tvairepy.m3u8
 #EXTINF:-1 tvg-id="TVCamara.py@SD" tvg-name="TV Camara" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/8Jl0h8F.jpeg",TV Camara
 http://45.170.130.224:8000/play/a03x/index.m3u8?hls
+#EXTINF:-1 tvg-id="TVCanindeyu.py@SD" tvg-name="TV Canindeyu" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/cateqjx.jpeg",TV Canindeyu
+https://video.hostingcaaguazu.com:19360/tvcanindeyu/tvcanindeyu.m3u8
 #EXTINF:-1 tvg-id="Unicanal.py@SD" tvg-name="Unicanal" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/cgTD2TW.png",Unicanal
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/72.m3u8
 #EXTINF:-1 tvg-id="UnionTV.py@SD" tvg-name="Union TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/No9YzNC.png",Union TV
