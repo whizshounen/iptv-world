@@ -72,6 +72,8 @@ https://freya.mivideo.pro/centraltv/video.m3u8
 https://v2.tustreaming.cl/chilechannel/index.m3u8
 #EXTINF:-1 tvg-id="ChileVision.cl@SD" tvg-name="ChileVision" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/PRijvR0.png",ChileVision
 http://181.78.88.113:9800/play/a05h/index.m3u8
+#EXTINF:-1 tvg-id="ChiloeRed25.cl@SD" tvg-name="Chiloe Red 25" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/3tqrImm.png",Chiloe Red 25
+https://v2.tustreaming.cl/chiloered/index.m3u8
 #EXTINF:-1 tvg-id="ChinaChannel.cl@SD" tvg-name="China Channel" group-title="Other broadcasters" tvg-logo="https://cdn.m3u.cl/logo/1769_China_Channel.png",China Channel
 https://v2.tustreaming.cl/chinachannel/index.m3u8
 #EXTINF:-1 tvg-id="ChocolateFM.cl@SD" tvg-name="Chocolate FM" group-title="Other broadcasters" tvg-logo="https://cdn.m3u.cl/logo/382_ChocolateFM.png",Chocolate FM
@@ -147,6 +149,7 @@ https://oracle.streaminghd.cl/8126/8126/playlist.m3u8
 #EXTINF:-1 tvg-id="LaMelinkanaTV.cl@SD" tvg-name="La Melinkana TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/I0nzI1y.png",La Melinkana TV
 https://v1.tustreaming.cl/melinkana/index.m3u8
 #EXTINF:-1 tvg-id="LaMetroTV.cl@SD" tvg-name="La Metro TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/0aoI5Zd.jpeg",La Metro TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://jireh-8-hls-video-us-isp.dps.live/hls-video/931b584451fa6dd1313ee66efbfd5802e3f3bcea/metropolitanatv/metropolitanatv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="LaNuestra.cl@SD" tvg-name="La Nuestra" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/WExojSG.png",La Nuestra
 https://redirector.rudo.video/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/ln/ln.smil/playlist.m3u8
@@ -213,6 +216,8 @@ https://v2.tustreaming.cl/radioancoatv/index.m3u8
 https://v2.tustreaming.cl/armoniamovil/index.m3u8
 #EXTINF:-1 tvg-id="RadioBohemiaTV.cl@SD" tvg-name="Radio Bohemia TV" group-title="Other broadcasters" tvg-logo="https://cdn.m3u.cl/logo/1776_Radio_Bohemia_TV.png",Radio Bohemia TV
 https://portalstream.cl:8080/bohemia1.m3u8
+#EXTINF:-1 tvg-id="RadioChiloe.cl@SD" tvg-name="Radio Chiloe" group-title="Other broadcasters" tvg-logo="https://cdn.m3u.cl/logo/409_Radio_Chiloe.png",Radio Chiloe
+https://videostream.chileservidores.com:8081/chiloe1/index.m3u8
 #EXTINF:-1 tvg-id="RadioContemporaneaCoihueco.cl@SD" tvg-name="Radio Contemporanea Coihueco" group-title="Other broadcasters" tvg-logo="https://cdn.m3u.cl/logo/1493_Radio_Contemporanea_Coihueco.png",Radio Contemporanea Coihueco
 https://tv.arkeo.cl:19360/8046/8046.m3u8
 #EXTINF:-1 tvg-id="RadioDuna.cl@SD" tvg-name="Radio Duna" group-title="Other broadcasters" tvg-logo="https://cdn.m3u.cl/logo/427_Radio_Duna.png",Radio Duna
@@ -269,8 +274,6 @@ https://pantera1-100gb-cl-movistar.dps.live/smtv/smtv.smil/playlist.m3u8
 https://tvcosta.gleeze.com/memfs/4d48db09-0b1e-4803-8da7-22be388bdd7e.m3u8
 #EXTINF:-1 tvg-id="Sextavision.cl@SD" tvg-name="Sextavision" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/mwUZBU9.png",Sextavision
 https://5ff3d9babae13.streamlock.net/fzkqsdfray/fzkqsdfray/playlist.m3u8
-#EXTINF:-1 tvg-id="SoloBailalo.cl@SD" tvg-name="Solo Bailalo" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/SImJE7c.png",Solo Bailalo
-https://5ff3d9babae13.streamlock.net/8000/8000/playlist.m3u8
 #EXTINF:-1 tvg-id="SoloTV.cl@HD" tvg-name="Solo TV" group-title="Other broadcasters" tvg-logo="https://stream.making.cl/logo-solotv.png",Solo TV
 https://sproxy.solotv.cl/hls/live/fhd.m3u8
 #EXTINF:-1 tvg-id="StarChannel.cl@SD" tvg-name="Star Channel" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png",Star Channel
@@ -295,16 +298,18 @@ https://v4.tustreaming.cl/tendenciastv/index.m3u8
 https://v2.tustreaming.cl/tevex/index.m3u8
 #EXTINF:-1 tvg-id="ThemaTelevision.cl@SD" tvg-name="Thema Television" group-title="Other broadcasters" tvg-logo="https://www.thematelevision.cl/wp-content/uploads/2019/08/fffffffff.png",Thema Television
 https://unlimited1-us.dps.live/thema/thema.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TNE.cl@SD" tvg-name="TNE" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/8QbvXva.png",TNE
+https://v2.tustreaming.cl/tnetv/index.m3u8
 #EXTINF:-1 tvg-id="TNTSportsPremium.cl@ArgentinaHD" tvg-name="TNT Sports Premium (ArgentinaHD)" group-title="Other broadcasters",TNT Sports Premium (ArgentinaHD)
 http://181.78.79.131:8000/play/a0q9
 #EXTINF:-1 tvg-id="TurfMovil.cl@SD" tvg-name="Turf Movil" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/TwIe4lK.png",Turf Movil
 https://tvturf4.janus.cl/playlist/stream.m3u8?d=w&id=
 #EXTINF:-1 tvg-id="TurismoTravelTV.cl@SD" tvg-name="Turismo Travel TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/4ixl8Px.png",Turismo Travel TV
 https://stmv3.voxtvhd.com.br/turismotraveltv/turismotraveltv/playlist.m3u8
+#EXTINF:-1 tvg-id="Turno.cl@SD" tvg-name="Turno" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/XuSeHBt.png",Turno
+https://redirector.dps.live/hls/turno/playlist.m3u8
 #EXTINF:-1 tvg-id="TV5Linares.cl@SD" tvg-name="TV5 Linares" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/PNKlJBj.png",TV5 Linares
 https://v1.tustreaming.cl/tv5linares/index.m3u8
-#EXTINF:-1 tvg-id="TVChile.cl@SD" tvg-name="TV Chile" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/oYFto0V.png",TV Chile
-https://cdnbarinas.tvzamora.com/tvchile/index.m3u8
 #EXTINF:-1 tvg-id="TVSenado.cl@SD" tvg-name="TV Senado" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/CNUZ6ig.png",TV Senado
 https://janus-tv-ply.senado.cl/playlist/playlist.m3u8
 #EXTINF:-1 tvg-id="TVUCT.cl@SD" tvg-name="TV UCT" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/tpI0WQH.png",TV UCT

@@ -88,6 +88,8 @@ https://stmvideo3.livecastv.com/canal4vd/canal4vd/playlist.m3u8
 https://stmv4.voxtvhd.com.br/canal5pueblo/canal5pueblo/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal5SantaFe.ar@SD" tvg-name="Canal 5 Santa Fe" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/WX0esjQ.png",Canal 5 Santa Fe
 https://stream.arcast.com.ar/c5sf/c5sf/playlist.m3u8
+#EXTINF:-1 tvg-id="Canal5TVChepes.ar@SD" tvg-name="Canal 5 TV Chepes" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/AzEqroq.png",Canal 5 TV Chepes
+https://videostream.shockmedia.com.ar:19360/canal5alfatvchepes/canal5alfatvchepes.m3u8
 #EXTINF:-1 tvg-id="Canal6Posadas.ar@SD" tvg-name="Canal 6 Posadas" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/OamBiS5.png",Canal 6 Posadas
 https://iptv.ixfo.com.ar:30443/live/c6digital/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal7Jujuy.ar@SD" tvg-name="Canal 7 Jujuy" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/K0jk8p4.png",Canal 7 Jujuy
@@ -137,6 +139,8 @@ https://vivo.solumedia.com:19360/cardinal/cardinal.m3u8
 https://stream.arcast.net:4443/canal21/ngrp:canal21_all/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalProvincial.ar@SD" tvg-name="Canal Provincial" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/bXHHtcb.png",Canal Provincial
 https://streaming.telered.com.ar/provincial/streaming/mystream.m3u8
+#EXTINF:-1 tvg-id="CanalPulpoTV.ar@SD" tvg-name="Canal Pulpo TV" group-title="Other broadcasters" tvg-logo="https://new.opencaster.com/uploads/logos/logo_306_1756336707.png",Canal Pulpo TV
+https://vs20.live.opencaster.com/canalpulpotv_bdeee6e2/index.m3u8
 #EXTINF:-1 tvg-id="CanalSantaMaria.ar@SD" tvg-name="Canal Santa Maria" group-title="Other broadcasters" tvg-logo="https://www.canalsantamaria.com.ar/images/santamaria_logo.jpg",Canal Santa Maria
 https://streaming.telered.com.ar/santa-maria/streaming/mystream.m3u8
 #EXTINF:-1 tvg-id="CanalShowsport.ar@SD" tvg-name="Canal Showsport" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/0L9tW3Z.png",Canal Showsport
@@ -182,7 +186,7 @@ http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/23.m3u8
 #EXTINF:-1 tvg-id="EuropaEuropa.ar@SD" tvg-name="Europa Europa" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/w5SOfyJ.png",Europa Europa
 http://138.121.15.230:9002/EUROPA-EUROPA/index.m3u8
 #EXTINF:-1 tvg-id="FilmArts.ar@Panregional" tvg-name="Film & Arts (Panregional)" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ukdmEKD.png",Film & Arts (Panregional)
-https://cdnbarinas.tvzamora.com/filmyarts/index.m3u8
+http://200.115.120.1:8000/play/ca131/index.m3u8
 #EXTINF:-1 tvg-id="FolcloreandoTV.ar@SD" tvg-name="Folcloreando TV" group-title="Other broadcasters" tvg-logo="https://folcloreando.com/wp-content/uploads/elementor/thumbs/logo-qvcz16ulfxe7qqvftihvlcoku8l2hux59qcndiy3qo.png",Folcloreando TV
 https://stmvideo6.livecastv.com/radioactivasanjuan/radioactivasanjuan/playlist.m3u8
 #EXTINF:-1 tvg-id="GarageTVLatinAmerica.ar@SD" tvg-name="Garage TV Latin America" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/FqFxog1.png",Garage TV Latin America
@@ -226,10 +230,14 @@ https://live2.tensila.com/1-1-1.power-tv/hls/master.m3u8
 https://cdn.40mediagroup.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 tvg-id="QuanticaTV.ar@SD" tvg-name="Quantica TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/6f8EYC2.jpeg",Quantica TV
 https://videostream.shockmedia.com.ar:19360/quanticatv/quanticatv.m3u8
+#EXTINF:-1 tvg-id="RadioConexionWebTV.ar@SD" tvg-name="Radio Conexion Web TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/pXS38zo.png",Radio Conexion Web TV
+https://tuvideoonline.com.ar:3391/live/radioconexionlive.m3u8
 #EXTINF:-1 tvg-id="RadioRealpolitik.ar@SD" tvg-name="Radio Realpolitik" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/L9KCdTX.png",Radio Realpolitik
 https://vivo.solumedia.com:19360/realpolitik/realpolitik.m3u8
 #EXTINF:-1 tvg-id="RadioTVNeuquen.ar@SD" tvg-name="Radio TV Neuquen" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/HXBLozl.png",Radio TV Neuquen
 https://media.neuquen.gov.ar/rtn/television/playlist.m3u8
+#EXTINF:-1 tvg-id="RadioUP.ar@SD" tvg-name="Radio UP" group-title="Other broadcasters" tvg-logo="https://radioup.com.ar/wp-content/uploads/2025/06/logo-radioup-footer.png",Radio UP
+https://iptv.ixfo.com.ar:30443/live/RadioUpTvStreaming/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioYguazuTV.ar@SD" tvg-name="Radio Yguazu TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/kVi0ICm.png",Radio Yguazu TV
 https://live.enhdtv.com:8081/radioiguazutv/index.m3u8
 #EXTINF:-1 tvg-id="Radiocanal.ar@SD" tvg-name="Radiocanal" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/NNyDWsz/download-8.png",Radiocanal
@@ -269,8 +277,6 @@ http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/86.m3u8
 https://stmv1.voxtvhd.com.br/canal72tv2/canal72tv2/playlist.m3u8
 #EXTINF:-1 tvg-id="TVPublicaFueguina.ar@SD" tvg-name="TV Publica Fueguina" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/4dUvFqa.png",TV Publica Fueguina
 https://nd106.republicaservers.com/hls/c8094/index.m3u8
-#EXTINF:-1 tvg-id="TVPublicaMarcosPaz.ar@SD" tvg-name="TV Publica Marcos Paz" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/CRmY4Oi.png",TV Publica Marcos Paz
-https://ca.centaurychile.com:2443/hls/mediospublicos.m3u8
 #EXTINF:-1 tvg-id="TyCSports.ar@SD" tvg-name="TyC Sports" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png",TyC Sports
 https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
 #EXTINF:-1 tvg-id="TyCSportsUSA.ar@SD" tvg-name="TyC Sports USA" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png",TyC Sports USA

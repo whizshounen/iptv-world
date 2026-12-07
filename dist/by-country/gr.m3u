@@ -8,6 +8,8 @@ https://av.hellasnet.tv/rst/trt/main_stream.m3u8
 http://eu2.tv4e.gr:554/live/smil:myStream.sdp.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AcheloosTV.gr@SD" tvg-name="Acheloos TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/5SVMxcu.png",Acheloos TV
 https://acheloostv.streamings.gr/live/stream/index.m3u8
+#EXTINF:-1 tvg-id="Action24.gr@SD" tvg-name="Action 24" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/88/Action24-logo-small.png",Action 24
+http://actionlive.siliconweb.com/actionabr/actiontv/playlist.m3u8
 #EXTINF:-1 tvg-id="AigaioTV.gr@SD" tvg-name="Aigaio TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/7LfuDJi.png",Aigaio TV
 https://fr.crystalweb.net:1936/aigaiotv/aigaiotv/playlist.m3u8
 #EXTINF:-1 tvg-id="AlertTV.gr@SD" tvg-name="Alert TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/xqa87lG.png",Alert TV
@@ -28,8 +30,6 @@ https://rtmp.streams.ovh:1936/barazarelax/barazarelax/playlist.m3u8
 http://push-int.siliconweb.com/bestTV/stream/playlist.m3u8
 #EXTINF:-1 tvg-id="BlueSkyTV.gr@SD" tvg-name="Blue Sky TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/C9CormG.png",Blue Sky TV
 https://cdn5.smart-tv-data.com/bluesky/bluesky-live/playlist.m3u8
-#EXTINF:-1 tvg-id="CenterTV.gr@SD" tvg-name="Center TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/52JW71Q.png",Center TV
-https://eu1.streams.gr:8081/centertv/index.m3u8
 #EXTINF:-1 tvg-id="Channel8.gr@HD" tvg-name="Channel 8" group-title="Other broadcasters" tvg-logo="https://www.channel8.gr/img/channel8.png",Channel 8
 https://gra1.crystalweb.net:1936/channel8/channel8/playlist.m3u8
 #EXTINF:-1 tvg-id="Choice.gr@SD" tvg-name="Choice" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/m7gb941.png",Choice
@@ -118,6 +118,8 @@ https://pro.free.hr:3887/live/pronewslive.m3u8
 https://webtv.topwebhost.gr:3302/stream/play.m3u8
 #EXTINF:-1 tvg-id="ReloadPlay.gr@SD" tvg-name="Reload Play" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/TZUsA2W.jpg",Reload Play
 http://web.onair-radio.eu:1935/video/video/playlist.m3u8
+#EXTINF:-1 tvg-id="SamiakiTV.gr@SD" tvg-name="Samiaki TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/9Pf1we6.png",Samiaki TV
+http://live.cast-control.eu:1935/samiaki/samiaki/playlist.m3u8
 #EXTINF:-1 tvg-id="StarChannel.gr@SD" tvg-name="Star Channel" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/6NUpxhr.png",Star Channel
 http://livestar.siliconweb.com/starvod/star4/star4.m3u8
 #EXTINF:-1 tvg-id="StarChannelInternational.gr@HD" tvg-name="Star Channel International" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/6NUpxhr.png",Star Channel International

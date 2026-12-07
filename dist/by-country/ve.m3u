@@ -9,8 +9,6 @@ https://mblenmain01.telesur.ultrabase.net/mblivev3/hd/playlist.m3u8
 https://vcp12.myplaytv.com/trt/trt/playlist.m3u8
 #EXTINF:-1 tvg-id="123TV.ve@SD" tvg-name="123TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/xXGeZms.png",123TV
 http://200.59.191.177:8000/play/a0lb/index.m3u8
-#EXTINF:-1 tvg-id="AbejalesTV.ve@HD" tvg-name="AbejalesTV" group-title="Other broadcasters" tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEgao1fVZ7tV_ExJErlM5JsI8Rxv5TXJSU7ZE6p-g_qSXOiRKrAjCmX650Aw1PYv6cPqML3eKDQGZ_Z5BPYpeLwwAbZay3g4mpTVBW9Xs5D9nEVPD1i9xfOKQsRCFrOJhBgRt9L9yhfLimbu7S4Ozio2tiZ5uc45lRtyS6RjMpI-Ts1n2m_THG8K19R4STns=w800",AbejalesTV
-https://streamtv.intervenhosting.net:3228/live/abejalestvlive.m3u8
 #EXTINF:-1 tvg-id="AguacateTV.ve@SD" tvg-name="Aguacate TV" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/wpWBsgf/IMG-20230705-154622.jpg",Aguacate TV
 https://stream.aguacatetv.com:3949/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="AnzoateguiTV.ve@SD" tvg-name="Anzoategui TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/SLqrEOz.png",Anzoategui TV
@@ -83,6 +81,8 @@ http://168.196.127.137:6001/play/a06p/index.m3u8
 https://rtmp.tamtv.com.ve/tmp_hls/stream/index.m3u8
 #EXTINF:-1 tvg-id="TeleAragua.ve@SD" tvg-name="TeleAragua" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/jPzcb2S.png",TeleAragua
 http://45.173.198.59:8080/hls/nginx3.m3u8?tla=
+#EXTINF:-1 tvg-id="Telecentro.ve@SD" tvg-name="Telecentro" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/QtRNfaj.png",Telecentro
+https://streamtv.intervenhosting.net:3531/live/telecentrovelive.m3u8
 #EXTINF:-1 tvg-id="Teleguarico.ve@SD" tvg-name="Teleguarico" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/omZQfq0.jpeg",Teleguarico
 #EXTVLCOPT:http-referrer=https://teleguarico.com/
 https://streaming5.globalhostla.com/rtplive/teleguarico/playlist.m3u8
@@ -102,6 +102,8 @@ https://live.teve.pro/live/tvoasis/index.m3u8
 http://45.226.205.96:48000/play/a0dn/index.m3u8
 #EXTINF:-1 tvg-id="TVMparati.ve@SD" tvg-name="TVM para ti" group-title="Other broadcasters" tvg-logo="https://intervenhosting.net/imagenes/tvmparati.jpg",TVM para ti
 https://streamtv.intervenhosting.net:3529/live/tvmparatilive.m3u8
+#EXTINF:-1 tvg-id="TVS.ve@SD" tvg-name="TVS" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/J8ztiAN.png",TVS
+https://vcp10.myplaytv.com/tvs/tvs/playlist.m3u8
 #EXTINF:-1 tvg-id="UniTV.ve@SD" tvg-name="UniTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/KLGeznX.png",UniTV
 https://vcp6.myplaytv.com/unitv/unitv/playlist.m3u8
 #EXTINF:-1 tvg-id="ValeTV.ve@SD" tvg-name="Vale TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/NMI2Wed.png",Vale TV

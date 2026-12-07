@@ -7,6 +7,8 @@ https://live-evg2.tv360.metfone.com.kh/livebayontv/bayontvhd.stream/playlist.m3u
 https://ip.pdtvhd.com/Khmer/streams/CTNHD.m3u8
 #EXTINF:-1 tvg-id="CTV9.kh@SD" tvg-name="CTV 9" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/jgVJt2G.png",CTV 9
 http://43.252.18.195:5080/live/streams/ctv9_hd_playlist.m3u8
+#EXTINF:-1 tvg-id="EACNewsTV.kh@SD" tvg-name="EAC News TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/EuYhS9Z.png",EAC News TV
+https://live.eac-news.com/LiveApp/streams/eacnews.m3u8
 #EXTINF:-1 tvg-id="EBCGeneralEducation.kh@SD" tvg-name="EBC General Education" group-title="Other broadcasters" tvg-logo="https://elearning.ebc.edu.kh/pluginfile.php/1/theme_remui/logo/1770608989/ebc-logo.png",EBC General Education
 https://iptv.ebc.edu.kh/iptv/channel/1.m3u8
 #EXTINF:-1 tvg-id="EBCLifelongLearning.kh@SD" tvg-name="EBC Lifelong Learning" group-title="Other broadcasters" tvg-logo="https://elearning.ebc.edu.kh/pluginfile.php/1/theme_remui/logo/1770608989/ebc-logo.png",EBC Lifelong Learning
@@ -17,8 +19,6 @@ http://streaming-android.freshnewsasia.tv:1935/live/ngrp:myStream_all/playlist.m
 https://ip.pdtvhd.com/Khmer/streams/ITVHD.m3u8
 #EXTINF:-1 tvg-id="MSJTV.kh@SD" tvg-name="MSJ TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/TilslGU.png",MSJ TV
 https://live.msjtv.com/live/streams/playlist.m3u8
-#EXTINF:-1 tvg-id="NTV.kh@SD" tvg-name="NTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/SoBhuIb.png",NTV
-http://43.252.18.195:5080/LiveApp/streams/ntvhd.m3u8
 #EXTINF:-1 tvg-id="OneTVESchoolCambodia.kh@SD" tvg-name="One TV E-School Cambodia" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/wLzVdeT.png",One TV E-School Cambodia
 http://49.156.33.114:5080/live/streams/elearning.playlist.m3u8
 #EXTINF:-1 tvg-id="SangkemTV.kh@SD" tvg-name="Sangkem TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/728fAcC.png",Sangkem TV
@@ -31,3 +31,5 @@ https://stream.pdtvhd.com/LiveApp/streams/Townfullhd.m3u8
 https://live.kh.malimarcdn.com/live/tvk.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="TVK2.kh@SD" tvg-name="TVK 2" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/L36ptO2.png",TVK 2
 https://live.kh.malimarcdn.com/live/tvk2.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="WikiTV.kh@SD" tvg-name="Wiki TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/rnV0Ui1.png",Wiki TV
+https://stream.wikitv.asia/live/ngrp:myStream_all/playlist.m3u8
