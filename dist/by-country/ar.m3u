@@ -70,6 +70,8 @@ https://stmvideo6.livecastv.com/agenfor/agenfor/playlist.m3u8
 https://stream.arcast.com.ar/c3lapampa/ngrp:c3lapampa_all/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal3Pinamar.ar@SD" tvg-name="Canal 3 Pinamar" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/IABFaH1.png",Canal 3 Pinamar
 http://intelincloud01.com.ar/hls/cn3/index.m3u8
+#EXTINF:-1 tvg-id="Canal3Tacural.ar@SD" tvg-name="Canal 3 Tacural" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/RKvSa52.jpeg",Canal 3 Tacural
+http://vivo.canal3tacural.com.ar:8081/hls/stream.m3u8
 #EXTINF:-1 tvg-id="Canal4Esquel.ar@SD" tvg-name="Canal 4 Esquel" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/6kbOr16.png",Canal 4 Esquel
 https://stream.arcast.com.ar/canal4esquel/canal4esquel/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal4Jujuy.ar@SD" tvg-name="Canal 4 Jujuy" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/qB6I274.png",Canal 4 Jujuy
@@ -127,6 +129,8 @@ https://online.coopmorteros.coop/canal50/vivo.m3u8
 https://streamconex.com:19360/lacosta/lacosta.m3u8
 #EXTINF:-1 tvg-id="Canal79Puan.ar@SD" tvg-name="Canal 79 Puan" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/HYuSqJy.png",Canal 79 Puan
 https://streamconex.com:19360/puan/puan.m3u8
+#EXTINF:-1 tvg-id="Canal79VillaMaza.ar@SD" tvg-name="Canal 79 Villa Maza" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/HYuSqJy.png",Canal 79 Villa Maza
+https://streamconex.com:19360/villamaza/villamaza.m3u8
 #EXTINF:-1 tvg-id="Canal99Miramar.ar@SD" tvg-name="Canal 99 Miramar" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/PblsZxz.jpeg",Canal 99 Miramar
 https://vivo.solumedia.com:19360/cardinal/cardinal.m3u8
 #EXTINF:-1 tvg-id="CanalOrbe21.ar@SD" tvg-name="Canal Orbe 21" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/USD6Wn8.png",Canal Orbe 21
@@ -209,7 +213,7 @@ https://videostream.shockmedia.com.ar:19360/neotvdigital/neotvdigital.m3u8
 #EXTINF:-1 tvg-id="NeoxTV.ar@SD" tvg-name="Neox TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/eIX71c9.png",Neox TV
 https://tv.streamcasthd.com:3031/live/neoxtvlive.m3u8
 #EXTINF:-1 tvg-id="NETTV.ar@SD" tvg-name="NET TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/IhJ0BjF.png",NET TV
-http://45.226.205.96:48000/play/a09p/index.m3u8
+https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="NGFederal.ar@SD" tvg-name="NG Federal" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/lJCIqYn.png",NG Federal
 http://www.coninfo.net:1935/tvlink/live/playlist.m3u8
 #EXTINF:-1 tvg-id="PlimPlim.ar@SD" tvg-name="Plim Plim" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/MYc8srh.png",Plim Plim
@@ -222,8 +226,6 @@ https://live2.tensila.com/1-1-1.power-tv/hls/master.m3u8
 https://cdn.40mediagroup.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 tvg-id="QuanticaTV.ar@SD" tvg-name="Quantica TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/6f8EYC2.jpeg",Quantica TV
 https://videostream.shockmedia.com.ar:19360/quanticatv/quanticatv.m3u8
-#EXTINF:-1 tvg-id="RadioConexionWebTV.ar@SD" tvg-name="Radio Conexion Web TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/pXS38zo.png",Radio Conexion Web TV
-https://tuvideoonline.com.ar:3391/live/radioconexionlive.m3u8
 #EXTINF:-1 tvg-id="RadioRealpolitik.ar@SD" tvg-name="Radio Realpolitik" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/L9KCdTX.png",Radio Realpolitik
 https://vivo.solumedia.com:19360/realpolitik/realpolitik.m3u8
 #EXTINF:-1 tvg-id="RadioTVNeuquen.ar@SD" tvg-name="Radio TV Neuquen" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/HXBLozl.png",Radio TV Neuquen
