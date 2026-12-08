@@ -53,8 +53,6 @@ https://s5.mexside.net:1936/lsac/lsac/playlist.m3u8
 https://s5.mexside.net:1936/envio2/envio2/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal5TVCozumel.mx@SD" tvg-name="Canal 5 TV Cozumel" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/0nzNMuP.jpeg",Canal 5 TV Cozumel
 https://video0.rogohosting.com:19360/tvcozumel/tvcozumel.m3u8
-#EXTINF:-1 tvg-id="Canal10Durango.mx@SD" tvg-name="Canal 10 Durango" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/H34quHQ.png",Canal 10 Durango
-https://5e50264bd6766.streamlock.net/canal10durango/videocanal10durango/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal22Nacional.mx@SD" tvg-name="Canal 22 Nacional" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/6qiYvhe.png",Canal 22 Nacional
 https://5fc584f3f19c9.streamlock.net/canal22/smil:canal22.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal33Tijuana.mx@SD" tvg-name="Canal 33 Tijuana" group-title="Other broadcasters" tvg-logo="https://iili.io/JCt1Nbn.png",Canal 33 Tijuana
@@ -83,6 +81,8 @@ https://stream.crealatv.com/live.m3u8
 http://181.224.200.5:2277/play/a0d1/index.m3u8
 #EXTINF:-1 tvg-id="DePeliculaPlus.mx@SD" tvg-name="De Pelicula Plus" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/MMhSmDK.png",De Pelicula Plus
 http://200.115.120.1:8000/play/ca030/index.m3u8
+#EXTINF:-1 tvg-id="DiscoveryHomeHealthLatinAmerica.mx@Panregional" tvg-name="Discovery Home & Health Latin America (Panregional)" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Discovery_H%26H_Logo_2022.webp/960px-Discovery_H%26H_Logo_2022.webp.png",Discovery Home & Health Latin America (Panregional)
+https://cdnbarinas.tvzamora.com/homehealth/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryHomeHealthLatinAmerica.mx@South" tvg-name="Discovery Home & Health Latin America (South)" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Discovery_H%26H_Logo_2022.webp/960px-Discovery_H%26H_Logo_2022.webp.png",Discovery Home & Health Latin America (South)
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/39.m3u8
 #EXTINF:-1 tvg-id="DistritoComedia.mx@SD" tvg-name="Distrito Comedia" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/DistritoComediaLOGO2018.png/960px-DistritoComediaLOGO2018.png",Distrito Comedia
@@ -204,6 +204,8 @@ https://60417ddeaf0d9.streamlock.net/montemorelos/videomontemorelos/playlist.m3u
 https://cloudvideo.servers10.com:8081/8016/index.m3u8
 #EXTINF:-1 tvg-id="WeatherSpy.mx@SD" tvg-name="WeatherSpy" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/KIEKOt1.png",WeatherSpy
 https://jukin-weatherspy-2-mx.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="XHBZCTDT.mx@SD" tvg-name="XHBZC-TDT" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/R3icGuG.png",XHBZC-TDT
+https://s5.mexside.net:1936/xhbzc81/xhbzc81/playlist.m3u8
 #EXTINF:-1 tvg-id="XHFGLTDT.mx@SD" tvg-name="XHFGL-TDT" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/9ZXCQvy.png",XHFGL-TDT
 https://stream.ontvmx.com/ontv/Wn3jgo4UYNSmwRDIev/playlist.m3u8
 #EXTINF:-1 tvg-id="XHIJTDT.mx@SD" tvg-name="XHIJ-TDT" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/oRudPXX.png",XHIJ-TDT

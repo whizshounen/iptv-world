@@ -17,6 +17,8 @@ https://amg01644-amg01644c1-amgplt0343.playout.now3.amagi.tv/ts-eu-w1-n2/playlis
 https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8
 #EXTINF:-1 tvg-id="DW.de@Russian" tvg-name="DW (Russian)" group-title="Deutsche Welle" tvg-logo="https://i.imgur.com/8MRNFb9.png",DW (Russian)
 https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/master.m3u8
+#EXTINF:-1 tvg-id="DisneyTV.de@SD" tvg-name="Disney TV" group-title="Disney",Disney TV
+https://wer.hopslan.com/disneyX/index.m3u8
 #EXTINF:-1 tvg-id="EWTN.de@SD" tvg-name="EWTN" group-title="EWTN" tvg-logo="https://i.imgur.com/NXeygNk.png",EWTN
 https://cdn3.wowza.com/1/ZUkxSDBrZHlMbjVn/ZkhNRFNZ/hls/live/playlist.m3u8
 #EXTINF:-1 tvg-id="FolxMusicTelevision.de@SD" tvg-name="Folx Music Television" group-title="Folx Network" tvg-logo="https://i.imgur.com/ze04puX.png",Folx Music Television
@@ -432,6 +434,8 @@ https://jmp2.uk/stvp-CHAJ0500413A
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8
 #EXTINF:-1 tvg-id="DeluxeRap.de@SD" tvg-name="Deluxe Rap" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/s3h67hx.png",Deluxe Rap
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/65183/65183_264_live.m3u8
+#EXTINF:-1 tvg-id="DMAX.de@HD" tvg-name="DMAX" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/DMAX_BLACK.svg/960px-DMAX_BLACK.svg.png",DMAX
+https://wer.hopslan.com/dmaxX/index.m3u8
 #EXTINF:-1 tvg-id="DMF.de@SD" tvg-name="DMF" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/sJaBU7X.jpeg",DMF
 https://d-m-f.iptv-playoutcenter.de/dmf/dmf1/playlist.m3u8
 #EXTINF:-1 tvg-id="Dokusat.de@SD" tvg-name="Dokusat" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/GadfTwF.png",Dokusat
@@ -462,6 +466,8 @@ https://hse24trend.akamaized.net/hls/live/2006597/hse24trend/playlist.m3u8
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/7441/7441_264_live.m3u8
 #EXTINF:-1 tvg-id="kabeleins.de@SD" tvg-name="kabel eins" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/6pulSHZ.png",kabel eins
 https://dash4.antik.sk/live/test_kabel_eins_tizen/playlist.m3u8
+#EXTINF:-1 tvg-id="kabeleinsDoku.de@SD" tvg-name="kabel eins Doku" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Kabel_eins_Doku_Logo_2016.svg/960px-Kabel_eins_Doku_Logo_2016.svg.png",kabel eins Doku
+https://wer.hopslan.com/dokuX/index.m3u8
 #EXTINF:-1 tvg-id="KaufBeiTV.de@SD" tvg-name="KaufBei TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/CVJWiM0.png",KaufBei TV
 https://elephant.t62a.com/hls/8103/index.m3u8
 #EXTINF:-1 tvg-id="KiKA.de@HD" tvg-name="KiKA" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/vZdNp5S.png",KiKA
@@ -538,6 +544,8 @@ http://58bd5b7a98e04.streamlock.net/medienasa-live/ok-stendal_high/playlist.m3u8
 http://58bd5b7a98e04.streamlock.net/medienasa-live/mp4:ok-wernigerode_high/playlist.m3u8
 #EXTINF:-1 tvg-id="ProSieben.de@SD" tvg-name="ProSieben" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/zZOk3nh.png",ProSieben
 https://dash4.antik.sk/live/test_pro_sieben_tizen/playlist.m3u8
+#EXTINF:-1 tvg-id="ProSiebenMaxx.de@SD" tvg-name="ProSieben Maxx" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/ProSieben_MAXX_Logo.svg/960px-ProSieben_MAXX_Logo.svg.png",ProSieben Maxx
+https://wer.hopslan.com/pro7maxxX/index.m3u8
 #EXTINF:-1 tvg-id="PUNKTumFernsehen.de@SD" tvg-name="PUNKTum Fernsehen" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/3yamOmw.png",PUNKTum Fernsehen
 http://58bd5b7a98e04.streamlock.net/medienasa-live/punktum_high/playlist.m3u8
 #EXTINF:-1 tvg-id="RAN1.de@SD" tvg-name="RAN1" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/zRg2BEa.png",RAN1
@@ -603,8 +611,12 @@ https://swrswr3vr-hls.akamaized.net/hls/live/2018683/swr3vr/master.m3u8
 https://dash4.antik.sk/live/test_swr_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="tagesschau24.de@SD" tvg-name="tagesschau24" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/LH0Gctv.png",tagesschau24
 https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8
+#EXTINF:-1 tvg-id="TELE5.de@SD" tvg-name="TELE 5" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Tele_5_Logo_2021.svg/500px-Tele_5_Logo_2021.svg.png",TELE 5
+https://wer.hopslan.com/tele5X/index.m3u8
 #EXTINF:-1 tvg-id="teltOwkanal.de@SD" tvg-name="teltOwkanal" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/G0cImlU.png",teltOwkanal
 https://h056.video-stream-hosting.de/easycast8-live/_definst_/mp4:livestreamhd8/playlist.m3u8
+#EXTINF:-1 tvg-id="TLC.de@SD" tvg-name="TLC" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png",TLC
+https://wer.hopslan.com/tlcX/index.m3u8
 #EXTINF:-1 tvg-id="TV38SudostNiedersachen.de@SD" tvg-name="TV38 Sudost-Niedersachen" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ob9JJPU.png",TV38 Sudost-Niedersachen
 https://h057.video-stream-hosting.de/tv38-live/_definst_/smil:livestream.smil/playlist.m3u8?ref=
 #EXTINF:-1 tvg-id="TVBozsikeHamburgHD.de@HD" tvg-name="TV Bozsike Hamburg HD" group-title="Other broadcasters" tvg-logo="https://radiobozsike.com/img/icons/android-chrome-512x512.png",TV Bozsike Hamburg HD

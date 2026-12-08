@@ -18,7 +18,6 @@ https://best-str.umn.cdn.united.cloud/stream?channel=novashd&p=n0v43!23t001&play
 #EXTINF:-1 tvg-id="NovosadskaTV.rs@SD" tvg-name="Novosadska TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/s0SCAeV.png",Novosadska TV
 https://live.novosadska.tv/hls/mystream.m3u8
 #EXTINF:-1 tvg-id="PannonTV.rs@SD" tvg-name="Pannon TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/xQa2idL.png",Pannon TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://stream.nmih.hu:4102/live.m3u8
 #EXTINF:-1 tvg-id="RadioHitFMTV.rs@SD" tvg-name="Radio Hit FM TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/gP2OT4S.png",Radio Hit FM TV
 https://peer2.tdiradio.com/static/streaming-playlists/hls/bab99862-ec1c-474f-9a02-4f8c8677d565/0.m3u8
@@ -53,8 +52,6 @@ https://peer2.tdiradio.com/static/streaming-playlists/hls/8f5d84ce-e8ac-4109-997
 https://stream.toobimedia.org/public/assabac.m3u8
 #EXTINF:-1 tvg-id="TVDugaPlus.rs@SD" tvg-name="TV Duga+" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/qZV3JW5.png",TV Duga+
 http://135.125.238.20:8080/memfs/6c06b323-a7db-443a-a75f-b745da6ca308.m3u8
-#EXTINF:-1 tvg-id="TVHram.rs@SD" tvg-name="TV Hram" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/XzAYOFK.png",TV Hram
-https://vod1.laki.eu/live/hram/index.m3u8
 #EXTINF:-1 tvg-id="TVJefimija.rs@SD" tvg-name="TV Jefimija" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/0psj3fj.png",TV Jefimija
 https://live.jefimija.eu/hls/stream.m3u8
 #EXTINF:-1 tvg-id="TVKragujevac.rs@SD" tvg-name="TV Kragujevac" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/j0UMFNs.png",TV Kragujevac
