@@ -35,7 +35,5 @@ http://lifetv.bitflip.ee/live/stream1_1/index.m3u8
 http://88.212.7.14/live/otv/playlist.m3u8
 #EXTINF:-1 tvg-id="Riigikogu.ee@SD" tvg-name="Riigikogu" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/dJRGDt2.png",Riigikogu
 https://router.euddn.net/862366dd346d6b6392d5231546f3d179/smil:rk_live_1.smil/playlist.m3u8?c=8005
-#EXTINF:-1 tvg-id="TBNBaltia.ee@SD" tvg-name="TBN Baltia" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/rKBaK56.png",TBN Baltia
-http://dc.tbnbaltia.eu:8088/dvr/rewind-21600.m3u8
 #EXTINF:-1 tvg-id="VantageDance.ee@HD" tvg-name="Vantage Dance" group-title="Other broadcasters" tvg-logo="https://vantagetv.ee/vantage_dance.png",Vantage Dance
 https://hls.lulzy.eu/vdance_1080/index.m3u8

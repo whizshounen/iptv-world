@@ -30,9 +30,6 @@ http://coninfo.net:1935/9linklivert/smil:9linkmultibr.smil/playlist.m3u8
 https://617c5175c970b.streamlock.net:4444/tvcinco/live1/playlist.m3u8
 #EXTINF:-1 tvg-id="247CanaldeNoticias.ar@SD" tvg-name="24/7 Canal de Noticias" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/4hDCB1M.png",24/7 Canal de Noticias
 https://panel.host-live.com:19360/cn247tv/cn247tv.m3u8
-#EXTINF:-1 tvg-id="A24.ar@SD" tvg-name="A24" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/LnXQkIU.png",A24
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
-https://g5.vxral-slo.transport.edge-access.net/a12/ngrp:a24-100056_all/playlist.m3u8?sense=true
 #EXTINF:-1 tvg-id="ABTVBariloche.ar@SD" tvg-name="ABTV Bariloche" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/l4TSfDr.png",ABTV Bariloche
 https://videostream.shockmedia.com.ar/hls/abtvbariloche/abtvbariloche.m3u8
 #EXTINF:-1 tvg-id="AiredeSantaFe.ar@SD" tvg-name="Aire de Santa Fe" group-title="Other broadcasters" tvg-logo="https://files.catbox.moe/9tm8wx.png",Aire de Santa Fe
@@ -66,6 +63,8 @@ https://envivo.cespalarroyito.coop/live/Canal3Arroyito.m3u8
 https://stmvideo6.livecastv.com/agenfor/agenfor/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal3LaPampa.ar@SD" tvg-name="Canal 3 La Pampa" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/SsNFudZ.png",Canal 3 La Pampa
 https://stream.arcast.com.ar/c3lapampa/ngrp:c3lapampa_all/playlist.m3u8
+#EXTINF:-1 tvg-id="Canal3LasHeras.ar@SD" tvg-name="Canal 3 Las Heras" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/bd2afET.png",Canal 3 Las Heras
+https://stream.arcast.com.ar/canal3/canal3/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal3Pinamar.ar@SD" tvg-name="Canal 3 Pinamar" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/IABFaH1.png",Canal 3 Pinamar
 http://intelincloud01.com.ar/hls/cn3/index.m3u8
 #EXTINF:-1 tvg-id="Canal3Tacural.ar@SD" tvg-name="Canal 3 Tacural" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/RKvSa52.jpeg",Canal 3 Tacural
@@ -76,6 +75,8 @@ https://stream.arcast.com.ar/canal4esquel/canal4esquel/playlist.m3u8
 https://5cd577a3dd8ec.streamlock.net/CANAL4/smil:CANAL4.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal4Posadas.ar@SD" tvg-name="Canal 4 Posadas" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/tElJr3e.png",Canal 4 Posadas
 https://iptv.ixfo.com.ar:30443/live/C4POS/playlist.m3u8
+#EXTINF:-1 tvg-id="Canal4SanJuan.ar@SD" tvg-name="Canal 4 San Juan" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/MsCnwRA.png",Canal 4 San Juan
+https://streamlov.alsolnet.com/canal4sanjuan/live/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal4Teleaire.ar@SD" tvg-name="Canal 4 Teleaire" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/XyiNvbY.png",Canal 4 Teleaire
 https://stmvideo6.livecastv.com/canal4/canal4/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal4VillaDolores.ar@SD" tvg-name="Canal 4 Villa Dolores" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ZKSnGfw.png",Canal 4 Villa Dolores
@@ -192,6 +193,8 @@ https://mdstrm.com/live-stream-playlist/68b74fd1d6512526f1f7c75a.m3u8
 #EXTINF:-1 tvg-id="LAMIL35TV.ar@SD" tvg-name="LAMIL35 TV" group-title="Other broadcasters" tvg-logo="https://i.pinimg.com/736x/2d/fa/25/2dfa25f5d2e4d5c19886a3a263706317.jpg",LAMIL35 TV
 #EXTVLCOPT:http-referrer=https://www.lamil35.com.ar/
 https://vtm2.msinteractiva.com/lamil35/lamil35/playlist.m3u8
+#EXTINF:-1 tvg-id="LitusTV.ar@SD" tvg-name="Litus TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/QIGSf4L.png",Litus TV
+https://edge.enhdtv.com/litustv/index.m3u8
 #EXTINF:-1 tvg-id="MasFM.ar@SD" tvg-name="Mas FM" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/TJ4gWQM.png",Mas FM
 https://vivo.solumedia.com:19360/masfm/masfm.m3u8
 #EXTINF:-1 tvg-id="MercurioNoticias.ar@SD" tvg-name="Mercurio Noticias" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/sfd87LX.png",Mercurio Noticias
@@ -226,8 +229,6 @@ https://tuvideoonline.com.ar:3391/live/radioconexionlive.m3u8
 https://vivo.solumedia.com:19360/realpolitik/realpolitik.m3u8
 #EXTINF:-1 tvg-id="RadioTVNeuquen.ar@SD" tvg-name="Radio TV Neuquen" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/HXBLozl.png",Radio TV Neuquen
 https://media.neuquen.gov.ar/rtn/television/playlist.m3u8
-#EXTINF:-1 tvg-id="RadioUP.ar@SD" tvg-name="Radio UP" group-title="Other broadcasters" tvg-logo="https://radioup.com.ar/wp-content/uploads/2025/06/logo-radioup-footer.png",Radio UP
-https://iptv.ixfo.com.ar:30443/live/RadioUpTvStreaming/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioYguazuTV.ar@SD" tvg-name="Radio Yguazu TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/kVi0ICm.png",Radio Yguazu TV
 https://live.enhdtv.com:8081/radioiguazutv/index.m3u8
 #EXTINF:-1 tvg-id="Radiocanal.ar@SD" tvg-name="Radiocanal" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/NNyDWsz/download-8.png",Radiocanal
@@ -267,6 +268,8 @@ http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/86.m3u8
 https://stmv1.voxtvhd.com.br/canal72tv2/canal72tv2/playlist.m3u8
 #EXTINF:-1 tvg-id="TVPublicaFueguina.ar@SD" tvg-name="TV Publica Fueguina" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/4dUvFqa.png",TV Publica Fueguina
 https://nd106.republicaservers.com/hls/c8094/index.m3u8
+#EXTINF:-1 tvg-id="TVPublicaMarcosPaz.ar@SD" tvg-name="TV Publica Marcos Paz" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/CRmY4Oi.png",TV Publica Marcos Paz
+https://ca.centaurychile.com:2443/hls/mediospublicos.m3u8
 #EXTINF:-1 tvg-id="TyCSports.ar@SD" tvg-name="TyC Sports" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png",TyC Sports
 https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
 #EXTINF:-1 tvg-id="TyCSportsUSA.ar@SD" tvg-name="TyC Sports USA" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png",TyC Sports USA

@@ -1,6 +1,8 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="AjyalTV.ps@SD" tvg-name="Ajyal TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/i6Y7beR.jpg",Ajyal TV
 http://htvajyal.mada.ps:8888/ajyal/index.m3u8
+#EXTINF:-1 tvg-id="AlMadina.ps@SD" tvg-name="Al Madina" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/NVOeM3P.png",Al Madina
+https://streaming.zaytonatube.com:8081/AlMadinatv/almadina21/index.m3u8
 #EXTINF:-1 tvg-id="AlNajahNews.ps@SD" tvg-name="Al Najah News" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/c2bwn4G.png",Al Najah News
 https://streaming.najah.edu:8443/hls/AlNajah.m3u8
 #EXTINF:-1 tvg-id="FalastiniTV.ps@SD" tvg-name="Falastini TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/6B3Cims.png",Falastini TV
