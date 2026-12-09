@@ -1,6 +1,8 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="ARDBTV.kh@SD" tvg-name="ARDB TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/yOncWla.png",ARDB TV
 https://ardbtv.ardb.com.kh:8443/tv-live/tv-online.m3u8
+#EXTINF:-1 tvg-id="BayonTV.kh@SD" tvg-name="Bayon TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Gry2KEN.jpg",Bayon TV
+https://live-evg2.tv360.metfone.com.kh/livebayontv/bayontvhd.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="CTN.kh@SD" tvg-name="CTN" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/r523kOq.png",CTN
 https://ip.pdtvhd.com/Khmer/streams/CTNHD.m3u8
 #EXTINF:-1 tvg-id="CTV9.kh@SD" tvg-name="CTV 9" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/jgVJt2G.png",CTV 9
