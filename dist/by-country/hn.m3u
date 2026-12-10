@@ -96,8 +96,6 @@ https://viewhn.com/canal30/live/playlist.m3u8
 http://186.33.57.100:8000/play/a2r7/index.m3u8
 #EXTINF:-1 tvg-id="TSi.hn@SD" tvg-name="TSi" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/GEyxDnf.png",TSi
 https://mdstrm.com/live-stream-playlist/6287fdc9303e3008289ab711.m3u8
-#EXTINF:-1 tvg-id="TVCentro272HD.hn@SD" tvg-name="TV Centro 27.2 HD" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Wo2scQf.jpg",TV Centro 27.2 HD
-https://cloud2.streaminglivehd.com:1936/8004/8004/playlist.m3u8
 #EXTINF:-1 tvg-id="TVCentroHD.hn@SD" tvg-name="TV Centro HD" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/bcfmqHb.png",TV Centro HD
 https://cloud2.streaminglivehd.com:1936/8032/8032/playlist.m3u8
 #EXTINF:-1 tvg-id="TVCopan.hn@SD" tvg-name="TV Copan" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/JiPmRFr.png",TV Copan
@@ -108,6 +106,6 @@ https://s.emisoras.tv:8081/tve/index.m3u8
 #EXTVLCOPT:http-referrer=https://multicablemas.com/
 https://restreamer.multicable.hn/memfs/2846d90c-9817-4032-bf07-c1f8f4e54c4f.m3u8
 #EXTINF:-1 tvg-id="UNETV.hn@SD" tvg-name="UNE TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/V9Fpd3Y.png",UNE TV
-http://45.166.93.156:9999/play/a0jo/index.m3u8
+https://amixtv.com:8081/unetvhn/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="WaldivisionInternacional.hn@SD" tvg-name="Waldivision Internacional" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/NB8pfpb.png",Waldivision Internacional
 https://media.streambrothers.com:19360/8308/8308.m3u8

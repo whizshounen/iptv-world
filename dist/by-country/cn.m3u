@@ -85,6 +85,8 @@ https://fastlive.cctvplus.com/out/v1/a0730029752d4af7b1e5cc03d4e9c361/index.m3u8
 https://fastlive.cctvplus.com/out/v1/8b4721e0e55f41c0b6dc1f62a79f4a2d/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveringChina.cn@SD" tvg-name="Discovering China" group-title="CGTN" tvg-logo="https://i.imgur.com/wr2bLaA.png",Discovering China
 https://fastlive.cctvplus.com/out/v1/8442c3bfd4c64a3984389328f6087879/index.m3u8
+#EXTINF:-1 tvg-id="HunanEconomyChannel.cn@SD" tvg-name="Hunan Economy Channel" group-title="HBS" tvg-logo="https://www.tvchinese.net/uploads/tv/hnjs.jpg",Hunan Economy Channel
+https://p8.vzan.com/slowlive/415983998730568937/live.m3u8
 #EXTINF:-1 tvg-id="HunanEntertainmentChannel.cn@SD" tvg-name="Hunan Entertainment Channel" group-title="HBS" tvg-logo="https://www.tvchinese.net/uploads/tv/hnyl.jpg",Hunan Entertainment Channel
 http://192.151.150.154/live/hnyl.m3u8
 #EXTINF:-1 tvg-id="AndoTV.cn@SD" tvg-name="Ando TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/EpTsFVu.png",Ando TV
@@ -107,6 +109,8 @@ http://play1-qk.nmtv.cn/live/1735546697341033.m3u8
 http://hwapi.yntv.net/ew265l/848y54.m3u8
 #EXTINF:-1 tvg-id="CNDFilmDiscoveryChannel.cn@SD" tvg-name="CND Film Discovery Channel" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/2FJfPDx.png",CND Film Discovery Channel
 http://38.75.136.137:98/gslb/dsdqpub/fxzl.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="CNDFilmMiddleSchoolChannel.cn@SD" tvg-name="CND Film Middle School Channel" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/4uG8HsQ.png",CND Film Middle School Channel
+http://live-play.zxstv.com.cn/zhongxuesheng/zhongxuesheng.m3u8
 #EXTINF:-1 tvg-id="DongguanComprehensiveNewsChannel.cn@SD" tvg-name="Dongguan Comprehensive News Channel" group-title="Other broadcasters" tvg-logo="https://www.tvchinese.net/uploads/tv/dgtv1.jpg",Dongguan Comprehensive News Channel
 https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8
 #EXTINF:-1 tvg-id="FujianChildrensChannel.cn@SD" tvg-name="Fujian Children's Channel" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/0lhiBNa.png",Fujian Children's Channel
@@ -142,8 +146,6 @@ https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8
 https://cdn4.skygo.mn/live/disk1/NeigMGL/HLSv3-FTA/NeigMGL.m3u8
 #EXTINF:-1 tvg-id="NeiMonggolTV2MongolianCultureChannel.cn@SD" tvg-name="Nei Monggol TV 2 Mongolian Culture Channel" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/kpsjahG.png",Nei Monggol TV 2 Mongolian Culture Channel
 http://play1-qk.nmtv.cn/live/1769652109096027.m3u8
-#EXTINF:-1 tvg-id="QinghaiTV.cn@SD" tvg-name="Qinghai TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Nyuxo8S.png",Qinghai TV
-https://hls-qhmh.lanzhousobey.cn/qhmh/mhds.m3u8
 #EXTINF:-1 tvg-id="SipingTV.cn@SD" tvg-name="Siping TV" group-title="Other broadcasters" tvg-logo="https://www.tvchinese.net/uploads/tv/sptv1.jpg",Siping TV
 http://stream2.jlntv.cn/sptv/sd/live.m3u8?_upt=f27750421743154598
 #EXTINF:-1 tvg-id="TonghuaTV.cn@SD" tvg-name="Tonghua TV" group-title="Other broadcasters" tvg-logo="https://www.tvchinese.net/uploads/tv/thtv1.jpg",Tonghua TV
@@ -171,7 +173,6 @@ https://srs.iybtv.cn/video/YBTV11/index.m3u8
 #EXTINF:-1 tvg-id="YichangSanxiaGeneralChannel.cn@SD" tvg-name="Yichang Sanxia General Channel" group-title="Other broadcasters" tvg-logo="https://www.tvchinese.net/uploads/tv/ycsxggpd.jpg",Yichang Sanxia General Channel
 https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8
 #EXTINF:-1 tvg-id="YichangSanxiaTravelLifeChannel.cn@SD" tvg-name="Yichang Sanxia Travel & Life Channel" group-title="Other broadcasters" tvg-logo="https://www.tvchinese.net/uploads/tv/ycsxlysh.jpg",Yichang Sanxia Travel & Life Channel
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://liveplay.ycrmt.cn/sxgd/lysh.m3u8
 #EXTINF:-1 tvg-id="YunnanSatelliteTV.cn@SD" tvg-name="Yunnan Satellite TV" group-title="Other broadcasters" tvg-logo="https://www.tvchinese.net/uploads/tv/yunnantv.jpg",Yunnan Satellite TV
 https://h5cul1yar48um3t.wcetv.com/hls/yunnantv.m3u8

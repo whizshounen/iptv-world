@@ -55,6 +55,8 @@ https://stream.toobimedia.org/public/assabac.m3u8
 http://135.125.238.20:8080/memfs/6c06b323-a7db-443a-a75f-b745da6ca308.m3u8
 #EXTINF:-1 tvg-id="TVHram.rs@SD" tvg-name="TV Hram" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/XzAYOFK.png",TV Hram
 https://vod1.laki.eu/live/hram/index.m3u8
+#EXTINF:-1 tvg-id="TVJefimija.rs@SD" tvg-name="TV Jefimija" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/0psj3fj.png",TV Jefimija
+https://live.jefimija.eu/hls/stream.m3u8
 #EXTINF:-1 tvg-id="TVKragujevac.rs@SD" tvg-name="TV Kragujevac" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/j0UMFNs.png",TV Kragujevac
 https://edge-rs-03.maksnet.tv/rtvkg/uzivo/playlist.m3u8
 #EXTINF:-1 tvg-id="TVPanon.rs@SD" tvg-name="TV Panon" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/9ZKA4Gx.png",TV Panon
