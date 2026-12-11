@@ -3,6 +3,9 @@
 https://amg00735-videosolutions-amg00735c15-wedotv-eu-1915.playouts.now.amagi.tv/playlist/amg00735-videosolutionsagfast-wedoamor-wedotveu/playlist.m3u8
 #EXTINF:-1 tvg-id="wedotvBigStories.ch@INT" tvg-name="wedotv Big Stories (INT)" group-title="wedotv" tvg-logo="https://i.imgur.com/6uB2U0y.png",wedotv Big Stories (INT)
 https://amg00735-videosolutionsa-wedobigdocs-ono-0urlz.amagi.tv/playlist/amg00735-videosolutionsa-wedobigdocs-ono/playlist.m3u8
+#EXTINF:-1 tvg-id="wedotvCars.ch@INT" tvg-name="wedotv Cars (INT)" group-title="wedotv" tvg-logo="https://i.imgur.com/tzLxfjw.png",wedotv Cars (INT)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+https://a-cdn.klowdtv.com/live3/cars_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="wedotvMovies.ch@UK" tvg-name="wedotv Movies (UK)" group-title="wedotv" tvg-logo="https://i.imgur.com/GYw6dpI.png",wedotv Movies (UK)
 https://videosolu-w4freemovies-samsunguk-jpmp3.amagi.tv/playlist/videosolu-w4freemovies-samsunguk/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalAlphaJura.ch@SD" tvg-name="Canal Alpha Jura" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/eQ8xHK9.jpg",Canal Alpha Jura
@@ -27,9 +30,6 @@ https://g5nl63z8lpq6-hls-live.5centscdn.com/tvistream/a5586d8ea3b7b021120a05c60d
 https://cdn.katapy.io/cache/stream/katapytv/dieu/playlist.m3u8
 #EXTINF:-1 tvg-id="Meteonews.ch@SD" tvg-name="Meteonews" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/YtYhbJD.png",Meteonews
 https://streaming.meteonews.net/hls/stream.m3u8
-#EXTINF:-1 tvg-id="MyCinemaEurope.ch@SD" tvg-name="My Cinema Europe" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/jz0d8tH.png",My Cinema Europe
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
-https://op-group1-densxvisionhd-1.dens.tv/h/h18/index.m3u8
 #EXTINF:-1 tvg-id="Radio3i.ch@SD" tvg-name="Radio 3i" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/0Kmh49G.png",Radio 3i
 https://vstream-cdn.ch/hls/radio3i.m3u8
 #EXTINF:-1 tvg-id="RADIODISCOuntTV.ch@SD" tvg-name="RADIO DISCOunt TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ScNYMmx.png",RADIO DISCOunt TV

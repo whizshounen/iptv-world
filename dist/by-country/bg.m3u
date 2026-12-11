@@ -70,6 +70,8 @@ http://213.91.179.28:8000/play/a045
 #EXTINF:-1 tvg-id="DiemaFamily.bg@SD" tvg-name="Diema Family" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/SgNVY4d.png",Diema Family
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://213.91.179.28:8000/play/a047
+#EXTINF:-1 tvg-id="DiemaSport.bg@SD" tvg-name="Diema Sport" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/NFsWTVp.png",Diema Sport
+https://cdn.bulgariatv.workers.dev/diemasport.m3u8
 #EXTINF:-1 tvg-id="DSTV.bg@SD" tvg-name="DSTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/YMgzzkf.png",DSTV
 http://46.249.95.140:8081/hls/data.m3u8
 #EXTINF:-1 tvg-id="H2.bg@SD" tvg-name="H2" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/History2_logo_%282022%29.svg/500px-History2_logo_%282022%29.svg.png",H2
@@ -155,8 +157,6 @@ https://tv1.cloudcdn.bg/temp/livestream.m3u8
 https://shift03.isp.bg/RodinaTV/index.m3u8
 #EXTINF:-1 tvg-id="TVShumen.bg@SD" tvg-name="TV Shumen" group-title="Other broadcasters",TV Shumen
 http://109.104.223.124/hls/stream1.m3u8
-#EXTINF:-1 tvg-id="TVSpravedlivaBulgariya.bg@SD" tvg-name="TV Spravedliva Bulgariya" group-title="Other broadcasters" tvg-logo="https://tvsb.bg/theme/images/logo.png",TV Spravedliva Bulgariya
-https://tv.tvsb.bg/112.m3u8
 #EXTINF:-1 tvg-id="TVZagora.bg@SD" tvg-name="TV Zagora" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/DvBboqe.png",TV Zagora
 http://zagoratv.ddns.net:8080/tvzagora.m3u8
 #EXTINF:-1 tvg-id="ViasatExplore.bg@SD" tvg-name="Viasat Explore" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/71/Viasat_Explore_2026.svg",Viasat Explore

@@ -7,6 +7,8 @@ http://caonima.898757.xyz/l/EJWtETiQxoYmyLzLzYDxJ-SRexUp92soh4BvTwLOu4WmjAI5qbtH
 #EXTINF:-1 tvg-id="Astro193.my" tvg-name="Astro Ria [Malay] [Subscription]" group-title="Astro" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroRia_2024.png",Astro Ria [Malay] [Subscription]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 https://caonima.898757.xyz/l/_RDQVlllAbO5Fr7dbnErXnBW8huomKGHCi3a9e4opr-bujUFzABbGvgExeDMcuqf/index.m3u8
+#EXTINF:-1 tvg-id="SelangorTV.my" tvg-name="SelangorTV" group-title="Media Selangor",SelangorTV
+https://dedm91s0p00ib.cloudfront.net/smil:selangor/playlist.m3u8?id=1
 #EXTINF:-1 tvg-id="RTMApetito.my" tvg-name="Apetito" group-title="RTM",Apetito
 https://d1sq2slp9afh7o.cloudfront.net/smil:apetito/playlist.m3u8?id=24100
 #EXTINF:-1 tvg-id="RTMAura.my" tvg-name="Aura (RTM)" group-title="RTM",Aura (RTM)
@@ -36,5 +38,7 @@ https://d25tgymtnqzu8s.cloudfront.net/smil:tv1/manifest.mpd
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://rtm-player.glueapi.io/
 https://d25tgymtnqzu8s.cloudfront.net/smil:tv2/playlist.m3u8?id=2
+#EXTINF:-1 tvg-id="CinemaWorld.my@Vietnam" tvg-name="CinemaWorld (Vietnam)" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/D2qNVZ7.png",CinemaWorld (Vietnam)
+http://antm.dynu.net:14285/rtp/232.84.1.44:8244
 #EXTINF:-1 tvg-id="MaahTV.my@SD" tvg-name="Maah TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/FkyueH6.png",Maah TV
 https://hls.maahtv.live/hls/stream.m3u8

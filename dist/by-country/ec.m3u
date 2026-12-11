@@ -17,8 +17,8 @@ https://asomatv.cloud-ip.cc/livestream/stream.m3u8
 https://stmv6.voxtvhd.com.br/vacantveo2/vacantveo2/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalSur.ec@SD" tvg-name="Canal Sur" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/LMoIpU2.jpg",Canal Sur
 https://canalsur.streamseguro.com/hls/canalsur-master.m3u8
-#EXTINF:-1 tvg-id="CiracuTV.ec@SD" tvg-name="Ciracu TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/mkf2TJ6.png",Ciracu TV
-https://cloud37.ecuatel.com/ciracutv/live/manifest.m3u8
+#EXTINF:-1 tvg-id="CuriquingueTV.ec@SD" tvg-name="Curiquingue TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/oukGx28.png",Curiquingue TV
+https://live.teve.pro/live/oscar-martinez/index.m3u8
 #EXTINF:-1 tvg-id="EcotelTV.ec@SD" tvg-name="Ecotel TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/pVlZUSV.png",Ecotel TV
 https://ecoteltv.streamseguro.com:5443/LiveApp/streams/streaming.m3u8
 #EXTINF:-1 tvg-id="EcuaStereoRadioTV.ec@SD" tvg-name="Ecua Stereo Radio TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/tnFZY5O.png",Ecua Stereo Radio TV
@@ -33,6 +33,8 @@ https://redirector.dps.live/hls-video/c54ac2799874375c81c1672abb700870537c5223/e
 https://avm.ecuamedia.net/educatv/live/playlist.m3u8
 #EXTINF:-1 tvg-id="ElCanaldelFutbol.ec@SD" tvg-name="El Canal del Futbol" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Wj5ZaJw.png",El Canal del Futbol
 http://186.33.57.100:8000/play/a2bk/index.m3u8
+#EXTINF:-1 tvg-id="ElSolNetworkTV.ec@SD" tvg-name="El Sol Network TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/TIH3zlP.png",El Sol Network TV
+https://streamtv.wnetwork.app/elsolnetworktv.m3u8
 #EXTINF:-1 tvg-id="FMMundo.ec@SD" tvg-name="FM Mundo" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/1nNnYQO.png",FM Mundo
 https://video2.makrodigital.com/fmmundo/fmmundo/playlist.m3u8
 #EXTINF:-1 tvg-id="Gamavision.ec@SD" tvg-name="Gamavision" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/94/Gamavisi%C3%B3n2018new.png",Gamavision
@@ -41,8 +43,6 @@ http://181.78.211.244:8000/play/a0a2/index.m3u8
 https://gaviotatv.streamseguro.com:3195/live/gaviotatvlive.m3u8
 #EXTINF:-1 tvg-id="HechosEcuador.ec@SD" tvg-name="Hechos Ecuador" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/koMQZNX.png",Hechos Ecuador
 https://online.hechosecuador.com:5443/WebRTCApp/streams/hechosecuador.m3u8
-#EXTINF:-1 tvg-id="IeanJesusEcuador.ec@SD" tvg-name="IeanJesus Ecuador" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/TyckDSV.png",IeanJesus Ecuador
-https://cloud37.ecuatel.com/iglesia2020/Stream1/playlist.m3u8
 #EXTINF:-1 tvg-id="InfinitaTV.ec@SD" tvg-name="Infinita TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/1nHxdkR.png",Infinita TV
 https://s2.tvdatta.com:3753/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="LaNuevaRadioTV977.ec@SD" tvg-name="La Nueva Radio TV 97.7" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/19FN4Lp.png",La Nueva Radio TV 97.7
@@ -55,14 +55,20 @@ https://stmv1.voxtvhd.com.br/latacungatv/latacungatv/playlist.m3u8
 https://loretotv.moxapps.shop/live/QFM7KYOlxWd47ybXB3Z1u2P13Py1/index.m3u8
 #EXTINF:-1 tvg-id="MagicaTv.ec@SD" tvg-name="Magica Tv" group-title="Other broadcasters" tvg-logo="https://magicatv.com/magicatv-logo-512.png",Magica Tv
 https://magicatv.4pu.com/hls/stream.m3u8
+#EXTINF:-1 tvg-id="MajestadTelevision.ec@SD" tvg-name="Majestad Television" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/d1GWRnm.png",Majestad Television
+https://revo2.discovr.now/majestadtv.m3u8
 #EXTINF:-1 tvg-id="Manavision.ec@SD" tvg-name="Manavision" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/mZkW342.png",Manavision
 https://play.once.net.ec/play/Ily2oYdd3E1fi9wK2zORoRovFU9P5xM0g3CNVK2MT0M/.m3u8
 #EXTINF:-1 tvg-id="MarcaTV.ec@SD" tvg-name="Marca TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ez1NxwJ.jpg",Marca TV
 http://200.7.219.221:8088/live/livetv/index.m3u8
 #EXTINF:-1 tvg-id="MaxivisionCanal8.ec@SD" tvg-name="Maxivision Canal 8" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/rlFAtnO.jpeg",Maxivision Canal 8
 http://181.119.97.124:8080/play/a00w/index.m3u8
+#EXTINF:-1 tvg-id="MelRadioTV.ec@SD" tvg-name="Mel Radio TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/uu8Clh2.png",Mel Radio TV
+https://mediacp.zonaradio.net/hls/meltv/meltv.m3u8
 #EXTINF:-1 tvg-id="MetropoliMediosTV.ec@SD" tvg-name="Metropoli Medios TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/yID5T2S.jpg",Metropoli Medios TV
 https://eu1.servers10.com:8081/8214/index.m3u8
+#EXTINF:-1 tvg-id="MileniumTvi.ec@SD" tvg-name="Milenium Tvi" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/5aj9LXp.jpeg",Milenium Tvi
+https://app.viloud.tv/hls/channel/c8984eee3163b175a0c725860f53749d.m3u8
 #EXTINF:-1 tvg-id="Nortvision.ec@SD" tvg-name="Nortvision" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/MLzcPgT.jpg",Nortvision
 https://server.asilivehd.com/live/nortvisi.m3u8
 #EXTINF:-1 tvg-id="NukaTV.ec@SD" tvg-name="Nuka TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/4r2Ycju.png",Nuka TV
@@ -71,18 +77,18 @@ https://cloudvideo.servers10.com:8081/8118/index.m3u8
 https://stream.oromar.tv/hls/oromartv_hi/index.m3u8
 #EXTINF:-1 tvg-id="OromarTVPlus.ec@SD" tvg-name="Oromar TV+" group-title="Other broadcasters" tvg-logo="https://oromartv.com/images/OTV400.png",Oromar TV+
 https://stream.oromar.tv/hls/camriva/index.m3u8
-#EXTINF:-1 tvg-id="PlanetaChannel.ec@SD" tvg-name="Planeta Channel" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/XyBKaXI.png",Planeta Channel
-https://vs20.live.opencaster.com/planetachannel_089eff6d/index.m3u8
+#EXTINF:-1 tvg-id="PuntoRojoRadio.ec@SD" tvg-name="Punto Rojo Radio" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/x98pulH.png",Punto Rojo Radio
+https://video.makrodigital.com/radiopuntorojo/radiopuntorojo/playlist.m3u8
 #EXTINF:-1 tvg-id="PuruwaTV.ec@SD" tvg-name="Puruwa TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/CYldC2R.png",Puruwa TV
 https://live.tvcontrolcp.com:1936/puruwatv/puruwatv/playlist.m3u8
+#EXTINF:-1 tvg-id="RadioAlegria985FM.ec@SD" tvg-name="Radio Alegria 98.5 FM" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/N00aS3x.png",Radio Alegria 98.5 FM
+https://video.compuwebecuador.com:3844/stream/play.m3u8
 #EXTINF:-1 tvg-id="RadioBonita1067.ec@SD" tvg-name="Radio Bonita 106.7" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/IvZtqyz.png",Radio Bonita 106.7
 https://cloudvideo.servers10.com:8081/8154/index.m3u8
 #EXTINF:-1 tvg-id="RadioCuencaEstereo.ec@SD" tvg-name="Radio Cuenca Estereo" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/qZzSOeU.png",Radio Cuenca Estereo
 https://eu1.servers10.com:8081/8074/index.m3u8
 #EXTINF:-1 tvg-id="RadioFantastica989FM.ec@SD" tvg-name="Radio Fantastica 98.9 FM" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/mpcIbrH.jpg",Radio Fantastica 98.9 FM
 http://190.107.232.9:8082/livestream/stream.m3u8
-#EXTINF:-1 tvg-id="RadioMonumentalTV.ec@SD" tvg-name="Radio Monumental TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/a97MaV2.png",Radio Monumental TV
-https://cloud37.ecuatel.com/monumentaltv/live/manifest.m3u8
 #EXTINF:-1 tvg-id="RadioOnlineEC.ec@SD" tvg-name="Radio Online EC" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/mZUtvkW.png",Radio Online EC
 https://video.compuwebecuador.com:3672/live/onlineeclive.m3u8
 #EXTINF:-1 tvg-id="RadioRocafuerteTV.ec@SD" tvg-name="Radio Rocafuerte TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/GPoIN7H.png",Radio Rocafuerte TV
@@ -99,6 +105,8 @@ http://186.33.57.100:8000/play/a22c/index.m3u8
 https://sv72.ecuaradiotv.net/rtvhd/live/manifest.m3u8
 #EXTINF:-1 tvg-id="SonoOndaTV.ec@SD" tvg-name="Sono Onda TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/HWHeqWY.png",Sono Onda TV
 https://live.obslivestream.com/sonoondatv/index.m3u8
+#EXTINF:-1 tvg-id="Sonovision.ec@SD" tvg-name="Sonovision" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/W5eOKif.png",Sonovision
+https://tv.miasonovision.ec/sonovision/index.m3u8
 #EXTINF:-1 tvg-id="StudioPlusTV.ec@HD" tvg-name="Studio + TV" group-title="Other broadcasters" tvg-logo="https://carjocosa.space/studio/logo.png",Studio + TV
 https://vd01.streaminghd.net.ar:3113/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="TCTelevision.ec@SD" tvg-name="TC Television" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/okK02EN.png",TC Television
@@ -107,6 +115,8 @@ http://186.33.57.100:8000/play/a2bd/index.m3u8
 http://157.100.248.242:8080/TeleamazonasHD/index.m3u8
 #EXTINF:-1 tvg-id="Telemar.ec@SD" tvg-name="Telemar" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/0vX9oJF.png",Telemar
 https://cloudpro.servidoresdestream.com:8081/8020/index.m3u8
+#EXTINF:-1 tvg-id="Telerama.ec@SD" tvg-name="Telerama" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/whIRrjo.png",Telerama
+https://play.once.net.ec/telerama/live.tv/538.m3u8
 #EXTINF:-1 tvg-id="TVColorCanal36.ec@SD" tvg-name="TV Color Canal 36" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/QJW6khK.jpg",TV Color Canal 36
 https://video.compuwebecuador.com:3067/live/tvcolorlive.m3u8
 #EXTINF:-1 tvg-id="TVLegislativa.ec@SD" tvg-name="TV Legislativa" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/3Y6Lp5l.png",TV Legislativa
@@ -114,15 +124,14 @@ https://streamingav.asambleanacional.gob.ec/hls/stream.m3u8
 #EXTINF:-1 tvg-id="TVUniversalEcuador.ec@SD" tvg-name="TV Universal Ecuador" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/TIsk5zN.png",TV Universal Ecuador
 https://cdn.mycloudstream.io/hls/live/broadcast/uwcedjt2/index.m3u8
 #EXTINF:-1 tvg-id="TVC.ec@SD" tvg-name="TVC" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/zhdIwlm.png",TVC
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 http://157.100.248.242:8080/TVCHD/index.m3u8
 #EXTINF:-1 tvg-id="TvOro.ec@SD" tvg-name="TvOro" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/9d02qUU.jpeg",TvOro
 http://45.187.0.19:9090/tvusa/index.m3u8
+#EXTINF:-1 tvg-id="UCSGTV.ec@SD" tvg-name="UCSG TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ligysaM.jpg",UCSG TV
+https://webcato.laouy.win/canal/index.m3u8
 #EXTINF:-1 tvg-id="UNIANDESTV.ec@SD" tvg-name="UNIANDES TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/1rluyB7.png",UNIANDES TV
 https://video.compuwebecuador.com:3323/live/uniandeslive.m3u8
 #EXTINF:-1 tvg-id="UnsionTV.ec@SD" tvg-name="Unsion TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/HQGBqGU.png",Unsion TV
 http://provedores.unsion.tv:8081/srt/1/playlist.m3u8
-#EXTINF:-1 tvg-id="VosyTV.ec@SD" tvg-name="Vos y TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/294FDCB.png",Vos y TV
-https://cloud37.ecuatel.com/vostv/live/manifest.m3u8
 #EXTINF:-1 tvg-id="WuanPlus.ec@SD" tvg-name="Wuan+" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/pJNx1za.png",Wuan+
 https://7.innovatestream.pe:19360/ecuadortest/ecuadortest.m3u8

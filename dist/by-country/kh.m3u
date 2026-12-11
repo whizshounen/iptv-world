@@ -3,6 +3,8 @@
 https://ardbtv.ardb.com.kh:8443/tv-live/tv-online.m3u8
 #EXTINF:-1 tvg-id="BayonTV.kh@SD" tvg-name="Bayon TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Gry2KEN.jpg",Bayon TV
 https://live-evg2.tv360.metfone.com.kh/livebayontv/bayontvhd.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="BTVNews.kh@SD" tvg-name="BTV News" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/sUHiRj3.png",BTV News
+https://live.krongkhmernews.com.kh/livebayontv/btvhd.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="CTN.kh@SD" tvg-name="CTN" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/r523kOq.png",CTN
 https://ip.pdtvhd.com/Khmer/streams/CTNHD.m3u8
 #EXTINF:-1 tvg-id="CTV9.kh@SD" tvg-name="CTV 9" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/jgVJt2G.png",CTV 9
@@ -33,5 +35,3 @@ https://stream.pdtvhd.com/LiveApp/streams/Townfullhd.m3u8
 https://live.kh.malimarcdn.com/live/tvk.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="TVK2.kh@SD" tvg-name="TVK 2" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/L36ptO2.png",TVK 2
 https://live.kh.malimarcdn.com/live/tvk2.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="WikiTV.kh@SD" tvg-name="Wiki TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/rnV0Ui1.png",Wiki TV
-https://stream.wikitv.asia/live/ngrp:myStream_all/playlist.m3u8

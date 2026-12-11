@@ -1,4 +1,7 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="AlMasirah.ye@SD" tvg-name="Al Masirah" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/V055t5e.png",Al Masirah
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+https://live.cdnbridge.tv/Almasirah/Almasirah_all/playlist.m3u8
 #EXTINF:-1 tvg-id="AlMasirahMubacher.ye@SD" tvg-name="Al Masirah Mubacher" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/0xHb3XM.jpg",Al Masirah Mubacher
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://live2.cdnbridge.tv/AlmasirahMubasher/Mubasher_All/playlist.m3u8
