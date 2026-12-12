@@ -33,6 +33,8 @@ http://88.212.7.14/live/nicktoons_hungary/index.m3u8
 https://stream.y5.hu/stream/stream_bekescsaba/stream.m3u8
 #EXTINF:-1 tvg-id="16tvBudapest.hu@SD" tvg-name="16tv Budapest" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/04fCzHl.png",16tv Budapest
 https://cloudfront44.lexanetwork.com:1344/freerelay/16tv.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="AlfoldTV.hu@SD" tvg-name="Alfold TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/W6jg8iM.png",Alfold TV
+https://cloudfront41.lexanetwork.com:1344/relay01/livestream006.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="AnimalPlanet.hu@SD" tvg-name="Animal Planet" group-title="Other broadcasters",Animal Planet
 http://88.212.7.14/live/animal_hun/index.m3u8
 #EXTINF:-1 tvg-id="ApostolTV.hu@SD" tvg-name="Apostol TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/C43Cc9N.png",Apostol TV
@@ -45,6 +47,8 @@ http://88.212.7.14/live/test_atv_hungary_1200_atk/playlist.m3u8
 #EXTINF:-1 tvg-id="ATVSpirit.hu@SD" tvg-name="ATV Spirit" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/JINE5xS.png",ATV Spirit
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/test_atv_spirit/playlist.m3u8
+#EXTINF:-1 tvg-id="AXNSpin.hu@SD" tvg-name="AXN Spin" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/uVFenKm.png",AXN Spin
+https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/spyn/usergencs85ja0j1rrnd.m3u8
 #EXTINF:-1 tvg-id="BajaiTV.hu@SD" tvg-name="Bajai TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/cyReGWh.png",Bajai TV
 https://cloudfront41.lexanetwork.com:1344/relay01/livestream002.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="BalatonTV.hu@SD" tvg-name="Balaton TV" group-title="Other broadcasters" tvg-logo="https://balatontelevizio.hu/wp-content/uploads/2020/05/balaton_tv_logo.png",Balaton TV

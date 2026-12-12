@@ -11,10 +11,11 @@ https://cdn.streamlane.tv/hls/aghanitv/index.m3u8
 http://185.105.4.151:8080/_defapp_/ittihad/index.m3u8
 #EXTINF:-1 tvg-id="AlJadeed.lb@SD" tvg-name="Al Jadeed" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/CfxR8o3.png",Al Jadeed
 http://185.9.2.18/chid_391/mono.m3u8
+#EXTINF:-1 tvg-id="AlMayadeenTV.lb@SD" tvg-name="Al Mayadeen TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/GtQOKeW.png",Al Mayadeen TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+https://mdnlv.cdn.octivid.com/almdn/smil:mpegts.stream.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AlImanTV.lb@SD" tvg-name="Al-Iman TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/4WKQppG.png",Al-Iman TV
 https://svs.itworkscdn.net/alimanlive/imantv.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="AlManar.lb@SD" tvg-name="Al-Manar" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/sOQLV7L.png",Al-Manar
-https://edge.fastpublish.me/live/index.m3u8
 #EXTINF:-1 tvg-id="ArabicaTV.lb@SD" tvg-name="Arabica TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/sTOoDy1.png",Arabica TV
 http://istream.binarywaves.com:8081/hls/arabica/playlist.m3u8
 #EXTINF:-1 tvg-id="CharityTV.lb@SD" tvg-name="Charity TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/U9z8WBY.png",Charity TV
@@ -43,5 +44,7 @@ https://live.kwikmotion.com/redtvlive/redtv.smil/playlist.m3u8
 http://31.14.41.69:8080/hls/sensesonline/index.m3u8
 #EXTINF:-1 tvg-id="TahaTV.lb@SD" tvg-name="Taha TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/hdsrxvX.png",Taha TV
 https://stream.starmenajo.com/hls/app/live/ts:fhd.m3u8
+#EXTINF:-1 tvg-id="UNews.lb@SD" tvg-name="UNews" group-title="Other broadcasters",UNews
+https://cdn.catiacast.video/abr/9436b5ab3c1171ab04a59af11951292f/playlist.m3u8
 #EXTINF:-1 tvg-id="VoiceofLebanon.lb@SD" tvg-name="Voice of Lebanon" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/f8WcqRY.png",Voice of Lebanon
 https://svs.itworkscdn.net/vdltvlive/vdltv.smil/playlist.m3u8

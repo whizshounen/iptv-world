@@ -68,10 +68,14 @@ https://stream.lamegatv.com/hls/sanvitotelevision/index.m3u8
 http://tiquiciatv.com:1935/stv/web/playlist.m3u8
 #EXTINF:-1 tvg-id="SOYPlanchaTV.cr@SD" tvg-name="SOY Plancha TV" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/P4kpMgk/1689344714578.jpg",SOY Plancha TV
 https://59ef525c24caa.streamlock.net/vmtv/soyplancha/playlist.m3u8
+#EXTINF:-1 tvg-id="SuperCable.cr@SD" tvg-name="Super Cable" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/KYtJp8F.png",Super Cable
+http://191.102.39.254:5000/live/5up3r5/playlist.m3u8
 #EXTINF:-1 tvg-id="TDtv.cr@SD" tvg-name="TDtv" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/OFSOvpd.jpg",TDtv
 https://cloudvideo.servers10.com:8081/8230/index.m3u8
 #EXTINF:-1 tvg-id="TeleUno.cr@SD" tvg-name="Tele Uno" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/eRwYxc2.png",Tele Uno
 http://tv.teleunotv.cr:1935/TVUNO/TVUNO/playlist.m3u8
+#EXTINF:-1 tvg-id="TeleBrunca.cr@SD" tvg-name="TeleBrunca" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/m3xu6Ms.png",TeleBrunca
+https://59ef525c24caa.streamlock.net/telebrunca/telebrunca/playlist.m3u8
 #EXTINF:-1 tvg-id="TeleMas.cr@SD" tvg-name="TeleMas" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/5Rc8mA5.png",TeleMas
 https://acceso.mediosdecostarica.com:3192/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="TeleredTelevision.cr@SD" tvg-name="Telered Television" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/cIvfnsa.jpg",Telered Television
@@ -97,6 +101,8 @@ https://59ef525c24caa.streamlock.net/vmtv/tvvintage/playlist.m3u8
 http://45.163.139.42:8000/play/a03d/index.m3u8
 #EXTINF:-1 tvg-id="VoiceOverRadioTV.cr@SD" tvg-name="VoiceOver Radio TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/HzGs1Eh.png",VoiceOver Radio TV
 https://cloudvideo.servers10.com:8081/8198/index.m3u8
+#EXTINF:-1 tvg-id="XperTV.cr@SD" tvg-name="XperTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/0Aftiln.png",XperTV
+http://45.163.139.42:8000/play/a02x/index.m3u8
 #EXTINF:-1 tvg-id="ZurquiTV.cr@SD" tvg-name="Zurqui TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/XvktUBB.jpg",Zurqui TV
 https://videoserver.tmcreativos.com:19360/gesfnvpamn/gesfnvpamn.m3u8
 #EXTINF:-1 tvg-id="OPA.cr@SD" tvg-name="¡OPA!" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/300c1ZH.png",¡OPA!

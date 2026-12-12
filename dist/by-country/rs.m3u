@@ -36,6 +36,8 @@ https://webtvstream.bhtelecom.ba/rts_svet.m3u8
 http://212.200.230.50:1935/RTV/rtv1/playlist.m3u8
 #EXTINF:-1 tvg-id="RTV2.rs@SD" tvg-name="RTV 2" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/skpr66t.png",RTV 2
 http://212.200.230.50:1935/RTV/rtv2/playlist.m3u8
+#EXTINF:-1 tvg-id="RTVNoviPazar.rs@SD" tvg-name="RTV Novi Pazar" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/NpyRVyC.png",RTV Novi Pazar
+https://tv.rtvnp.rs/stream.m3u8
 #EXTINF:-1 tvg-id="SandzakTV.rs@SD" tvg-name="Sandzak TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/lm9Fgsp.png",Sandzak TV
 https://streaming.iptv.nextfiber.rs/nxt004/master.m3u8
 #EXTINF:-1 tvg-id="SciFi.rs@SD" tvg-name="Sci Fi" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/FPumwfg.png",Sci Fi
@@ -43,8 +45,6 @@ https://streaming.iptv.nextfiber.rs/nxt004/master.m3u8
 https://webtvstream.bhtelecom.ba/sci-fi.m3u8
 #EXTINF:-1 tvg-id="SOSKanalPlus.rs@SD" tvg-name="SOS Kanal Plus" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/9SD40uH.png",SOS Kanal Plus
 https://edge-rs-04.maksnet.tv/soskanalplus/soskanalplus.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="SuperTVSmederevo.rs@SD" tvg-name="Super TV Smederevo" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/IPe4ZdL.png",Super TV Smederevo
-https://183.giatvcdn.com/ssh101/ssh101/televizijasuper/playlist.m3u8
 #EXTINF:-1 tvg-id="TDIRadioTV.rs@SD" tvg-name="TDI Radio TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/POdTmaD.png",TDI Radio TV
 https://peer2.tdiradio.com/static/streaming-playlists/hls/8f5d84ce-e8ac-4109-9975-9665f5605557/master.m3u8
 #EXTINF:-1 tvg-id="TVAS.rs@SD" tvg-name="TV AS" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/LIUtEgD.png",TV AS
@@ -58,6 +58,7 @@ https://live.jefimija.eu/hls/stream.m3u8
 #EXTINF:-1 tvg-id="TVKragujevac.rs@SD" tvg-name="TV Kragujevac" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/j0UMFNs.png",TV Kragujevac
 https://edge-rs-03.maksnet.tv/rtvkg/uzivo/playlist.m3u8
 #EXTINF:-1 tvg-id="TVPanon.rs@SD" tvg-name="TV Panon" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/9ZKA4Gx.png",TV Panon
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://stream2.nmih.hu:4102/live.m3u8
 #EXTINF:-1 tvg-id="TVPiKanal.rs@SD" tvg-name="TV Pi Kanal" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/8ugnFa3.png",TV Pi Kanal
 https://stream.pikanal.rs/pikanal/pgm.m3u8
