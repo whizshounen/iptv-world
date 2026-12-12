@@ -25,8 +25,12 @@ http://186.33.57.100:8000/play/a2bk/index.m3u8
 https://streamtv.wnetwork.app/elsolnetworktv.m3u8
 #EXTINF:-1 tvg-id="Gamavision.ec@SD" tvg-name="Gamavision" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/94/Gamavisi%C3%B3n2018new.png",Gamavision
 http://181.78.211.244:8000/play/a0a2/index.m3u8
+#EXTINF:-1 tvg-id="GaviotaTV.ec@SD" tvg-name="Gaviota TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/1vlZA6O.png",Gaviota TV
+https://gaviotatv.streamseguro.com:3195/live/gaviotatvlive.m3u8
 #EXTINF:-1 tvg-id="HechosEcuador.ec@SD" tvg-name="Hechos Ecuador" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/koMQZNX.png",Hechos Ecuador
 https://online.hechosecuador.com:5443/WebRTCApp/streams/hechosecuador.m3u8
+#EXTINF:-1 tvg-id="IeanJesusEcuador.ec@SD" tvg-name="IeanJesus Ecuador" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/TyckDSV.png",IeanJesus Ecuador
+https://cloud37.ecuatel.com/iglesia2020/Stream1/playlist.m3u8
 #EXTINF:-1 tvg-id="InfinitaTV.ec@SD" tvg-name="Infinita TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/1nHxdkR.png",Infinita TV
 https://s2.tvdatta.com:3753/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="LaPerlaRadioTV.ec@SD" tvg-name="La Perla Radio TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/8wDMgmB.jpg",La Perla Radio TV
@@ -103,7 +107,11 @@ http://157.100.248.242:8080/TVCHD/index.m3u8
 http://45.187.0.19:9090/tvusa/index.m3u8
 #EXTINF:-1 tvg-id="UCSGTV.ec@SD" tvg-name="UCSG TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ligysaM.jpg",UCSG TV
 https://webcato.laouy.win/canal/index.m3u8
+#EXTINF:-1 tvg-id="UNIANDESTV.ec@SD" tvg-name="UNIANDES TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/1rluyB7.png",UNIANDES TV
+https://video.compuwebecuador.com:3323/live/uniandeslive.m3u8
 #EXTINF:-1 tvg-id="UnsionTV.ec@SD" tvg-name="Unsion TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/HQGBqGU.png",Unsion TV
 http://provedores.unsion.tv:8081/srt/1/playlist.m3u8
+#EXTINF:-1 tvg-id="VosyTV.ec@SD" tvg-name="Vos y TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/294FDCB.png",Vos y TV
+https://cloud37.ecuatel.com/vostv/live/manifest.m3u8
 #EXTINF:-1 tvg-id="WuanPlus.ec@SD" tvg-name="Wuan+" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/pJNx1za.png",Wuan+
 https://7.innovatestream.pe:19360/ecuadortest/ecuadortest.m3u8

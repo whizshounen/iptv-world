@@ -1,10 +1,36 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="DiscoveryChannel.dk@SD" tvg-name="Discovery Channel" group-title="Discovery" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",Discovery Channel
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=3051100732
+#EXTINF:-1 tvg-id="NationalGeographic.dk@SD" tvg-name="National Geographic" group-title="National Geographic" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",National Geographic
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=31467150
+#EXTINF:-1 tvg-id="TV2News.dk@SD" tvg-name="TV 2 News" group-title="TV 2 Denmark" tvg-logo="https://i.imgur.com/7oFcuJd.png",TV 2 News
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=937818566
+#EXTINF:-1 tvg-id="6eren.dk@SD" tvg-name="6'eren" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/6%27eren_%26_Kutonen_Logo_2024.svg/960px-6%27eren_%26_Kutonen_Logo_2024.svg.png",6'eren
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=2746922057
+#EXTINF:-1 tvg-id="Canal9.dk@SD" tvg-name="Canal 9" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Canal_9_Logo_2024.svg/960px-Canal_9_Logo_2024.svg.png",Canal 9
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=1385797497
+#EXTINF:-1 tvg-id="DR1.dk@SD" tvg-name="DR1" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/OETzsOI.png",DR1
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=3097586562
+#EXTINF:-1 tvg-id="DRRamasjang.dk@SD" tvg-name="DR Ramasjang" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/8/82/DR_Ramasjang_2020.svg/960px-DR_Ramasjang_2020.svg.png",DR Ramasjang
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=1249122834
 #EXTINF:-1 tvg-id="DRTV.dk@SD" tvg-name="DRTV" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/c6n2vbW/512px-DR-TV-logo-svg.png",DRTV
 https://drlivedrtvahls.akamaized.net/hls/live/2113613/drlivedrtva/master.m3u8
+#EXTINF:-1 tvg-id="Kanal4.dk@SD" tvg-name="Kanal 4" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Kanal_4_Logo_2024.svg/960px-Kanal_4_Logo_2024.svg.png",Kanal 4
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=4207254686
+#EXTINF:-1 tvg-id="Kanal5.dk@SD" tvg-name="Kanal 5" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Kanal_5_%26_TV5_Logo_2024.svg/960px-Kanal_5_%26_TV5_Logo_2024.svg.png",Kanal 5
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=1022014852
 #EXTINF:-1 tvg-id="KanalHovedstaden.dk@SD" tvg-name="Kanal Hovedstaden" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/afujBQs.jpeg",Kanal Hovedstaden
 http://khkbh.dk:8080/hls/livestream/index.m3u8
+#EXTINF:-1 tvg-id="TV3.dk@SD" tvg-name="TV3" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/sCr0h4N.png",TV3
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=4096804646
+#EXTINF:-1 tvg-id="TV3Plus.dk@SD" tvg-name="TV3+" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/pj9jZHP.png",TV3+
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=3897746736
+#EXTINF:-1 tvg-id="TV2.dk@SD" tvg-name="TV 2" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/IZTe8ms.png",TV 2
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=2646088747
 #EXTINF:-1 tvg-id="TV2Fyn.dk@SD" tvg-name="TV 2 Fyn" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/4L6AIMH.png",TV 2 Fyn
 https://cdn.jwplayer.com/live/broadcast/igp9r9oc.mpd
+#EXTINF:-1 tvg-id="TV2Sport.dk@SD" tvg-name="TV 2 Sport" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/76Zzs5R.png",TV 2 Sport
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=1278410942
 #EXTINF:-1 tvg-id="TV2Bornholm.dk@SD" tvg-name="TV 2/Bornholm" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/cEOpXU6.png",TV 2/Bornholm
 https://livecdn.euw1-0005.jwplive.com/live/sites/J42OBHtp/media/vvNWt4O9/live.isml/.m3u8
 #EXTINF:-1 tvg-id="TVfromtheDanishParliament.dk@SD" tvg-name="TV from the Danish Parliament" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/RqQDUzX.png",TV from the Danish Parliament

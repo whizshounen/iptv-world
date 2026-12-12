@@ -49,9 +49,6 @@ https://rtmp.info/iqtv/envivo/playlist.m3u8
 https://latamvdo.com:3626/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="LimonTV.cr@SD" tvg-name="Limon TV" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/rdpcv7C/1689421727166.jpg",Limon TV
 http://k4.usastreams.com/limontv1/limontv1/playlist.m3u8
-#EXTINF:-1 tvg-id="LosSantosTV.cr@SD" tvg-name="Los Santos TV" group-title="Other broadcasters" tvg-logo="https://lossantostv.com/logolstv.png",Los Santos TV
-#EXTVLCOPT:http-referrer=https://lossantostv.com
-https://tiquiciatv.com/hls/lstv.m3u8
 #EXTINF:-1 tvg-id="LuzNacienteTV.cr@SD" tvg-name="Luz Naciente TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/GC2lubh.png",Luz Naciente TV
 https://streeming.protoscr.com:3858/live/streeminglive.m3u8
 #EXTINF:-1 tvg-id="NicoyaTV.cr@SD" tvg-name="NicoyaTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Lj2jRn3.png",NicoyaTV
@@ -64,18 +61,12 @@ https://wowza.ucr.ac.cr/quinceucr/_definst_/quinceucr.stream/playlist.m3u8
 https://rtmp.info/sanjosetv/envivo/playlist.m3u8
 #EXTINF:-1 tvg-id="SanVitoTelevision.cr@SD" tvg-name="San Vito Television" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Yd7JOxr.png",San Vito Television
 https://stream.lamegatv.com/hls/sanvitotelevision/index.m3u8
-#EXTINF:-1 tvg-id="SarapiquiTV.cr@SD" tvg-name="Sarapiqui TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/obTnd32.png",Sarapiqui TV
-http://tiquiciatv.com:1935/stv/web/playlist.m3u8
 #EXTINF:-1 tvg-id="SOYPlanchaTV.cr@SD" tvg-name="SOY Plancha TV" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/P4kpMgk/1689344714578.jpg",SOY Plancha TV
 https://59ef525c24caa.streamlock.net/vmtv/soyplancha/playlist.m3u8
-#EXTINF:-1 tvg-id="SuperCable.cr@SD" tvg-name="Super Cable" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/KYtJp8F.png",Super Cable
-http://191.102.39.254:5000/live/5up3r5/playlist.m3u8
 #EXTINF:-1 tvg-id="TDtv.cr@SD" tvg-name="TDtv" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/OFSOvpd.jpg",TDtv
 https://cloudvideo.servers10.com:8081/8230/index.m3u8
 #EXTINF:-1 tvg-id="TeleUno.cr@SD" tvg-name="Tele Uno" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/eRwYxc2.png",Tele Uno
 http://tv.teleunotv.cr:1935/TVUNO/TVUNO/playlist.m3u8
-#EXTINF:-1 tvg-id="TeleBrunca.cr@SD" tvg-name="TeleBrunca" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/m3xu6Ms.png",TeleBrunca
-https://59ef525c24caa.streamlock.net/telebrunca/telebrunca/playlist.m3u8
 #EXTINF:-1 tvg-id="TeleMas.cr@SD" tvg-name="TeleMas" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/5Rc8mA5.png",TeleMas
 https://acceso.mediosdecostarica.com:3192/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="TeleredTelevision.cr@SD" tvg-name="Telered Television" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/cIvfnsa.jpg",Telered Television

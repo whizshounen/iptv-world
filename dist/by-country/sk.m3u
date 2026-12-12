@@ -72,6 +72,8 @@ https://dash3.antik.sk/live/test_povazie/playlist.m3u8
 #EXTINF:-1 tvg-id="TVRomana.sk@SD" tvg-name="TV Romana" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/r7avFBX.png",TV Romana
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 http://88.212.7.11/live/test_tv_romana_web_player/playlist.m3u8
+#EXTINF:-1 tvg-id="TVRuzinov.sk@SD" tvg-name="TV Ruzinov" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/bUGuntH.png",TV Ruzinov
+http://lb.streaming.sk/tvruzinov/stream/playlist.m3u8
 #EXTINF:-1 tvg-id="TVT.sk@SD" tvg-name="TVT" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/QG0iZlG.png",TVT
 https://5ca49f2417d90.streamlock.net/live/turzovka/playlist.m3u8
 #EXTINF:-1 tvg-id="VIATV.sk@SD" tvg-name="VIA TV" group-title="Other broadcasters" tvg-logo="https://web02.antik.sk/assets/img/channels/247e7974b5eeaeda06744f312d2bbc51.svg",VIA TV
