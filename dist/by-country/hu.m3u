@@ -57,6 +57,8 @@ https://stream.iptvservice.eu/hls/balatontv.m3u8
 https://cloudfront44.lexanetwork.com:1344/freerelay/bpetv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="CityTV.hu@SD" tvg-name="City TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/u0AKhzj.png",City TV
 https://citytv.hu/playlist.m3u8
+#EXTINF:-1 tvg-id="CoolTV.hu@SD" tvg-name="Cool TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/rXJtthd.png",Cool TV
+http://141.94.193.53/Cool_HD/index.m3u8
 #EXTINF:-1 tvg-id="DikhTV.hu@SD" tvg-name="Dikh TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/aAcORTL.png",Dikh TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/dikh/index.m3u8
@@ -75,10 +77,6 @@ http://88.212.7.14/live/film4_hun/index.m3u8
 #EXTINF:-1 tvg-id="FilmCafe.hu@Hungary" tvg-name="Film Cafe (Hungary)" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/jaKRnzU.png",Film Cafe (Hungary)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.7.14/live/film_cafe/index.m3u8
-#EXTINF:-1 tvg-id="FilmCafe.hu@Romania" tvg-name="Film Cafe (Romania)" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/jaKRnzU.png",Film Cafe (Romania)
-https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/cofyfilm/usergendxn8lzrnd.m3u8
-#EXTINF:-1 tvg-id="FilmMania.hu@Poland" tvg-name="Film Mania (Poland)" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/crhsomk.png",Film Mania (Poland)
-https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=3165750608
 #EXTINF:-1 tvg-id="FilmPlus.hu@SD" tvg-name="Film+" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/OWqzJyy.png",Film+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/film_plus_hun_atk/index.m3u8

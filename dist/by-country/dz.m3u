@@ -1,8 +1,12 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="4KidsTV.dz@SD" tvg-name="4Kids TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/507piHp.png",4Kids TV
+http://edge01.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8
 #EXTINF:-1 tvg-id="AL24News.dz@SD" tvg-name="AL24 News" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/vyVEXYL.png",AL24 News
 https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/corp/66_al24_u4yga6h_240p/chunks.m3u8
 #EXTINF:-1 tvg-id="AmouYazidTV.dz@SD" tvg-name="Amou Yazid TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/L8UPGPC.png",Amou Yazid TV
 http://mkstream.servehttp.com:1940/AmouYazid/ay1/playlist.m3u8
+#EXTINF:-1 tvg-id="BahiaTV.dz@SD" tvg-name="Bahia TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/RvfNxIw.png",Bahia TV
+http://edge01.cdn.omxx.net/live/ar/dz/xx/bahia/index.m3u8
 #EXTINF:-1 tvg-id="EchoroukNews.dz@SD" tvg-name="Echorouk News" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/TNtjYcw.png",Echorouk News
 http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk_news/index.m3u8
 #EXTINF:-1 tvg-id="EchoroukTV.dz@SD" tvg-name="Echorouk TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/33rf7KV.png",Echorouk TV
@@ -11,5 +15,7 @@ http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk/index.m3u8
 http://edge01.cdn.omxx.net/live/ar/dz/xx/el_bilad/index.m3u8
 #EXTINF:-1 tvg-id="EnnaharTV.dz@SD" tvg-name="Ennahar TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/C0TCA1s.png",Ennahar TV
 http://edge01.cdn.omxx.net/live/ar/dz/xx/ennahar_tv_algerie/index.m3u8
+#EXTINF:-1 tvg-id="OneTV.dz@SD" tvg-name="One TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/wluVKm3.png",One TV
+http://edge01.cdn.omxx.net/live/ar/dz/xx/one/index.m3u8
 #EXTINF:-1 tvg-id="TV2.dz@SD" tvg-name="TV2" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/VEb631f.png",TV2
 http://185.9.2.18/chid_347/index.m3u8

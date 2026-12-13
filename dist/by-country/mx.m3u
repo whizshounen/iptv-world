@@ -47,10 +47,6 @@ https://5e50264bd6766.streamlock.net/mexiquense2/videomexiquense2/playlist.m3u8
 https://5ca9af4645e15.streamlock.net/grd/videogrd/playlist.m3u8
 #EXTINF:-1 tvg-id="AztecaInternacional.mx@SD" tvg-name="Azteca Internacional" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/eb/Azteca_Internacional_logo_2023.png",Azteca Internacional
 https://azt-mun.otteravision.com/azt/mun/mun.m3u8
-#EXTINF:-1 tvg-id="B15Fresnillo.mx@SD" tvg-name="B15 Fresnillo" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/kaUhEQy.png",B15 Fresnillo
-https://s5.mexside.net:1936/lsac/lsac/playlist.m3u8
-#EXTINF:-1 tvg-id="B15Zacatecas.mx@SD" tvg-name="B15 Zacatecas" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/kaUhEQy.png",B15 Zacatecas
-https://s5.mexside.net:1936/envio2/envio2/playlist.m3u8
 #EXTINF:-1 tvg-id="BAMOSTV.mx@SD" tvg-name="BAMOS TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ntK4D64.png",BAMOS TV
 https://video2.getstreamhosting.com:19360/8092/8092.m3u8
 #EXTINF:-1 tvg-id="Canal5TVCozumel.mx@SD" tvg-name="Canal 5 TV Cozumel" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/0nzNMuP.jpeg",Canal 5 TV Cozumel
@@ -79,6 +75,8 @@ http://158.172.217.18:8000/play/a00d/index.m3u8
 http://168.196.127.137:6001/play/a08r/index.m3u8
 #EXTINF:-1 tvg-id="ConectaTV.mx@SD" tvg-name="Conecta TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/qEk0QGa.png",Conecta TV
 https://stream8.mexiserver.com:19360/conectatvx/conectatvx.m3u8
+#EXTINF:-1 tvg-id="CreaLaTV.mx@SD" tvg-name="CreaLaTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Bnjj29f.png",CreaLaTV
+https://stream.crealatv.com/live.m3u8
 #EXTINF:-1 tvg-id="DePeliculaLatinAmerica.mx@SD" tvg-name="De Pelicula Latin America" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/aksM8pa.png",De Pelicula Latin America
 http://181.224.200.5:2277/play/a0d1/index.m3u8
 #EXTINF:-1 tvg-id="DePeliculaPlus.mx@SD" tvg-name="De Pelicula Plus" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/MMhSmDK.png",De Pelicula Plus
@@ -89,8 +87,6 @@ https://cdnbarinas.tvzamora.com/homehealth/index.m3u8
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/39.m3u8
 #EXTINF:-1 tvg-id="DistritoComedia.mx@SD" tvg-name="Distrito Comedia" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/DistritoComediaLOGO2018.png/960px-DistritoComediaLOGO2018.png",Distrito Comedia
 http://138.121.15.230:9002/DISTRITO-COMEDIA/index.m3u8
-#EXTINF:-1 tvg-id="EclipseTV.mx@SD" tvg-name="Eclipse TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/GiDD8xG.jpg",Eclipse TV
-https://vdo6.instainternet.com:3272/live/jobetalborezlive.m3u8
 #EXTINF:-1 tvg-id="ElChavoTV.mx@HD" tvg-name="El Chavo TV" group-title="Other broadcasters" tvg-logo="https://gia.tv/streams/pptv/211465.png",El Chavo TV
 https://183.giatvcdn.com/giatvplayout7/giatv-211465/playlist.m3u8
 #EXTINF:-1 tvg-id="ExpresaTV.mx@SD" tvg-name="Expresa TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/kFVVGrg.png",Expresa TV
@@ -216,5 +212,3 @@ https://5e50264bd6766.streamlock.net/canal44/videocanal44/playlist.m3u8
 https://5ca9af4645e15.streamlock.net/chiapas/videochiapas/playlist.m3u8
 #EXTINF:-1 tvg-id="XHUNESTDT.mx@SD" tvg-name="XHUNES-TDT" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/LbZkdca.png",XHUNES-TDT
 https://tv91.hostingnuclear.com:19360/xhunestv/xhunestv.m3u8
-#EXTINF:-1 tvg-id="XHZHZTDT.mx@SD" tvg-name="XHZHZ-TDT" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/RxhABeK.png",XHZHZ-TDT
-https://5f2c1b0d880e5.streamlock.net/zacatecas/videozacatecas/playlist.m3u8

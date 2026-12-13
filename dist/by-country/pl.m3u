@@ -17,8 +17,6 @@ http://92.114.85.87:8018/play/a00i/index.m3u8
 #EXTINF:-1 tvg-id="NowaTV.pl@SD" tvg-name="Nowa TV" group-title="Cyfrowy Polsat" tvg-logo="https://i.imgur.com/8cHK49r.png",Nowa TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 http://92.114.85.87:8001/play/a013/index.m3u8
-#EXTINF:-1 tvg-id="Polsat1.pl@SD" tvg-name="Polsat 1" group-title="Cyfrowy Polsat" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Polsat_1_2021_gradient.svg/960px-Polsat_1_2021_gradient.svg.png",Polsat 1
-https://raw.githubusercontent.com/yaskar661-lgtm/poland-iptv/refs/heads/main/test/polsat1.m3u8
 #EXTINF:-1 tvg-id="SuperPolsat.pl@SD" tvg-name="Super Polsat" group-title="Cyfrowy Polsat" tvg-logo="https://i.imgur.com/6KXJRHc.png",Super Polsat
 http://92.114.85.87:8004/play/a00c/index.m3u8
 #EXTINF:-1 tvg-id="VOXMusicTV.pl@SD" tvg-name="VOX Music TV" group-title="Cyfrowy Polsat" tvg-logo="https://i.imgur.com/N993msF.png",VOX Music TV
@@ -46,7 +44,7 @@ http://92.114.85.87:8008/play/a009/index.m3u8
 #EXTINF:-1 tvg-id="FILMBOXPlusComedy.pl@Romania" tvg-name="FILMBOX+ Comedy (Romania)" group-title="FILMBOX+" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bcomedy.png",FILMBOX+ Comedy (Romania)
 https://nosignal1.antenaplay.ro/hls/fb-comedy-hd/index.m3u8
 #EXTINF:-1 tvg-id="FILMBOXPlusEmotion.pl@Adria" tvg-name="FILMBOX+ Emotion (Adria)" group-title="FILMBOX+" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bemotion.png",FILMBOX+ Emotion (Adria)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 https://webtvstream.bhtelecom.ba/filmbox_extra.m3u8
 #EXTINF:-1 tvg-id="FILMBOXPlusEmotion.pl@Bulgaria" tvg-name="FILMBOX+ Emotion (Bulgaria)" group-title="FILMBOX+" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bemotion.png",FILMBOX+ Emotion (Bulgaria)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
@@ -220,8 +218,6 @@ http://92.114.85.87:8014/play/a00g/index.m3u8
 http://92.114.85.87:8015/play/a005/index.m3u8
 #EXTINF:-1 tvg-id="PolsatViasatNature.pl@SD" tvg-name="Polsat Viasat Nature" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/TUcM0oS.png",Polsat Viasat Nature
 http://92.114.85.87:8016/play/a004/index.m3u8
-#EXTINF:-1 tvg-id="PolsatX.pl@SD" tvg-name="Polsat X" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/8juCHsb.png",Polsat X
-https://bingbang.kotmiuaczek.workers.dev/?id=1594464
 #EXTINF:-1 tvg-id="Puls2.pl@SD" tvg-name="Puls 2" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/EOnzPiZ.png",Puls 2
 https://edge01.cdn.emitel.pl/bpk-tv/Puls2_HD/hbbtv-hls/index.m3u8
 #EXTINF:-1 tvg-id="RACERInternational.pl@FAST" tvg-name="RACER International (FAST)" group-title="Other broadcasters" tvg-logo="https://provider-static.plex.tv/epg/cms/production/dd4e5871-4347-49e3-9ea1-a8770ea9c518/RACER_Intl_logo_1500x1000.png",RACER International (FAST)
@@ -258,6 +254,8 @@ https://s-pl-01.mediatool.tv/playout/tbpl-abr/index.m3u8
 https://str10.imperiummedia.pl/TVIMPERIUM/index.m3u8
 #EXTINF:-1 tvg-id="TelewizjaiTTV.pl@SD" tvg-name="Telewizja iTTV" group-title="Other broadcasters" tvg-logo="https://www.ittv.pl/media/images/ittv-logo.png",Telewizja iTTV
 https://5d84fe297ee2b.streamlock.net/sercanie/scj_florek.stream_aac/playlist.m3u8
+#EXTINF:-1 tvg-id="TelewizjaJaslo.pl@SD" tvg-name="Telewizja Jaslo" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/nV2jQQP.png",Telewizja Jaslo
+https://cdn01.aztv.pl/live_tvjaslo/live_tvjaslo.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="TelewizjaLuban.pl@SD" tvg-name="Telewizja Luban" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/t2BGp0G.jpeg",Telewizja Luban
 http://stream.herissons.cloud/hls/tvluban.m3u8
 #EXTINF:-1 tvg-id="TelewizjaRegionalnaZary.pl@SD" tvg-name="Telewizja Regionalna Zary" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/FB9H8DO.png",Telewizja Regionalna Zary
@@ -293,7 +291,7 @@ http://92.114.85.87:8010/play/a00n/index.m3u8
 #EXTINF:-1 tvg-id="TVKStella.pl@SD" tvg-name="TVK Stella" group-title="Other broadcasters" tvg-logo="https://www.tvkstella.pl/img/poster.png",TVK Stella
 https://stream.tvkstella.pl/stella/stella.m3u8
 #EXTINF:-1 tvg-id="TVN.pl@SD" tvg-name="TVN" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/PeUsth6.png",TVN
-https://bingbang.kotmiuaczek.workers.dev/?id=3342
+http://91.226.96.110:5555/tvn/index.m3u8
 #EXTINF:-1 tvg-id="TVNFabula.pl@SD" tvg-name="TVN Fabula" group-title="Other broadcasters" tvg-logo="https://ocdn.eu/ptv2-images-transforms/1/et0krxsb2dvLW1pZ3JhdGVkL3R2bi1mYWJ1bGEucG5nkpUCZADCw5UCACjCww",TVN Fabula
 http://91.226.96.110:5555/tvnfabula/index.m3u8
 #EXTINF:-1 tvg-id="TVPInfo.pl@SD" tvg-name="TVP Info" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/28/TVP_info_%282024%29.png",TVP Info

@@ -103,6 +103,8 @@ http://c9851ec-rbm-hilv-fsly.cdn.redbee.live/L4/b21193ce/2ee2c40a.isml/.m3u8
 https://ott.tv5monde.com/Content/HLS/Live/channel(style1)/variant.m3u8
 #EXTINF:-1 tvg-id="6ter.fr@SD" tvg-name="6ter" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/2nd5Cox.png",6ter
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/6ter_fr/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="13emeRue.fr@SD" tvg-name="13eme Rue" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/k0DCMTL.png",13eme Rue
+http://92.5.166.217:3000/direct/1295685361
 #EXTINF:-1 tvg-id="20MinutesTV.fr@SD" tvg-name="20 Minutes TV" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/20_Minutes_TV_IDF_logo_%282023%29.png/960px-20_Minutes_TV_IDF_logo_%282023%29.png",20 Minutes TV
 https://live-20minutestv.digiteka.com/1961167769/index.m3u8
 #EXTINF:-1 tvg-id="AB1.fr@SD" tvg-name="AB1" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/9C7UsOe.png",AB1
@@ -175,6 +177,8 @@ http://90.183.52.46:4000/play/a06v/index.m3u8
 http://88.212.7.14/live/esp1_hun/index.m3u8
 #EXTINF:-1 tvg-id="Eurosport1.fr@Russia" tvg-name="Eurosport 1 (Russia)" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/olQJgm7.png",Eurosport 1 (Russia)
 https://s7.iptv-24.net/1439/playlist.m3u8
+#EXTINF:-1 tvg-id="Eurosport1.fr@Turkiye" tvg-name="Eurosport 1 (Turkiye)" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/olQJgm7.png",Eurosport 1 (Turkiye)
+https://vavoo.alwaysdata.net/resolver.php?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F207886293750ec015d3e85
 #EXTINF:-1 tvg-id="Eurosport2.fr@Bulgaria" tvg-name="Eurosport 2 (Bulgaria)" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/f56dHgR.png",Eurosport 2 (Bulgaria)
 http://213.91.179.28:8000/play/a04b
 #EXTINF:-1 tvg-id="Eurosport2.fr@Czechia" tvg-name="Eurosport 2 (Czechia)" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/f56dHgR.png",Eurosport 2 (Czechia)
@@ -230,6 +234,8 @@ https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/m6_fr/live.livx/playlist.m3
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/m6_music_hits/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="Mangas.fr@SD" tvg-name="Mangas" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/wmmEOza.png",Mangas
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mangas/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="MCMTop.fr@SD" tvg-name="MCM Top" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/EVtWQLd.png",MCM Top
+http://edge01.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8
 #EXTINF:-1 tvg-id="MDL.fr@SD" tvg-name="MDL" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/REN30bx.png",MDL
 http://tv.mondeduloisir.fr:1935/tixtv/smil:web.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Melody.fr@SD" tvg-name="Melody" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/9GVyQ6x.png",Melody
@@ -390,6 +396,8 @@ https://tv3v.live-kd.com/live/tv3v/livestream/index.m3u8
 https://tv7.live-kd.com/live/tv7/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="TVAlsace.fr@HD" tvg-name="TV Alsace" group-title="Other broadcasters" tvg-logo="https://academie.kasumay.international/ico/radioalsace.png",TV Alsace
 http://194.163.157.137:8080/hls/radioalsace.m3u8
+#EXTINF:-1 tvg-id="TVAlsaceInternational.fr@HD" tvg-name="TV Alsace International" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Xk7g2bW.png",TV Alsace International
+https://tvs.kasumay.international/hls/radioalsaceintl.m3u8
 #EXTINF:-1 tvg-id="TVBreizh.fr@SD" tvg-name="TV Breizh" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/O8W4yhn.png",TV Breizh
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tv_breizh/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="TVMulhouse.fr@HD" tvg-name="TV Mulhouse" group-title="Other broadcasters" tvg-logo="https://academie.kasumay.international/ico/radiomulhouse.png",TV Mulhouse
