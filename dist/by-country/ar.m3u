@@ -41,6 +41,8 @@ https://mdstrm.com/live-stream-playlist/6931a0eb06778645348008e0.m3u8
 https://tv.alterna.ar/live.m3u8
 #EXTINF:-1 tvg-id="ArgentinisimaSatelital.ar@SD" tvg-name="Argentinisima Satelital" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/xFgJawa.png",Argentinisima Satelital
 https://stream1.sersat.com/hls/argentinisima.m3u8
+#EXTINF:-1 tvg-id="AzaharesRadiovisualMultimedia.ar@SD" tvg-name="Azahares Radiovisual Multimedia" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/g1BFoSs.png",Azahares Radiovisual Multimedia
+https://streamyes.alsolnet.com/azaharesfm/live/playlist.m3u8
 #EXTINF:-1 tvg-id="BeatsRadio.ar@SD" tvg-name="Beats Radio" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/zkNUO5p.png",Beats Radio
 https://videostream.shockmedia.com.ar:19360/beatsradio/beatsradio.m3u8
 #EXTINF:-1 tvg-id="BragadoTV.ar@SD" tvg-name="Bragado TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/xP88fKG.png",Bragado TV
@@ -90,6 +92,8 @@ https://stream.arcast.com.ar/c5sf/c5sf/playlist.m3u8
 https://iptv.ixfo.com.ar:30443/live/c6digital/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal7Jujuy.ar@SD" tvg-name="Canal 7 Jujuy" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/K0jk8p4.png",Canal 7 Jujuy
 https://stream.arcast.live/canal7jujuy/ngrp:canal7jujuy_all/playlist.m3u8
+#EXTINF:-1 tvg-id="Canal7Neuquen.ar@SD" tvg-name="Canal 7 Neuquen" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/BrvQsWm/C7neuquenlogo2023.png",Canal 7 Neuquen
+https://stream.arcast.com.ar/c7nq/ngrp:c7nq_all/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal7Salta.ar@SD" tvg-name="Canal 7 Salta" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/CudG6sl.png",Canal 7 Salta
 https://vivo.solumedia.com:19360/cooperativa/cooperativa.m3u8
 #EXTINF:-1 tvg-id="Canal7TV.ar@SD" tvg-name="Canal 7 TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/iJMH0UK.png",Canal 7 TV
@@ -193,6 +197,8 @@ https://mdstrm.com/live-stream-playlist/68b74fd1d6512526f1f7c75a.m3u8
 #EXTINF:-1 tvg-id="LAMIL35TV.ar@SD" tvg-name="LAMIL35 TV" group-title="Other broadcasters" tvg-logo="https://i.pinimg.com/736x/2d/fa/25/2dfa25f5d2e4d5c19886a3a263706317.jpg",LAMIL35 TV
 #EXTVLCOPT:http-referrer=https://www.lamil35.com.ar/
 https://vtm2.msinteractiva.com/lamil35/lamil35/playlist.m3u8
+#EXTINF:-1 tvg-id="LitusTV.ar@SD" tvg-name="Litus TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/QIGSf4L.png",Litus TV
+https://edge.enhdtv.com/litustv/index.m3u8
 #EXTINF:-1 tvg-id="MasFM.ar@SD" tvg-name="Mas FM" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/TJ4gWQM.png",Mas FM
 https://vivo.solumedia.com:19360/masfm/masfm.m3u8
 #EXTINF:-1 tvg-id="MercurioNoticias.ar@SD" tvg-name="Mercurio Noticias" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/sfd87LX.png",Mercurio Noticias
@@ -254,8 +260,6 @@ https://cdnbarinas.tvzamora.com/telefe/index.m3u8
 https://canal11saltatv.unpocodeawita.workers.dev
 #EXTINF:-1 tvg-id="Telemax.ar@SD" tvg-name="Telemax" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Telemax_Argentina_%282018%29.png/960px-Telemax_Argentina_%282018%29.png",Telemax
 https://stream-gtlc.telecentro.net.ar/hls/telemaxhls/main.m3u8
-#EXTINF:-1 tvg-id="TelpinTVCanal2HD.ar@SD" tvg-name="Telpin TV Canal 2 HD" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/qcVSZvo.png",Telpin TV Canal 2 HD
-https://mistserver.telpin.com.ar:8443/hls/telpinlive/index.m3u8
 #EXTINF:-1 tvg-id="TIVTelevision.ar@SD" tvg-name="TIV Television" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/gsgXGEj.png",TIV Television
 https://videohd.live:19360/8008/8008.m3u8
 #EXTINF:-1 tvg-id="TNTSports.ar@SD" tvg-name="TNT Sports" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/TNT_Sports_2021_logo.svg/960px-TNT_Sports_2021_logo.svg.png",TNT Sports

@@ -41,8 +41,6 @@ https://streaming.icndigital.com/live_output/icn_live_stream_1.m3u8
 https://streaming.imagenfm105-1.com/hls/stream.m3u8
 #EXTINF:-1 tvg-id="JBNTV.hn@SD" tvg-name="JBN TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/4EbHIvf.png",JBN TV
 https://tv.webmedialive.com/jbn_live/enlace/playlist.m3u8
-#EXTINF:-1 tvg-id="JEMRTV.hn@HD" tvg-name="JEMR TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/CnR2m66.png",JEMR TV
-https://tv.webmedialive.com/jmrtv/live/playlist.m3u8
 #EXTINF:-1 tvg-id="KerussoTV.hn@SD" tvg-name="Kerusso TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/S79uof0.png",Kerusso TV
 https://s.emisoras.tv:8081/kerussotv/index.m3u8
 #EXTINF:-1 tvg-id="LaTop1029.hn@SD" tvg-name="La Top 102.9" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ZqwLPag.jpg",La Top 102.9
@@ -51,8 +49,6 @@ https://59d39900ebfb8.streamlock.net/top102/top102/playlist.m3u8
 https://59d39900ebfb8.streamlock.net/top107/top107/playlist.m3u8
 #EXTINF:-1 tvg-id="LencaTV.hn@SD" tvg-name="Lenca TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/fc5IHSy.png",Lenca TV
 https://lencatelevision.com/hls/stream.m3u8
-#EXTINF:-1 tvg-id="MayaTV.hn@SD" tvg-name="Maya TV" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Maya_TV_logo.png/960px-Maya_TV_logo.png",Maya TV
-https://media.streambrothers.com:19360/8036/8036.m3u8
 #EXTINF:-1 tvg-id="MetroTV.hn@SD" tvg-name="Metro TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/BqS8BHi.png",Metro TV
 https://s.emisoras.tv:8081/metrotv/index.m3u8
 #EXTINF:-1 tvg-id="MulticableTVLasVegas.hn@SD" tvg-name="Multicable TV Las Vegas" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/QYo1eVF.png",Multicable TV Las Vegas
@@ -90,6 +86,8 @@ http://45.238.141.222:8000/play/a0pf/index.m3u8
 https://s.emisoras.tv:8081/telemas/index.m3u8
 #EXTINF:-1 tvg-id="TelevisionMetropolis191.hn@SD" tvg-name="Television Metropolis 19.1" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/X5C1GzB.png",Television Metropolis 19.1
 https://5e85d90130e77.streamlock.net/6028/6028/playlist.m3u8
+#EXTINF:-1 tvg-id="TelevisionMetropolis192.hn@SD" tvg-name="Television Metropolis 19.2" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/QaocW5x.png",Television Metropolis 19.2
+https://5e85d90130e77.streamlock.net/6014/6014/playlist.m3u8
 #EXTINF:-1 tvg-id="TelevisionOlanchana.hn@SD" tvg-name="Television Olanchana" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/8LnLEQz.png",Television Olanchana
 https://viewhn.com/canal30/live/playlist.m3u8
 #EXTINF:-1 tvg-id="TigoSports.hn@SD" tvg-name="Tigo Sports" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png",Tigo Sports
@@ -109,5 +107,3 @@ https://s.emisoras.tv:8081/tve/index.m3u8
 https://restreamer.multicable.hn/memfs/2846d90c-9817-4032-bf07-c1f8f4e54c4f.m3u8
 #EXTINF:-1 tvg-id="UNETV.hn@SD" tvg-name="UNE TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/V9Fpd3Y.png",UNE TV
 https://amixtv.com:8081/unetvhn/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="WaldivisionInternacional.hn@SD" tvg-name="Waldivision Internacional" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/NB8pfpb.png",Waldivision Internacional
-https://media.streambrothers.com:19360/8308/8308.m3u8

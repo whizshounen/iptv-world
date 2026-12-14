@@ -1,8 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="DVBTV.mm@SD" tvg-name="DVB TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/VdezHOv.png",DVB TV
 https://live-stream.dvb.no/hls/stream_src/index.m3u8
-#EXTINF:-1 tvg-id="FortuneTV.mm@SD" tvg-name="Fortune TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/MM5evnD.png",Fortune TV
-http://103.215.194.93:8282/hls/fortunetv/vmix.m3u8
 #EXTINF:-1 tvg-id="HluttawSD.mm@SD" tvg-name="Hluttaw S & D" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Gffq8ks.png",Hluttaw S & D
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://mrtvott.com/cache/MRTV-HLUTTAW/master.m3u8

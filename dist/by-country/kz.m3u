@@ -4,11 +4,9 @@ https://stream8.cinerama.uz/1500/playlist.m3u8
 #EXTINF:-1 tvg-id="AbaiTV.kz@SD" tvg-name="Abai TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Nw2R7Dq.png",Abai TV
 https://abaitv-stream.qazcdn.com/abaitv/abaitv/playlist.m3u8
 #EXTINF:-1 tvg-id="Balapan.kz@HD" tvg-name="Balapan" group-title="Other broadcasters" tvg-logo="https://vote.rtrk.kz/img/balapan-logo.png",Balapan
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://balapantv-stream.qazcdn.com/balapantv/balapantv/playlist.m3u8
-#EXTINF:-1 tvg-id="JibekJoly.kz@HD" tvg-name="Jibek Joly" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/SqyXtgK.png",Jibek Joly
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
-https://stream.qazcdn.net/ex6r514/jjtv/playlist.m3u8
+#EXTINF:-1 tvg-id="BalapanInternational.kz@SD" tvg-name="Balapan International" group-title="Other broadcasters" tvg-logo="https://otv.server-img.lfstrm.tv/images/channel_logos/logo_638108d82e47243302bc81f1.png",Balapan International
+https://live-3.otcnet.ru/Balapan/index.m3u8
 #EXTINF:-1 tvg-id="KTK.kz@HD" tvg-name="KTK" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/BurrNTo.png",KTK
 http://89.218.30.37/ktklive/live.hq/playlist.m3u8
 #EXTINF:-1 tvg-id="MTRK.kz@SD" tvg-name="MTRK" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/XMyRwDk.png",MTRK
@@ -20,6 +18,8 @@ https://live.zhanafm.kz:8181/memfs/fd715789-382f-4ec6-b4ba-d8e2fde59c7b.m3u8
 https://qazaqstantv-stream.qazcdn.com/qazaqstantv/qazaqstantv/playlist.m3u8
 #EXTINF:-1 tvg-id="QazaqstanInternational.kz@SD" tvg-name="Qazaqstan International" group-title="Other broadcasters",Qazaqstan International
 https://stream8.cinerama.uz/1431/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="QazSport.kz@SD" tvg-name="QazSport" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/UDJ0P5Q.png",QazSport
+https://qazsporttv-stream.qazcdn.com/qazsporttv/qazsporttv/playlist.m3u8
 #EXTINF:-1 tvg-id="RikaTV.kz@SD" tvg-name="Rika TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/KJHWZ3B.png",Rika TV
 https://live-rikatv.cdnvideo.ru/rikatv/rikatv_tcode.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="SilkWay.kz@SD" tvg-name="Silk Way" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/SJNDksF.png",Silk Way
