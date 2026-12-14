@@ -95,6 +95,8 @@ http://play.kankanlive.com/live/1711956137852982.m3u8
 https://restream.pdtvhd.com/memfs/c1cd2ed0-3b2b-4c25-af98-a7fb0b1eb130.m3u8
 #EXTINF:-1 tvg-id="BaichengTV.cn@SD" tvg-name="Baicheng TV" group-title="Other broadcasters" tvg-logo="https://www.tvchinese.net/uploads/tv/baicheng.jpg",Baicheng TV
 https://stream2.jlntv.cn/baicheng1/sd/live.m3u8
+#EXTINF:-1 tvg-id="BeijingSatelliteTV.cn@HD" tvg-name="Beijing Satellite TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/vsktAez.png",Beijing Satellite TV
+http://go.bkpcp.top/mg/bjws
 #EXTINF:-1 tvg-id="BreadTV.cn@SD" tvg-name="Bread TV" group-title="Other broadcasters" tvg-logo="https://bread-tv.com/uploads/allimg/241202/9_1836542371.png",Bread TV
 https://video.bread-tv.com:8091/hls-live24/online/index.m3u8
 #EXTINF:-1 tvg-id="CETV3.cn@SD" tvg-name="CETV-3" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/nkXzRJ6.png",CETV-3
@@ -113,8 +115,6 @@ https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8
 http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8
 #EXTINF:-1 tvg-id="FujianStraitsTV.cn@SD" tvg-name="Fujian Straits TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/oNM7aiL.png",Fujian Straits TV
 http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8
-#EXTINF:-1 tvg-id="GuangdongSatelliteTV.cn@SD" tvg-name="Guangdong Satellite TV" group-title="Other broadcasters" tvg-logo="https://parco-zh.github.io/demo/guangdong.jpg",Guangdong Satellite TV
-https://h5cul1yar48um3t.wcetv.com/hls/gdsatellite.m3u8
 #EXTINF:-1 tvg-id="GuangxiVarietyTravelChannel.cn@SD" tvg-name="Guangxi Variety & Travel Channel" group-title="Other broadcasters" tvg-logo="https://www.tvchinese.net/uploads/tv/gxzypd.jpg",Guangxi Variety & Travel Channel
 http://111.59.24.227:8181/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=1
 #EXTINF:-1 tvg-id="GuangzhouTV.cn@SD" tvg-name="Guangzhou TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ff3KQXp.png",Guangzhou TV
@@ -168,5 +168,5 @@ https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
 https://srs.iybtv.cn/video/YBTV11/index.m3u8
 #EXTINF:-1 tvg-id="YichangSanxiaGeneralChannel.cn@SD" tvg-name="Yichang Sanxia General Channel" group-title="Other broadcasters" tvg-logo="https://www.tvchinese.net/uploads/tv/ycsxggpd.jpg",Yichang Sanxia General Channel
 https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8
-#EXTINF:-1 tvg-id="YunnanSatelliteTV.cn@SD" tvg-name="Yunnan Satellite TV" group-title="Other broadcasters" tvg-logo="https://www.tvchinese.net/uploads/tv/yunnantv.jpg",Yunnan Satellite TV
-https://h5cul1yar48um3t.wcetv.com/hls/yunnantv.m3u8
+#EXTINF:-1 tvg-id="YichangSanxiaTravelLifeChannel.cn@SD" tvg-name="Yichang Sanxia Travel & Life Channel" group-title="Other broadcasters" tvg-logo="https://www.tvchinese.net/uploads/tv/ycsxlysh.jpg",Yichang Sanxia Travel & Life Channel
+https://liveplay.ycrmt.cn/sxgd/lysh.m3u8

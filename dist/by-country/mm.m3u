@@ -19,6 +19,8 @@ https://mrtvott.com/cache/MRTV-NEWS-HD/master.m3u8
 #EXTINF:-1 tvg-id="MRTVNRC.mm@SD" tvg-name="MRTV NRC" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/5aLFslk.jpg",MRTV NRC
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://mrtvott.com/cache/MRTV-NRC-HD/master.m3u8
+#EXTINF:-1 tvg-id="MRTVSports.mm@SD" tvg-name="MRTV Sports" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/cFTR4kC.png",MRTV Sports
+https://mrtvott.com/cache/MRTV-SPORT/master.m3u8
 #EXTINF:-1 tvg-id="MWD.mm@SD" tvg-name="MWD" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/zyTQG9F.png",MWD
 http://203.81.84.130/hls/mwd/index.m3u8
 #EXTINF:-1 tvg-id="MWDDocumentary.mm@SD" tvg-name="MWD Documentary" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/4XV7cjU.png",MWD Documentary
@@ -27,3 +29,6 @@ http://203.81.84.130/hls/mwd_document/index.m3u8
 http://203.81.84.130/hls/mwd_movie/index.m3u8
 #EXTINF:-1 tvg-id="MWDVariety.mm@SD" tvg-name="MWD Variety" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/wb3Ku8X.png",MWD Variety
 http://203.81.84.130/hls/mwd_variety/index.m3u8
+#EXTINF:-1 tvg-id="MyanmarInternationalTV.mm@SD" tvg-name="Myanmar International TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ClmWqE5.png",Myanmar International TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+https://mrtvott.com/cache/MITV/master.m3u8

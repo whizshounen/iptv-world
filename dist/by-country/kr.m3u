@@ -25,6 +25,7 @@ https://stream.ubc.co.kr/hls/ubctvstream/index.m3u8
 #EXTINF:-1 tvg-id="HLDQDTV.kr@SD" tvg-name="HLDQ-DTV" group-title="SBS" tvg-logo="https://i.imgur.com/byss0Ld.png",HLDQ-DTV
 http://61.85.197.53:1935/jtv_live/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="HLDRDTV.kr@SD" tvg-name="HLDR-DTV" group-title="SBS" tvg-logo="https://i.imgur.com/zVunmpQ.png",HLDR-DTV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 http://1.222.207.80:1935/live/cjbtv/playlist.m3u8
 #EXTINF:-1 tvg-id="HLKJDTV.kr@SD" tvg-name="HLKJ-DTV" group-title="SBS" tvg-logo="https://i.imgur.com/iAz0Psw.png",HLKJ-DTV
 http://123.140.197.22/stream/1/play.m3u8
@@ -69,8 +70,6 @@ https://gstv-gsshop.gsshop.com/gsshop_hd/gsshop_hd.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="GugakTV.kr@SD" tvg-name="Gugak TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Ey7Htm8.png",Gugak TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://mgugaklive.nowcdn.co.kr/gugakvideo/gugakvideo.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="GugbangTV.kr@SD" tvg-name="Gugbang TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/f1tz5fg.png",Gugbang TV
-http://mediaworks.dema.mil.kr:1935/live_edge/cudo.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="HomeShopping.kr@SD" tvg-name="Home & Shopping" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/IcexRXG.png",Home & Shopping
 https://s28.qtcdn.co.kr/media/liveM3U8/idx/518045142/enc/1860408350/playlist.m3u8
 #EXTINF:-1 tvg-id="HyundaiHomeShopping.kr@SD" tvg-name="Hyundai Home Shopping" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/NJpECmq.png",Hyundai Home Shopping

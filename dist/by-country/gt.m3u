@@ -7,8 +7,6 @@ https://s.emisoras.tv:8081/penielmusical/index.m3u8
 https://s.emisoras.tv:8081/radiomaya/index.m3u8
 #EXTINF:-1 tvg-id="AmigosTVChiquimula.gt@SD" tvg-name="Amigos TV Chiquimula" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/tLhcNTD/amigos-tv-chiquimula.png",Amigos TV Chiquimula
 http://45.166.93.156:9999/play/a0j2/index.m3u8
-#EXTINF:-1 tvg-id="AuroraMediaFilms.gt@SD" tvg-name="Aurora Media Films" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/DVC5w6H.png",Aurora Media Films
-https://cdn.streamhispanatv.net:3417/live/auroramflive.m3u8
 #EXTINF:-1 tvg-id="BarbeTV.gt@SD" tvg-name="Barbe TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/2Sekew2.png",Barbe TV
 https://cdn.streamhispanatv.net:3549/live/barbetvlive.m3u8
 #EXTINF:-1 tvg-id="Canal3.gt@SD" tvg-name="Canal 3" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Canal3Guatemala%282022Logo%29.webp/1280px-Canal3Guatemala%282022Logo%29.webp.png",Canal 3
@@ -25,8 +23,6 @@ https://vs20.live.opencaster.com/canal13tlcom_bef56183/index.m3u8
 https://tv91.hostingnuclear.com:19360/intercable/intercable.m3u8
 #EXTINF:-1 tvg-id="Canal30TVBethel.gt@SD" tvg-name="Canal 30 TV Bethel" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/PP4U1JL.png",Canal 30 TV Bethel
 https://s.emisoras.tv:8081/canal30tvbethel/index.m3u8
-#EXTINF:-1 tvg-id="Canal100Chinique.gt@SD" tvg-name="Canal 100 Chinique" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ygNKJXx.png",Canal 100 Chinique
-https://183.giatvcdn.com/giatv/giatv-chinique100tvenvivo/chinique100tvenvivo/playlist.m3u8
 #EXTINF:-1 tvg-id="ConectadosconDios.gt@SD" tvg-name="Conectados con Dios" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Drn8nql.png",Conectados con Dios
 https://cdn.oktvus.com/ConectadoConDios/tracks-v2a1/mono.ts.m3u8
 #EXTINF:-1 tvg-id="Guatevision.gt@SD" tvg-name="Guatevision" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/mbmHPnO.png",Guatevision
@@ -39,6 +35,8 @@ http://173.249.60.54/hls/jubilotv.m3u8
 https://cdn.streamhispanatv.net:3011/live/mastvgtlive.m3u8
 #EXTINF:-1 tvg-id="MaxivisionTV.gt@SD" tvg-name="Maxivision TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/UC8WrEN.jpg",Maxivision TV
 https://video03.logicahost.com.br/maxivisiontv/maxivisiontv/playlist.m3u8
+#EXTINF:-1 tvg-id="NimTV.gt@SD" tvg-name="Nim TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/mBNOSzl.png",Nim TV
+https://cdn.streamhispanatv.net:3210/live/nimtvgtlive.m3u8
 #EXTINF:-1 tvg-id="PenielTVBibliaAbierta.gt@SD" tvg-name="Peniel TV Biblia Abierta" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/j3gGwYk/D64575438be2a3a54fdf64d4035ade48.png",Peniel TV Biblia Abierta
 https://s.emisoras.tv:8081/penielbibliaabierta/index.m3u8
 #EXTINF:-1 tvg-id="RadioCoatanCanal21.gt@SD" tvg-name="Radio Coatan Canal 21" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/569xc5o.png",Radio Coatan Canal 21
@@ -47,10 +45,6 @@ https://s2.tvdatta.com:3112/hybrid/play.m3u8
 http://45.166.93.156:9999/play/a0ff/index.m3u8
 #EXTINF:-1 tvg-id="SASTV.gt@SD" tvg-name="SAS TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/VShjB3o.png",SAS TV
 https://cdn.streamhispanatv.net:3390/live/sastvgtlive.m3u8
-#EXTINF:-1 tvg-id="SILTV.gt@SD" tvg-name="SIL TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/tWZXRVu.png",SIL TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, como Gecko) Chrome
-#EXTVLCOPT:http-referrer=https://www.facebook.com/Siltv32
-https://183.giatvcdn.com/giatv/giatv-SilTvOnline/SilTvOnline/playlist.m3u8
 #EXTINF:-1 tvg-id="SolTV.gt@SD" tvg-name="Sol TV" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/YXYv8sf/logo-soltv2.png",Sol TV
 https://cdn.streamhispanatv.net:3409/live/soltvlive.m3u8
 #EXTINF:-1 tvg-id="Telecosta.gt@SD" tvg-name="Telecosta" group-title="Other broadcasters" tvg-logo="https://www.telecostaescuintla.com/gallery_gen/f57408fa00aca6d969248be4b56b48e6.png",Telecosta
