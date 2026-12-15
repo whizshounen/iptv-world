@@ -113,8 +113,6 @@ https://v1.tustreaming.cl/emociontv/index.m3u8
 https://v2.tustreaming.cl/enlineamauletv/index.m3u8
 #EXTINF:-1 tvg-id="EnfoqueDigitalTV.cl@SD" tvg-name="Enfoque Digital TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/GaJzjt5.png",Enfoque Digital TV
 https://5eaccbab48461.streamlock.net:1936/8074/8074/playlist.m3u8
-#EXTINF:-1 tvg-id="EPATV.cl@SD" tvg-name="EPA! TV" group-title="Other broadcasters" tvg-logo="https://cdn.m3u.cl/logo/1649_EPA__TV.png",EPA! TV
-https://live-evg10.tv360.bitel.com.pe/bitel/epatv/playlist.m3u8
 #EXTINF:-1 tvg-id="EstacionLimacheTV.cl@SD" tvg-name="Estacion Limache TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/YAADx7P.png",Estacion Limache TV
 https://v4.tustreaming.cl/limachemovil/index.m3u8
 #EXTINF:-1 tvg-id="EstacionTV.cl@SD" tvg-name="Estacion TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/eICyrPP.png",Estacion TV
@@ -251,6 +249,8 @@ https://unlimited2-cl-isp.dps.live/pudahueltv/pudahueltv.smil/playlist.m3u8
 https://tv.arkeo.cl:1936/radiorancagua/radiorancagua/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioRitmoFM.cl@SD" tvg-name="Radio Ritmo FM" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/qU3E0kX.png",Radio Ritmo FM
 https://panel.tvstream.cl:1936/8046/8046/playlist.m3u8
+#EXTINF:-1 tvg-id="RadioUNIACC.cl@SD" tvg-name="Radio UNIACC" group-title="Other broadcasters" tvg-logo="https://cdn.m3u.cl/logo/1744_Radio_UNIACC.png",Radio UNIACC
+https://scl.edge.grupoz.cl/uniaccastream/live/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioUniversal.cl@SD" tvg-name="Radio Universal" group-title="Other broadcasters" tvg-logo="https://cdn.m3u.cl/logo/390_Radio_Universal.png",Radio Universal
 https://videostream.chileservidores.com:8081/universal/index.m3u8
 #EXTINF:-1 tvg-id="RadioUSACH.cl@SD" tvg-name="Radio USACH" group-title="Other broadcasters" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/997/radio-udesantiago.75310738.jpg",Radio USACH

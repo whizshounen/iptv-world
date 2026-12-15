@@ -1,13 +1,20 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="AstroBlitarTV.id@SD" tvg-name="Astro Blitar TV" group-title="Astro" tvg-logo="https://i.imgur.com/rORKbGw.png",Astro Blitar TV
-#EXTVLCOPT:http-referrer=https://abtelevisi.com/
-https://5bf7b725107e5.streamlock.net/abtv/abtv/playlist.m3u8
+#EXTINF:-1 tvg-id="CNBCIndonesia.id@SD" tvg-name="CNBC Indonesia" group-title="CNBC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/CNBC_Indonesia_2025.svg/960px-CNBC_Indonesia_2025.svg.png",CNBC Indonesia
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+https://video.detik.com/livecnbc/smil:cnbctv/chunklist_w1279679883_b384000_sleng.m3u8
+#EXTINF:-1 tvg-id="CNNIndonesia.id@SD" tvg-name="CNN Indonesia" group-title="CNN" tvg-logo="https://i.imgur.com/l0JyOrm.png",CNN Indonesia
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+https://video.detik.com/livecnn/smil:cnntv/chunklist_w268557525_b384000_sleng.m3u8
 #EXTINF:-1 tvg-id="BandungTV.id@SD" tvg-name="Bandung TV" group-title="Indonesia Network" tvg-logo="https://i.postimg.cc/JzqSzcj9/200px-Logo-bdg-tv-2016.png",Bandung TV
 http://202.150.153.254:65500/bandungtvWEBSITE.m3u8
+#EXTINF:-1 tvg-id="JogjaTV.id@SD" tvg-name="Jogja TV" group-title="Indonesia Network" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/40/Jogjatvnew.png",Jogja TV
+https://stream.jogjatv.co.id/jtvlive/stream/index.m3u8
 #EXTINF:-1 tvg-id="BalikpapanTV.id@SD" tvg-name="Balikpapan TV" group-title="Jawa Pos Multimedia" tvg-logo="https://i.imgur.com/P3whqna.png",Balikpapan TV
 http://122.248.43.242:1935/BALIKPAPANTV/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="BanjarTV.id@SD" tvg-name="Banjar TV" group-title="Jawa Pos Multimedia" tvg-logo="https://i.imgur.com/TA76a10.png",Banjar TV
 https://banjartv.siar.us/banjartv/live/playlist.m3u8
+#EXTINF:-1 tvg-id="BantenTV.id@SD" tvg-name="Banten TV" group-title="Jawa Pos Multimedia" tvg-logo="https://i.imgur.com/tbtF40p.png",Banten TV
+https://5bf7b725107e5.streamlock.net/bantentv/bantentv/playlist.m3u8
 #EXTINF:-1 tvg-id="JambiTV.id@SD" tvg-name="Jambi TV" group-title="Jawa Pos Multimedia" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/15/Jambi_TV.png",Jambi TV
 https://jambitv.globaldigitalcore.com/hls/sah5tu7Eiveepohyieyie3OoteL2anga.m3u8
 #EXTINF:-1 tvg-id="JawaPosTV.id@Jakarta" tvg-name="Jawa Pos TV (Jakarta)" group-title="Jawa Pos Multimedia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Jawa_Pos_TV_2024.svg/960px-Jawa_Pos_TV_2024.svg.png",Jawa Pos TV (Jakarta)
@@ -22,10 +29,14 @@ http://122.248.43.242:1935/JTVMADIUN/_definst_/myStream/playlist.m3u8
 http://122.248.43.242:1935/JTVMALANG/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="KawanuaTV.id@SD" tvg-name="Kawanua TV" group-title="Jawa Pos Multimedia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5f/Logo_kawanua_tv.png",Kawanua TV
 http://122.248.43.242:1935/KAWANUATV/_definst_/myStream/playlist.m3u8
-#EXTINF:-1 tvg-id="PadangTV.id@SD" tvg-name="Padang TV" group-title="Jawa Pos Multimedia" tvg-logo="https://i.imgur.com/EL2BfxY.png",Padang TV
-http://122.248.43.242:1935/PADANGTV/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="PONTV.id@SD" tvg-name="PONTV" group-title="Jawa Pos Multimedia" tvg-logo="https://i.imgur.com/P5erWzm.png",PONTV
 http://122.248.43.242:1935/PONTV/_definst_/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="RadarLampungTV.id@SD" tvg-name="Radar Lampung TV" group-title="Jawa Pos Multimedia" tvg-logo="https://upload.wikimedia.org/wikipedia/id/4/42/Logo_RadarTV_Lampung.png",Radar Lampung TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://radartvnews.com/live-streaming/
+https://www.streaming.radartv.co.id/hls/test.m3u8
+#EXTINF:-1 tvg-id="SMTV.id@SD" tvg-name="SMTV" group-title="Jawa Pos Multimedia" tvg-logo="https://upload.wikimedia.org/wikipedia/id/6/6e/Logo_SMTV_Sumedang.png",SMTV
+http://122.248.43.242:1935/SMTV/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="CarubanTV.id@HD" tvg-name="Caruban TV" group-title="Stara TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3a/CarubanTV%28Low-res%29.png",Caruban TV
 #EXTVLCOPT:http-referrer=https://stream.carubantv.id
 https://stream.carubantv.id/hls/0/stream.m3u8
@@ -59,8 +70,6 @@ https://5bf7b725107e5.streamlock.net/ahsantv/ahsantv/playlist.m3u8
 https://ammedia.siar.us/ammedia/live/playlist.m3u8
 #EXTINF:-1 tvg-id="AlBahjahTV.id@SD" tvg-name="Al-Bahjah TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/52dlDZk.png",Al-Bahjah TV
 http://202.150.161.117:8000/play/AlBahjahTV
-#EXTINF:-1 tvg-id="AlImanTV.id@SD" tvg-name="Al-Iman TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Qj1EFf1.png",Al-Iman TV
-https://tv.aliman.id/aliman/live.m3u8
 #EXTINF:-1 tvg-id="AshiilTV.id@SD" tvg-name="Ashiil TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/bTktkcr.png",Ashiil TV
 #EXTVLCOPT:http-referrer=https://ashiil.tv/
 https://5bf7b725107e5.streamlock.net/ashiiltv/ashiiltv/playlist.m3u8
@@ -72,14 +81,18 @@ https://5bf7b725107e5.streamlock.net/bmstv/bmstv/playlist.m3u8
 https://flv.intechmedia.net/live/ch112.m3u8
 #EXTINF:-1 tvg-id="BRTV.id@SD" tvg-name="BRTV" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/id/1/1f/Logo_BRTV.png",BRTV
 https://5bf7b725107e5.streamlock.net/brtv/brtv/playlist.m3u8
-#EXTINF:-1 tvg-id="BTV.id@SD" tvg-name="BTV" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/BTV_%28Indonesia%29_logo_%282025%29.svg/960px-BTV_%28Indonesia%29_logo_%282025%29.svg.png",BTV
-https://lnd0t3b922.tenbytecdn.com/ta-sg1/90369cf5-6ac2-411d-b3d0-15fae10a2e2c/master.m3u8
+#EXTINF:-1 tvg-id="BungoTV.id@SD" tvg-name="Bungo TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/OrCrtDA.png",Bungo TV
+https://5bf7b725107e5.streamlock.net/bungotv/bungotv/playlist.m3u8
 #EXTINF:-1 tvg-id="DAAITV.id@SD" tvg-name="DAAI TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/YC7JCHo.png",DAAI TV
 https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD.m3u8
 #EXTINF:-1 tvg-id="DensFoodChannel.id@SD" tvg-name="Dens Food Channel" group-title="Other broadcasters" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501416_tvchannels_v1.jpg",Dens Food Channel
 https://op-flashcon-digdayahd-1.dens.tv/h/h221/02.m3u8
 #EXTINF:-1 tvg-id="DMITV.id@SD" tvg-name="DMI TV" group-title="Other broadcasters" tvg-logo="https://static.promediateknologi.id/promedia/network/1167/desktop/images/logo.png",DMI TV
 https://tvstreamcast.com/tawaftv.m3u8
+#EXTINF:-1 tvg-id="DutaTV.id@SD" tvg-name="Duta TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/B4JW54M.png",Duta TV
+https://dutatv.siar.us/dutatv/live/playlist.m3u8
+#EXTINF:-1 tvg-id="FicomChannel.id@SD" tvg-name="Ficom Channel" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/KMEf0Cc.png",Ficom Channel
+https://v3.siar.us/ficomchannel/live/playlist.m3u8
 #EXTINF:-1 tvg-id="GarudaTV.id@SD" tvg-name="Garuda TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/sXsAcZ3.png",Garuda TV
 https://hgmtv.com:19360/garudatvlivestreaming/garudatvlivestreaming.m3u8
 #EXTINF:-1 tvg-id="GTV.id@HD" tvg-name="GTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/jjuKnYs.png",GTV
@@ -93,42 +106,53 @@ https://61146e7ab7a66.streamlock.net:8089/tes/1/chunklist.m3u8
 #EXTINF:-1 tvg-id="IndonesianaTV.id@SD" tvg-name="Indonesiana.TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/192wiS1.png",Indonesiana.TV
 #EXTVLCOPT:http-referrer=https://indonesiana.tv/
 https://tvstreamcast.com/indonesiana.m3u8
+#EXTINF:-1 tvg-id="KidsTV.id@SD" tvg-name="Kids TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/B5YiUIP.png",Kids TV
+http://origin5.mediacdn.ru/live/kidstv/index.m3u8
 #EXTINF:-1 tvg-id="KilisuciTV.id@SD" tvg-name="Kilisuci TV" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/id/e/e4/Kilisuci_TV_NEW_LOGO_2016.png",Kilisuci TV
 https://5bf7b725107e5.streamlock.net/kstv/kstv/playlist.m3u8
 #EXTINF:-1 tvg-id="LingkarTV.id@SD" tvg-name="Lingkar TV" group-title="Other broadcasters" tvg-logo="https://lingkartv.com/assets/img/logo-square.png",Lingkar TV
 https://lingkartv.my.id/hls/lingkartv.m3u8
 #EXTINF:-1 tvg-id="MadaniTV.id@SD" tvg-name="Madani TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/8aonQ0v.png",Madani TV
 https://stream.asianastream.com/madani/madanitv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="MaduTV.id@SD" tvg-name="Madu TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/cKpgbgW.png",Madu TV
+#EXTVLCOPT:http-referrer=https://madu.tv/live-streaming/
+https://re1.siar.us/madutv/hd720/playlist.m3u8
 #EXTINF:-1 tvg-id="MagnaChannel.id@SD" tvg-name="Magna Channel" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/tfJo0SO.png",Magna Channel
 https://edge.medcom.id/live-edge/smil:magna.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="MDTV.id@HD" tvg-name="MDTV" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/MDTV_logo.svg/960px-MDTV_logo.svg.png",MDTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 Windows NT 10.0; Win64; x64 AppleWebKit/537.36 KHTML, like Gecko Chrome/144.0.0.0 Safari/537.36
 https://op-flashcon-digdayahd-1.dens.tv/h/h223/index.m3u8
-#EXTINF:-1 tvg-id="MetroTV.id@SD" tvg-name="Metro TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/QnU70NI.png",Metro TV
-https://edge.medcom.id/live-edge/smil:metro.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Moji.id@SD" tvg-name="Moji" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/mM9zapJ.png",Moji
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://op-flashcon-digdayahd-1.dens.tv/h/h207/01.m3u8
 #EXTINF:-1 tvg-id="MQTV.id@SD" tvg-name="MQTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/d8dQo6E.png",MQTV
 https://5bf7b725107e5.streamlock.net/mqtv/mqtv/playlist.m3u8
+#EXTINF:-1 tvg-id="MusicInformationChannel.id@SD" tvg-name="Music Information Channel" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/OUPGCWG.png",Music Information Channel
+#EXTVLCOPT:http-referrer=https://mic-indo.com/live
+https://mic.siar.us/mic/live/mic.m3u8
 #EXTINF:-1 tvg-id="NabawiTV.id@SD" tvg-name="Nabawi TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/O8WONFB.png",Nabawi TV
 http://202.150.161.117:8000/play/NabawiTV
+#EXTINF:-1 tvg-id="NusantaraTV.id@SD" tvg-name="Nusantara TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/viun5hj.png",Nusantara TV
+https://nusantaratv.siar.us/nusantaratv/live/playlist.m3u8
 #EXTINF:-1 tvg-id="PKTV.id@SD" tvg-name="PKTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/mldv8Sf.png",PKTV
 #EXTVLCOPT:http-referrer=https://pktvkaltim.com/acara/live-content/?noamp=mobile
 https://streaming.id18.tunnel.my.id/hls/stream.m3u8
-#EXTINF:-1 tvg-id="RCTI.id@HD" tvg-name="RCTI" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/iLFx8ia.png",RCTI
-#EXTVLCOPT:http-user-agent=android-R+
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://rplus.inisemar.my.id/rcti.m3u8
 #EXTINF:-1 tvg-id="RodjaTV.id@SD" tvg-name="Rodja TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/XwCeHlC.png",Rodja TV
 https://rodjatv.com/rodjatv/live.m3u8
 #EXTINF:-1 tvg-id="SalamTV.id@SD" tvg-name="Salam TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/00Ifzgo.png",Salam TV
 https://live.salamtelevisi.com/hls/0/stream.m3u8
 #EXTINF:-1 tvg-id="SaliraTV.id@SD" tvg-name="Salira TV" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6b/Logo_Salira_TV.png",Salira TV
 https://live.salira.tv/p/3870/hybrid/play.m3u8
+#EXTINF:-1 tvg-id="SangajiTV.id@SD" tvg-name="Sangaji TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/4rTNT8F.png",Sangaji TV
+#EXTVLCOPT:http-referrer=https://sangajitv.co.id/
+https://cdn.adyadigitalteknologi.com:8090/vod/relay.m3u8
 #EXTINF:-1 tvg-id="SurauTV.id@SD" tvg-name="Surau TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/CKoxcWL.png",Surau TV
 #EXTVLCOPT:http-referrer=https://surau.tv/
 https://surau-tv-rtmp-surautv.ltjafv.easypanel.host/hls/surautv.m3u8
+#EXTINF:-1 tvg-id="TATV.id@SD" tvg-name="TATV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/1f0EC7t.png",TATV
+https://v2.siar.us/tatv/live.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="TheIndonesiaChannel.id@SD" tvg-name="The Indonesia Channel" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/jAAPgpV.png",The Indonesia Channel
+https://restreamer.indonusa.id:8443/d5f4ad43-1b5a-4b0f-8bef-5b37224ed221.m3u8
 #EXTINF:-1 tvg-id="TV9Nusantara.id@SD" tvg-name="TV 9 Nusantara" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/id/e/ed/TV9_Nusantara.png",TV 9 Nusantara
 https://5bf7b725107e5.streamlock.net/tv9/tv9/playlist.m3u8
 #EXTINF:-1 tvg-id="TVTabalong.id@SD" tvg-name="TV Tabalong" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/2YhDH98.png",TV Tabalong
@@ -201,9 +225,6 @@ https://ott-balancer.tvri.go.id/live/eds/Sumbar/hls/Sumbar.m3u8
 https://ott-balancer.tvri.go.id/live/eds/Jogjakarta/hls/Jogjakarta.m3u8
 #EXTINF:-1 tvg-id="TVRIWorld.id@SD" tvg-name="TVRI World" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/TVRIWorld.png/960px-TVRIWorld.png",TVRI World
 https://ott-balancer.tvri.go.id/live/eds/TVRIWorld/hls/TVRIWorld.m3u8
-#EXTINF:-1 tvg-id="UChannel.id@SD" tvg-name="U Channel" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/qxkb0cy.png",U Channel
-#EXTVLCOPT:http-referrer=https://www.u-channel.tv
-https://srs.u-channel.tv/live/uchannel-tv.m3u8
 #EXTINF:-1 tvg-id="UGTV.id@SD" tvg-name="UGTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/iEKDH26.png",UGTV
 https://cdn.gunadarma.ac.id/streams/ugtv/ingestugtv.m3u8
 #EXTINF:-1 tvg-id="USMTV.id@SD" tvg-name="USM TV" group-title="Other broadcasters" tvg-logo="https://usmtv.id/wp-content/uploads/2024/01/logo-large-1.png",USM TV

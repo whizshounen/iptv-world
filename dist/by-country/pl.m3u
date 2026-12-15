@@ -2,25 +2,9 @@
 #EXTINF:-1 tvg-id="CrimePlusInvestigationPolsat.pl@SD" tvg-name="Crime + Investigation Polsat" group-title="A+E Networks EMEA" tvg-logo="https://i.imgur.com/kSZCvah.png",Crime + Investigation Polsat
 http://185.227.34.179:8080/ci_polsat_hd/index.m3u8
 #EXTINF:-1 tvg-id="PolsatJimJam.pl@SD" tvg-name="Polsat JimJam" group-title="AMC Networks" tvg-logo="https://i.imgur.com/GjppUlg.png",Polsat JimJam
-http://92.114.85.87:8014/play/a00d/index.m3u8
-#EXTINF:-1 tvg-id="SundanceTV.pl@SD" tvg-name="Sundance TV" group-title="AMC Networks" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/SundanceTV_2014.svg/960px-SundanceTV_2014.svg.png",Sundance TV
-http://92.114.85.87:8003/play/a004/index.m3u8
-#EXTINF:-1 tvg-id="EskaRockTV.pl@SD" tvg-name="Eska Rock TV" group-title="Cyfrowy Polsat" tvg-logo="https://i.imgur.com/o0Fg19Q.png",Eska Rock TV
-http://92.114.85.87:8016/play/a005/index.m3u8
-#EXTINF:-1 tvg-id="EskaTV.pl@SD" tvg-name="Eska TV" group-title="Cyfrowy Polsat" tvg-logo="https://i.imgur.com/N0eH0Cg.png",Eska TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
-http://92.114.85.87:8018/play/a00h/index.m3u8
-#EXTINF:-1 tvg-id="EskaTVExtra.pl@SD" tvg-name="Eska TV Extra" group-title="Cyfrowy Polsat" tvg-logo="https://i.imgur.com/pZAFshQ.png",Eska TV Extra
-http://92.114.85.87:8016/play/a008/index.m3u8
-#EXTINF:-1 tvg-id="FokusTV.pl@SD" tvg-name="Fokus TV" group-title="Cyfrowy Polsat" tvg-logo="https://i.imgur.com/emWWd5k.png",Fokus TV
-http://92.114.85.87:8018/play/a00i/index.m3u8
-#EXTINF:-1 tvg-id="NowaTV.pl@SD" tvg-name="Nowa TV" group-title="Cyfrowy Polsat" tvg-logo="https://i.imgur.com/8cHK49r.png",Nowa TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
-http://92.114.85.87:8001/play/a013/index.m3u8
-#EXTINF:-1 tvg-id="SuperPolsat.pl@SD" tvg-name="Super Polsat" group-title="Cyfrowy Polsat" tvg-logo="https://i.imgur.com/6KXJRHc.png",Super Polsat
-http://92.114.85.87:8004/play/a00c/index.m3u8
-#EXTINF:-1 tvg-id="VOXMusicTV.pl@SD" tvg-name="VOX Music TV" group-title="Cyfrowy Polsat" tvg-logo="https://i.imgur.com/N993msF.png",VOX Music TV
-http://92.114.85.87:8016/play/a00a/index.m3u8
+http://185.227.34.179:8080/jimjam/index.m3u8
+#EXTINF:-1 tvg-id="Polsat1.pl@SD" tvg-name="Polsat 1" group-title="Cyfrowy Polsat" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Polsat_1_2021_gradient.svg/960px-Polsat_1_2021_gradient.svg.png",Polsat 1
+https://raw.githubusercontent.com/yaskar661-lgtm/poland-iptv/refs/heads/main/test/polsat1.m3u8
 #EXTINF:-1 tvg-id="DisneyChannel.pl@HD" tvg-name="Disney Channel" group-title="Disney" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",Disney Channel
 http://185.227.34.179:8080/disney-channel-hd/index.m3u8
 #EXTINF:-1 tvg-id="DisneyJunior.pl@SD" tvg-name="Disney Junior" group-title="Disney" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg",Disney Junior
@@ -31,16 +15,12 @@ http://185.227.34.179:8080/disney-xd/index.m3u8
 https://cdn-euronews.akamaized.net/live/eds/euronews-pl/26382/index.m3u8
 #EXTINF:-1 tvg-id="EWTNPoland.pl@SD" tvg-name="EWTN Poland" group-title="EWTN" tvg-logo="https://i.imgur.com/VtKYELf.png",EWTN Poland
 https://cdn3.wowza.com/1/ZHdrMWt1NjlDSzFu/bzdDVG10/hls/live/playlist.m3u8
-#EXTINF:-1 tvg-id="FILMBOXPlusAction.pl@HD" tvg-name="FILMBOX+ Action" group-title="FILMBOX+" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Baction.png",FILMBOX+ Action
-http://92.114.85.87:8008/play/a007/index.m3u8
 #EXTINF:-1 tvg-id="FILMBOXPlusComedy.pl@Czechia" tvg-name="FILMBOX+ Comedy (Czechia)" group-title="FILMBOX+" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bcomedy.png",FILMBOX+ Comedy (Czechia)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://88.212.15.50/live/test_filmbox_family_atk_1200/playlist.m3u8
 #EXTINF:-1 tvg-id="FILMBOXPlusComedy.pl@Magyar" tvg-name="FILMBOX+ Comedy (Magyar)" group-title="FILMBOX+" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bcomedy.png",FILMBOX+ Comedy (Magyar)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 http://88.212.15.50/live/test_filmbox_family_hun_atk_1200/playlist.m3u8
-#EXTINF:-1 tvg-id="FILMBOXPlusComedy.pl@Poland" tvg-name="FILMBOX+ Comedy (Poland)" group-title="FILMBOX+" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bcomedy.png",FILMBOX+ Comedy (Poland)
-http://92.114.85.87:8008/play/a009/index.m3u8
 #EXTINF:-1 tvg-id="FILMBOXPlusComedy.pl@Romania" tvg-name="FILMBOX+ Comedy (Romania)" group-title="FILMBOX+" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bcomedy.png",FILMBOX+ Comedy (Romania)
 https://nosignal1.antenaplay.ro/hls/fb-comedy-hd/index.m3u8
 #EXTINF:-1 tvg-id="FILMBOXPlusEmotion.pl@Adria" tvg-name="FILMBOX+ Emotion (Adria)" group-title="FILMBOX+" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bemotion.png",FILMBOX+ Emotion (Adria)
@@ -55,12 +35,8 @@ http://88.212.15.50/live/test_film_boxextra_hd_hevc/playlist.m3u8
 #EXTINF:-1 tvg-id="FILMBOXPlusEmotion.pl@Hungary" tvg-name="FILMBOX+ Emotion (Hungary)" group-title="FILMBOX+" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bemotion.png",FILMBOX+ Emotion (Hungary)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 http://88.212.15.50/live/test_filmbox_extra_hd_hun_atk_1200/playlist.m3u8
-#EXTINF:-1 tvg-id="FILMBOXPlusEmotion.pl@Poland" tvg-name="FILMBOX+ Emotion (Poland)" group-title="FILMBOX+" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bemotion.png",FILMBOX+ Emotion (Poland)
-http://92.114.85.87:8008/play/a008/index.m3u8
 #EXTINF:-1 tvg-id="FILMBOXPlusFestival.pl@HD" tvg-name="FILMBOX+ Festival" group-title="FILMBOX+" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bfestival.png",FILMBOX+ Festival
 https://nosignal1.antenaplay.ro/hls/fb-festival-hd/index.m3u8
-#EXTINF:-1 tvg-id="FILMBOXPlusFestival.pl@Poland" tvg-name="FILMBOX+ Festival (Poland)" group-title="FILMBOX+" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bfestival.png",FILMBOX+ Festival (Poland)
-http://92.114.85.87:8018/play/a009/index.m3u8
 #EXTINF:-1 tvg-id="FILMBOXPlusHits.pl@Adria" tvg-name="FILMBOX+ Hits (Adria)" group-title="FILMBOX+" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bhits.png",FILMBOX+ Hits (Adria)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 https://webtvstream.bhtelecom.ba/filmbox_premium.m3u8
@@ -70,28 +46,14 @@ http://88.212.15.50/live/test_film_boxpremium_hd_hevc/playlist.m3u8
 #EXTINF:-1 tvg-id="FILMBOXPlusHits.pl@Hungary" tvg-name="FILMBOX+ Hits (Hungary)" group-title="FILMBOX+" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bhits.png",FILMBOX+ Hits (Hungary)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.7.14/live/fb_premium_hungary/index.m3u8
-#EXTINF:-1 tvg-id="FILMBOXPlusHits.pl@Poland" tvg-name="FILMBOX+ Hits (Poland)" group-title="FILMBOX+" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bhits.png",FILMBOX+ Hits (Poland)
-http://92.114.85.87:8008/play/a00a/index.m3u8
 #EXTINF:-1 tvg-id="FILMBOXPlusHits.pl@Romania" tvg-name="FILMBOX+ Hits (Romania)" group-title="FILMBOX+" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bhits.png",FILMBOX+ Hits (Romania)
 https://nosignal1.antenaplay.ro/hls/fb-hits-sd/index.m3u8
-#EXTINF:-1 tvg-id="Fox.pl@SD" tvg-name="Fox" group-title="Fox" tvg-logo="https://i.imgur.com/hSDN9YQ.png",Fox
-http://92.114.85.87:8015/play/a00a/index.m3u8
 #EXTINF:-1 tvg-id="HBO2.pl@SD" tvg-name="HBO 2" group-title="HBO" tvg-logo="https://i.imgur.com/2e3muOJ.png",HBO 2
 http://185.227.34.179:8080/hbo-2-hd/index.m3u8
 #EXTINF:-1 tvg-id="SuperExpressTV.pl@FAST" tvg-name="Super Express TV (FAST)" group-title="mediateka" tvg-logo="https://i.imgur.com/HuIsALV.png",Super Express TV (FAST)
 https://prx-y5cf8.mediatool.tv/playout/sepl-abr67/index.m3u8
-#EXTINF:-1 tvg-id="NatGeoPeople.pl@SD" tvg-name="Nat Geo People" group-title="National Geographic" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/New_NatGeo_People_logo.svg/960px-New_NatGeo_People_logo.svg.png",Nat Geo People
-http://92.114.85.87:8016/play/a003/index.m3u8
-#EXTINF:-1 tvg-id="NationalGeographic.pl@SD" tvg-name="National Geographic" group-title="National Geographic" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",National Geographic
-http://92.114.85.87:8006/play/a00a/index.m3u8
-#EXTINF:-1 tvg-id="NationalGeographicWild.pl@SD" tvg-name="National Geographic Wild" group-title="National Geographic" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png",National Geographic Wild
-http://92.114.85.87:8010/play/a005/index.m3u8
-#EXTINF:-1 tvg-id="NickJr.pl@SD" tvg-name="Nick Jr." group-title="Nickelodeon" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png",Nick Jr.
-http://92.114.85.87:8013/play/a004/index.m3u8
-#EXTINF:-1 tvg-id="Nicktoons.pl@SD" tvg-name="Nicktoons" group-title="Nickelodeon" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/be/Nicktoons_Logo_2023.svg",Nicktoons
-http://92.114.85.87:8013/play/a008/index.m3u8
 #EXTINF:-1 tvg-id="TeenNick.pl@SD" tvg-name="TeenNick" group-title="Nickelodeon" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/TeenNick_logo_2023_%28outline%29.svg/1280px-TeenNick_logo_2023_%28outline%29.svg.png",TeenNick
-http://92.114.85.87:8010/play/a009/index.m3u8
+https://allinonereborn2.online/xc/index.php?id=689741
 #EXTINF:-1 tvg-id="BTB.pl@HD" tvg-name="BTB" group-title="Telewizja BTB" tvg-logo="https://i.imgur.com/U8mcRal.png",BTB
 https://emisja.btb.j00r.us/iptv/session/1/live.m3u8
 #EXTINF:-1 tvg-id="TVN24.pl@SD" tvg-name="TVN24" group-title="TVN" tvg-logo="https://i.imgur.com/zATBgL6.png",TVN24
@@ -110,27 +72,14 @@ https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/tvp_polonia/live.livx/playl
 http://91.226.96.110:5555/tvpsport/index.m3u8
 #EXTINF:-1 tvg-id="TVPWorld.pl@SD" tvg-name="TVP World" group-title="TVP" tvg-logo="https://i.imgur.com/lB4MgRI.png",TVP World
 https://dash2.antik.sk/live/test_tvp_world/playlist.m3u8
-#EXTINF:-1 tvg-id="4FunDance.pl@SD" tvg-name="4 Fun Dance" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ZEWHe1B.png",4 Fun Dance
-http://92.114.85.87:8018/play/a00k/index.m3u8
 #EXTINF:-1 tvg-id="4FunKids.pl@SD" tvg-name="4 Fun Kids" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/2JO5Y8c.png",4 Fun Kids
 https://stream.4fun.tv:8889/hls/4fk.m3u8
 #EXTINF:-1 tvg-id="4FunTV.pl@SD" tvg-name="4 Fun TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/rI1wo2l.png",4 Fun TV
 https://stream.4fun.tv:8888/hls/4f.m3u8
-#EXTINF:-1 tvg-id="ActiveFamily.pl@HD" tvg-name="Active Family" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/I1wdWAo.png",Active Family
-http://92.114.85.87:8010/play/a00p/index.m3u8
 #EXTINF:-1 tvg-id="AmericanCrimeChannel.pl@Poland" tvg-name="American Crime Channel (Poland)" group-title="Other broadcasters" tvg-logo="https://provider-static.plex.tv/epg/cms/production/5d4ac35c-dd3f-4f56-a272-41ebfe3477a9/american_crime_channel_dark_logo_-_Kam_JeyRDXV2.png",American Crime Channel (Poland)
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883104
-#EXTINF:-1 tvg-id="AntenaHD.pl@SD" tvg-name="Antena HD" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/obwYQZC.png",Antena HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-http://92.114.85.87:8010/play/a00g/index.m3u8
 #EXTINF:-1 tvg-id="ATMRozrywka.pl@HD" tvg-name="ATM Rozrywka" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/gFHkLXfh/IMG-606df70d-9cf1-4a79-8e7c-a769b81af9ed.jpg",ATM Rozrywka
 https://183.giatvcdn.com/giatvplayout7/giatv-211353/playlist.m3u8
-#EXTINF:-1 tvg-id="AXNBlack.pl@SD" tvg-name="AXN Black" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Nqvx6nz.png",AXN Black
-http://92.114.85.87:8014/play/a00h/index.m3u8
-#EXTINF:-1 tvg-id="AXNPoland.pl@SD" tvg-name="AXN Poland" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/i5wOhkf.png",AXN Poland
-http://92.114.85.87:8015/play/a00f/index.m3u8
-#EXTINF:-1 tvg-id="AXNWhite.pl@SD" tvg-name="AXN White" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/DaAyLE7.png",AXN White
-http://92.114.85.87:8014/play/a004/index.m3u8
 #EXTINF:-1 tvg-id="BelsatTV.pl@SD" tvg-name="Belsat TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/qJyjSR6.png",Belsat TV
 https://iptv.prosto.tv/ch171/index.m3u8
 #EXTINF:-1 tvg-id="BialogardzkaTelewizjaKablowa.pl@HD" tvg-name="Bialogardzka Telewizja Kablowa" group-title="Other broadcasters" tvg-logo="https://btk.bsmbialogard.pl/sites/default/files/inline-images/logo%20header2%282%29.png",Bialogardzka Telewizja Kablowa
@@ -141,30 +90,14 @@ https://103f01c3ff79408e83c9212f8a374ecc.mediatailor.us-east-1.amazonaws.com/v1/
 https://emisja.btb.j00r.us/iptv/session/2/hls.m3u8
 #EXTINF:-1 tvg-id="BuzzfeedUnsolved.pl@FAST" tvg-name="Buzzfeed Unsolved (FAST)" group-title="Other broadcasters" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/e16cfcc7-2040-4bd5-8339-16d499f8799e-width200-quality90.png",Buzzfeed Unsolved (FAST)
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883099
-#EXTINF:-1 tvg-id="CANALPlus360.pl@SD" tvg-name="CANAL+ 360" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Canal360_1920x1080.png/960px-Canal360_1920x1080.png",CANAL+ 360
-http://92.114.85.87:8019/play/a003/index.m3u8
-#EXTINF:-1 tvg-id="CanalPlusDomo.pl@SD" tvg-name="Canal+ Domo" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Iz2BxbR.png",Canal+ Domo
-http://92.114.85.87:8019/play/a008/index.m3u8
-#EXTINF:-1 tvg-id="CanalPlusKuchnia.pl@SD" tvg-name="Canal+ Kuchnia" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/d1JTJBl.png",Canal+ Kuchnia
-http://92.114.85.87:8019/play/a009/index.m3u8
 #EXTINF:-1 tvg-id="CarCityAdventures.pl@SD" tvg-name="Car City Adventures" group-title="Other broadcasters" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/bd356b80-79d9-46ff-9674-e69aaf10022f-width200-quality90.jpeg",Car City Adventures
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883095
-#EXTINF:-1 tvg-id="CBeebies.pl@SD" tvg-name="CBeebies" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/1/16/CBeebies.svg/960px-CBeebies.svg.png",CBeebies
-http://92.114.85.87:8017/play/a004/index.m3u8
 #EXTINF:-1 tvg-id="DiscoPoloMusic.pl@SD" tvg-name="Disco Polo Music" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ZZbuTv7.png",Disco Polo Music
-http://92.114.85.87:8014/play/a007/index.m3u8
+http://185.227.34.179:8080/disco-polo-music/index.m3u8
 #EXTINF:-1 tvg-id="dlaCiebietv.pl@SD" tvg-name="dlaCiebie.tv" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Tf32BJa.png",dlaCiebie.tv
 https://6034e09794f07.streamlock.net/tv/dlaCiebieTv/playlist.m3u8
 #EXTINF:-1 tvg-id="DrGMedicalExaminer.pl@HD" tvg-name="Dr G Medical Examiner" group-title="Other broadcasters",Dr G Medical Examiner
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883008
-#EXTINF:-1 tvg-id="ElevenSports1.pl@SD" tvg-name="Eleven Sports 1" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/AOu4FXH.png",Eleven Sports 1
-http://92.114.85.87:8002/play/a00e/index.m3u8
-#EXTINF:-1 tvg-id="ElevenSports2.pl@SD" tvg-name="Eleven Sports 2" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/bTIRgqG.png",Eleven Sports 2
-http://92.114.85.87:8002/play/a00f/index.m3u8
-#EXTINF:-1 tvg-id="ElevenSports3.pl@SD" tvg-name="Eleven Sports 3" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/bWjGol4.png",Eleven Sports 3
-http://92.114.85.87:8002/play/a00g/index.m3u8
-#EXTINF:-1 tvg-id="ElevenSports4.pl@SD" tvg-name="Eleven Sports 4" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/SEKXaAW.png",Eleven Sports 4
-http://92.114.85.87:8002/play/a00h/index.m3u8
 #EXTINF:-1 tvg-id="FILMBOXPlusLoveCrime.pl@Adria" tvg-name="FILMBOX+ Love & Crime (Adria)" group-title="Other broadcasters" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Blove-and-crime.png",FILMBOX+ Love & Crime (Adria)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 https://webtvstream.bhtelecom.ba/filmbox_stars.m3u8
@@ -192,34 +125,22 @@ http://88.212.7.14/live/filmbox_hungary/index.m3u8
 https://nosignal1.antenaplay.ro/hls/fb-one-sd/index.m3u8
 #EXTINF:-1 tvg-id="Grjngo.pl@SD" tvg-name="Grjngo" group-title="Other broadcasters" tvg-logo="https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/22c730ab-2e9f-47dc-b35a-ad8c081fec40-width200-quality90.jpeg",Grjngo
 https://b6c7c7d1020a4588982ca7c2625f85d1.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/RakutenTV-eu_GrjngoWesterny/playlist.m3u8
-#EXTINF:-1 tvg-id="History.pl@SD" tvg-name="History" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png",History
-http://92.114.85.87:8015/play/a00c/index.m3u8
 #EXTINF:-1 tvg-id="Moconomy.pl@SD" tvg-name="Moconomy" group-title="Other broadcasters" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/9da0ec4d-85ea-45f4-b3f9-ae917d1714f9-width200-quality90.jpeg",Moconomy
 https://3ee905090d464be5a51478fd9c642e93.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-pl_Moconomy/playlist.m3u8
 #EXTINF:-1 tvg-id="MusicBoxPolska.pl@Ukraine" tvg-name="Music Box Polska (Ukraine)" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Music_Box_UA_%282018%29.svg/960px-Music_Box_UA_%282018%29.svg.png",Music Box Polska (Ukraine)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://live.tvstitch.com/
 http://777905.live.tvstitch.com/playlist.m3u8?master=57&source=aHR0cHM6Ly9obHMtY2RuMS5keXZ5YXBwLmNvbS9NdXNpYy1Cb3gvdHJhY2tzLXYxYTEvbW9uby50cy5tM3U4P3Rva2VuPWV5SmhiR2NpT2lKSVV6STFOaUlzSW5SNWNDSTZJa3BYVkNKOS5leUpqYUdGdWJtVnNYMmxrSWpvMU55d2lZMmhoYm01bGJGOXVZVzFsSWpvaVRYVnphV01nUW05NElpd2lhWEFpT2lJeE56Z3VNVE0yTGpReUxqSXlNQ0lzSW1OdmRXNTBjbmtpT2lKVmEzSmhhVzVsSWl3aWRYTmxjbDlwWkNJNk56UXdOeXdpZFhObGNsOXdhRzl1WlNJNklpc3pPREE1TXpBNU5qYzBNak1pTENKMWMyVnlYM0p2YkdWeklqcGJJbU5zYVdWdWRDSmRMQ0p3Y205bWFXeGxYMmxrSWpvMk5EY3hMQ0p6WlhOemFXOXVYMmxrSWpvaVpEQXdPVFppWmpndE1qTmxOUzAwWldVMkxXSmxNelV0Wmpnd09ETTVaV1k1WkRnMElpd2laVzUyYVhKdmJtMWxiblFpT2lKd2NtOWtkV04wYVc5dUlpd2ljR3hoZEdadmNtMGlPaUpFWlhOcmRHOXdJaXdpZFhObGNsOWhaMlZ1ZENJNklrMXZlbWxzYkdGY0x6VXVNQ0FvVjJsdVpHOTNjeUJPVkNBeE1DNHdPeUJYYVc0Mk5Ec2dlRFkwS1NCQmNIQnNaVmRsWWt0cGRGd3ZOVE0zTGpNMklDaExTRlJOVEN3Z2JHbHJaU0JIWldOcmJ5a2dRMmh5YjIxbFhDOHhOVEl1TUM0d0xqQWdVMkZtWVhKcFhDODFNemN1TXpZaUxDSmxlSEFpT2pFM09EZ3hPRFV4TmpkOS5nYUo1WGRxTjJ3djY2SnFxYldnX0dGUzY3V3lZVEVOc0JQa3VpcU1sNTVN
-#EXTINF:-1 tvg-id="NewsmaxPolska.pl@SD" tvg-name="Newsmax Polska" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/2NhPCrY.png",Newsmax Polska
-http://92.114.85.87:8014/play/a006/index.m3u8
 #EXTINF:-1 tvg-id="NewTV.pl@SD" tvg-name="NewTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/fH8rKs3.png",NewTV
 https://1409502578.rsc.cdn77.org/live/stream-1/chunklist.m3u8
 #EXTINF:-1 tvg-id="PanerexTV.pl@HD" tvg-name="PanerexTV" group-title="Other broadcasters" tvg-logo="https://panerexos.rudd-adhara.ts.net/panerextv-icon.jpeg",PanerexTV
 https://panerextv.rudd-adhara.ts.net/hls/stream.m3u8
-#EXTINF:-1 tvg-id="Polonia1.pl@SD" tvg-name="Polonia 1" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/4TVDMGD.png",Polonia 1
-http://92.114.85.87:8012/play/a006/index.m3u8
-#EXTINF:-1 tvg-id="PolsatMusic.pl@SD" tvg-name="Polsat Music" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/uXygf1l.png",Polsat Music
-http://92.114.85.87:8001/play/a00z/index.m3u8
-#EXTINF:-1 tvg-id="PolsatRodzina.pl@HD" tvg-name="Polsat Rodzina" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/IS0AW48.png",Polsat Rodzina
-http://92.114.85.87:8014/play/a00i/index.m3u8
-#EXTINF:-1 tvg-id="PolsatSeriale.pl@HD" tvg-name="Polsat Seriale" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Polsat_Seriale_2021_gradient.svg/500px-Polsat_Seriale_2021_gradient.svg.png",Polsat Seriale
-http://92.114.85.87:8014/play/a00a/index.m3u8
-#EXTINF:-1 tvg-id="PolsatViasatExplore.pl@SD" tvg-name="Polsat Viasat Explore" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/gDlqO9h.png",Polsat Viasat Explore
-http://92.114.85.87:8014/play/a00g/index.m3u8
+#EXTINF:-1 tvg-id="PolsatRodzina.pl@SD" tvg-name="Polsat Rodzina" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/IS0AW48.png",Polsat Rodzina
+http://92.5.166.217:3000/direct/4044346484
 #EXTINF:-1 tvg-id="PolsatViasatHistory.pl@SD" tvg-name="Polsat Viasat History" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/X16UGUf.png",Polsat Viasat History
-http://92.114.85.87:8015/play/a005/index.m3u8
-#EXTINF:-1 tvg-id="PolsatViasatNature.pl@SD" tvg-name="Polsat Viasat Nature" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/TUcM0oS.png",Polsat Viasat Nature
-http://92.114.85.87:8016/play/a004/index.m3u8
+http://185.227.34.179:8080/polsat-viasat-history-hd/index.m3u8
+#EXTINF:-1 tvg-id="PolsatX.pl@SD" tvg-name="Polsat X" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/8juCHsb.png",Polsat X
+https://bingbang.kotmiuaczek.workers.dev/?id=1594464
 #EXTINF:-1 tvg-id="Puls2.pl@SD" tvg-name="Puls 2" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/EOnzPiZ.png",Puls 2
 https://edge01.cdn.emitel.pl/bpk-tv/Puls2_HD/hbbtv-hls/index.m3u8
 #EXTINF:-1 tvg-id="RACERInternational.pl@FAST" tvg-name="RACER International (FAST)" group-title="Other broadcasters" tvg-logo="https://provider-static.plex.tv/epg/cms/production/dd4e5871-4347-49e3-9ea1-a8770ea9c518/RACER_Intl_logo_1500x1000.png",RACER International (FAST)
@@ -230,26 +151,12 @@ https://radioclubdj.pro/stream/tv.m3u8
 https://stream14.polskieradio.pl/pr4_video/video_pr4.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="RedCarpetTVInternational.pl@SD" tvg-name="Red Carpet TV International" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/xf7UXCA.png",Red Carpet TV International
 https://fast-rakuten.okast.tv/fa2e8c4385712f9a9076eaf728c751de/channels/1a6ecfaa-40c6-41b8-8634-595c424f856e/21f67fd1-4d21-43ba-8ad8-3afac9982c25/master.m3u8
-#EXTINF:-1 tvg-id="RomanceTV.pl@SD" tvg-name="Romance TV" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Romance_TV_Logo_10.2019.svg/960px-Romance_TV_Logo_10.2019.svg.png",Romance TV
-http://92.114.85.87:8009/play/a00a/index.m3u8
 #EXTINF:-1 tvg-id="Royalworld.pl@FAST" tvg-name="Royalworld (FAST)" group-title="Other broadcasters" tvg-logo="https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork/39438460-99ba-412e-ac19-9342249384af-width200-quality90.jpeg",Royalworld (FAST)
 https://ac76260b1102416c93f3d20958bfeb4b.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-pl_Royalworld/playlist.m3u8
-#EXTINF:-1 tvg-id="SciFi.pl@SD" tvg-name="Sci Fi" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/QEqai8a.png",Sci Fi
-http://92.114.85.87:8003/play/a007/index.m3u8
 #EXTINF:-1 tvg-id="SferaTV.pl@SD" tvg-name="Sfera TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/aK7xfKi.png",Sfera TV
 https://stream.sferatv.pl/sferatvlive/live.m3u8
-#EXTINF:-1 tvg-id="StarsTV.pl@SD" tvg-name="Stars TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/NdITPCk.png",Stars TV
-http://92.114.85.87:8001/play/a00o/index.m3u8
-#EXTINF:-1 tvg-id="StopklatkaTV.pl@SD" tvg-name="Stopklatka TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/qqNsIkx.png",Stopklatka TV
-http://92.114.85.87:8018/play/a004/index.m3u8
-#EXTINF:-1 tvg-id="SzlagierTV.pl@SD" tvg-name="Szlagier TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/VQk19Ng.png",Szlagier TV
-http://92.114.85.87:8010/play/a00l/index.m3u8
 #EXTINF:-1 tvg-id="TBNPolska.pl@SD" tvg-name="TBN Polska" group-title="Other broadcasters" tvg-logo="https://ocdn.eu/ptv2-images-transforms/1/4fPkrxsb2dvLW1pZ3JhdGVkL3Ribi1wb2xza2EucG5nkpUCZADCw5UCACjCww",TBN Polska
 https://prx-y5cf8.mediatool.tv/playout/tbn-abr67/index.m3u8
-#EXTINF:-1 tvg-id="Tele5.pl@SD" tvg-name="Tele5" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/36ZNsIL.png",Tele5
-http://92.114.85.87:8012/play/a005/index.m3u8
-#EXTINF:-1 tvg-id="TeletoonPlus.pl@HD" tvg-name="Teletoon+" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/T%C3%A9l%C3%A9toon%2B_Logo.png/960px-T%C3%A9l%C3%A9toon%2B_Logo.png",Teletoon+
-http://92.114.85.87:8009/play/a006/index.m3u8
 #EXTINF:-1 tvg-id="TelewizjaBiznesowa.pl@SD" tvg-name="Telewizja Biznesowa" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/XC7i7ZL.png",Telewizja Biznesowa
 https://s-pl-01.mediatool.tv/playout/tbpl-abr/index.m3u8
 #EXTINF:-1 tvg-id="TelewizjaImperium.pl@SD" tvg-name="Telewizja Imperium" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/k2jQkHq/Cropped-mperiumczarne-768x243-1-1.png",Telewizja Imperium
@@ -266,30 +173,18 @@ https://tvregfull.mailfull.pl/tvregfull/memfs/e64b3e05-649c-4939-9ff6-584e79285c
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883039
 #EXTINF:-1 tvg-id="TOPBarca.pl@SD" tvg-name="TOP Barca" group-title="Other broadcasters" tvg-logo="https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/7c59e962-086b-4d64-afb3-7f83ca8c3377-width200-quality90.jpeg",TOP Barca
 https://amg17560-fcb-amg17560c1-rakuten-uk-4891.playouts.now.amagi.tv/playlist/amg17560-fcbarcelona-topbarcaenglish-rakutenuk/playlist.m3u8
-#EXTINF:-1 tvg-id="TravelChannel.pl@SD" tvg-name="Travel Channel" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Travel_Channel_logo-cerulean_blue.png/960px-Travel_Channel_logo-cerulean_blue.png",Travel Channel
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
-http://92.114.85.87:8011/play/a00d/index.m3u8
 #EXTINF:-1 tvg-id="TTV.pl@SD" tvg-name="TTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/MrWB4Gc.png",TTV
 http://91.226.96.110:5555/TTV/index.m3u8
 #EXTINF:-1 tvg-id="TVASTA.pl@SD" tvg-name="TV ASTA" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/5g7lq9N.png",TV ASTA
 https://5cce8c6f0e84c.streamlock.net/LiveCast/smil:PlayStream9.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TVKujawy.pl@SD" tvg-name="TV Kujawy" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/dGP7cIW.png",TV Kujawy
 http://stream.tvkujawy.pl:8080/live/broadcast.m3u8
-#EXTINF:-1 tvg-id="TVOkazje.pl@SD" tvg-name="TV Okazje" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/DbALkkV.png",TV Okazje
-http://92.114.85.87:8014/play/a008/index.m3u8
 #EXTINF:-1 tvg-id="TVPuls.pl@HD" tvg-name="TV Puls" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/gXA7pai.png",TV Puls
 https://edge06.cdn.emitel.pl/bpk-tv/Puls2_HD/hbbtv-hls/index.m3u8
 #EXTINF:-1 tvg-id="TVRegionalnaLubin.pl@SD" tvg-name="TV Regionalna Lubin" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/2WVNt3f.png",TV Regionalna Lubin
 https://tvregfull.mailfull.pl/tvregfull/memfs/e64b3e05-649c-4939-9ff6-584e79285ccd.m3u8
-#EXTINF:-1 tvg-id="TVRepublika.pl@SD" tvg-name="TV Republika" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ljpK6dZ.png",TV Republika
-http://92.114.85.87:8018/play/a008/index.m3u8
 #EXTINF:-1 tvg-id="TVTorun.pl@SD" tvg-name="TV Torun" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ZJ0yDWI.png",TV Torun
 http://217.173.176.107:1935/live/tvk.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="TVC.pl@SD" tvg-name="TVC" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/1Wmib2f.png",TVC
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-http://92.114.85.87:8010/play/a00m/index.m3u8
-#EXTINF:-1 tvg-id="TVCSuper.pl@SD" tvg-name="TVC Super" group-title="Other broadcasters" tvg-logo="https://radiopolska.pl/files/thumb/32049b3594ccdd5/300",TVC Super
-http://92.114.85.87:8010/play/a00n/index.m3u8
 #EXTINF:-1 tvg-id="TVKStella.pl@SD" tvg-name="TVK Stella" group-title="Other broadcasters" tvg-logo="https://www.tvkstella.pl/img/poster.png",TVK Stella
 https://stream.tvkstella.pl/stella/stella.m3u8
 #EXTINF:-1 tvg-id="TVN.pl@SD" tvg-name="TVN" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/PeUsth6.png",TVN
@@ -300,15 +195,10 @@ http://91.226.96.110:5555/tvnfabula/index.m3u8
 https://dash4.antik.sk/live/test_tvp_info/playlist.m3u8
 #EXTINF:-1 tvg-id="TVPRozrywka.pl@SD" tvg-name="TVP Rozrywka" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/05Vx5px.png",TVP Rozrywka
 http://185.227.34.179:8080/tvp-rozrywka/index.m3u8
-#EXTINF:-1 tvg-id="TVS.pl@SD" tvg-name="TVS" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/RHwlp35.png",TVS
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-http://92.114.85.87:8010/play/a00e/index.m3u8
 #EXTINF:-1 tvg-id="TwojaTV.pl@SD" tvg-name="Twoja.TV" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/vxntQD60/twojatv-hd-online.png",Twoja.TV
 https://stream.twoja.tv/ttv_hls/live.m3u8
 #EXTINF:-1 tvg-id="ViasatExploreClassic.pl@SD" tvg-name="Viasat Explore Classic" group-title="Other broadcasters" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/1f51bd5f-5c9a-486d-8720-800de7f73129-width200-quality90.jpeg",Viasat Explore Classic
 https://da9c49fa.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLXBsX1ZpYXNhdEV4cGxvcmVfSExT/playlist.m3u8
-#EXTINF:-1 tvg-id="ViasatTrueCrime.pl@HD" tvg-name="Viasat True Crime" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/18/Viasat_True_Crime_%2820.05.2026%29.png",Viasat True Crime
-http://92.114.85.87:8010/play/a00a/index.m3u8
 #EXTINF:-1 tvg-id="WPolscePL.pl@SD" tvg-name="W Polsce PL" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/HQ8UyhL.png",W Polsce PL
 https://str.onnetwork.tv/hls/onnet-358726_hi/index.m3u8
 #EXTINF:-1 tvg-id="WorldBilliards.pl@SD" tvg-name="World Billiards" group-title="Other broadcasters" tvg-logo="https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork/80af06f2-a12e-4406-bd13-b932fd69fffe-width200-quality90.png",World Billiards

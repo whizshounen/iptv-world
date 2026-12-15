@@ -53,6 +53,14 @@ https://svs.itworkscdn.net/kablatvlive/kabtv1.smil/playlist.m3u8
 https://svs.itworkscdn.net/alwoustalive/alwoustatv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AlYaumTV.ae@SD" tvg-name="Al Yaum TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/rBixF3P.png",Al Yaum TV
 https://hlspackager.akamaized.net/live/DB/ALYAUM_TV/HLS/ALYAUM_TV.m3u8
+#EXTINF:-1 tvg-id="AlYawm.ae@SD" tvg-name="Al Yawm" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/0HYTK6w.png",Al Yawm
+http://edge01.cdn.omxx.net/live/ar/ae/osn/alyawm/index.m3u8
+#EXTINF:-1 tvg-id="Cinema1.ae@SD" tvg-name="Cinema 1" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/qvfmqE1.png",Cinema 1
+http://edge01.cdn.omxx.net/live/ar/ae/osn/cinema_1/index.m3u8
+#EXTINF:-1 tvg-id="Cinema2.ae@SD" tvg-name="Cinema 2" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/rOvgTZf.png",Cinema 2
+http://edge01.cdn.omxx.net/live/ar/ae/osn/cinema_2/index.m3u8
+#EXTINF:-1 tvg-id="Fann.ae@SD" tvg-name="Fann" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/bQWhS0W.png",Fann
+http://edge01.cdn.omxx.net/live/ar/ae/osn/fan/index.m3u8
 #EXTINF:-1 tvg-id="Fatafeat.ae@SD" tvg-name="Fatafeat" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/jCsUXTk.png",Fatafeat
 http://edge01.cdn.omxx.net/live/ar/ae/osn/fatafeat/index.m3u8
 #EXTINF:-1 tvg-id="NourTV.ae@SD" tvg-name="Nour TV" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/8c/Nourtv_logo.jpg",Nour TV
@@ -76,6 +84,8 @@ https://live.kwikmotion.com/smc1live/smc1tv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="SpacetoonArabic.ae@SD" tvg-name="Spacetoon Arabic" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/en/2/2b/Spacetoon_logo.png",Spacetoon Arabic
 #EXTVLCOPT:http-referrer=https://spacetoon.com
 https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u8
+#EXTINF:-1 tvg-id="StarMoviesMiddleEast.ae@SD" tvg-name="Star Movies Middle East" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/JhT3k6R.png",Star Movies Middle East
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_star_movies_hd/index.m3u8
 #EXTINF:-1 tvg-id="StarWorldMiddleEast.ae@SD" tvg-name="Star World Middle East" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/TD8d1eQ.png",Star World Middle East
 http://85.237.89.159:3342/ar-s/STAR-World-HD/index.m3u8
 #EXTINF:-1 tvg-id="WatarRadio.ae@SD" tvg-name="Watar Radio" group-title="Other broadcasters" tvg-logo="https://sbauae.faulio.com/storage/mediagallery/d2/ad/fullhd_48adf2291d08266c05ed1b0c24f326c86b1095b7.png",Watar Radio
