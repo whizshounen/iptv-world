@@ -65,6 +65,8 @@ http://181.78.211.244:8005/play/a09u/index.m3u8
 https://tdcdigital-streams.github.io/iptv/CaliTV.m3u8
 #EXTINF:-1 tvg-id="Canal1.co@SD" tvg-name="Canal 1" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/YFywPLC.png",Canal 1
 http://138.121.15.230:9002/CANAL-UNO/index.m3u8
+#EXTINF:-1 tvg-id="Canal8Sincelejo.co@SD" tvg-name="Canal 8 Sincelejo" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/6lAA8lL.png",Canal 8 Sincelejo
+http://181.78.21.38:8000/play/a0df/index.m3u8
 #EXTINF:-1 tvg-id="Canal8TVPlus.co@SD" tvg-name="Canal 8 TV+" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/peOIG1F.png",Canal 8 TV+
 https://movil.ejeserver.com/live/canal8tv.m3u8
 #EXTINF:-1 tvg-id="Canal9Cosespu.co@SD" tvg-name="Canal 9 Cosespu" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/w5e1d8k.png",Canal 9 Cosespu
@@ -75,8 +77,6 @@ http://181.78.8.199:8000/play/a0e4/index.m3u8
 https://movil.ejeserver.com/live/calimatv.m3u8
 #EXTINF:-1 tvg-id="CanalCapital.co@SD" tvg-name="Canal Capital" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/zAYtbYi.png",Canal Capital
 http://138.121.15.230:9002/CANAL-CAPITAL/index.m3u8
-#EXTINF:-1 tvg-id="CanalCHD.co@SD" tvg-name="Canal CHD" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/cNv1MPs.jpeg",Canal CHD
-https://vs20.live.opencaster.com/canalchd2025_8d99626c/index.m3u8
 #EXTINF:-1 tvg-id="CanalCineDios.co@SD" tvg-name="Canal Cine Dios" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/S4xqZgV.png",Canal Cine Dios
 https://canal.mediaserver.com.co/live/cinedios.m3u8
 #EXTINF:-1 tvg-id="CanalCongreso.co@SD" tvg-name="Canal Congreso" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/erJDwtY.jpeg",Canal Congreso
@@ -105,9 +105,9 @@ https://stmv4.voxtvhd.com.br/canicatv/canicatv/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 http://181.78.14.26:4000/play/a00d/index.m3u8
 #EXTINF:-1 tvg-id="CaracolInternacional.co@SD" tvg-name="Caracol Internacional" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/h7LWbt5.png",Caracol Internacional
-http://138.59.177.78:9999/play/a0a8/index.m3u8
+http://45.5.117.57:8200/play/a0e9/index.m3u8
 #EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-name="Caracol TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/WbfdJbk.png",Caracol TV
-http://168.228.44.241:9997/play/a03t/index.m3u8
+http://38.211.118.56:50002/play/a0gq/index.m3u8
 #EXTINF:-1 tvg-id="ClaroMusicaTV.co@SD" tvg-name="Claro Musica TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/vrSFUwv.png",Claro Musica TV
 http://45.171.64.30:6060/play/a010
 #EXTINF:-1 tvg-id="CMBTelevision.co@SD" tvg-name="CMB Television" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/akGKPsk.png",CMB Television
@@ -167,6 +167,8 @@ https://tv.streamingmedia.com.co/live/salsa-latina-fm/index.m3u8
 https://tv3.bitstreaming.net:3540/live/santeltvlive.m3u8
 #EXTINF:-1 tvg-id="SatelCanal4.co@SD" tvg-name="Satel Canal 4" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/DCBjzd6.png",Satel Canal 4
 https://server.asilivehd.com/live/canal4tv.m3u8
+#EXTINF:-1 tvg-id="SoonaTV.co@SD" tvg-name="Soona TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Pk8zzTL.jpeg",Soona TV
+https://vs20.live.opencaster.com/soonatv_a1a564a9/index.m3u8
 #EXTINF:-1 tvg-id="StreamForce360.co@Main" tvg-name="StreamForce 360 (Main)" group-title="Other broadcasters" tvg-logo="https://streamforce360.com/wp-content/uploads/2026/06/logo-streamforce-30-20026-e1782248482848.png",StreamForce 360 (Main)
 https://sistemastr.tropicalmoonmedia.com/live/9E495C5FDA503D7F71037F2D2C5D3FA3/16.m3u8
 #EXTINF:-1 tvg-id="SupermusicaTV.co@SD" tvg-name="Supermusica TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/MiVs42N.jpeg",Supermusica TV
@@ -175,14 +177,14 @@ https://backupmaxmedia.hvmultiplay.com/hls/stream4/supermusica.m3u8
 https://us.streaminghd.cl/suramtv/index.m3u8
 #EXTINF:-1 tvg-id="TDIColombia.co@SD" tvg-name="TDI Colombia" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/svNeBNv.png",TDI Colombia
 https://live.amelbatv.co:81/tdicolombiatv/index.m3u8
-#EXTINF:-1 tvg-id="TeleMocoaCanal10.co@SD" tvg-name="Tele Mocoa Canal 10" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/XHtpEfu.png",Tele Mocoa Canal 10
-https://live.amelbatv.co:81/telemocoalive/index.m3u8
 #EXTINF:-1 tvg-id="TeleSanJacinto.co@SD" tvg-name="Tele San Jacinto" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/t8aT4eT.png",Tele San Jacinto
 https://vs20.live.opencaster.com/sjradio_4c916ece/index.m3u8
 #EXTINF:-1 tvg-id="TeleAndes.co@SD" tvg-name="TeleAndes" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/0kZrwD3.png",TeleAndes
 https://eu1.servers10.com:8081/teleandes/index.m3u8
 #EXTINF:-1 tvg-id="Teleantioquia.co@SD" tvg-name="Teleantioquia" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/6WMV2Az.png",Teleantioquia
 http://138.121.15.230:9002/TELEANTIOQUIA/index.m3u8
+#EXTINF:-1 tvg-id="Telebolivar.co@SD" tvg-name="Telebolivar" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/dYhnVoV.png",Telebolivar
+https://tvstreaming.albpo.com/memfs/18dd99fc-d98e-41ad-b5e8-03f2d7f98bdb.m3u8
 #EXTINF:-1 tvg-id="Telecafe.co@SD" tvg-name="Telecafe" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/28XmS1J.png",Telecafe
 http://138.121.15.230:9002/TELECAFE/index.m3u8
 #EXTINF:-1 tvg-id="Telecaribe.co@SD" tvg-name="Telecaribe" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/E35cXHt.png",Telecaribe
@@ -193,14 +195,14 @@ https://5ab772334c39c.streamlock.net/live-teleislas/teleislas/playlist.m3u8
 http://38.134.250.110:8000/play/a01q/index.m3u8
 #EXTINF:-1 tvg-id="Telepacifico.co@SD" tvg-name="Telepacifico" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/39hy97J.png",Telepacifico
 http://138.121.15.230:9002/TELEPACIFICO/index.m3u8
-#EXTINF:-1 tvg-id="TeveColombia.co@SD" tvg-name="TeveColombia" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/vPwiJTw.png",TeveColombia
-https://cloud6.livescast.com:3900/live/tevecolombialive.m3u8
 #EXTINF:-1 tvg-id="TuUniversoTV.co@SD" tvg-name="Tu Universo TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/e6esjLZ.jpg",Tu Universo TV
 https://5bf8041cb3fed.streamlock.net/TUUNIVERSOTV/TUUNIVERSOTV/playlist.m3u8
 #EXTINF:-1 tvg-id="TV3LaPlata.co@SD" tvg-name="TV3 La Plata" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/uRMq5HC.jpeg",TV3 La Plata
 https://live.amelbatv.co:81/teleopita/index.fmp4.m3u8
 #EXTINF:-1 tvg-id="TVGolfoUraba.co@SD" tvg-name="TV Golfo Uraba" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Nd5axnS.png",TV Golfo Uraba
 https://stmv7.voxtvhd.com.br/golfo/golfo/playlist.m3u8
+#EXTINF:-1 tvg-id="TVIpiales.co@SD" tvg-name="TV Ipiales" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ONkLzdn.jpg",TV Ipiales
+https://server.asilivehd.com/live/tvipiale.m3u8
 #EXTINF:-1 tvg-id="TVAgro.co@SD" tvg-name="TVAgro" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/9nzY7Ch.png",TVAgro
 http://186.33.57.100:8000/play/a1t8/index.m3u8
 #EXTINF:-1 tvg-id="TVGracia.co@SD" tvg-name="TVGracia" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/tMl4ISO.png",TVGracia
@@ -209,6 +211,8 @@ https://vs20.live.opencaster.com/diego_57244803/index.m3u8
 https://videostreaming2.vsgtech.co:3470/live/canaltvnlive.m3u8
 #EXTINF:-1 tvg-id="UMCTV.co@SD" tvg-name="UMC TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/YQUK4wO.png",UMC TV
 https://streaming5.globalhostla.com/rtplive/unamirad/playlist.m3u8
+#EXTINF:-1 tvg-id="VeoTelevision.co@SD" tvg-name="Veo Television" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/9tZae88.png",Veo Television
+https://movil.ejeserver.com/live/veotv.m3u8
 #EXTINF:-1 tvg-id="WinSports.co@SD" tvg-name="Win Sports" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/DuSSrHV.png",Win Sports
 http://138.121.15.230:9002/WIN-SPORT/index.m3u8
 #EXTINF:-1 tvg-id="WinPlusFutbol.co@SD" tvg-name="Win+ Futbol" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/0UN87vB.png",Win+ Futbol

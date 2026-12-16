@@ -65,10 +65,14 @@ https://cloudvideo.servers10.com:8081/8118/index.m3u8
 https://stream.oromar.tv/hls/oromartv_hi/index.m3u8
 #EXTINF:-1 tvg-id="OromarTVPlus.ec@SD" tvg-name="Oromar TV+" group-title="Other broadcasters" tvg-logo="https://oromartv.com/images/OTV400.png",Oromar TV+
 https://stream.oromar.tv/hls/camriva/index.m3u8
+#EXTINF:-1 tvg-id="PlanetaChannel.ec@SD" tvg-name="Planeta Channel" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/XyBKaXI.png",Planeta Channel
+https://vs20.live.opencaster.com/planetachannel_089eff6d/index.m3u8
 #EXTINF:-1 tvg-id="PuruwaTV.ec@SD" tvg-name="Puruwa TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/CYldC2R.png",Puruwa TV
 https://live.tvcontrolcp.com:1936/puruwatv/puruwatv/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioAlegria985FM.ec@SD" tvg-name="Radio Alegria 98.5 FM" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/N00aS3x.png",Radio Alegria 98.5 FM
 https://video.compuwebecuador.com:3844/stream/play.m3u8
+#EXTINF:-1 tvg-id="RadioAmericaEstereoGuayaquil.ec@SD" tvg-name="Radio America Estereo Guayaquil" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/gUqKymM.png",Radio America Estereo Guayaquil
+https://video.makrodigital.com/americaestereoguayaquil/americaestereoguayaquil/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioAmericaEstereoIbarra.ec@SD" tvg-name="Radio America Estereo Ibarra" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/gUqKymM.png",Radio America Estereo Ibarra
 https://video.makrodigital.com/americaestereoibarra/americaestereoibarra/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioAmericaEstereoQuito.ec@SD" tvg-name="Radio America Estereo Quito" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/gUqKymM.png",Radio America Estereo Quito
@@ -101,6 +105,8 @@ http://157.100.248.242:8080/RTSHD/index.m3u8
 http://186.33.57.100:8000/play/a22c/index.m3u8
 #EXTINF:-1 tvg-id="SonoOndaTV.ec@SD" tvg-name="Sono Onda TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/HWHeqWY.png",Sono Onda TV
 https://live.obslivestream.com/sonoondatv/index.m3u8
+#EXTINF:-1 tvg-id="Sonovision.ec@SD" tvg-name="Sonovision" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/W5eOKif.png",Sonovision
+https://tv.miasonovision.ec/sonovision/index.m3u8
 #EXTINF:-1 tvg-id="StudioPlusTV.ec@HD" tvg-name="Studio + TV" group-title="Other broadcasters" tvg-logo="https://carjocosa.space/studio/logo.png",Studio + TV
 https://vd01.streaminghd.net.ar:3113/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="TCTelevision.ec@SD" tvg-name="TC Television" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/okK02EN.png",TC Television
