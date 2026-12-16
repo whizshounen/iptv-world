@@ -7,6 +7,8 @@ http://102.129.186.182:81/discovery/index.m3u8
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/TURBO/CMAF/index.m3u8
 #EXTINF:-1 tvg-id="FoodNetwork.it@SD" tvg-name="Food Network" group-title="Food Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png",Food Network
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/FOODNETWORK/CMAF/index.m3u8
+#EXTINF:-1 tvg-id="NickJr.it@SD" tvg-name="Nick Jr." group-title="Nickelodeon" tvg-logo="https://i.imgur.com/6p3eFgf.png",Nick Jr.
+http://102.129.186.182:81/nick/index.m3u8
 #EXTINF:-1 tvg-id="BeJoykids.it@HD" tvg-name="BeJoy.kids" group-title="Parole di Vita" tvg-logo="https://bejoy.kids/wp-content/uploads/2025/09/Logo_Bejoy.png",BeJoy.kids
 https://stream.paroledivita.org/bejoy.m3u8
 #EXTINF:-1 tvg-id="PeerTVAltoAdige.it@SD" tvg-name="Peer TV Alto Adige" group-title="Peer TV" tvg-logo="https://www.peer.biz/peertv-iptv/peer-tv-alto-adige.png",Peer TV Alto Adige
@@ -62,6 +64,8 @@ https://wzstreaming.rai.it/TVlive/smil:liveStream.smil/index.m3u8
 https://d3k8wzt41aflvx.cloudfront.net/RAIP/Live.m3u8
 #EXTINF:-1 tvg-id="RaiYoyo.it@SD" tvg-name="Rai Yoyo" group-title="Rai" tvg-logo="https://i.imgur.com/9gCxiDy.png",Rai Yoyo
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_yoyo/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="SkySportF1.it@SD" tvg-name="Sky Sport F1" group-title="Sky" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Sky_Sport_F1_-_Logo_2020.svg/960px-Sky_Sport_F1_-_Logo_2020.svg.png",Sky Sport F1
+https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F22890389722acc4573933d
 #EXTINF:-1 tvg-id="7Gold.it@SD" tvg-name="7 Gold" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/7gold.jpg/960px-7gold.jpg",7 Gold
 https://streamcdnr6-dddfac816632463dac50b21109dc1bb3.msvdn.net/live/S58803518/OOZape6Nxp4H/playlist.m3u8
 #EXTINF:-1 tvg-id="7RadioVisione.it@HD" tvg-name="7 RadioVisione" group-title="Other broadcasters" tvg-logo="https://radio7note.com/img/favicon/android-icon-192x192.png",7 RadioVisione
@@ -97,6 +101,8 @@ https://db142859fd5541b09de25d6507f1f2d3.msvdn.net/live/S17501676/oIxAsgEEA46M/p
 https://018e1901ad234f04ae16388eda6778e5.msvdn.net/live/S94763187/reFXDHQfBndw/playlist.m3u8
 #EXTINF:-1 tvg-id="Boing.it@HD" tvg-name="Boing" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/rabKj9i.png",Boing
 https://boing.akamaized.net/6380392800112/eu-central-1/6284318116001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoib3dwbnN1LmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjI4NDMxODExNjAwMSIsImVobiI6ImJvaW5nLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYyODQzMTgxMTYwMDEiXSwianRpIjoiNjM4MDM5MjgwMDExMiJ9.0RWQ0yZrauU0cHSnbpBYhgyRPeq1Lyw6nOn_fo7_cg0/playlist-hls.m3u8
+#EXTINF:-1 tvg-id="BomChannel.it@SD" tvg-name="Bom Channel" group-title="Other broadcasters" tvg-logo="https://bomchannel.it/wp-content/uploads/2025/02/Tavola-disegno-1-768x432.png",Bom Channel
+https://5f22d76e220e1.streamlock.net/canale6/canale6/playlist.m3u8
 #EXTINF:-1 tvg-id="CacciaePesca.it@SD" tvg-name="Caccia e Pesca" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/uZr0cXB.png",Caccia e Pesca
 http://102.129.186.182:81/cacciapesca/index.m3u8
 #EXTINF:-1 tvg-id="CafeTV24.it@SD" tvg-name="CafeTV24" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/SRFzjja.png",CafeTV24
@@ -220,6 +226,8 @@ https://d3k8wzt41aflvx.cloudfront.net/Mediaset_AU/Live.m3u8
 #EXTINF:-1 tvg-id="MediasetItalia.it@USA" tvg-name="Mediaset Italia (USA)" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/F4gyqhw.png",Mediaset Italia (USA)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://d3k8wzt41aflvx.cloudfront.net/MediasetUSA/Live.m3u8
+#EXTINF:-1 tvg-id="MedjugorjeItaliaTV.it@SD" tvg-name="Medjugorje Italia TV" group-title="Other broadcasters",Medjugorje Italia TV
+https://5f22d76e220e1.streamlock.net/medjugorjeitaliatv/medjugorjeitaliatv/playlist.m3u8
 #EXTINF:-1 tvg-id="MilanTV.it@SD" tvg-name="Milan TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/gAMQfUw.png",Milan TV
 http://team-tv.co:81/milan/index.m3u8
 #EXTINF:-1 tvg-id="MinformoTV.it@SD" tvg-name="Minformo TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/9Oq6fLw.png",Minformo TV
@@ -239,12 +247,16 @@ https://585b674743bbb.streamlock.net/9006/9006/master.m3u8
 https://5926fc9c7c5b2.streamlock.net/9040/9040/chunklist_w1373908906.m3u8
 #EXTINF:-1 tvg-id="OrlerTV.it@SD" tvg-name="Orler TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Ia7iULa.png",Orler TV
 https://w1.mediastreaming.it/orlertv/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="PaciContemporaryChannel.it@SD" tvg-name="Paci Contemporary Channel" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/RtOvD2M.png",Paci Contemporary Channel
+https://5f22d76e220e1.streamlock.net/pacicontemporarychannel/pacicontemporarychannel/playlist.m3u8
 #EXTINF:-1 tvg-id="PadrePioTV.it@SD" tvg-name="Padre Pio TV" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/en/a/a4/Padre_Pio_TV.jpg",Padre Pio TV
 https://600f07e114306.streamlock.net/PadrePioTV/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="ParolediVita.it@SD" tvg-name="Parole di Vita" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/vkFlXbR.png",Parole di Vita
 https://stream.paroledivita.org/paroledivita.m3u8
 #EXTINF:-1 tvg-id="PescaeCaccia.it@SD" tvg-name="Pesca e Caccia" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/nW5dJBl.png",Pesca e Caccia
 http://102.129.186.182:81/pescacaccia/index.m3u8
+#EXTINF:-1 tvg-id="PrimaFree.it@SD" tvg-name="Prima Free" group-title="Other broadcasters" tvg-logo="https://irp.cdn-website.com/184bfd6a/MOBILE/jpg/477.jpg",Prima Free
+https://5f22d76e220e1.streamlock.net/primafree/primafree/playlist.m3u8
 #EXTINF:-1 tvg-id="PrimaTV.it@SD" tvg-name="Prima TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/HE9c8Sk.png",Prima TV
 https://5db313b643fd8.streamlock.net/PrimaTV/PrimaTV/playlist.m3u8
 #EXTINF:-1 tvg-id="Primocanale.it@SD" tvg-name="Primocanale" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/eunZ2Sa.png",Primocanale
@@ -389,6 +401,8 @@ https://59d7d6f47d7fc.streamlock.net/rs2/rs2/playlist.m3u8
 http://ts2000tv.streaming.nextware.it:8081/ts2000tv/ts2000tv/playlist.m3u8
 #EXTINF:-1 tvg-id="TGCom24.it@SD" tvg-name="TGCom24" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/fPmvbGH.png",TGCom24
 https://d3k8wzt41aflvx.cloudfront.net/TGCOM24/Live.m3u8
+#EXTINF:-1 tvg-id="TLTMolise.it@SD" tvg-name="TLT Molise" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/4G8fqtn.png",TLT Molise
+https://5f22d76e220e1.streamlock.net/tltmolise/tltmolise/playlist.m3u8
 #EXTINF:-1 tvg-id="TRSport.it@SD" tvg-name="TR Sport" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ELXmaqg.png",TR Sport
 https://livetr.teleromagna.it/mia/live/playlist.m3u8
 #EXTINF:-1 tvg-id="TV7Benevento.it@SD" tvg-name="TV7 Benevento" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/VBhVaKB.png",TV7 Benevento
@@ -405,6 +419,8 @@ https://eu1.servers10.com:8081/8032/index.m3u8
 https://live.mariatvcdn.com/tvprato/2db0dd5674586686a867ec52c3aa8e06.sdp/index.m3u8
 #EXTINF:-1 tvg-id="TVQuiModena.it@SD" tvg-name="TV Qui Modena" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/YfMVNDE.png",TV Qui Modena
 https://59d7d6f47d7fc.streamlock.net/tvqui/tvqui/playlist.m3u8
+#EXTINF:-1 tvg-id="TVYesItalia.it@SD" tvg-name="TV Yes Italia" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/3CDxatu.png",TV Yes Italia
+https://stream1.aswifi.it/radioyes/live/index.m3u8
 #EXTINF:-1 tvg-id="TVAVicenza.it@SD" tvg-name="TVA Vicenza" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/it/thumb/0/0f/TVA_Vicenza_-_Logo_2018.svg/512px-TVA_Vicenza_-_Logo_2018.svg.png",TVA Vicenza
 http://fms.tvavicenza.it:1935/live/diretta_1/playlist.m3u8
 #EXTINF:-1 tvg-id="UmbriaTV.it@SD" tvg-name="Umbria TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/olJIJ7c.png",Umbria TV

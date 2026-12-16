@@ -67,6 +67,22 @@ http://edge01.cdn.omxx.net/live/ar/ae/osn/fatafeat/index.m3u8
 https://cdn.bestream.io:19360/elfaro4/elfaro4.m3u8
 #EXTINF:-1 tvg-id="NTVUAEHD.ae@SD" tvg-name="NTV UAE HD" group-title="Other broadcasters" tvg-logo="https://play-lh.googleusercontent.com/YwH6c1AqIM7LFOIBx0taFOmdHeoyIhLChk8PZCEHMtdm06-fK4fmpmsTl9tMjDRHSvOtz6gFKQygccgXQgAVSTE",NTV UAE HD
 https://stream.logichost.in/NTV/live/chunklist_w833817414.m3u8
+#EXTINF:-1 tvg-id="OSNFamily.ae@SD" tvg-name="OSN Family" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/UHKrdBL.png",OSN Family
+http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_Family/index.m3u8
+#EXTINF:-1 tvg-id="OSNMezze.ae@SD" tvg-name="OSN Mezze" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/BGypWYj.png",OSN Mezze
+http://edge01.cdn.omxx.net/live/ar/ae/osn/mezze/index.m3u8
+#EXTINF:-1 tvg-id="OSNMoviesAction.ae@SD" tvg-name="OSN Movies Action" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/uOzyKup.png",OSN Movies Action
+http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_action/index.m3u8
+#EXTINF:-1 tvg-id="OSNMoviesHollywood.ae@SD" tvg-name="OSN Movies Hollywood" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ygywH3O.png",OSN Movies Hollywood
+http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_hollywood/index.m3u8
+#EXTINF:-1 tvg-id="OSNSeriesPrime.ae@SD" tvg-name="OSN Series Prime" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/5UO3QHi.png",OSN Series Prime
+http://edge01.cdn.omxx.net/live/ar/ae/osn/crime/index.m3u8
+#EXTINF:-1 tvg-id="OSNShowcase.ae@SD" tvg-name="OSN Showcase" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/o43yDem.png",OSN Showcase
+http://edge01.cdn.omxx.net/live/ar/ae/osn/showcase/index.m3u8
+#EXTINF:-1 tvg-id="OSNYahala.ae@SD" tvg-name="OSN Yahala" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/FHyYEDC.png",OSN Yahala
+http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala/index.m3u8
+#EXTINF:-1 tvg-id="OSNYahalaBilArabi.ae@SD" tvg-name="OSN Yahala Bil Arabi" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/963jtZb.png",OSN Yahala Bil Arabi
+http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala_bil_arabi/index.m3u8
 #EXTINF:-1 tvg-id="PMC.ae@SD" tvg-name="PMC" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/AbrHI7K.png",PMC
 https://pmchls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="PMCRoyale.ae@SD" tvg-name="PMC Royale" group-title="Other broadcasters",PMC Royale
