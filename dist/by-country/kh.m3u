@@ -9,6 +9,8 @@ https://live.krongkhmernews.com.kh/livebayontv/btvhd.stream/playlist.m3u8
 https://ip.pdtvhd.com/Khmer/streams/CTNHD.m3u8
 #EXTINF:-1 tvg-id="CTV9.kh@SD" tvg-name="CTV 9" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/jgVJt2G.png",CTV 9
 http://43.252.18.195:5080/live/streams/ctv9_hd_playlist.m3u8
+#EXTINF:-1 tvg-id="EACNewsTV.kh@SD" tvg-name="EAC News TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/EuYhS9Z.png",EAC News TV
+https://live.eac-news.com/LiveApp/streams/eacnews.m3u8
 #EXTINF:-1 tvg-id="EBCGeneralEducation.kh@SD" tvg-name="EBC General Education" group-title="Other broadcasters" tvg-logo="https://elearning.ebc.edu.kh/pluginfile.php/1/theme_remui/logo/1770608989/ebc-logo.png",EBC General Education
 https://iptv.ebc.edu.kh/iptv/channel/1.m3u8
 #EXTINF:-1 tvg-id="EBCLifelongLearning.kh@SD" tvg-name="EBC Lifelong Learning" group-title="Other broadcasters" tvg-logo="https://elearning.ebc.edu.kh/pluginfile.php/1/theme_remui/logo/1770608989/ebc-logo.png",EBC Lifelong Learning
@@ -22,6 +24,7 @@ https://live.msjtv.com/live/streams/playlist.m3u8
 #EXTINF:-1 tvg-id="NTV.kh@SD" tvg-name="NTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/SoBhuIb.png",NTV
 http://43.252.18.195:5080/LiveApp/streams/ntvhd.m3u8
 #EXTINF:-1 tvg-id="OneTVESchoolCambodia.kh@SD" tvg-name="One TV E-School Cambodia" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/wLzVdeT.png",One TV E-School Cambodia
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 http://49.156.33.114:5080/live/streams/elearning.playlist.m3u8
 #EXTINF:-1 tvg-id="SangkemTV.kh@SD" tvg-name="Sangkem TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/728fAcC.png",Sangkem TV
 https://live.sangkemtv.com/memfs/sangkem.m3u8

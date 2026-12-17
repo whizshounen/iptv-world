@@ -9,6 +9,8 @@ https://mblenmain01.telesur.ultrabase.net/mblivev3/hd/playlist.m3u8
 https://vcp12.myplaytv.com/trt/trt/playlist.m3u8
 #EXTINF:-1 tvg-id="123TV.ve@SD" tvg-name="123TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/xXGeZms.png",123TV
 http://200.59.191.177:8000/play/a0lb/index.m3u8
+#EXTINF:-1 tvg-id="AbejalesTV.ve@HD" tvg-name="AbejalesTV" group-title="Other broadcasters" tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEgao1fVZ7tV_ExJErlM5JsI8Rxv5TXJSU7ZE6p-g_qSXOiRKrAjCmX650Aw1PYv6cPqML3eKDQGZ_Z5BPYpeLwwAbZay3g4mpTVBW9Xs5D9nEVPD1i9xfOKQsRCFrOJhBgRt9L9yhfLimbu7S4Ozio2tiZ5uc45lRtyS6RjMpI-Ts1n2m_THG8K19R4STns=w800",AbejalesTV
+https://183.giatvcdn.com/giatv/giatv-AbejalesTV/AbejalesTV/playlist.m3u8
 #EXTINF:-1 tvg-id="AguacateTV.ve@SD" tvg-name="Aguacate TV" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/wpWBsgf/IMG-20230705-154622.jpg",Aguacate TV
 https://stream.aguacatetv.com:3949/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="ANTV.ve@SD" tvg-name="ANTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Qm88HT0.png",ANTV
@@ -25,8 +27,6 @@ https://183.giatvcdn.com/ssh101/ssh101/canalczulia/chunks.m3u8
 https://master.myplaytv.com:2020/hls/canaldiplomatico/canaldiplomatico.m3u8
 #EXTINF:-1 tvg-id="CanalI.ve@SD" tvg-name="Canal I" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/vKfOavW.png",Canal I
 https://streaming.canal-i.com/canal-i/live/master.m3u8
-#EXTINF:-1 tvg-id="CatatumboTV.ve@SD" tvg-name="Catatumbo TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/LBI2la0.png",Catatumbo TV
-https://cloud.fastchannel.es/manifiest/hls/prog9/catatumbotv.m3u8
 #EXTINF:-1 tvg-id="Colombeia.ve@SD" tvg-name="Colombeia" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/38/Logo_Colombeia.png",Colombeia
 http://200.59.191.177:8000/play/a0la/index.m3u8
 #EXTINF:-1 tvg-id="ConexionTV.ve@HD" tvg-name="Conexion TV" group-title="Other broadcasters" tvg-logo="https://intervenhosting.net/roku/conexiontv/conexiontv1.png",Conexion TV
@@ -39,6 +39,8 @@ https://59d39900ebfb8.streamlock.net/globo-720p/globo-720p/playlist.m3u8
 https://vs20.live.opencaster.com/grande41_0b593479/index.m3u8
 #EXTINF:-1 tvg-id="GuaroTV.ve@SD" tvg-name="Guaro TV" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/LN92K6h/IMG-20230705-154347.jpg",Guaro TV
 https://stream.guarotv.net:3592/hybrid/play.m3u8
+#EXTINF:-1 tvg-id="InterTV.ve@SD" tvg-name="Inter TV" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/HG2DM8G/IMG-20230705-153952.jpg",Inter TV
+https://streamtv.intervenhosting.net:3439/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="IslaTV.ve@SD" tvg-name="Isla TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/l11Ixhi.jpeg",Isla TV
 https://59d39900ebfb8.streamlock.net/islatv/islatv/playlist.m3u8
 #EXTINF:-1 tvg-id="IVC.ve@Venezuela" tvg-name="IVC (Venezuela)" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/HyXYR2o.png",IVC (Venezuela)
@@ -49,6 +51,8 @@ https://streaming5.globalhostla.com/rtplive/lapuracrema/playlist.m3u8
 https://streamtv.laraenredes.com:3020/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="LatinaTV.ve@SD" tvg-name="Latina TV" group-title="Other broadcasters",Latina TV
 https://streamtv.latinamedios.com:3413/live/latinatvlive.m3u8
+#EXTINF:-1 tvg-id="LGDTelevision.ve@SD" tvg-name="LGD Television" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/a9E0DTY.jpeg",LGD Television
+https://streamtv.intervenhosting.net:3403/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="MasNetworkTelevision.ve@SD" tvg-name="Mas Network Television" group-title="Other broadcasters" tvg-logo="https://i.ytimg.com/vi/5-UGW5zoc48/hqdefault.jpg",Mas Network Television
 https://vs20.live.opencaster.com/masnetwork_695ba32a/index.m3u8
 #EXTINF:-1 tvg-id="MasTalk.ve@SD" tvg-name="Mas Talk" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/unE2LGz.jpg",Mas Talk
@@ -79,6 +83,12 @@ http://168.196.127.137:6001/play/a06p/index.m3u8
 https://rtmp.tamtv.com.ve/tmp_hls/stream/index.m3u8
 #EXTINF:-1 tvg-id="TeleAragua.ve@SD" tvg-name="TeleAragua" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/jPzcb2S.png",TeleAragua
 http://45.173.198.59:8080/hls/nginx3.m3u8?tla=
+#EXTINF:-1 tvg-id="Telecentro.ve@SD" tvg-name="Telecentro" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/QtRNfaj.png",Telecentro
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+https://streamtv.intervenhosting.net:3531/live/telecentrovelive.m3u8
+#EXTINF:-1 tvg-id="Teleguarico.ve@SD" tvg-name="Teleguarico" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/omZQfq0.jpeg",Teleguarico
+#EXTVLCOPT:http-referrer=https://teleguarico.com/
+https://streaming5.globalhostla.com/rtplive/teleguarico/playlist.m3u8
 #EXTINF:-1 tvg-id="Televen.ve@SD" tvg-name="Televen" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Televen_%282024%29.svg/1920px-Televen_%282024%29.svg.png",Televen
 http://200.59.191.177:8000/play/a00k/index.m3u8
 #EXTINF:-1 tvg-id="TelevisoradeOriente.ve@SD" tvg-name="Televisora de Oriente" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/wFC6Xxq.png",Televisora de Oriente
@@ -95,8 +105,6 @@ https://live.teve.pro/live/tvoasis/index.m3u8
 http://45.226.205.96:48000/play/a0dn/index.m3u8
 #EXTINF:-1 tvg-id="TVS.ve@SD" tvg-name="TVS" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/J8ztiAN.png",TVS
 https://vcp10.myplaytv.com/tvs/tvs/playlist.m3u8
-#EXTINF:-1 tvg-id="UniTV.ve@SD" tvg-name="UniTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/KLGeznX.png",UniTV
-https://vcp6.myplaytv.com/unitv/unitv/playlist.m3u8
 #EXTINF:-1 tvg-id="ValeTV.ve@SD" tvg-name="Vale TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/NMI2Wed.png",Vale TV
 https://59d39900ebfb8.streamlock.net/valetv_480/valetv_480/playlist.m3u8
 #EXTINF:-1 tvg-id="VePlus.ve@Panregional" tvg-name="Ve Plus (Panregional)" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/uc3zqcP.png",Ve Plus (Panregional)
