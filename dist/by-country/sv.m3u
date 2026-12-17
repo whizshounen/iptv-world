@@ -33,6 +33,8 @@ https://mgvchannel21-ioriver-cdn.encoders.immergo.tv/master.m3u8
 https://stream.giostreaming.app/rtvcanal57/rtvcanal57.m3u8
 #EXTINF:-1 tvg-id="SolTV.sv@SD" tvg-name="SolTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/jaBxxpt.png",SolTV
 https://videostream.shockmedia.com.ar/hls/canalsoltv/canalsoltv.m3u8
+#EXTINF:-1 tvg-id="TVCRET.sv@SD" tvg-name="TV CRET" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ChonoKb.png",TV CRET
+https://radiocret.net:8082/hls/tvcret.m3u8
 #EXTINF:-1 tvg-id="TVGetsemani.sv@SD" tvg-name="TV Getsemani" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/C9SJCcE.jpg",TV Getsemani
 https://serversv.com:8080/hls/tvgetsemani.m3u8
 #EXTINF:-1 tvg-id="TVLeondeJuda.sv@SD" tvg-name="TV Leon de Juda" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ZUCppwi.png",TV Leon de Juda
@@ -40,3 +42,5 @@ https://6110f70ea8d0e.streamlock.net/1838/1838/playlist.m3u8
 #EXTINF:-1 tvg-id="TVCNetwork.sv@SD" tvg-name="TVC Network" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/S1xiWB3.png",TVC Network
 #EXTVLCOPT:http-referrer=https://player.castr.com/live_d0b3cf70e24111ed8ed2951b4c7d1b75
 https://stream.castr.com/643880749cf895435bf8eadf/live_d0b3cf70e24111ed8ed2951b4c7d1b75/index.m3u8
+#EXTINF:-1 tvg-id="TVOCanal23.sv@SD" tvg-name="TVO Canal 23" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/nsXXEUZ.png",TVO Canal 23
+http://168.196.127.137:6001/play/a080/index.m3u8
