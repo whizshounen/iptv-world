@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="DR1.dk@SD" tvg-name="DR1" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/OETzsOI.png",DR1
+https://drlivedr1hls.akamaized.net/hls/live/2113625/drlivedr1/master.m3u8
 #EXTINF:-1 tvg-id="DRTV.dk@SD" tvg-name="DRTV" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/c6n2vbW/512px-DR-TV-logo-svg.png",DRTV
 https://drlivedrtvahls.akamaized.net/hls/live/2113613/drlivedrtva/master.m3u8
 #EXTINF:-1 tvg-id="KanalHovedstaden.dk@SD" tvg-name="Kanal Hovedstaden" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/afujBQs.jpeg",Kanal Hovedstaden
