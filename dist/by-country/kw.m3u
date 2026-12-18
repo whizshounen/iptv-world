@@ -1,4 +1,10 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="AlBawadiTV.kw@SD" tvg-name="Al-Bawadi TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/i3FRml2.png",Al-Bawadi TV
+http://edge01.cdn.omxx.net/live/ar/kw/xx/albawadi/index.m3u8
+#EXTINF:-1 tvg-id="AlraiTV.kw@SD" tvg-name="Alrai TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ZohZFuq.png",Alrai TV
+http://edge01.cdn.omxx.net/live/ar/kw/xx/alrai/index.m3u8
+#EXTINF:-1 tvg-id="AlshahedTV.kw@SD" tvg-name="Alshahed TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/aiK384O.png",Alshahed TV
+http://edge01.cdn.omxx.net/live/ar/kw/xx/alshahed/index.m3u8
 #EXTINF:-1 tvg-id="Ch4TeenDocumentary.kw@SD" tvg-name="Ch4Teen Documentary" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/pHpFGeg.png",Ch4Teen Documentary
 https://ch14.tv/live/ch4teendoc/playlist.m3u8
 #EXTINF:-1 tvg-id="KTV1.kw@SD" tvg-name="KTV 1" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/kG0d8Ay.png",KTV 1
@@ -15,6 +21,3 @@ https://kwtethta.cdn.mangomolo.com/eth/smil:eth.stream.smil/chunklist.m3u8
 https://cdn-globecast.akamaized.net/live/eds/ktv_al_akhbar/hls_roku/ktv_al_akhbar.m3u8
 #EXTINF:-1 tvg-id="KTVSport.kw@SD" tvg-name="KTV Sport" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/R1hGX1d.png",KTV Sport
 https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist.m3u8
-#EXTINF:-1 tvg-id="KTVSportPlus.kw@SD" tvg-name="KTV Sport Plus" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/l4oX0gf.png",KTV Sport Plus
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
-https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8
