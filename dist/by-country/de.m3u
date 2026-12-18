@@ -417,6 +417,8 @@ https://jmp2.uk/plu-6576c20fb3801200084786c9.m3u8
 #EXTINF:-1 tvg-id="CuriosityNOW.de@EN" tvg-name="Curiosity NOW (EN)" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/gJ9eMaG.png",Curiosity NOW (EN)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://eafbca58.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/U2VsZWN0VFZfQ3VyaW9zaXR5Tk9XVVNfSExT/playlist.m3u8
+#EXTINF:-1 tvg-id="DaVinciAsia.de@Vietnam" tvg-name="Da Vinci Asia (Vietnam)" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/iBx7K1M.png",Da Vinci Asia (Vietnam)
+https://freem3u.xyz/api/live/play.m3u8?vid=214
 #EXTINF:-1 tvg-id="DasErste.de@HD" tvg-name="Das Erste" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/ARD_Dachmarke_2014.svg/960px-ARD_Dachmarke_2014.svg.png",Das Erste
 https://daserste-live.ard-mcdn.de/daserste/live/hls/int/master.m3u8
 #EXTINF:-1 tvg-id="DASDING908.de@SD" tvg-name="DASDING 90.8" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/BmklHs8.png",DASDING 90.8
@@ -438,8 +440,6 @@ https://bibeltv03.iptv-playoutcenter.de/bibeltv03/bibeltv03.stream_all/playlist.
 https://5acade5fc0c29.streamlock.net/kabeljournal/live2020.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="Filstalwelle.de@SD" tvg-name="Filstalwelle" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/19iKLvf.png",Filstalwelle
 https://h055.video-stream-hosting.de/filstalwelle-live/_definst_/mp4:livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="FinestTV.de@SD" tvg-name="Finest TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/1uoP10V.png",Finest TV
-https://media.finest.tv/hls/live.m3u8
 #EXTINF:-1 tvg-id="FrankenFernsehen.de@SD" tvg-name="Franken Fernsehen" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/3pGGLLD.png",Franken Fernsehen
 https://frankentv.iptv-playoutcenter.de/frankentv/frankentv.stream_1/playlist.m3u8
 #EXTINF:-1 tvg-id="GrjngoWesternMovies.de@SD" tvg-name="Grjngo Western Movies" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/wFqhK3p.png",Grjngo Western Movies
@@ -466,8 +466,6 @@ https://elephant.t62a.com/hls/8103/index.m3u8
 https://dash4.antik.sk/live/test_kika_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="KulturMD.de@SD" tvg-name="KulturMD" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/io7cJ1Z.png",KulturMD
 http://58bd5b7a98e04.streamlock.net/medienasa-live/kulturmd_high/playlist.m3u8
-#EXTINF:-1 tvg-id="labor14.de@HD" tvg-name="labor14" group-title="Other broadcasters" tvg-logo="https://www.tlm.de/assets/uploads/general/Sonstiges/LogoExt/_500xAUTO_crop_center-center_none/21labor14.jpg",labor14
-https://5acade5fc0c29.streamlock.net/OKGera/tmbz_live_high.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="Lausitzwelle.de@SD" tvg-name="Lausitzwelle" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/4kYF4bK.png",Lausitzwelle
 https://h056.video-stream-hosting.de/easycast11-live/_definst_/mp4:livestreamhd2/playlist.m3u8?ref=
 #EXTINF:-1 tvg-id="LightChannel.de@SD" tvg-name="Light Channel" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/0OmBlfE.png",Light Channel
@@ -573,6 +571,8 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rtlzwei_ch/live.livx/playlist.m
 https://saarland1.iptv-playoutcenter.de/saarland1/saarland1.stream_1/playlist.m3u8
 #EXTINF:-1 tvg-id="SaarlandFernsehen2.de@SD" tvg-name="Saarland Fernsehen 2" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Yv7j4ia.png",Saarland Fernsehen 2
 https://saarland2.iptv-playoutcenter.de/saarland2/saarland2.stream_2/playlist.m3u8
+#EXTINF:-1 tvg-id="SachsenEins.de@SD" tvg-name="Sachsen Eins" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/2EXNdd8.png",Sachsen Eins
+https://sachsen1.iptv-playoutcenter.de/sachsen1/sachsen1.stream_1/playlist.m3u8
 #EXTINF:-1 tvg-id="SachsenFernsehenChemnitz.de@SD" tvg-name="Sachsen Fernsehen Chemnitz" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/4SEAbVf.png",Sachsen Fernsehen Chemnitz
 https://chemnitz.iptv-playoutcenter.de/chemnitz/chemnitzfernsehen.stream_1/playlist.m3u8
 #EXTINF:-1 tvg-id="SachsenFernsehenDresden.de@SD" tvg-name="Sachsen Fernsehen Dresden" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/rnvprGj.png",Sachsen Fernsehen Dresden

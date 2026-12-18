@@ -53,11 +53,6 @@ https://lge-lgla2.otteravision.com/lge/lgcla/lgcla.m3u8
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/clan_int_main_1080.m3u8
 #EXTINF:-1 tvg-id="La1.es@SD" tvg-name="La 1" group-title="TVE" tvg-logo="https://i.ibb.co/MxJNPHsn/La-1.png",La 1
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=15619&avod=1&coppa=0&td=6&is_lat=%5BLMT%5D&dnt=%5BDNS%5D&us_privacy=%5BUS_PRIVACY%5D&did=%5BDEVICE_ID%5D&ip=%5BIP%5D&ua=%5BUA%5D&ifa_type=%5BIFA_TYPE%5D&app_bundle=%5BAPP_BUNDLE%5D
-#EXTINF:-1 tvg-id="La2.es@SD" tvg-name="La 2" group-title="TVE" tvg-logo="https://i.ibb.co/rfsr9PSh/La-2.png",La 2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
-https://rtvelivestream.rtve.es/rtvesec/la2/la2_main_dvr.m3u8
-#EXTINF:-1 tvg-id="La2Canarias.es@SD" tvg-name="La 2 Canarias" group-title="TVE" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Logo_La_2_Canarias.png/960px-Logo_La_2_Canarias.png",La 2 Canarias
-https://ztnr.rtve.es/ztnr/5468585.m3u8
 #EXTINF:-1 tvg-id="Radio3.es@SD" tvg-name="Radio 3" group-title="TVE" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/RNE_Radio_3_2026.svg/500px-RNE_Radio_3_2026.svg.png",Radio 3
 https://rtvelivestream.rtve.es/rtvesec/rne/rne3_main.m3u8
 #EXTINF:-1 tvg-id="RNEparatodos.es@SD" tvg-name="RNE para todos" group-title="TVE" tvg-logo="https://i.ibb.co/dsgrWTP8/fast-rneaudioparatodos-nac.png",RNE para todos
@@ -143,6 +138,8 @@ https://avantstreaming.es/hls/canal3.m3u8
 https://5caf24a595d94.streamlock.net:1937/8014/8014/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal4Mallorca.es@SD" tvg-name="Canal 4 Mallorca" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/tQh8C3s.png",Canal 4 Mallorca
 https://5caf24a595d94.streamlock.net:1937/8110/8110/playlist.m3u8
+#EXTINF:-1 tvg-id="Canal4ManchaCentro.es@SD" tvg-name="Canal 4 Mancha Centro" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/t3O3O9M.png",Canal 4 Mancha Centro
+https://5924d3ad0efcf.streamlock.net/canal4/canal4live/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal4Tenerife.es@Main" tvg-name="Canal 4 Tenerife (Main)" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Egymir4.png",Canal 4 Tenerife (Main)
 https://videoserver.tmcreativos.com:19360/hkbpjryheu/hkbpjryheu.m3u8
 #EXTINF:-1 tvg-id="Canal10Emporda.es@SD" tvg-name="Canal 10 Emporda" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ojQ6wzX.png",Canal 10 Emporda
@@ -155,6 +152,8 @@ https://videos.canal56.com/directe/stream/index.m3u8
 https://canalcoin.garjim.es/hls/directo.m3u8
 #EXTINF:-1 tvg-id="CanalDiocesano.es@SD" tvg-name="Canal Diocesano" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/uWhVKL3.png",Canal Diocesano
 https://nlb2-live.emitstream.com/hls/5i3pxfuz4az356yu22ij/master.m3u8
+#EXTINF:-1 tvg-id="CanalDonana.es@SD" tvg-name="Canal Donana" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/0WrKIxm.png",Canal Donana
+https://secure5.todostreaming.es/live/division-alm.m3u8
 #EXTINF:-1 tvg-id="CanalExtremadura.es@SD" tvg-name="Canal Extremadura" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/CEXMA_new.png/500px-CEXMA_new.png",Canal Extremadura
 https://d2ymuyhevki1a1.cloudfront.net/wct-ddd2992e-86fc-4611-a491-7f392259e9ba/continuous/9be76611-d2cd-474d-bf19-ef702ba31b02/index.m3u8
 #EXTINF:-1 tvg-id="CanalMalagaRTV.es@SD" tvg-name="Canal Malaga RTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/QSUOxtM.png",Canal Malaga RTV
@@ -192,6 +191,8 @@ https://d2nq34q0i1r3la.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 https://cloudvideo.servers10.com:8081/8024/index.m3u8
 #EXTINF:-1 tvg-id="Condavision.es@SD" tvg-name="Condavision" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/dlrazec.png",Condavision
 https://5f71743aa95e4.streamlock.net:1936/Condavision/endirecto/playlist.m3u8
+#EXTINF:-1 tvg-id="CostaNoroesteTVSanlucardeBarrameda.es@SD" tvg-name="Costa Noroeste TV Sanlucar de Barrameda" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/iM9AN6Z.png",Costa Noroeste TV Sanlucar de Barrameda
+https://limited31.todostreaming.es/live/noroestetv-livestream.m3u8
 #EXTINF:-1 tvg-id="DejatedeHistoriasTV.es@SD" tvg-name="Dejate de Historias TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Vortgm7.png",Dejate de Historias TV
 https://limited44.todostreaming.es/live/dejatedeh-livestream.m3u8
 #EXTINF:-1 tvg-id="DiezTVLasVillas.es@SD" tvg-name="Diez TV Las Villas" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/QTA40lP.png",Diez TV Las Villas
@@ -357,6 +358,10 @@ https://cloud.streamingconnect.tv/hls/telearanda/telearanda.m3u8
 https://d1oyt3v08gcy18.cloudfront.net/index-events.m3u8
 #EXTINF:-1 tvg-id="TelevisionConsciente.es@SD" tvg-name="Television Consciente" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/6QVHKPw.png",Television Consciente
 https://cdn318.fractalmedia.es/318/live/hls/tvc/master.m3u8
+#EXTINF:-1 tvg-id="TenerifePlusTV.es@Main" tvg-name="Tenerife Plus TV (Main)" group-title="Other broadcasters" tvg-logo="https://www.tenerifeplus.tv/assets/logo/tfplus.svg",Tenerife Plus TV (Main)
+https://k20.usastreams.com:8081/tenerifeplus/index.m3u8
+#EXTINF:-1 tvg-id="TitoTV.es@HD" tvg-name="Tito TV" group-title="Other broadcasters" tvg-logo="https://tvomix.com/Logos/Titotv.png",Tito TV
+https://cloud.tvomix.com/TITOTV/index.m3u8
 #EXTINF:-1 tvg-id="TodoNovelas.es@SD" tvg-name="Todo Novelas" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/NuYwGok.png",Todo Novelas
 https://dtsszjrztq9ti.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yshah5p4v45g1/ToDoNovelas_ES.m3u8
 #EXTINF:-1 tvg-id="TorrevisionAlhaurindelaTorre.es@SD" tvg-name="Torrevision Alhaurin de la Torre" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/3Kb01OO.png",Torrevision Alhaurin de la Torre
@@ -383,11 +388,16 @@ https://ingest1-video.streaming-pro.com/canaltaronja/sabadell/playlist.m3u8
 https://streaming007.gestec-video.com/hls/artequatreTVA.m3u8
 #EXTINF:-1 tvg-id="TVGMiraRadioGalega.es@SD" tvg-name="TVG Mira Radio Galega" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/dvkzH8n.png",TVG Mira Radio Galega
 https://crtvg-mirarg-schlive.flumotion.cloud/crtvglive/smil:channel1PRG.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TVOJesus.es@SD" tvg-name="TVO Jesus" group-title="Other broadcasters" tvg-logo="https://tvomix.com/Logos/Tvojesus.png",TVO Jesus
+https://cloud.tvomix.com/TVOJESUS/index.m3u8
+#EXTINF:-1 tvg-id="TVOMIX.es@HD" tvg-name="TVOMIX" group-title="Other broadcasters" tvg-logo="https://ugc.production.linktr.ee/7ef61237-c46d-456b-afe3-a42ef49a979e_Mejorado2.png",TVOMIX
+https://cloud.tvomix.com/TVOMIX/index.m3u8
 #EXTINF:-1 tvg-id="TVReus.es@SD" tvg-name="TVReus" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Ee0C8UH.jpg",TVReus
 https://eu1.servers10.com:8081/8166/index.m3u8
 #EXTINF:-1 tvg-id="UneVinalopo.es@SD" tvg-name="Une Vinalopo" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/WpGR7RQ.png",Une Vinalopo
 https://streamingtvi.gestec-video.com/hls/unesd.m3u8
 #EXTINF:-1 tvg-id="UniversTV.es@SD" tvg-name="Univers TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/EW2bfix.png",Univers TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://cloud2.streaminglivehd.com:1936/universfaller/universfaller/playlist.m3u8
 #EXTINF:-1 tvg-id="UrolaTelebista.es@SD" tvg-name="Urola Telebista" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/V23bltn.png",Urola Telebista
 https://5940924978228.streamlock.net/j_Directo2/mp4:j_Directo2/playlist.m3u8
