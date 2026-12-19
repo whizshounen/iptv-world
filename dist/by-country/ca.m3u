@@ -124,6 +124,8 @@ https://amg01576-blueskyeenterta-lovepetsemea-samsungse-ctamh.amagi.tv/playlist/
 https://mhz-samsung-linear-ca.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="MontrealGreekTV.ca@SD" tvg-name="Montreal Greek TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Y5YnUit.png",Montreal Greek TV
 http://live.greektv.ca/hls1/greektv.m3u8
+#EXTINF:-1 tvg-id="NACTV.ca@SD" tvg-name="NACTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/FzM95rH.png",NACTV
+https://stream2.pivotalelements.com/memfs/2d2e1038-9eb2-44df-a9b9-109de5752f3b_output_0.m3u8
 #EXTINF:-1 tvg-id="NatureTime.ca@SD" tvg-name="NatureTime" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/72JmyjM.png",NatureTime
 https://bamusa-naturetime-emea-eng-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="NatureTime.ca@AU" tvg-name="NatureTime (AU)" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/72JmyjM.png",NatureTime (AU)
@@ -148,6 +150,9 @@ https://origin-http-delivery.isilive.ca/live/_definst_/ontla/house-en/playlist.m
 http://live.stream.cdn.pamirtv.com/ptv/d0dbe915091d400bd8ee7f27f0791303.sdp/index.m3u8
 #EXTINF:-1 tvg-id="PardesiTV.ca@SD" tvg-name="Pardesi TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/CwAdPpZ.jpg",Pardesi TV
 http://stream.pardesitv.online/pardesi/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="PlanetePlusCanada.ca@SD" tvg-name="Planete+ Canada" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/xmwKS1g.png",Planete+ Canada
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=902110
 #EXTINF:-1 tvg-id="PrimeAsiaTV.ca@SD" tvg-name="Prime Asia TV" group-title="Other broadcasters" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Prime_Asia_HD.png",Prime Asia TV
 http://primeasia.selfip.net/Samsung/index.m3u8
 #EXTINF:-1 tvg-id="ProbashiTVNews.ca@SD" tvg-name="Probashi TV News" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/7oTsfQ4.png",Probashi TV News
@@ -211,6 +216,7 @@ https://jmp2.uk/plu-63da370e2e477400081cf8b6.m3u8
 #EXTINF:-1 tvg-id="TLN.ca@KQSL" tvg-name="TLN (KQSL)" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/TLN_2015.png/500px-TLN_2015.png",TLN (KQSL)
 https://uni01rtmp.tulix.tv/kqsltv/kqsltv/playlist.m3u8
 #EXTINF:-1 tvg-id="Toronto360TV.ca@SD" tvg-name="Toronto 360 TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/YJYdHKO.png",Toronto 360 TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 http://cdn3.toronto360.tv:8081/toronto360/hd/playlist.m3u8
 #EXTINF:-1 tvg-id="TSC.ca@SD" tvg-name="TSC" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/TSC_logo.svg/960px-TSC_logo.svg.png",TSC
 https://tscamd.akamaized.net/hls/live/503340/TSCLive/master.m3u8

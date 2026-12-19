@@ -1,11 +1,15 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="AdenTV.ye@SD" tvg-name="Aden TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ut3fI8D.png",Aden TV
 http://edge01.cdn.omxx.net/live/ar/ye/xx/aden/index.m3u8
+#EXTINF:-1 tvg-id="AICTV.ye@SD" tvg-name="AIC TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/klCgyAL.png",AIC TV
+http://edge01.cdn.omxx.net/live/ar/ye/xx/aden_almustakilla/index.m3u8
 #EXTINF:-1 tvg-id="AlMasirah.ye@SD" tvg-name="Al Masirah" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/V055t5e.png",Al Masirah
 https://live.cdnbridge.tv/Almasirah/Almasirah_all/playlist.m3u8
 #EXTINF:-1 tvg-id="AlMasirahMubacher.ye@SD" tvg-name="Al Masirah Mubacher" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/0xHb3XM.jpg",Al Masirah Mubacher
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://live2.cdnbridge.tv/AlmasirahMubasher/Mubasher_All/playlist.m3u8
+#EXTINF:-1 tvg-id="AlHawyah.ye@SD" tvg-name="Al-Hawyah" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/PbzccXt.png",Al-Hawyah
+http://edge01.cdn.omxx.net/live/ar/ye/xx/alhawyah/index.m3u8
 #EXTINF:-1 tvg-id="AlSahatTV.ye@SD" tvg-name="Al-Sahat TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/UVndAta.png",Al-Sahat TV
 https://assahat.b-cdn.net/Assahat/assahatobs/index.m3u8
 #EXTINF:-1 tvg-id="YemenShababChannel.ye@SD" tvg-name="Yemen Shabab Channel" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/H5Oi2NS.png",Yemen Shabab Channel

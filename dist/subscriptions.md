@@ -6,14 +6,13 @@
 
 These are official guide links, not M3U streams. The self-heal job checks the links, not whether an account can play a channel.
 
-Last checked: `2026-12-18T13:07:09.993712+00:00`.
+Last checked: `2026-12-19T00:46:15.707888+00:00`.
 
 - **Astro AEC** — [Channel guide](https://www.astro.com.my/content/channels/Astro-AEC-182)
 - **Astro AOD** — [Channel guide](https://www.astro.com.my/content/channels/Astro-AOD-172)
 - **Astro Arena** — [Channel guide](https://www.astro.com.my/content/channels/Astro-Arena-235)
 - **Astro Aura** — [Channel guide](https://www.astro.com.my/content/channels/Astro-Aura-400)
 - **Astro Badminton** — [Channel guide](https://www.astro.com.my/content/channels/Astro-Badminton-540)
-- **Astro Badminton 2** — [Channel guide](https://www.astro.com.my/content/channels/Astro-Badminton-2-541)
 - **Astro Boo** — [Channel guide](https://www.astro.com.my/content/channels/Astro-Boo-251)
 - **Astro Ceria** — [Channel guide](https://www.astro.com.my/content/channels/Astro-Ceria-386)
 - **Astro Citra** — [Channel guide](https://www.astro.com.my/content/channels/Astro-Citra-301)
@@ -28,7 +27,6 @@ Last checked: `2026-12-18T13:07:09.993712+00:00`.
 - **Astro Premier League 2** — [Channel guide](https://www.astro.com.my/content/channels/Astro-Premier-League-2-537)
 - **Astro Premier League 3** — [Channel guide](https://www.astro.com.my/content/channels/Astro-Premier-League-3-538)
 - **Astro Premier League 4** — [Channel guide](https://www.astro.com.my/content/channels/Astro-Premier-League-4-568)
-- **Astro Premier League 5** — [Channel guide](https://www.astro.com.my/content/channels/Astro-Premier-League-5-570)
 - **Astro Prima** — [Channel guide](https://www.astro.com.my/content/channels/Astro-Prima-316)
 - **Astro QJ** — [Channel guide](https://www.astro.com.my/content/channels/Astro-QJ-158)
 - **Astro Rania** — [Channel guide](https://www.astro.com.my/content/channels/Astro-Rania-401)

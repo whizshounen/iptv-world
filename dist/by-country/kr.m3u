@@ -2,6 +2,8 @@
 #EXTINF:-1 tvg-id="KBSWorld.kr@SD" tvg-name="KBS World" group-title="Korean Broadcasting System" tvg-logo="https://i.imgur.com/7DqgELX.png",KBS World
 #EXTVLCOPT:http-referrer=https://cinerama.uz/
 https://stream8.cinerama.uz/1448/playlist.m3u8
+#EXTINF:-1 tvg-id="HLAJDTV.kr@SD" tvg-name="HLAJ-DTV" group-title="MBC" tvg-logo="https://i.imgur.com/JM4rxGU.png",HLAJ-DTV
+https://wowza.jejumbc.com/live/tv_jejumbc/playlist.m3u8
 #EXTINF:-1 tvg-id="HLAMDTV.kr@SD" tvg-name="HLAM-DTV" group-title="MBC" tvg-logo="https://i.imgur.com/5oraHc0.png",HLAM-DTV
 http://vod.mpmbc.co.kr:1935/live/encoder-tv/playlist.m3u8
 #EXTINF:-1 tvg-id="HLANDTV.kr@SD" tvg-name="HLAN-DTV" group-title="MBC" tvg-logo="https://i.imgur.com/lthyx2P.png",HLAN-DTV
@@ -14,8 +16,12 @@ https://ns1.tjmbc.co.kr/live/myStream.sdp/playlist.m3u8
 https://5ee1ec6f32118.streamlock.net/live/livetv/playlist.m3u8
 #EXTINF:-1 tvg-id="HLAODTV.kr@SD" tvg-name="HLAO-DTV" group-title="MBC Chungbuk Corporation" tvg-logo="https://i.imgur.com/uR0gScb.png",HLAO-DTV
 http://211.33.246.4:32954/cj_live/myStream.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="HLCGDTV.kr@SD" tvg-name="HLCG-DTV" group-title="SBS" tvg-logo="https://i.imgur.com/ABdmZMc.png",HLCG-DTV
+https://media.g1tv.co.kr/live/_definst_/tv.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="HLDHDTV.kr@SD" tvg-name="HLDH-DTV" group-title="SBS" tvg-logo="https://i.imgur.com/Srsw4Mi.png",HLDH-DTV
 https://vod.ikbc.co.kr/KBCTV/tv/playlist.m3u8
+#EXTINF:-1 tvg-id="HLDPDTV.kr@SD" tvg-name="HLDP-DTV" group-title="SBS" tvg-logo="https://i.imgur.com/BBCoqIf.png",HLDP-DTV
+https://stream.ubc.co.kr/hls/ubctvstream/index.m3u8
 #EXTINF:-1 tvg-id="HLDQDTV.kr@SD" tvg-name="HLDQ-DTV" group-title="SBS" tvg-logo="https://i.imgur.com/byss0Ld.png",HLDQ-DTV
 http://61.85.197.53:1935/jtv_live/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="HLDRDTV.kr@SD" tvg-name="HLDR-DTV" group-title="SBS" tvg-logo="https://i.imgur.com/zVunmpQ.png",HLDR-DTV
