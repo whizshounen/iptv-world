@@ -29,8 +29,6 @@ https://183.giatvcdn.com/ssh101/ssh101/canalczulia/chunks.m3u8
 https://master.myplaytv.com:2020/hls/canaldiplomatico/canaldiplomatico.m3u8
 #EXTINF:-1 tvg-id="CanalI.ve@SD" tvg-name="Canal I" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/vKfOavW.png",Canal I
 https://streaming.canal-i.com/canal-i/live/master.m3u8
-#EXTINF:-1 tvg-id="CatatumboTV.ve@SD" tvg-name="Catatumbo TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/LBI2la0.png",Catatumbo TV
-https://cloud.fastchannel.es/manifiest/hls/prog9/catatumbotv.m3u8
 #EXTINF:-1 tvg-id="Colombeia.ve@SD" tvg-name="Colombeia" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/38/Logo_Colombeia.png",Colombeia
 http://200.59.191.177:8000/play/a0la/index.m3u8
 #EXTINF:-1 tvg-id="ConexionTV.ve@HD" tvg-name="Conexion TV" group-title="Other broadcasters" tvg-logo="https://intervenhosting.net/roku/conexiontv/conexiontv1.png",Conexion TV
@@ -50,6 +48,8 @@ https://streamtv.intervenhosting.net:3439/hybrid/play.m3u8
 https://59d39900ebfb8.streamlock.net/islatv/islatv/playlist.m3u8
 #EXTINF:-1 tvg-id="IVC.ve@Venezuela" tvg-name="IVC (Venezuela)" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/HyXYR2o.png",IVC (Venezuela)
 http://200.59.191.177:8000/play/a00j/index.m3u8
+#EXTINF:-1 tvg-id="KandelaTV.ve@SD" tvg-name="KandelaTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/cCFxyIp.jpg",KandelaTV
+https://streamtv.intervenhosting.net:3718/live/kandelamedioslive.m3u8
 #EXTINF:-1 tvg-id="LaPuraCremaTelevision.ve@SD" tvg-name="LaPuraCrema Television" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/EJf1eRt.png",LaPuraCrema Television
 https://streaming5.globalhostla.com/rtplive/lapuracrema/playlist.m3u8
 #EXTINF:-1 tvg-id="LaraenRedes.ve@SD" tvg-name="Lara en Redes" group-title="Other broadcasters" tvg-logo="https://laraenredes.com/wp-content/uploads/elementor/thumbs/LOGO-LARA-EN-REDES-2025-r768xu4o4gvkigl9v1lorc3aq3n35710u0g7cah8e0.jpg",Lara en Redes
@@ -58,14 +58,14 @@ https://streamtv.laraenredes.com:3020/hybrid/play.m3u8
 https://streamtv.latinamedios.com:3413/live/latinatvlive.m3u8
 #EXTINF:-1 tvg-id="LGDTelevision.ve@SD" tvg-name="LGD Television" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/a9E0DTY.jpeg",LGD Television
 https://streamtv.intervenhosting.net:3403/hybrid/play.m3u8
-#EXTINF:-1 tvg-id="MasNetworkTelevision.ve@SD" tvg-name="Mas Network Television" group-title="Other broadcasters" tvg-logo="https://i.ytimg.com/vi/5-UGW5zoc48/hqdefault.jpg",Mas Network Television
-https://vs20.live.opencaster.com/masnetwork_695ba32a/index.m3u8
 #EXTINF:-1 tvg-id="MasTalk.ve@SD" tvg-name="Mas Talk" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/unE2LGz.jpg",Mas Talk
 https://vod2live.univtec.com/manifest/89290956-94ab-4950-accb-a54bbd7e176f.m3u8
 #EXTINF:-1 tvg-id="MAXAnime.ve@SD" tvg-name="MAX Anime" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Oj3hEBh.jpg",MAX Anime
 https://cdnlive.klicgo.net/maxanime/live/playlist.m3u8
 #EXTINF:-1 tvg-id="MaximaTV.ve@SD" tvg-name="Maxima TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/HMZRVL5.jpeg",Maxima TV
 https://maximatv.net/hls/stream.m3u8
+#EXTINF:-1 tvg-id="NortenaTv.ve@HD" tvg-name="Nortena Tv" group-title="Other broadcasters",Nortena Tv
+https://vs20.live.opencaster.com/nortena933fm_00010364/index.m3u8
 #EXTINF:-1 tvg-id="OnzaTV.ve@SD" tvg-name="Onza TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/usrP6T2.png",Onza TV
 https://streaming.hostpannel.lat/hls/video_156/index.m3u8
 #EXTINF:-1 tvg-id="OptiradioFM.ve@SD" tvg-name="Optiradio FM" group-title="Other broadcasters" tvg-logo="https://optiradiofm.oplustv.com/optiradio%20fm%20logo%20mas%20grande%20.png",Optiradio FM
@@ -95,16 +95,12 @@ http://45.173.198.59:8080/hls/nginx3.m3u8?tla=
 https://streamtv.intervenhosting.net:3531/live/telecentrovelive.m3u8
 #EXTINF:-1 tvg-id="Televen.ve@SD" tvg-name="Televen" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Televen_%282024%29.svg/1920px-Televen_%282024%29.svg.png",Televen
 http://200.59.191.177:8000/play/a00k/index.m3u8
-#EXTINF:-1 tvg-id="TelevisoradeOriente.ve@SD" tvg-name="Televisora de Oriente" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/wFC6Xxq.png",Televisora de Oriente
-https://cloud.fastchannel.es/manifiest/hls/prog9/tvo.m3u8
 #EXTINF:-1 tvg-id="TuTV.ve@SD" tvg-name="Tu TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/OBEmXQF.png",Tu TV
 https://astl-mainstr.qvixsolutions.com/asltvtu_ext/index.m3u8
 #EXTINF:-1 tvg-id="TVFamilia.ve@SD" tvg-name="TV Familia" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/A3bU5e7.png",TV Familia
 https://59d39900ebfb8.streamlock.net/tvfamilia_270p/tvfamilia_270p/playlist.m3u8
 #EXTINF:-1 tvg-id="TVFANB.ve@SD" tvg-name="TV FANB" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/yaEyv29.png",TV FANB
 http://200.59.191.177:8000/play/a0le/index.m3u8
-#EXTINF:-1 tvg-id="TVOasisMonay.ve@SD" tvg-name="TV Oasis Monay" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/hwd7osJ.jpeg",TV Oasis Monay
-https://live.teve.pro/live/tvoasis/index.m3u8
 #EXTINF:-1 tvg-id="TVes.ve@SD" tvg-name="TVes" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/QX5DVUB.png",TVes
 http://45.226.205.96:48000/play/a0dn/index.m3u8
 #EXTINF:-1 tvg-id="TVMparati.ve@SD" tvg-name="TVM para ti" group-title="Other broadcasters" tvg-logo="https://intervenhosting.net/imagenes/tvmparati.jpg",TVM para ti
