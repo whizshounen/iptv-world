@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="ARDBTV.kh@SD" tvg-name="ARDB TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/yOncWla.png",ARDB TV
+https://ardbtv.ardb.com.kh:8443/tv-live/tv-online.m3u8
 #EXTINF:-1 tvg-id="BayonTV.kh@SD" tvg-name="Bayon TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Gry2KEN.jpg",Bayon TV
 https://live-evg2.tv360.metfone.com.kh/livebayontv/bayontvhd.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="CTN.kh@SD" tvg-name="CTN" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/r523kOq.png",CTN
@@ -17,13 +19,9 @@ http://streaming-android.freshnewsasia.tv:1935/live/ngrp:myStream_all/playlist.m
 https://ip.pdtvhd.com/Khmer/streams/ITVHD.m3u8
 #EXTINF:-1 tvg-id="MSJTV.kh@SD" tvg-name="MSJ TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/TilslGU.png",MSJ TV
 https://live.msjtv.com/live/streams/playlist.m3u8
-#EXTINF:-1 tvg-id="NTV.kh@SD" tvg-name="NTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/SoBhuIb.png",NTV
-http://43.252.18.195:5080/LiveApp/streams/ntvhd.m3u8
 #EXTINF:-1 tvg-id="OneTVESchoolCambodia.kh@SD" tvg-name="One TV E-School Cambodia" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/wLzVdeT.png",One TV E-School Cambodia
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 http://49.156.33.114:5080/live/streams/elearning.playlist.m3u8
-#EXTINF:-1 tvg-id="SangkemTV.kh@SD" tvg-name="Sangkem TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/728fAcC.png",Sangkem TV
-https://live.sangkemtv.com/memfs/sangkem.m3u8
 #EXTINF:-1 tvg-id="SEATV.kh@SD" tvg-name="SEA TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/oZPorvg.png",SEA TV
 https://seatv.netlinkbroadcaster.com/hls/test.m3u8
 #EXTINF:-1 tvg-id="TVK.kh@SD" tvg-name="TVK" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/5hPxjcl.png",TVK

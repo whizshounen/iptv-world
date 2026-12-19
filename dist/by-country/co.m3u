@@ -97,8 +97,6 @@ https://stmv2.voxtvhd.com.br/telefamilia/telefamilia/playlist.m3u8
 http://181.78.211.244:8005/play/a08c/index.m3u8
 #EXTINF:-1 tvg-id="CanalTV3.co@SD" tvg-name="Canal TV3" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/pyeBDpg.jpeg",Canal TV3
 https://streaming.telenetdigital.net.co:8086/canal3tv/stream.m3u8
-#EXTINF:-1 tvg-id="CanalWomtv.co@SD" tvg-name="Canal Womtv" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Nr4muMP.jpeg",Canal Womtv
-https://live.amelbatv.co:81/womtvlive/index.m3u8
 #EXTINF:-1 tvg-id="CaracolHD2.co@SD" tvg-name="Caracol HD2" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Fww94l9.png",Caracol HD2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 http://181.78.14.26:4000/play/a00d/index.m3u8
@@ -145,6 +143,8 @@ https://play.cdn.enetres.net/6E5C615AA5FF4123ACAF0DAB57B7B8DC022/022/playlist.m3
 https://backupmaxmedia.hvmultiplay.com/hls/stream3/parrandavallenata.m3u8
 #EXTINF:-1 tvg-id="RadioLaKalle969FMBogota.co@SD" tvg-name="Radio La Kalle 96.9 FM Bogota" group-title="Other broadcasters" tvg-logo="https://www.tdtparatodos.tv/sites/default/files/la_kalle.png",Radio La Kalle 96.9 FM Bogota
 https://mdstrm.com/live-stream-playlist/58d191f07290fbb058025843.m3u8
+#EXTINF:-1 tvg-id="RadiolaTV.co@SD" tvg-name="Radiola TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/3AXjotA.jpg",Radiola TV
+http://158.172.217.18:8000/play/a01k/index.m3u8
 #EXTINF:-1 tvg-id="RaizalTV.co@SD" tvg-name="Raizal TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/qWNSxq8.png",Raizal TV
 http://190.60.41.52:25000/play/a03f/index.m3u8
 #EXTINF:-1 tvg-id="RanchenatoTV.co@SD" tvg-name="Ranchenato TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/TCv5NqN.png",Ranchenato TV
