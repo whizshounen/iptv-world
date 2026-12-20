@@ -1,7 +1,15 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="DiscoveryChannel.no@SD" tvg-name="Discovery Channel" group-title="Discovery" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",Discovery Channel
+http://edge02.cdn.omxx.net/live/no/no/discovery/discovery_channel_hd/index.m3u8
 #EXTINF:-1 tvg-id="CanalMotor.no@SD" tvg-name="Canal Motor" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/nCAt3QN.png",Canal Motor
 https://digicom.hls.iptvdc.com/canalmotor/index.m3u8
+#EXTINF:-1 tvg-id="FEM.no@SD" tvg-name="FEM" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/8WHxcei.png",FEM
+http://edge02.cdn.omxx.net/live/no/no/unit/fem/index.m3u8
 #EXTINF:-1 tvg-id="NRK1.no@SD" tvg-name="NRK1" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/9tj8ds7.png",NRK1
 http://185.19.191.171:8090/NRK1/index.m3u8
+#EXTINF:-1 tvg-id="NRK2.no@SD" tvg-name="NRK2" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/SiAdoK9.png",NRK2
+http://edge02.cdn.omxx.net/live/no/no/unit/nrk_2_hd/index.m3u8
 #EXTINF:-1 tvg-id="TVOstfold.no@SD" tvg-name="TV Ostfold" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/HHxGQGD/TVO-kanalbanner-page-0002-1-removebg-preview-300x94.png",TV Ostfold
 https://streamnorge.com:8088/hls/tvo.m3u8
+#EXTINF:-1 tvg-id="TVNorge.no@SD" tvg-name="TVNorge" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/TVNorge_Logo_2024.svg/960px-TVNorge_Logo_2024.svg.png",TVNorge
+http://edge02.cdn.omxx.net/live/no/no/unit/tv_norge_hd/index.m3u8

@@ -37,6 +37,10 @@ https://freem3u.xyz/api/live/play.m3u8?vid=187
 https://5d658d7e9f562.streamlock.net/koogi.tv/koogi.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Mazzika.eg@SD" tvg-name="Mazzika" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/P7PUHIx.png",Mazzika
 http://149.100.11.235:8080/Mazzika/index.m3u8
+#EXTINF:-1 tvg-id="MixBelAraby.eg@SD" tvg-name="Mix Bel Araby" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/KucgM9c.png",Mix Bel Araby
+http://edge01.cdn.omxx.net/live/ar/eg/xx/mix_bel_araby/index.m3u8
+#EXTINF:-1 tvg-id="MixOne.eg@SD" tvg-name="Mix One" group-title="Other broadcasters",Mix One
+http://edge01.cdn.omxx.net/live/ar/eg/xx/mix_one/index.m3u8
 #EXTINF:-1 tvg-id="NileDrama.eg@SD" tvg-name="Nile Drama" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/FasJFMM.png",Nile Drama
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0 Win64 x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/109.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://entv.dz/

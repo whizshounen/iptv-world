@@ -575,6 +575,7 @@ https://saarland2.iptv-playoutcenter.de/saarland2/saarland2.stream_2/playlist.m3
 #EXTINF:-1 tvg-id="SachsenEins.de@SD" tvg-name="Sachsen Eins" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/2EXNdd8.png",Sachsen Eins
 https://sachsen1.iptv-playoutcenter.de/sachsen1/sachsen1.stream_1/playlist.m3u8
 #EXTINF:-1 tvg-id="SachsenFernsehenChemnitz.de@SD" tvg-name="Sachsen Fernsehen Chemnitz" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/4SEAbVf.png",Sachsen Fernsehen Chemnitz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://chemnitz.iptv-playoutcenter.de/chemnitz/chemnitzfernsehen.stream_1/playlist.m3u8
 #EXTINF:-1 tvg-id="SachsenFernsehenDresden.de@SD" tvg-name="Sachsen Fernsehen Dresden" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/rnvprGj.png",Sachsen Fernsehen Dresden
 https://dresden.iptv-playoutcenter.de/dresden/dresdenfernsehen.stream_1/playlist.m3u8
@@ -659,8 +660,8 @@ https://wdw.iptv-playoutcenter.de/wdw/wdw1/playlist.m3u8
 https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="YOLTV.de@SD" tvg-name="YOL TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/rTBX6lS.png",YOL TV
 https://live.yoltv.com/hls/stream.m3u8
-#EXTINF:-1 tvg-id="ZDF.de@HD" tvg-name="ZDF" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/rtLb6m9.png",ZDF
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdf/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="ZDF.de@SD" tvg-name="ZDF" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/rtLb6m9.png",ZDF
+https://dash4.antik.sk/live/test_zdf_avc_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="ZDFinfo.de@SD" tvg-name="ZDFinfo" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/vtq1IWp.png",ZDFinfo
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdfinfo/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="ZDFneo.de@SD" tvg-name="ZDFneo" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/1JIIGgL.png",ZDFneo
