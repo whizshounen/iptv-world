@@ -50,10 +50,10 @@ https://streamtv.intervenhosting.net:3439/hybrid/play.m3u8
 https://59d39900ebfb8.streamlock.net/islatv/islatv/playlist.m3u8
 #EXTINF:-1 tvg-id="IVC.ve@Venezuela" tvg-name="IVC (Venezuela)" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/HyXYR2o.png",IVC (Venezuela)
 http://200.59.191.177:8000/play/a00j/index.m3u8
+#EXTINF:-1 tvg-id="KandelaTV.ve@SD" tvg-name="KandelaTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/cCFxyIp.jpg",KandelaTV
+https://streamtv.intervenhosting.net:3718/live/kandelamedioslive.m3u8
 #EXTINF:-1 tvg-id="LaPuraCremaTelevision.ve@SD" tvg-name="LaPuraCrema Television" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/EJf1eRt.png",LaPuraCrema Television
 https://streaming5.globalhostla.com/rtplive/lapuracrema/playlist.m3u8
-#EXTINF:-1 tvg-id="LatinaTV.ve@SD" tvg-name="Latina TV" group-title="Other broadcasters",Latina TV
-https://streamtv.latinamedios.com:3413/live/latinatvlive.m3u8
 #EXTINF:-1 tvg-id="LGDTelevision.ve@SD" tvg-name="LGD Television" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/a9E0DTY.jpeg",LGD Television
 https://streamtv.intervenhosting.net:3403/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="MasNetworkTelevision.ve@SD" tvg-name="Mas Network Television" group-title="Other broadcasters" tvg-logo="https://i.ytimg.com/vi/5-UGW5zoc48/hqdefault.jpg",Mas Network Television
@@ -87,6 +87,9 @@ http://45.173.198.59:8080/hls/nginx3.m3u8?tla=
 #EXTINF:-1 tvg-id="Telecentro.ve@SD" tvg-name="Telecentro" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/QtRNfaj.png",Telecentro
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://streamtv.intervenhosting.net:3531/live/telecentrovelive.m3u8
+#EXTINF:-1 tvg-id="Teleguarico.ve@SD" tvg-name="Teleguarico" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/omZQfq0.jpeg",Teleguarico
+#EXTVLCOPT:http-referrer=https://teleguarico.com/
+https://streaming5.globalhostla.com/rtplive/teleguarico/playlist.m3u8
 #EXTINF:-1 tvg-id="Televen.ve@SD" tvg-name="Televen" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Televen_%282024%29.svg/1920px-Televen_%282024%29.svg.png",Televen
 http://200.59.191.177:8000/play/a00k/index.m3u8
 #EXTINF:-1 tvg-id="TelevisoradeOriente.ve@SD" tvg-name="Televisora de Oriente" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/wFC6Xxq.png",Televisora de Oriente

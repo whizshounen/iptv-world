@@ -2,8 +2,6 @@
 #EXTINF:-1 tvg-id="ERTKids.gr@HD" tvg-name="ERT Kids" group-title="ERTflix" tvg-logo="https://i.imgur.com/XkSR66q.png",ERT Kids
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTKids/default/index.mpd
-#EXTINF:-1 tvg-id="TRT.gr@SD" tvg-name="TRT" group-title="TRT" tvg-logo="https://i.imgur.com/g0jPOcC.png",TRT
-https://av.hellasnet.tv/rst/trt/main_stream.m3u8
 #EXTINF:-1 tvg-id="4E.gr@SD" tvg-name="4E" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Na0UCV7.png",4E
 http://eu2.tv4e.gr:554/live/smil:myStream.sdp.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AcheloosTV.gr@SD" tvg-name="Acheloos TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/5SVMxcu.png",Acheloos TV
@@ -14,8 +12,6 @@ http://actionlive.siliconweb.com/actionabr/actiontv/playlist.m3u8
 https://fr.crystalweb.net:1936/aigaiotv/aigaiotv/playlist.m3u8
 #EXTINF:-1 tvg-id="AlertTV.gr@SD" tvg-name="Alert TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/xqa87lG.png",Alert TV
 https://itv.streams.ovh/ALEERT/ALEERT/playlist.m3u8
-#EXTINF:-1 tvg-id="AlfaDramas.gr@SD" tvg-name="Alfa Dramas" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/wnVEvRM.png",Alfa Dramas
-https://av.hellasnet.tv/rst/alf/index.m3u8
 #EXTINF:-1 tvg-id="AlphaTV.gr@SD" tvg-name="Alpha TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/6twzd38.png",Alpha TV
 https://alphatvlive2.siliconweb.com/alphatvlive/live_abr/playlist.m3u8
 #EXTINF:-1 tvg-id="AstraTV.gr@SD" tvg-name="Astra TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/oYRPfZm.png",Astra TV

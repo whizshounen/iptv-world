@@ -71,8 +71,9 @@ https://eu.streamjo.com/eetlive/eettv.m3u8
 https://hls.erfanhalgheh.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="FEVATV.ca@SD" tvg-name="FEVA TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/QSi0YTS.png",FEVA TV
 https://d3c1w351ahk83d.cloudfront.net/scheduler/scheduleMaster/416.m3u8
-#EXTINF:-1 tvg-id="FightNetwork.ca@SD" tvg-name="Fight Network" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/vlKPZHR.png",Fight Network
-https://a-cdn.klowdtv.com/live2/fight_720p/playlist.m3u8
+#EXTINF:-1 tvg-id="GamePlus.ca@SD" tvg-name="Game+" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Lj69WbR.png",Game+
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+https://a-cdn.klowdtv.com/live2/fntsy_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="GaundaPunjabTV.ca@SD" tvg-name="Gaunda Punjab TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ArRZRM3.png",Gaunda Punjab TV
 http://cdn6.live247stream.com/gaundapunjab/tv/playlist.m3u8
 #EXTINF:-1 tvg-id="GTNCanada.ca@SD" tvg-name="GTN Canada" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/7bQPJOd.png",GTN Canada
@@ -104,6 +105,8 @@ https://icnet1hls.wns.live/hls/stream.m3u8
 https://icnet2hls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="icnet3.ca@SD" tvg-name="icnet 3" group-title="Other broadcasters",icnet 3
 https://ic3hls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="IIPCTV.ca@SD" tvg-name="IIPC TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/mIih39Y.png",IIPC TV
+https://rpn.bozztv.com/dvrfl03/iipctv/index.m3u8
 #EXTINF:-1 tvg-id="KnowledgeNetwork.ca@SD" tvg-name="Knowledge Network" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/VfofmZZ.png",Knowledge Network
 https://d1wal6k3d7ssin.cloudfront.net/out/v1/ea91db0906c847a4931b46a9ec36e77b/index.m3u8
 #EXTINF:-1 tvg-id="LoveNature.ca@4K" tvg-name="Love Nature" group-title="Other broadcasters" tvg-logo="https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png",Love Nature
@@ -116,6 +119,8 @@ http://88.212.15.50/live/test_lovenature/playlist.m3u8
 https://amg01576-blueskyeenterta-lovepetsemea-samsungse-ctamh.amagi.tv/playlist/amg01576-blueskyeenterta-lovepetsemea-samsungse/playlist.m3u8
 #EXTINF:-1 tvg-id="MHZ.ca@SD" tvg-name="MHZ" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/a5fw83n.jpg",MHZ
 https://mhz-samsung-linear-ca.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="MontrealGreekTV.ca@SD" tvg-name="Montreal Greek TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Y5YnUit.png",Montreal Greek TV
+http://live.greektv.ca/hls1/greektv.m3u8
 #EXTINF:-1 tvg-id="NACTV.ca@SD" tvg-name="NACTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/FzM95rH.png",NACTV
 https://stream2.pivotalelements.com/memfs/2d2e1038-9eb2-44df-a9b9-109de5752f3b_output_0.m3u8
 #EXTINF:-1 tvg-id="NatureTime.ca@SD" tvg-name="NatureTime" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/72JmyjM.png",NatureTime

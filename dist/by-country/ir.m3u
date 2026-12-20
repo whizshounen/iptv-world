@@ -84,6 +84,8 @@ https://ncdn.telewebion.ir/bushehr/live/playlist.m3u8
 https://cafefhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="ClassicTV.ir@SD" tvg-name="Classic TV" group-title="Other broadcasters",Classic TV
 https://clshls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="Energy.ir@SD" tvg-name="Energy" group-title="Other broadcasters" tvg-logo="https://static.telewebion.com/channelsLogo/9c150d8a-c4ab-4f72-9fb6-4e3fb65fc5ee/default",Energy
+https://ncdn.telewebion.ir/baenergy/live/playlist.m3u8
 #EXTINF:-1 tvg-id="EshraghNetwork.ir@SD" tvg-name="Eshragh Network" group-title="Other broadcasters",Eshragh Network
 https://ncdn.telewebion.ir/eshragh/live/playlist.m3u8
 #EXTINF:-1 tvg-id="FarsTV.ir@SD" tvg-name="Fars TV" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/fa/7/7b/Iribfars.png",Fars TV
