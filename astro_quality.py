@@ -11,6 +11,7 @@ import probes
 WIDTH, HEIGHT = 640, 360
 FRAME_BYTES = WIDTH * HEIGHT
 SEGMENT_BYTES = 1_000_000
+INIT_BYTES = 256 * 1024
 
 # Specific source/label pairs confirmed wrong by inspecting decoded footage.
 # This does not block a different mirror or its use under another channel name.
@@ -37,19 +38,39 @@ def _tool(name, args, data, timeout):
         return b''
 
 
-def _frames(body):
-    # Decode captured MPEG-TS bytes only. Neither FFmpeg nor OCR can follow network URLs.
-    if not probes._mpeg_ts(body):
+def _container(body):
+    if probes._mpeg_ts(body):
+        return 'mpegts'
+    if len(body) > 8 and body[4:8] in (b'ftyp', b'styp', b'moov', b'sidx', b'moof', b'mdat'):
+        return 'mov'
+    return ''
+
+
+def _stream_types(body, container):
+    out = _tool('ffprobe', ['-v', 'error', '-f', container, '-protocol_whitelist', 'pipe',
+                 '-show_entries', 'stream=codec_type', '-of', 'csv=p=0', 'pipe:0'], body, 4)
+    return set(re.findall(rb'\b(?:video|audio)\b', out))
+
+
+def _frames(body, *, need_audio=True):
+    # Decode captured MPEG-TS or fragmented MP4 bytes only. Neither FFmpeg nor
+    # OCR can follow network URLs.
+    container = _container(body)
+    if not container:
         return []
-    types = _tool('ffprobe', ['-v', 'error', '-f', 'mpegts', '-protocol_whitelist', 'pipe',
-                  '-show_entries', 'stream=codec_type', '-of', 'csv=p=0', 'pipe:0'], body, 4)
-    if not {b'video', b'audio'} <= set(re.findall(rb'\b(?:video|audio)\b', types)):
+    types = _stream_types(body, container)
+    if b'video' not in types or (need_audio and b'audio' not in types):
         return []
-    raw = _tool('ffmpeg', ['-nostdin', '-v', 'error', '-threads', '1', '-f', 'mpegts',
+    raw = _tool('ffmpeg', ['-nostdin', '-v', 'error', '-threads', '1', '-f', container,
                 '-protocol_whitelist', 'pipe', '-i', 'pipe:0', '-map', '0:v:0', '-an',
                 '-vf', f'fps=2,scale={WIDTH}:{HEIGHT},format=gray', '-frames:v', '3',
                 '-threads', '1', '-f', 'rawvideo', 'pipe:1'], body, 6)
     return [raw[i:i + FRAME_BYTES] for i in range(0, len(raw) - FRAME_BYTES + 1, FRAME_BYTES)]
+
+
+def _has_audio(body):
+    container = _container(body)
+    return bool(container) and b'audio' in _stream_types(body, container)
 
 
 def _text(frame):
@@ -77,13 +98,22 @@ def _live_segments(attempt, url):
         if manifest is None:
             continue
         body, final, _, limit = manifest
+        if probes._MPD_START.search(body[:8192]):
+            pairs = probes._dash_resources(body, final, live_only=True, with_init=True)
+            pairs = [(init, resource, kind) for init, resource, kind in pairs
+                     if not resource.encryption]
+            video = [p for p in pairs if p[2] != 'audio'][:2]
+            audio = [p for p in pairs if p[2] == 'audio'][:2]
+            if video or audio:
+                return video + audio
+            continue
         lines = probes._hls_lines(body, limit)
         if not lines or any(line == '#EXT-X-ENDLIST' or line == '#EXT-X-PLAYLIST-TYPE:VOD'
                             for line in lines):
             continue
         variants, segments = probes._hls_candidates(lines, final)
         if segments and any(line.startswith('#EXT-X-TARGETDURATION:') for line in lines):
-            return [s for s in segments if not s.encryption]
+            return [(None, s, 'hls') for s in segments if not s.encryption]
         if depth < 2:
             pending.extend((v, depth + 1) for v in variants[:3])
     return []
@@ -98,15 +128,26 @@ def verify(url, ua, referrer=None):
     if not available():
         return False, 'missing video audit tools'
     attempt = probes._Attempt(ua, referrer, time.monotonic() + 24)
-    frames = []
-    for segment in _live_segments(attempt, url)[:3]:
+    frames, audio = [], False
+    for init, segment, media in _live_segments(attempt, url)[:4]:
         payload = attempt.fetch(segment.url, SEGMENT_BYTES, segment.span)
         if not payload:
             continue
-        captured = _frames(payload[0])
-        if captured and SLATE.search(' '.join(_text(captured[0]).split())):
-            return False, 'offline or preview slate'
-        frames.extend(captured)
-        if len(frames) >= 2 and moving(frames):
+        body = payload[0]
+        if init:
+            header = attempt.fetch(init, INIT_BYTES)
+            if not header:
+                continue
+            body = header[0] + body
+        if media == 'audio':
+            audio = audio or _has_audio(body)
+        else:
+            captured = _frames(body, need_audio=(media == 'hls'))
+            if captured and SLATE.search(' '.join(_text(captured[0]).split())):
+                return False, 'offline or preview slate'
+            frames.extend(captured)
+            if media == 'hls':
+                audio = True
+        if len(frames) >= 2 and moving(frames) and audio:
             return True, 'decoded moving television'
     return False, 'no verified moving television'

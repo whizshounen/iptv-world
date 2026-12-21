@@ -51,6 +51,24 @@ MY_PUBLIC += [
         ('Snap', 'Snap', 'snap', 24099),
     )
 ]
+# sooka (Astro) free FAST channels. Public DASH manifests on MediaTailor,
+# without login or DRM. https://sooka.my/guide and adg-cloud/astro.
+SOOKA_FAST = 'https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_{}/dash.mpd'
+MY_PUBLIC += [
+    (ident, name, 'Astro', language, SOOKA_FAST.format(number))
+    for ident, name, language, number in (
+        ('SookaJomNgaji.my', 'Jom Ngaji', 'Malay', 6),
+        ('SookaFilemMantap.my', 'Filem Mantap', 'Malay', 2),
+        ('SookaDramaHebat.my', 'Drama Hebat', 'Malay', 1),
+        ('SookaDramaHotpot.my', 'Drama Hotpot', 'Chinese', 4),
+        ('SookaLawakSentral.my', 'Lawak Sentral', 'Malay', 3),
+        ('SookaTravelandTaste.my', 'Travel & Taste', '', 5),
+        ('SookaLifestyle.my', 'sooka Lifestyle', '', 10),
+        ('SookaLocal.my', 'sooka Local', 'Malay', 9),
+        ('SookaAsian.my', 'sooka Asian', '', 8),
+        ('SookaMovies.my', 'sooka Movies', '', 11),
+    )
+]
 # Explicit removals must not return from cached history or the upstream index.
 MY_CHANNEL_EXCLUSIONS = {'mytvfreemovies.my'}
 MY_PUBLIC_REFERRERS = {'TVSPlus.my': 'https://tvs-player.glueapi.io/'}

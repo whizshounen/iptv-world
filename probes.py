@@ -600,7 +600,7 @@ def _dash_kind(node):
     return kind
 
 
-def _dash_resources(body, final_url, *, live_only=False):
+def _dash_resources(body, final_url, *, live_only=False, with_init=False):
     if (not safe_probe_url(final_url) or len(body) > _MANIFEST_LIMIT or b"\0" in body
             or re.search(br"<!\s*(?:DOCTYPE|ENTITY)\b", body, re.I)):
         return []
@@ -616,7 +616,7 @@ def _dash_resources(body, final_url, *, live_only=False):
         return []
     if live:
         periods.reverse()
-    result = []
+    result, pairs = [], []
     checked = 0
     for period, period_start, duration in periods:
         if _children(period, "ContentProtection"):
@@ -631,31 +631,33 @@ def _dash_resources(body, final_url, *, live_only=False):
             for rep in _children(adapt, 'Representation'):
                 checked += 1
                 if checked > 64:
-                    return result
+                    return pairs if with_init else result
                 kind = _dash_kind(rep) or _dash_kind(adapt)
                 if (_children(rep, 'ContentProtection') or kind == 'text'
-                        or (has_video and kind == 'audio')):
+                        or (has_video and kind == 'audio' and not with_init)):
                     continue
                 nodes = (root, period, adapt, rep)
                 bases = _dash_bases(nodes, final_url)
                 mode, attrs, timeline, entries = _dash_address(nodes)
+                start = _uint(attrs.get("startNumber", "1"))
                 try:
                     if mode == "SegmentTemplate":
                         media = attrs.get("media", "")
                         if not media:
                             continue
-                        sources = [(_dash_substitute(media, rep, number, tick), None)
+                        sources = [(_dash_substitute(media, rep, number, tick), None, number, tick)
                                    for number, tick in _dash_points(attrs, timeline, duration, elapsed)]
                     elif mode == "SegmentList":
-                        sources = _dash_list_sources(entries, live)
+                        sources = [(uri, span, start, 0) for uri, span in _dash_list_sources(entries, live)]
                     else:
                         # SegmentBase (or plain BaseURL) references a media file,
                         # not a directory; don't request init/index/license URLs.
-                        sources = [("", None)]
+                        sources = [("", None, start, 0)]
                 except ValueError:
                     continue
+                init_template = attrs.get("initialization", "") if with_init and mode == "SegmentTemplate" else ""
                 selected = 0
-                for uri, span in sources:
+                for uri, span, number, tick in sources:
                     before = len(result)
                     for base in bases:
                         if uri:
@@ -665,13 +667,21 @@ def _dash_resources(body, final_url, *, live_only=False):
                             url = base if base != final_url and path and not path.lower().endswith(("/", ".mpd")) else None
                         if url and (resource := _Resource(url, span)) not in result:
                             result.append(resource)
+                            if with_init:
+                                init = None
+                                if init_template:
+                                    try:
+                                        init = _resolve(base, _dash_substitute(init_template, rep, number, tick))
+                                    except ValueError:
+                                        init = None
+                                pairs.append((init, resource, kind))
                             if len(result) == 24:
-                                return result
+                                return pairs if with_init else result
                     if len(result) > before:
                         selected += 1
                         if selected == 2:
                             break
-    return result
+    return pairs if with_init else result
 
 
 def dash_segment_urls(body, final_url):

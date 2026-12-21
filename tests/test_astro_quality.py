@@ -26,7 +26,7 @@ class AstroQualityTests(unittest.TestCase):
     def test_offline_slate_is_rejected_even_if_video_moves(self):
         frame1, frame2 = bytes(quality.FRAME_BYTES), bytes([200]) * quality.FRAME_BYTES
         with patch.object(quality, 'available', return_value=True), \
-                patch.object(quality, '_live_segments', return_value=[probes._Resource(URL)]), \
+                patch.object(quality, '_live_segments', return_value=[(None, probes._Resource(URL), 'hls')]), \
                 patch.object(probes._Attempt, 'fetch', return_value=(b'test media', URL, 'video/mp2t')), \
                 patch.object(quality, '_frames', return_value=[frame1, frame2]), \
                 patch.object(quality, '_text', return_value='CHANNEL IS CURRENTLY\nOFFLINE'):
@@ -35,7 +35,7 @@ class AstroQualityTests(unittest.TestCase):
     def test_valid_live_motion_with_ordinary_text_qualifies(self):
         frame1, frame2 = bytes(quality.FRAME_BYTES), bytes([200]) * quality.FRAME_BYTES
         with patch.object(quality, 'available', return_value=True), \
-                patch.object(quality, '_live_segments', return_value=[probes._Resource(URL)]), \
+                patch.object(quality, '_live_segments', return_value=[(None, probes._Resource(URL), 'hls')]), \
                 patch.object(probes._Attempt, 'fetch', return_value=(b'test media', URL, 'video/mp2t')), \
                 patch.object(quality, '_frames', return_value=[frame1, frame2]), \
                 patch.object(quality, '_text', return_value='New season: preview of the next episode'):
