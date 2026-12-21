@@ -8,6 +8,7 @@ https://cdn.freevisiontv.co.za/sttv/smil:ctv.stream.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="FaithAfrica.za@SD" tvg-name="Faith Africa" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/yAZE7aU.png",Faith Africa
 https://faithnow-hls.secdn.net/faithnow-holland-channel/play/FaithAfrica.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="HomebaseTV.za@SD" tvg-name="Homebase TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/MaLNfJG.png",Homebase TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_022/Stream/playlist.m3u8
 #EXTINF:-1 tvg-id="HopeChannelAfrica.za@SD" tvg-name="Hope Channel Africa" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/SFacyYO.png",Hope Channel Africa
 https://jstre.am/live/jsl:i1onRBELcGV.m3u8
@@ -31,4 +32,4 @@ https://cdn.freevisiontv.co.za/sttv/smil:brics.stream.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="WSport.za@SD" tvg-name="W-Sport" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/K4GDwMp.png",W-Sport
 http://88.212.7.14/live/wsport_atk/index.m3u8
 #EXTINF:-1 tvg-id="WildEarth.za@SD" tvg-name="WildEarth" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Vhv5gjN.png",WildEarth
-https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01290-wildearth-oando/playlist.m3u8

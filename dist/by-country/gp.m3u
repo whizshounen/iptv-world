@@ -2,6 +2,7 @@
 #EXTINF:-1 tvg-id="ETV.gp@SD" tvg-name="ETV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/m5E2VP0.png",ETV
 https://edge12.vedge.infomaniak.com/livecast/ik:etvgp/manifest.m3u8
 #EXTINF:-1 tvg-id="MadrasFMTV.gp@SD" tvg-name="Madras FM TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/spGg1CZ.png",Madras FM TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://edge12.vedge.infomaniak.com/livecast/ik:madrasfmtv/manifest.m3u8
 #EXTINF:-1 tvg-id="RadioTVBasseTerre.gp@SD" tvg-name="Radio TV Basse-Terre" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/OvnRplq.png",Radio TV Basse-Terre
 https://vdo.ssl-stream.com:3412/stream/play.m3u8

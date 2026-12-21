@@ -1,17 +1,15 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="3ABNRussia.ru@SD" tvg-name="3ABN Russia" group-title="3ABN" tvg-logo="https://i.imgur.com/4fhBbam.png",3ABN Russia
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://hls.tv.3angels.ru/stream.m3u8
-#EXTINF:-1 tvg-id="ANTENNA70sMovies.ru@HD" tvg-name="ANTENNA 70s Movies" group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/70s/picon.png",ANTENNA 70s Movies
-https://live.antenna-tv.com/70s/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNA80sMovies.ru@HD" tvg-name="ANTENNA 80s Movies" group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/80s/picon.png",ANTENNA 80s Movies
 https://live.antenna-tv.com/80s/index.m3u8
-#EXTINF:-1 tvg-id="ANTENNA2000sMovies.ru@HD" tvg-name="ANTENNA 2000s Movies" group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/2000s/picon.png",ANTENNA 2000s Movies
-https://live.antenna-tv.com/2000s/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNAActionComedy.ru@HD" tvg-name="ANTENNA Action Comedy" group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/komedii-boeviki/picon.png",ANTENNA Action Comedy
 https://live.antenna-tv.com/komedii-boeviki/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNAAdventure.ru@HD" tvg-name="ANTENNA Adventure" group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/priklyucheniya/picon.png",ANTENNA Adventure
 https://live.antenna-tv.com/priklyucheniya/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNAAmoral.ru@HD" tvg-name="ANTENNA Amoral" group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/amoral/picon.png",ANTENNA Amoral
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://live.antenna-tv.com/amoral/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNAAnime.ru@HD" tvg-name="ANTENNA Anime" group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/anime/picon.png",ANTENNA Anime
 https://live.antenna-tv.com/anime/index.m3u8
@@ -25,12 +23,10 @@ https://live.antenna-tv.com/kitay/index.m3u8
 https://live.antenna-tv.com/komedii/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNACrime.ru@HD" tvg-name="ANTENNA Crime" group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kriminal-film/picon.png",ANTENNA Crime
 https://live.antenna-tv.com/kriminal-film/index.m3u8
-#EXTINF:-1 tvg-id="ANTENNADetective.ru@HD" tvg-name="ANTENNA Detective" group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/detektivy/picon.png",ANTENNA Detective
-https://live.antenna-tv.com/detektivy/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNADisasterMovies.ru@HD" tvg-name="ANTENNA Disaster Movies" group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/katastrofy/picon.png",ANTENNA Disaster Movies
 https://live.antenna-tv.com/katastrofy/index.m3u8
-#EXTINF:-1 tvg-id="ANTENNAEpicsLegends.ru@HD" tvg-name="ANTENNA Epics & Legends" group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/epos/picon.png",ANTENNA Epics & Legends
-https://live.antenna-tv.com/epos/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAFamily.ru@HD" tvg-name="ANTENNA Family" group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/dlya-semi/picon.png",ANTENNA Family
+https://live.antenna-tv.com/dlya-semi/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNAFantasy.ru@HD" tvg-name="ANTENNA Fantasy" group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/fentezi/picon.png",ANTENNA Fantasy
 https://live.antenna-tv.com/fentezi/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNAGermanCinema.ru@HD" tvg-name="ANTENNA German Cinema" group-title="ANTENNA" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/nemeckoe/picon.png",ANTENNA German Cinema
@@ -80,10 +76,12 @@ http://kino-1.catcast.tv/content/38617/index.m3u8
 #EXTINF:-1 tvg-id="Muzyka1.ru@International" tvg-name="Muzyka 1 (International)" group-title="TvikselTV" tvg-logo="https://i.imgur.com/DIKe5vA.png",Muzyka 1 (International)
 https://kino-1.catcast.tv/content/37745/index.m3u8
 #EXTINF:-1 tvg-id="MuzykaKino.ru@International" tvg-name="Muzyka Kino (International)" group-title="TvikselTV" tvg-logo="https://i.imgur.com/2SG0Swa.png",Muzyka Kino (International)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://kino-1.catcast.tv/content/37739/index.m3u8
 #EXTINF:-1 tvg-id="RTRPlaneta.ru@Asia" tvg-name="RTR-Planeta (Asia)" group-title="VGTRK" tvg-logo="https://i.imgur.com/0YEahxs.png",RTR-Planeta (Asia)
 https://stream.smotrim.ru/hls/planeta_rtr_asia/playlist.m3u8?entity=channel&id=511&sign=d1fe06cd922b67e412719536998fa43d
 #EXTINF:-1 tvg-id="RTRPlaneta.ru@CIS" tvg-name="RTR-Planeta (CIS)" group-title="VGTRK" tvg-logo="https://i.imgur.com/0YEahxs.png",RTR-Planeta (CIS)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://stream.smotrim.ru/hls/planeta_rtr_sng/playlist.m3u8?entity=channel&id=512&sign=2abaa592de074d65809a10b6bacc4410
 #EXTINF:-1 tvg-id="RTRPlaneta.ru@Europe" tvg-name="RTR-Planeta (Europe)" group-title="VGTRK" tvg-logo="https://i.imgur.com/0YEahxs.png",RTR-Planeta (Europe)
 https://stream.smotrim.ru/hls/planeta_rtr_euro/playlist.m3u8?entity=channel&id=510&sign=5c0ac65d75140fac2fd938d77c92138d
@@ -92,6 +90,7 @@ https://stream.smotrim.ru/hls/planeta_rtr_usa/playlist.m3u8?entity=channel&id=51
 #EXTINF:-1 tvg-id="Russia1.ru@SD" tvg-name="Russia-1" group-title="VGTRK" tvg-logo="https://i.imgur.com/Osd2JHL.png",Russia-1
 https://stream8.cinerama.uz/1020/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru@Plus1" tvg-name="Russia-1 (Plus1)" group-title="VGTRK" tvg-logo="https://i.imgur.com/Osd2JHL.png",Russia-1 (Plus1)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://stream.smotrim.ru/hls2/russia1_plus1/playlist_5.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru@Plus2" tvg-name="Russia-1 (Plus2)" group-title="VGTRK" tvg-logo="https://i.imgur.com/Osd2JHL.png",Russia-1 (Plus2)
 https://stream.smotrim.ru/hls2/russia1_plus2/playlist_5.m3u8
@@ -135,8 +134,6 @@ https://stream8.cinerama.uz/1225/tracks-v1a1/mono.m3u8
 https://stream8.cinerama.uz/1058/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Arktika24.ru@SD" tvg-name="Arktika 24" group-title="ВГТРК" tvg-logo="https://i.imgur.com/kmbdyr6.png",Arktika 24
 https://live-gtrk.smotrim.ru/vgtrk/arhangelsk/arktika24-hd/index.m3u8
-#EXTINF:-1 tvg-id="Samara24.ru@SD" tvg-name="Samara 24" group-title="ВГТРК" tvg-logo="https://i.imgur.com/YUe3Dwd.png",Samara 24
-https://live-gtrk.smotrim.ru/vgtrk/samara/samara24-hd/index.m3u8
 #EXTINF:-1 tvg-id="Sibir24.ru@KYA" tvg-name="Sibir 24 (KYA)" group-title="ВГТРК" tvg-logo="https://i.imgur.com/jgwQPl0.png",Sibir 24 (KYA)
 https://live-gtrk.smotrim.ru/vgtrk/krasnoyarsk/sibir24-hd/index.m3u8
 #EXTINF:-1 tvg-id="Sibir24.ru@NVS" tvg-name="Sibir 24 (NVS)" group-title="ВГТРК" tvg-logo="https://i.imgur.com/jgwQPl0.png",Sibir 24 (NVS)
@@ -166,31 +163,24 @@ https://live-gtrk.smotrim.ru/vgtrk/kaliningrad/zapad24-hd/index.m3u8
 https://stream8.cinerama.uz/1267/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="2x2.ru@SD" tvg-name="2x2" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/2x2_TV_Logo.svg/1920px-2x2_TV_Logo.svg.png",2x2
 http://185.23.80.23:8080/2x2/index.m3u8
-#EXTINF:-1 tvg-id="5minuttishiny.ru@SD" tvg-name="5 minut tishiny" group-title="Other broadcasters" tvg-logo="https://cdn2-static.ntv.ru/home/promo/24740/5minut_live.jpg",5 minut tishiny
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
-https://cdn-dvr.ntv.ru/5_minut_tishiny/index.m3u8
-#EXTINF:-1 tvg-id="6TVGorlovka.ru@SD" tvg-name="6 TV Gorlovka" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/61/TV_6_HD_%E2%80%93_logo.png",6 TV Gorlovka
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
-http://91.214.48.158:4022/udp/224.2.2.4:10000
 #EXTINF:-1 tvg-id="86.ru@SD" tvg-name="86" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/0dRS4Cb.png",86
 https://sitv.ru/hls/s86.m3u8
 #EXTINF:-1 tvg-id="360.ru@SD" tvg-name="360°" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/VTJqdoX.png",360°
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/0.m3u8
 #EXTINF:-1 tvg-id="360News.ru@SD" tvg-name="360° News" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/YXDeX8q.png",360° News
-https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/index.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-03-srt.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="365daysTV.ru@SD" tvg-name="365 days TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/NfnAiTR.png",365 days TV
 https://stream8.cinerama.uz/1242/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="555.ru@SD" tvg-name="555" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/JQZkxeA.png",555
 http://trk555.tv:8888/live
 #EXTINF:-1 tvg-id="red.ru@HD" tvg-name=".red" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/GET9Qut.png",.red
 http://178.134.1.158:8081/red/index.m3u8
-#EXTINF:-1 tvg-id="A2.ru@SD" tvg-name="A2" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/NqHla2V.png",A2
-http://58.147.140.106:8000/play/a0jj/index.m3u8
 #EXTINF:-1 tvg-id="AbazaTV.ru@SD" tvg-name="Abaza TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/7Jo7UAf.png",Abaza TV
 https://public.apsny.camera/tv_abaza_tv_to_site/index.m3u8
 #EXTINF:-1 tvg-id="AISTTV.ru@SD" tvg-name="AIST TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/bcw0s4V.png",AIST TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
-http://live2-aisttv.cdnvideo.ru/aisttv2/aisttv.sdp/playlist.m3u8
+http://194.143.148.28:8080/Aist/index.m3u8
 #EXTINF:-1 tvg-id="Aris24.ru@SD" tvg-name="Aris 24" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/CTFVEAb.png",Aris 24
 http://serv25.vintera.tv:8081/test/aris/playlist.m3u8
 #EXTINF:-1 tvg-id="Arkhyz24.ru@SD" tvg-name="Arkhyz 24" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/blAtdkJ.png",Arkhyz 24
@@ -201,29 +191,24 @@ https://stream8.cinerama.uz/1414/tracks-v1a1/mono.m3u8
 http://89.104.114.24:8080/art/index.m3u8
 #EXTINF:-1 tvg-id="Astrahan24.ru@SD" tvg-name="Astrahan 24" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/9WcnjQN.png",Astrahan 24
 https://streaming.astrakhan.ru/astrakhan24/playlist.m3u8
-#EXTINF:-1 tvg-id="AstrahanRuSport.ru@SD" tvg-name="Astrahan.Ru Sport" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/BKaEtqL.png",Astrahan.Ru Sport
-https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8
 #EXTINF:-1 tvg-id="AstrahanRuTV.ru@SD" tvg-name="Astrahan.Ru TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/w4ys6zm.png",Astrahan.Ru TV
 https://streaming.astrakhan.ru/astrakhanrulivehd/playlist.m3u8
-#EXTINF:-1 tvg-id="AutoPlus.ru@SD" tvg-name="Auto Plus" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/sVc8cFt.png",Auto Plus
-https://stream8.cinerama.uz/1036/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Avto24.ru@SD" tvg-name="Avto24" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/GXSXmN2.png",Avto24
 http://185.121.1.163:8083/Avto24/index.m3u8
 #EXTINF:-1 tvg-id="BabyTime.ru@SD" tvg-name="Baby Time" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/lW3WIBD.png",Baby Time
-http://178.134.1.158:8081/babytime/index.m3u8
+https://fs.uplink.kz/baby_time/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="Bashkortostan24.ru@SD" tvg-name="Bashkortostan 24" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/s34Wtz6.png",Bashkortostan 24
 https://live-gtrk.smotrim.ru/vgtrk/ufa/bashkortostan24-hd/index.m3u8
 #EXTINF:-1 tvg-id="Belgorod24.ru@SD" tvg-name="Belgorod 24" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/EEirvyx.png",Belgorod 24
 https://belnovosti.cdn.easyhoster.ru:8443/stream.m3u8
 #EXTINF:-1 tvg-id="BigAsia.ru@SD" tvg-name="Big Asia" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/vruuPKF.png",Big Asia
 http://live-bigasia.cdnvideo.ru/bigasia/bigasia.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="Bollywood.ru@HD" tvg-name="Bollywood" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/YLQRnXt.png",Bollywood
-http://185.121.1.163:8083/Bollywood/index.m3u8
 #EXTINF:-1 tvg-id="BRIDGE.ru@SD" tvg-name="BRIDGE" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/qYObfrG.png",BRIDGE
 http://178.134.1.158:8081/BRIDGE/index.m3u8
 #EXTINF:-1 tvg-id="BRIDGEHits.ru@SD" tvg-name="BRIDGE Hits" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/sIW9oR4.png",BRIDGE Hits
 http://5.188.159.128:8070/Bridge_TV_Hits/index.m3u8
 #EXTINF:-1 tvg-id="BRIDGERock.ru@SD" tvg-name="BRIDGE Rock" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/MHuwct2.png",BRIDGE Rock
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 http://178.134.1.158:8081/BRIDGEROCK/index.m3u8
 #EXTINF:-1 tvg-id="BST.ru@SD" tvg-name="BST" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/IDotHmQ.png",BST
 https://bsttv.bonus-tv.ru/cdn/bst/playlist.m3u8
@@ -259,7 +244,7 @@ https://stream8.cinerama.uz/1214/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Channel16.ru@SD" tvg-name="Channel-16" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/7tNDKHe.png",Channel-16
 http://serv25.vintera.tv:8081/test/k16/playlist.m3u8
 #EXTINF:-1 tvg-id="Che.ru@SD" tvg-name="Che!" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ZOcDGpB.png",Che!
-#EXTVLCOPT:http-user-agent=WINK/1.44.1 (AndroidTV/9) HlsWinkPlayer
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 https://zabava-htlive.cdn.ngenix.net/hls/CH_PERETZ/variant.m3u8
 #EXTINF:-1 tvg-id="Cinema.ru@SD" tvg-name="Cinema" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/b5e9qUA.png",Cinema
 https://stream8.cinerama.uz/1227/tracks-v1a1/mono.m3u8
@@ -267,18 +252,17 @@ https://stream8.cinerama.uz/1227/tracks-v1a1/mono.m3u8
 https://stream8.cinerama.uz/1231/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Dagestan.ru@SD" tvg-name="Dagestan" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/jumkRvc.png",Dagestan
 https://dagestan.mediacdn.ru/cdn/dagestan/playlist.m3u8
-#EXTINF:-1 tvg-id="DanceHits80.ru@SD" tvg-name="DanceHits80" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/uMw3kks.png",DanceHits80
-http://dancehits80.denvs.ru:8080/index.m3u8
 #EXTINF:-1 tvg-id="Detskiy.ru@SD" tvg-name="Detskiy" group-title="Other broadcasters" tvg-logo="https://mt.media/upload/iblock/c22/pndw8yi2jwgppdrjikm3eusqp8087kr3.png",Detskiy
 https://stream8.cinerama.uz/1033/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Dikij.ru@SD" tvg-name="Dikij" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/VDXDiPC.png",Dikij
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://stream3.cinerama.uz/1230/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Doctor.ru@SD" tvg-name="Doctor" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/VNirxxn.png",Doctor
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
-http://178.134.1.158:8081/doktor/index.m3u8
+https://stream8.cinerama.uz/1409/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Domkino.ru@SD" tvg-name="Dom kino" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%D0%94%D0%BE%D0%BC_%D0%9A%D0%B8%D0%BD%D0%BE.png/960px-%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%D0%94%D0%BE%D0%BC_%D0%9A%D0%B8%D0%BD%D0%BE.png",Dom kino
 https://stream8.cinerama.uz/1054/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="DomashnieZhivotnye.ru@SD" tvg-name="Domashnie Zhivotnye" group-title="Other broadcasters" tvg-logo="https://tv-stream.ru/uploads/D_Zh_ad21d48199.svg",Domashnie Zhivotnye
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://stream8.cinerama.uz/1426/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Domashniy.ru@SD" tvg-name="Domashniy" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/WaLwOyt.jpeg",Domashniy
 #EXTVLCOPT:http-user-agent=WINK/1.44.1 (AndroidTV/9) HlsWinkPlayer
@@ -290,7 +274,7 @@ https://stream8.cinerama.uz/1421/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="DumaTV.ru@SD" tvg-name="Duma TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/JvlO3PU.png",Duma TV
 http://185.23.80.23:8080/DumaTV/index.m3u8
 #EXTINF:-1 tvg-id="Enisey.ru@SD" tvg-name="Enisey" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/57deE7f.png",Enisey
-http://tshift-1.telecoma.tv/enisei/index.m3u8
+https://hls-eniseytv.cdnvideo.ru/eniseytv/stream1/playlist.m3u8
 #EXTINF:-1 tvg-id="Eurasia.ru@SD" tvg-name="Eurasia" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/4JUHIVS.png",Eurasia
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://infochh.trkeurasia.ru/hlsinfoch/infochhd.m3u8
@@ -306,8 +290,6 @@ https://fontvlive.mediacdn.ru/stream/fontv/playlist.m3u8
 https://vod.tuva.ru/friday/index.m3u8
 #EXTINF:-1 tvg-id="GlazamiTurista.ru@SD" tvg-name="Glazami Turista" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/GXJKWdy.png",Glazami Turista
 https://stream8.cinerama.uz/1423/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="Groznyj.ru@SD" tvg-name="Groznyj" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/yrN0Vl6.png",Groznyj
-https://balancer.facecast.io/evacoder_hls_hi/UUMLQVAYVlZyH14GRENQVV0G/2/720-3.m3u8
 #EXTINF:-1 tvg-id="GuberniaSamara.ru@SD" tvg-name="Gubernia Samara" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/IlL57Rm.png",Gubernia Samara
 http://live.guberniatv.cdnvideo.ru/guberniatv/guberniatv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="GulliGirl.ru@SD" tvg-name="Gulli Girl" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/lbViDuC.png",Gulli Girl
@@ -348,8 +330,6 @@ http://93.170.254.17/Kinomiks/index.m3u8
 https://stream8.cinerama.uz/1057/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Kinopremyera.ru@SD" tvg-name="Kinopremyera" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/s0UYT8T.png",Kinopremyera
 https://stream8.cinerama.uz/1207/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="Kinosemja.ru@SD" tvg-name="Kinosemja" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/4BF5VeK.png",Kinosemja
-http://185.121.1.163:8083/Kinosemya/index.m3u8
 #EXTINF:-1 tvg-id="Kinoseriya.ru@SD" tvg-name="Kinoseriya" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/iao7zLZ.png",Kinoseriya
 https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="Kinosvidanie.ru@SD" tvg-name="Kinosvidanie" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ZRaWqxj.png",Kinosvidanie
@@ -382,8 +362,6 @@ https://tvshops.bonus-tv.ru/cdn/shop24/playlist.m3u8
 https://s1.tv-nano.com/Magnat_HD_5119705/video.m3u8
 #EXTINF:-1 tvg-id="Maidan.ru@SD" tvg-name="Maidan" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/C8CCjZK.png",Maidan
 https://live-maidantv.cdnvideo.ru/maidantv/maidantv.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="Mama.ru@SD" tvg-name="Mama" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/kmMIjjf.png",Mama
-https://stream8.cinerama.uz/1244/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="MatchPremier.ru@SD" tvg-name="Match! Premier" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/GQPyHYK.png",Match! Premier
 http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8
 #EXTINF:-1 tvg-id="MatchUltra.ru@4K" tvg-name="Match! Ultra" group-title="Other broadcasters" tvg-logo="https://www.kartina.tv/media/news/images/News/SEO/kanal-match-ultra.jpg",Match! Ultra
@@ -403,7 +381,7 @@ https://zabava-htlive.cdn.ngenix.net/hls/CH_MIR_7/variant.m3u8
 #EXTINF:-1 tvg-id="MirBelogorya.ru@SD" tvg-name="Mir Belogorya" group-title="Other broadcasters" tvg-logo="https://mirbelogorya.ru/images/logo/Logo_Mir_Belogorya_purple_gradient.png",Mir Belogorya
 http://mirbelogorya.ru:8080/mirbelogorya/index.m3u8
 #EXTINF:-1 tvg-id="MMATVcom.ru@SD" tvg-name="MMA-TV.com" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/QhdxNsB.png",MMA-TV.com
-https://stream8.cinerama.uz/1226/tracks-v1a1/mono.m3u8
+https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8
 #EXTINF:-1 tvg-id="MosfilmGoldCollection.ru@SD" tvg-name="Mosfilm Gold Collection" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/95Y8jb6.png",Mosfilm Gold Collection
 http://185.121.1.163:8083/Mosfilm/index.m3u8
 #EXTINF:-1 tvg-id="Moskva24.ru@SD" tvg-name="Moskva 24" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/gXbUMVy.png",Moskva 24
@@ -419,12 +397,14 @@ https://stream8.cinerama.uz/1440/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="MuzSoyuz.ru@SD" tvg-name="Muz Soyuz" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Puk1Bhx.png",Muz Soyuz
 https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz2/muzsoyuz.6fw0-58xp-acts-esy0/playlist.m3u8
 #EXTINF:-1 tvg-id="MuzTV.ru@SD" tvg-name="Muz-TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/BtqrHmz.png",Muz-TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://stream8.cinerama.uz/1200/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Muzhskoekino.ru@SD" tvg-name="Muzhskoe kino" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/8RN3tQC.png",Muzhskoe kino
 http://185.121.1.163:8083/MuzhskoeKino/index.m3u8
 #EXTINF:-1 tvg-id="MuzykaPervogo.ru@SD" tvg-name="Muzyka Pervogo" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/U0vKj3P.png",Muzyka Pervogo
 https://stream8.cinerama.uz/1201/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Nano.ru@HD" tvg-name="Nano" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/dYj3XDa.png",Nano
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 http://185.23.80.23:8080/NANO_HD/index.m3u8
 #EXTINF:-1 tvg-id="NasheNovoeKino.ru@SD" tvg-name="Nashe Novoe Kino" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/IOxIsPj.png",Nashe Novoe Kino
 https://stream8.cinerama.uz/1051/tracks-v1a1/mono.m3u8
@@ -447,6 +427,7 @@ https://s97982.cdn.ngenix.net/hls/CH_R79_OTT_DV_HVSK_NTK/variant.m3u8
 #EXTINF:-1 tvg-id="NTM.ru@SD" tvg-name="NTM" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/AH50pGT.png",NTM
 https://live-ntm13.cdnvideo.ru/ntm13/smil:ntm13.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="NTS.ru@SD" tvg-name="NTS" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/skkDR7q.png",NTS
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://peqk71plnjy.a.trbcdn.net/livemaster/w4kz7pki62_nts_tv/playlist.m3u8
 #EXTINF:-1 tvg-id="NTV.ru@SD" tvg-name="NTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/9r1BKzK.png",NTV
 https://stream8.cinerama.uz/1023/tracks-v1a1/mono.m3u8
@@ -504,7 +485,7 @@ https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="Prodvizhenie.ru@SD" tvg-name="Prodvizhenie" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/KlsnfG9.png",Prodvizhenie
 https://streaming.astrakhan.ru/proastrakhanhd/index.m3u8
 #EXTINF:-1 tvg-id="Prosveshchenie.ru@SD" tvg-name="Prosveshchenie" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/uppFhhq.png",Prosveshchenie
-http://cdn-01.bonus-tv.ru/prosveschenie_edge/index.m3u8
+https://cdn-01.bonus-tv.ru/prosveschenie_edge/playlist.m3u8
 #EXTINF:-1 tvg-id="Radio1.ru@SD" tvg-name="Radio 1" group-title="Other broadcasters" tvg-logo="https://radiopotok.ru/f/station/512/1812.png",Radio 1
 https://stream.radio1.ru/memfs/49dee7fe-77ba-4e6b-8cdc-fa840535b242.m3u8
 #EXTINF:-1 tvg-id="RadioRossii.ru@HD" tvg-name="Radio Rossii" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Radio_Rossii_logo.svg/1920px-Radio_Rossii_logo.svg.png",Radio Rossii
@@ -512,6 +493,7 @@ https://stream.smotrim.ru/hls2/radio_rus/playlist_4.m3u8
 #EXTINF:-1 tvg-id="RadostMoya.ru@SD" tvg-name="Radost Moya" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/B5FA62o.png",Radost Moya
 https://radm.mediacdn.ru/cdn/radost/playlist.m3u8
 #EXTINF:-1 tvg-id="RBKTV.ru@SD" tvg-name="RBK-TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/CwhmJby.png",RBK-TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 http://online-video.rbc.ru/online2/rbctv.m3u8
 #EXTINF:-1 tvg-id="RedLine.ru@SD" tvg-name="Red Line" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/TgZ8Uv1.png",Red Line
 http://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/index.m3u8
@@ -532,11 +514,8 @@ https://rt-doc.rttv.com/dvr/rtdru/playlist.m3u8
 #EXTINF:-1 tvg-id="RTGint.ru@SD" tvg-name="RTG int." group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ZpUNou4.png",RTG int.
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://213.91.179.28:8000/play/a0bw
-#EXTINF:-1 tvg-id="RTVi.ru@SD" tvg-name="RTVi" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/1AEhXyS.png",RTVi
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://shift03.isp.bg/RTVi/index.m3u8
 #EXTINF:-1 tvg-id="RUTV.ru@SD" tvg-name="RU.TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Z7HUU7V.png",RU.TV
-https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA&scheme=https
+https://stream8.cinerama.uz/1202/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Russkiyroman.ru@SD" tvg-name="Russkiy roman" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/cQN0P2B.png",Russkiy roman
 https://vod.tuva.ru/rusroman/index.m3u8
 #EXTINF:-1 tvg-id="Ryzhiy.ru@SD" tvg-name="Ryzhiy" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/acrU2IE.png",Ryzhiy
@@ -557,8 +536,6 @@ http://catchup.videoline.ru/shanson/index.m3u8
 http://stream0.tv41.ru/live.m3u8
 #EXTINF:-1 tvg-id="ShoppingLive.ru@SD" tvg-name="Shopping Live" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/EMmGnjV.png",Shopping Live
 https://nonmirya7cc.a.trbcdn.net/livemaster/tzrz5_sazlypl5ot.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="Skorayapomoshch.ru@SD" tvg-name="Skoraya pomoshch" group-title="Other broadcasters" tvg-logo="https://cdn2-static.ntv.ru/home/promo/24740/skoraya_pom_llive.jpg",Skoraya pomoshch
-https://cdn-dvr.ntv.ru/Skoraja_pomosh/index.m3u8
 #EXTINF:-1 tvg-id="Sochi24.ru@SD" tvg-name="Sochi24" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/iwWxkl6.png",Sochi24
 http://serv30.vintera.tv:8081/sochi/sochi24_tv/playlist.m3u8
 #EXTINF:-1 tvg-id="SochiLive.ru@HD" tvg-name="Sochi Live" group-title="Other broadcasters" tvg-logo="https://www.cableman.ru/sites/default/files/sochi_live.png",Sochi Live
@@ -581,9 +558,6 @@ https://dash2.antik.sk/live/test_star_family_atktv/playlist.m3u8
 https://live-stranafm.cdnvideo.ru/stranafm/smil:stranafm.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="STS.ru@SD" tvg-name="STS" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ilUzAeb.png",STS
 http://tshift-1.telecoma.tv/sts/index.m3u8
-#EXTINF:-1 tvg-id="STSLove.ru@SD" tvg-name="STS Love" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/3/35/%D0%A1%D0%A2%D0%A1_Love_%282023%29.svg/1920px-%D0%A1%D0%A2%D0%A1_Love_%282023%29.svg.png",STS Love
-#EXTVLCOPT:http-user-agent=WINK/1.44.1 (AndroidTV/9) HlsWinkPlayer
-https://zabava-htlive.cdn.ngenix.net/hls/CH_STSLOVE/variant.m3u8
 #EXTINF:-1 tvg-id="Subbota.ru@SD" tvg-name="Subbota!" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/nsk8PpB.png",Subbota!
 https://bl.rutube.ru/livestream/310744c10a5809da38aa445c952976da/index.m3u8?e=2066519758&s=dmUf6BUQzDBTwtQOseAfog&scheme=https
 #EXTINF:-1 tvg-id="SuperGeroi.ru@SD" tvg-name="SuperGeroi" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/c0zZUR1.png",SuperGeroi
@@ -607,6 +581,7 @@ https://streaming.astrakhan.ru/telplushd/playlist.m3u8
 #EXTINF:-1 tvg-id="TiJi.ru@SD" tvg-name="TiJi" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/QCOUJ30.png",TiJi
 https://stream8.cinerama.uz/1441/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="TimelessDiziChannel.ru@SD" tvg-name="Timeless Dizi Channel" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/s3Sqd4L.png",Timeless Dizi Channel
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://allinonereborn2.online/xc/index.php?id=293310
 #EXTINF:-1 tvg-id="TKR.ru@SD" tvg-name="TKR" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/VqtPB7L.png",TKR
 http://live.tkr.cdnvideo.ru/tkr/tkr.sdp/playlist.m3u8
@@ -637,6 +612,7 @@ http://178.134.1.158:8081/TVXXI/index.m3u8
 #EXTINF:-1 tvg-id="TVBRICSRussian.ru@SD" tvg-name="TV BRICS Russian" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/vLpm8tN.png",TV BRICS Russian
 http://185.23.80.23:8080/TVBRICS/index.m3u8
 #EXTINF:-1 tvg-id="TVCentr.ru@SD" tvg-name="TV Centr" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/72/TV_Tsentr_2013_Logo.svg",TV Centr
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://fs.uplink.kz/tvc/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="TVCentrInternational.ru@SD" tvg-name="TV Centr International" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/tsCOnBW.png",TV Centr International
 https://stream8.cinerama.uz/1281/tracks-v1a1/mono.m3u8
@@ -660,6 +636,7 @@ https://stream8.cinerama.uz/1427/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Vgostyakhuskazki.ru@SD" tvg-name="V gostyakh u skazki" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/jNJkLHl.png",V gostyakh u skazki
 https://stream8.cinerama.uz/1270/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="VestiFM.ru@HD" tvg-name="Vesti FM" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ZBHqSZj.png",Vesti FM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://stream.smotrim.ru/hls2/vesti_fm/playlist_4.m3u8
 #EXTINF:-1 tvg-id="Vetta24.ru@SD" tvg-name="Vetta 24" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/zKH1b5k.png",Vetta 24
 http://serv24.vintera.tv:8081/vetta/vetta_office/playlist.m3u8

@@ -22,6 +22,7 @@ https://video.rionitv.com/hls/live/rioni.m3u8
 #EXTINF:-1 tvg-id="RioniTV2.ge@SD" tvg-name="Rioni TV 2" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ogMqmth.png",Rioni TV 2
 https://video.rionitv.com/hls/live2/rioni2.m3u8
 #EXTINF:-1 tvg-id="SetantaSports3.ge@SD" tvg-name="Setanta Sports 3" group-title="Other broadcasters",Setanta Sports 3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 http://85.117.61.84/setanta3/index.m3u8
 #EXTINF:-1 tvg-id="SetantaSportsPlusGeorgia.ge@SD" tvg-name="Setanta Sports+ Georgia" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ZtoZQUV.png",Setanta Sports+ Georgia
 http://85.117.61.84/setanta2/index.m3u8

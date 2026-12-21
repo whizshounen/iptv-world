@@ -3,8 +3,6 @@
 https://streams.prd.commavservices.eu/live/ebs/index.m3u8
 #EXTINF:-1 tvg-id="EbSPlus.be@SD" tvg-name="EbS+" group-title="Europe by Satellite" tvg-logo="https://i.imgur.com/7V012zQ.png",EbS+
 https://streams.prd.commavservices.eu/live/ebsplus/index.m3u8
-#EXTINF:-1 tvg-id="ACTV.be@SD" tvg-name="ACTV" group-title="Other broadcasters" tvg-logo="https://files.catbox.moe/8v2y8m.png",ACTV
-https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/4db788c7/index.m3u8
 #EXTINF:-1 tvg-id="ATV.be@SD" tvg-name="ATV" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/ATV_Belgium_logo.svg/960px-ATV_Belgium_logo.svg.png",ATV
 https://live.zendzend.com/mpegts/29375_107244/media_mpegts_0.m3u8
 #EXTINF:-1 tvg-id="BAMTV.be@SD" tvg-name="BAM-TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/9UmR6cs.png",BAM-TV
@@ -12,13 +10,18 @@ https://bamlive.tv/hls/bamtv.m3u8
 #EXTINF:-1 tvg-id="Bouke.be@SD" tvg-name="Bouke" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/STLavel.png",Bouke
 https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/e1ccc6aa/index.m3u8
 #EXTINF:-1 tvg-id="BX1.be@SD" tvg-name="BX1" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/0OkSa6c.png",BX1
-https://59959724487e3.streamlock.net/stream/live/playlist.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/7ec67c8d/index.m3u8
 #EXTINF:-1 tvg-id="FunVision.be@SD" tvg-name="Fun Vision" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/AhkKr7Y.png",Fun Vision
 https://funradiovisionhd.vedge.infomaniak.com/livecast/ik:funradiovisionhd/manifest.m3u8
 #EXTINF:-1 tvg-id="JapanimTV.be@SD" tvg-name="JapanimTV" group-title="Other broadcasters" tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/6b97e19f-4243-4d48-b794-ff8cf54d795f-profile_image-300x300.png",JapanimTV
 https://foxkidstv.be:3369/stream/play.m3u8
+#EXTINF:-1 tvg-id="KanaalZ.be@SD" tvg-name="Kanaal Z" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/YzgYJxM.png",Kanaal Z
+https://d1hz1p2gea2zy4.cloudfront.net/live/rmgtv/RMG-TRENDSZNL-LIVE/index.m3u8
 #EXTINF:-1 tvg-id="Klara.be@SD" tvg-name="Klara" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/YdDkSJW/VRT-Klara-2020-svg.png",Klara
 https://live.vrtcdn.be/groupb/live/9c429b62-e160-417a-b438-cdf985bcd352/live.isml/.m3u8
+#EXTINF:-1 tvg-id="LaUne.be@SD" tvg-name="La Une" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/jMwZp7z.png",La Une
+http://41.205.93.154/LA-UNE/index.m3u8
 #EXTINF:-1 tvg-id="Matele.be@SD" tvg-name="Matele" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/rw72POr.png",Matele
 https://live.matele.be/hls/live.m3u8
 #EXTINF:-1 tvg-id="MNM.be@SD" tvg-name="MNM" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/L4cD18H.png",MNM
@@ -37,8 +40,6 @@ https://live.vrtcdn.be/groupb/live/450aa9d1-7173-47f3-aaaa-9701426f8ddd/live.ism
 https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/d14f1e64/index.m3u8
 #EXTINF:-1 tvg-id="Telesambre.be@SD" tvg-name="Telesambre" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/TuIAkA3.png",Telesambre
 https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/2f00284b/index.m3u8
-#EXTINF:-1 tvg-id="Tipik.be@SD" tvg-name="Tipik" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/LKLjnrp.png",Tipik
-http://41.205.93.154/TIPIK/index.m3u8
 #EXTINF:-1 tvg-id="TVLux.be@SD" tvg-name="TV Lux" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ljbdWkC.png",TV Lux
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/764748cd/index.m3u8

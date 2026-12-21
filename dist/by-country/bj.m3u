@@ -1,7 +1,7 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="BeninTVJunior.bj@SD" tvg-name="Benin TV Junior" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/bWxjtuJ.png",Benin TV Junior
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
-https://srtblive.streamakaci.tv/ortb/ortb2-multi/playlist_dvr.m3u8
+https://strhls.streamakaci.tv/ortb/ortb2-multi/playlist.m3u8
 #EXTINF:-1 tvg-id="BeninWebTV.bj@SD" tvg-name="Benin Web TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/CYy4n0N.png",Benin Web TV
 https://stream.beninwebtv.bj/2/live/stream.m3u8
 #EXTINF:-1 tvg-id="DaabaaruTV.bj@SD" tvg-name="Daabaaru TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/G4niWUp.png",Daabaaru TV
@@ -14,5 +14,8 @@ https://rtmp.edentv.bj/hls/stream.m3u8
 https://lecteur.iconetv.bj/hls/live/streamafrika.m3u8
 #EXTINF:-1 tvg-id="LeNouveauManagerTV.bj@SD" tvg-name="Le Nouveau Manager TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/pEoOtEf.jpeg",Le Nouveau Manager TV
 https://lnmlive.com/live/lnmtv.m3u8
+#EXTINF:-1 tvg-id="ORTBTV.bj@SD" tvg-name="ORTB TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/o6zAR88.png",ORTB TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36
+https://strhls.streamakaci.tv/ortb/ortb1-multi/playlist.m3u8
 #EXTINF:-1 tvg-id="TVCBenin.bj@SD" tvg-name="TVC Benin" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/oUnEYl5.png",TVC Benin
 https://live.tvcbenin.com/direct/729c37a1d3319ee21991227b1f84c687.sdp/playlist.m3u8

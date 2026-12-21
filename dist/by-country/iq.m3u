@@ -1,9 +1,8 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="AlIraqiaKurdish.iq@HD" tvg-name="Al Iraqia Kurdish" group-title="Iraqi Media Network" tvg-logo="https://gateway.esite-lab.com/file-storage/api/v1/public/uploads/2025/3/8/7a8a2548d8e5850e87066d2e573796189.png",Al Iraqia Kurdish
-https://imn-live.esite-lab.com/hls/iraqia-kurdish.m3u8
 #EXTINF:-1 tvg-id="MBCIraq.iq@SD" tvg-name="MBC Iraq" group-title="MBC" tvg-logo="https://i.imgur.com/D0LxiPE.png",MBC Iraq
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-iraq/e38c44b1b43474e1c39cb5b90203691e/index.m3u8
 #EXTINF:-1 tvg-id="NRTSport.iq@HD" tvg-name="NRT Sport" group-title="NRT" tvg-logo="https://mixmedia.tv/wp-content/uploads/2022/08/nrt-sport.png",NRT Sport
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://andam.uk/ytlive/nrtsport/index.m3u8
 #EXTINF:-1 tvg-id="ABNsat.iq@SD" tvg-name="ABNsat" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/WhPlJzh.jpeg",ABNsat
 https://mediaserver.abnvideos.com/streams/abnsat.m3u8
@@ -25,6 +24,8 @@ https://indexforce.com/newshighres/mystream/playlist.m3u8
 https://stream.alabbassia.com/live/alabbassia/index.m3u8
 #EXTINF:-1 tvg-id="AlawlaTV.iq@SD" tvg-name="Alawla TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/3Kv0t3X.png",Alawla TV
 https://live.alawla.tv/hls/stream.m3u8
+#EXTINF:-1 tvg-id="AlghadeerTV.iq@SD" tvg-name="Alghadeer TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/YPj6kXq.png",Alghadeer TV
+https://sd343444.vodu.store:3356/live/Alghadeer/index.m3u8
 #EXTINF:-1 tvg-id="Alquran.iq@SD" tvg-name="Alquran" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/lqVwrAF.png",Alquran
 https://ktvlive.online/stream/hls/ch1.m3u8
 #EXTINF:-1 tvg-id="AmozhgaryTV.iq@SD" tvg-name="Amozhgary TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/sseqFsO.png",Amozhgary TV
@@ -40,6 +41,8 @@ https://live.beitolabbas.tv/live/beitolabbastv.m3u8
 https://live.channel8.com/Channel8-Kurdish/index.fmp4.m3u8
 #EXTINF:-1 tvg-id="DijlahTV.iq@SD" tvg-name="Dijlah TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/kyzH3G5.png",Dijlah TV
 https://ghaasiflu.online/Dijlah/index.m3u8
+#EXTINF:-1 tvg-id="EmanTv.iq@HD" tvg-name="EmanTv" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/QmgaPSi.png",EmanTv
+https://avr.host247.net/live/emantv/playlist.m3u8
 #EXTINF:-1 tvg-id="FarmodaTV.iq@HD" tvg-name="FarmodaTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/x4KCQlH.png",FarmodaTV
 https://avr.host247.net/live/FarmodaTV/playlist.m3u8
 #EXTINF:-1 tvg-id="INews.iq@SD" tvg-name="I News" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/9lOuzHQ.png",I News

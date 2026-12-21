@@ -1,6 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="AntikInfoTV.sk@HD" tvg-name="Antik Info TV" group-title="Antik" tvg-logo="https://i.imgur.com/Q0qL60o.png",Antik Info TV
-https://dash4.antik.sk/live/test_infokanal_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="24.sk@SD" tvg-name=":24" group-title="RTVS" tvg-logo="https://i.imgur.com/tTCuczU.png",:24
 http://88.212.15.50/live/test_trojka_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="Jednotka.sk@SD" tvg-name="Jednotka" group-title="RTVS" tvg-logo="https://i.imgur.com/aqVki9i.png",Jednotka
@@ -19,8 +17,6 @@ http://88.212.7.14/live/test_kechnec_avc_25p/playlist.m3u8
 https://lifetv.mpks.sk/s.m3u8
 #EXTINF:-1 tvg-id="MarkizaPlus1.sk@SD" tvg-name="Markiza +1" group-title="Other broadcasters" tvg-logo="https://web02.antik.sk/assets/img/channels/e910de4c6891e918d2c52d6149fc9589.svg",Markiza +1
 http://88.212.7.14/live/test_mpjedna_hevc/playlist.m3u8
-#EXTINF:-1 tvg-id="MTR.sk@SD" tvg-name="MTR" group-title="Other broadcasters" tvg-logo="https://www.mtr.sk/img/logo-mtr-0.png",MTR
-https://cdnsk003.panaccess.com/local/Ruzomberok/index.m3u8
 #EXTINF:-1 tvg-id="NZTV.sk@SD" tvg-name="NZTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/jGZlnzT.png",NZTV
 https://dash2.antik.sk/live/test_nove_zamky/playlist.m3u8
 #EXTINF:-1 tvg-id="PrimaCoolSK.sk@SD" tvg-name="Prima Cool SK" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/06/Prima_COOL_SK_logo.png",Prima Cool SK
@@ -38,17 +34,12 @@ http://88.212.15.50/live/test_prima_plus_25p/playlist.m3u8
 https://dash2.antik.sk/live/test_regio_tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Senzi.sk@SD" tvg-name="Senzi" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/1qJMmBu.png",Senzi
 http://lb.streaming.sk/senzi/stream/playlist.m3u8
-#EXTINF:-1 tvg-id="TeleviziaMocenok.sk@SD" tvg-name="Televizia Mocenok" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/psb8GxZ.png",Televizia Mocenok
-https://5ca49f2417d90.streamlock.net/mocenok/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="TurboTV.sk@SD" tvg-name="Turbo TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/HI7bCHq.png",Turbo TV
 https://dash3.antik.sk/live/turbo_tv_avc_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="TV8.sk@SD" tvg-name="TV8" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Z7URrp1.png",TV8
 http://109.74.145.11:1935/tv8/mp4:tv8.stream_360p/playlist.m3u8
-#EXTINF:-1 tvg-id="TV9.sk@SD" tvg-name="TV9" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Sco4x8t.png",TV9
-https://dash4.antik.sk/live/test_tv9/playlist.m3u8
-#EXTINF:-1 tvg-id="TVCentral.sk@SD" tvg-name="TV Central" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/LqGT8o9.png",TV Central
-https://arenasportslovakia.ddns.net/hls/cetv2.m3u8
 #EXTINF:-1 tvg-id="TVDK.sk@SD" tvg-name="TV DK" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/qTOnPXe.png",TV DK
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://5ca49f2417d90.streamlock.net/live/dolnykubin1/playlist.m3u8
 #EXTINF:-1 tvg-id="TVLiptov.sk@SD" tvg-name="TV Liptov" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/CkvB3af.png",TV Liptov
 http://95.105.255.137:1935/tvturiec/tvliptov.stream/playlist.m3u8
@@ -58,8 +49,6 @@ https://dash3.antik.sk/live/test_locall/playlist.m3u8
 https://stream.tvlux.sk/luxtv/luxtv-livestream/chunklist_w617812057.m3u8
 #EXTINF:-1 tvg-id="TVMistral.sk@SD" tvg-name="TV Mistral" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/IOJ6rcb.jpeg",TV Mistral
 https://dash3.antik.sk/live/test_mistral_atktv/playlist.m3u8
-#EXTINF:-1 tvg-id="TVNitricka.sk@SD" tvg-name="TV Nitricka" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/iwWyG1A.png",TV Nitricka
-https://dash4.antik.sk/live/test_nitricka/playlist.m3u8
 #EXTINF:-1 tvg-id="TVNRSR.sk@SD" tvg-name="TV NRSR" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/hsJsu3I.png",TV NRSR
 https://n11.stv.livebox.sk/stv-tv/stv4.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="TVPanorama.sk@SD" tvg-name="TV Panorama" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/0YtCG4Y.png",TV Panorama

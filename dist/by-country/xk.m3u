@@ -1,11 +1,8 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="Kohavision.xk@SD" tvg-name="Kohavision" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/LOi9yma.png",Kohavision
 https://gjirafa-video-live.gjirafa.net/gjvideo-livestream/lj9-pxm-o53-rp0/tracks-v4a1/mono.m3u8
-#EXTINF:-1 tvg-id="RTK1.xk@SD" tvg-name="RTK 1" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/KTcWcO6.png",RTK 1
-http://edge01.cdn.omxx.net/live/al/al/unit/rtk_1/index.m3u8
-#EXTINF:-1 tvg-id="RTK2.xk@SD" tvg-name="RTK 2" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/g6k6xyO.png",RTK 2
-http://edge01.cdn.omxx.net/live/al/al/unit/rtk_2/index.m3u8
 #EXTINF:-1 tvg-id="RTK3.xk@SD" tvg-name="RTK 3" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Ut9VcT3.png",RTK 3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://gjirafa-video-live.gjirafa.net/gjvideo-livestream/rtk3/index.m3u8
 #EXTINF:-1 tvg-id="RTV21.xk@SD" tvg-name="RTV21" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/AqQltGh.png",RTV21
 https://gjirafa-video-live.gjirafa.net/gjvideo-live/2cz-npl-jfn-9he/tracks-v2a1/mono.m3u8

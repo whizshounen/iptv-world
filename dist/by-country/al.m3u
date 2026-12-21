@@ -2,13 +2,13 @@
 #EXTINF:-1 tvg-id="A2CNN.al@SD" tvg-name="A2 CNN" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/TgO3Lzi.png",A2 CNN
 https://livea2cnn.digicom.al/live/smil:a2cnnweb.stream.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AlbKanaleMusicTV.al@HD" tvg-name="AlbKanale Music TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/JdKxscs.png",AlbKanale Music TV
-https://albportal.net/albkanalemusic.m3u8
+https://secured.albportal.net:2083/AlbKanaleMusicTv/index.m3u8
 #EXTINF:-1 tvg-id="BangBang.al@SD" tvg-name="Bang Bang" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/lpS2PpS.png",Bang Bang
-http://edge01.cdn.omxx.net/live/al/al/unit/bang_bang/index.m3u8
+http://edge02.cdn.omxx.net/live/al/al/unit/bang_bang/index.m3u8
 #EXTINF:-1 tvg-id="CNA.al@SD" tvg-name="CNA" group-title="Other broadcasters" tvg-logo="https://codeit.al/wp-content/uploads/2020/08/cna.png",CNA
 https://live1.mediadesk.al/cnatvlive.m3u8
 #EXTINF:-1 tvg-id="Cufo.al@SD" tvg-name="Cufo" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/GbBHtwD.png",Cufo
-http://edge01.cdn.omxx.net/live/al/al/unit/cufo/index.m3u8
+http://edge02.cdn.omxx.net/live/al/al/unit/cufo/index.m3u8
 #EXTINF:-1 tvg-id="FieriTv.al@HD" tvg-name="Fieri Tv" group-title="Other broadcasters" tvg-logo="https://raw.githubusercontent.com/biptv/fieri-tv-logo/main/120.png",Fieri Tv
 https://live.fieritv.com/hls/fieritv/index.m3u8
 #EXTINF:-1 tvg-id="News24.al@SD" tvg-name="News 24" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/eG33jue.png",News 24
@@ -17,14 +17,8 @@ http://tv.balkanweb.com:8081/news24/livestream/playlist.m3u8
 https://protokolldns.xyz/ntv.l.i.v.e5547892023/index.m3u8
 #EXTINF:-1 tvg-id="OraNews.al@SD" tvg-name="Ora News" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Ora_News_%28Albania%29.svg/960px-Ora_News_%28Albania%29.svg.png",Ora News
 https://live1.mediadesk.al/oranews.m3u8
-#EXTINF:-1 tvg-id="RTSH1.al@SD" tvg-name="RTSH 1" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Y8wotC4.png",RTSH 1
-http://edge01.cdn.omxx.net/live/al/al/unit/rtsh_1/index.m3u8
-#EXTINF:-1 tvg-id="RTSH2.al@SD" tvg-name="RTSH 2" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/AZ43XZn.png",RTSH 2
-http://edge01.cdn.omxx.net/live/al/al/unit/rtsh_2/index.m3u8
 #EXTINF:-1 tvg-id="Syri.al@SD" tvg-name="Syri" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/EEHyKdL.jpeg",Syri
 https://stream.syritv.al/live/syritv/playlist.m3u8
-#EXTINF:-1 tvg-id="TringTring.al@SD" tvg-name="Tring Tring" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/VrXyMt5.png",Tring Tring
-http://edge01.cdn.omxx.net/live/al/al/unit/tring_tring/index.m3u8
 #EXTINF:-1 tvg-id="TropojaTelevizion.al@SD" tvg-name="Tropoja Televizion" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/D3hNOVS.png",Tropoja Televizion
 https://live.prostream.al/al/smil:tropojatv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TVJohaniter.al@SD" tvg-name="TV Johaniter" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Zo9lJgP.png",TV Johaniter
