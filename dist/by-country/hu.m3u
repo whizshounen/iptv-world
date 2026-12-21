@@ -35,6 +35,8 @@ https://stream.y5.hu/stream/stream_bekescsaba/stream.m3u8
 https://cloudfront44.lexanetwork.com:1344/freerelay/16tv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="AlfoldTV.hu@SD" tvg-name="Alfold TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/W6jg8iM.png",Alfold TV
 https://cloudfront41.lexanetwork.com:1344/relay01/livestream006.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="AnimalPlanet.hu@SD" tvg-name="Animal Planet" group-title="Other broadcasters",Animal Planet
+http://88.212.7.14/live/animal_hun/index.m3u8
 #EXTINF:-1 tvg-id="ApostolTV.hu@SD" tvg-name="Apostol TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/C43Cc9N.png",Apostol TV
 https://live.apostoltv.hu/live/playlist.m3u8
 #EXTINF:-1 tvg-id="Arena4.hu@SD" tvg-name="Arena4" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/uAaQDr6.png",Arena4
@@ -45,12 +47,14 @@ http://88.212.7.14/live/test_atv_hungary_1200_atk/playlist.m3u8
 #EXTINF:-1 tvg-id="ATVSpirit.hu@SD" tvg-name="ATV Spirit" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/JINE5xS.png",ATV Spirit
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/test_atv_spirit/playlist.m3u8
-#EXTINF:-1 tvg-id="AXNSpin.hu@SD" tvg-name="AXN Spin" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/uVFenKm.png",AXN Spin
-https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/spyn/usergencs85ja0j1rrnd.m3u8
 #EXTINF:-1 tvg-id="BajaiTV.hu@SD" tvg-name="Bajai TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/cyReGWh.png",Bajai TV
 https://cloudfront41.lexanetwork.com:1344/relay01/livestream002.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="BalatonTV.hu@SD" tvg-name="Balaton TV" group-title="Other broadcasters" tvg-logo="https://balatontelevizio.hu/wp-content/uploads/2020/05/balaton_tv_logo.png",Balaton TV
 https://stream.iptvservice.eu/hls/balatontv.m3u8
+#EXTINF:-1 tvg-id="BudapestEuropaTelevizio.hu@SD" tvg-name="Budapest Europa Televizio" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/CqqWtzo.png",Budapest Europa Televizio
+https://cloudfront44.lexanetwork.com:1344/freerelay/bpetv.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="CityTV.hu@SD" tvg-name="City TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/u0AKhzj.png",City TV
+https://citytv.hu/playlist.m3u8
 #EXTINF:-1 tvg-id="DikhTV.hu@SD" tvg-name="Dikh TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/aAcORTL.png",Dikh TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/dikh/index.m3u8
@@ -69,10 +73,8 @@ http://88.212.7.14/live/film4_hun/index.m3u8
 #EXTINF:-1 tvg-id="FilmCafe.hu@Hungary" tvg-name="Film Cafe (Hungary)" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/jaKRnzU.png",Film Cafe (Hungary)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.7.14/live/film_cafe/index.m3u8
-#EXTINF:-1 tvg-id="FilmCafe.hu@Romania" tvg-name="Film Cafe (Romania)" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/jaKRnzU.png",Film Cafe (Romania)
-https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/cofyfilm/usergendxn8lzrnd.m3u8
 #EXTINF:-1 tvg-id="FilmPlus.hu@SD" tvg-name="Film+" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/OWqzJyy.png",Film+
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/film_plus_hun_atk/index.m3u8
 #EXTINF:-1 tvg-id="Galaxy4.hu@SD" tvg-name="Galaxy4" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/fTG99xh.png",Galaxy4
 https://budapest-cache-1.antik.sk/live/test_galaxy_4_atk_1200/playlist.m3u8
@@ -238,6 +240,8 @@ http://88.212.7.14/live/test_lichi_tv_atk_tv/playlist.m3u8
 #EXTINF:-1 tvg-id="TV4.hu@SD" tvg-name="TV4" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/cjypCfu.png",TV4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/test_tv_4_hun_atk_1200/playlist.m3u8
+#EXTINF:-1 tvg-id="TVEger.hu@SD" tvg-name="TV Eger" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/GUVW073.png",TV Eger
+http://stream.tveger.hu:8010/live.m3u8
 #EXTINF:-1 tvg-id="TVKeszthely.hu@SD" tvg-name="TV Keszthely" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/2LE8xSW.png",TV Keszthely
 https://cloudfront44.lexanetwork.com:1344/freerelay/keszthelyivtv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="TVPaprika.hu@SD" tvg-name="TV Paprika" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/KLpZIS6.png",TV Paprika
@@ -254,6 +258,8 @@ http://88.212.7.14/live/viasat3/index.m3u8
 http://88.212.7.14/live/viasat6/index.m3u8
 #EXTINF:-1 tvg-id="XVTV.hu@SD" tvg-name="XV TV" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/hH2KF6W/4792.png",XV TV
 https://cloudfront44.lexanetwork.com:1344/relay01/HDE051.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="ZalaegerszegiTV.hu@SD" tvg-name="Zalaegerszegi TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/MLVPf0i.png",Zalaegerszegi TV
+https://cloudfront44.lexanetwork.com:1344/freerelay/zegtv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="Zenebutik.hu@SD" tvg-name="Zenebutik" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/xGUlF78.png",Zenebutik
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/zenebutik/index.m3u8

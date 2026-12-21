@@ -30,6 +30,9 @@ https://qudsunatv-live.cdnnew.com/qudsunatv/qudsuna.m3u8
 http://streaming.zaytonatube.com:8080/radioalbalad/radioalbalad/playlist.m3u8
 #EXTINF:-1 tvg-id="RajeenTV.ps@SD" tvg-name="Rajeen TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/6Cx22ya.png",Rajeen TV
 https://mn-nl.mncdn.com/palabroad/live/playlist.m3u8
+#EXTINF:-1 tvg-id="SerajTV.ps@SD" tvg-name="Seraj TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/1d25a9Q.png",Seraj TV
+#EXTVLCOPT:http-referrer=https://www.alaqsanet.news/
+https://43869de4e1a0d641.servers.dvcloud.tv/hls/al_aqsa_channel/6udfi7v8a3eof6nlps6e9ovfrs65c7l7.m3u8
 #EXTINF:-1 tvg-id="ShababFM.ps@SD" tvg-name="Shabab FM" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/4Cyz4Bn.png",Shabab FM
 https://streaming.zaytonatube.com:8081/ShababFM/shabab/index.m3u8
 #EXTINF:-1 tvg-id="WatarTV.ps@SD" tvg-name="Watar TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/jdr22Sk.jpeg",Watar TV

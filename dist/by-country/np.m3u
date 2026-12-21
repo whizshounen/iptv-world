@@ -7,4 +7,5 @@ http://150.107.205.212:1935/live/mithila/playlist.m3u8?DVR=
 #EXTINF:-1 tvg-id="Public4KTV.np@HD" tvg-name="Public 4K TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/JxEzgDP.png",Public 4K TV
 http://103.180.240.141:8080/hls/main1/playlist.m3u8
 #EXTINF:-1 tvg-id="TVTodayJanakpur.np@SD" tvg-name="TV Today Janakpur" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/5fZF69m.png",TV Today Janakpur
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://tvtoday.rpmc.com.np/hls/bipashatech/1_2/index.m3u8
