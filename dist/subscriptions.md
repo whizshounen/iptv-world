@@ -6,7 +6,7 @@
 
 These are official guide links, not M3U streams. The self-heal job checks the links, not whether an account can play a channel.
 
-Last checked: `2026-12-22T10:34:25.699757+00:00`.
+Last checked: `2026-12-22T19:48:34.711367+00:00`.
 
 - **Astro AEC** — [Channel guide](https://www.astro.com.my/content/channels/Astro-AEC-182)
 - **Astro AOD** — [Channel guide](https://www.astro.com.my/content/channels/Astro-AOD-172)
