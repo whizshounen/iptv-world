@@ -4,8 +4,14 @@
 https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_13/dash.mpd
 #EXTINF:-1 tvg-id="AstroAwani.my" tvg-name="Astro Awani [Malay / English]" group-title="Astro",Astro Awani [Malay / English]
 https://d2idp3hzkhjpih.cloudfront.net/out/v1/4b85d9c2bf97413eb0c9fd875599b837/index.m3u8
+#EXTINF:-1 tvg-id="SookaDramaHebat.my" tvg-name="Drama Hebat [Malay]" group-title="Astro",Drama Hebat [Malay]
+https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_1/dash.mpd
 #EXTINF:-1 tvg-id="SookaDramaHotpot.my" tvg-name="Drama Hotpot [Chinese]" group-title="Astro",Drama Hotpot [Chinese]
 https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_4/dash.mpd
+#EXTINF:-1 tvg-id="SookaFilemMantap.my" tvg-name="Filem Mantap [Malay]" group-title="Astro",Filem Mantap [Malay]
+https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_2/dash.mpd
+#EXTINF:-1 tvg-id="SookaJomNgaji.my" tvg-name="Jom Ngaji [Malay]" group-title="Astro",Jom Ngaji [Malay]
+https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_6/dash.mpd
 #EXTINF:-1 tvg-id="SookaLawakSentral.my" tvg-name="Lawak Sentral [Malay]" group-title="Astro",Lawak Sentral [Malay]
 https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_3/dash.mpd
 #EXTINF:-1 tvg-id="SookaAsian.my" tvg-name="sooka Asian" group-title="Astro",sooka Asian
@@ -18,6 +24,8 @@ https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-
 https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_11/dash.mpd
 #EXTINF:-1 tvg-id="SookaTravelandTaste.my" tvg-name="Travel & Taste" group-title="Astro",Travel & Taste
 https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_5/dash.mpd
+#EXTINF:-1 tvg-id="SelangorTV.my" tvg-name="SelangorTV" group-title="Media Selangor",SelangorTV
+https://dedm91s0p00ib.cloudfront.net/smil:selangor/playlist.m3u8?id=1
 #EXTINF:-1 tvg-id="RTMApetito.my" tvg-name="Apetito" group-title="RTM",Apetito
 https://d1sq2slp9afh7o.cloudfront.net/smil:apetito/playlist.m3u8?id=24100
 #EXTINF:-1 tvg-id="RTMAura.my" tvg-name="Aura (RTM)" group-title="RTM",Aura (RTM)
@@ -47,6 +55,9 @@ https://d25tgymtnqzu8s.cloudfront.net/smil:tv1/manifest.mpd
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://rtm-player.glueapi.io/
 https://d25tgymtnqzu8s.cloudfront.net/smil:tv2/playlist.m3u8?id=2
+#EXTINF:-1 tvg-id="CinemaWorld.my@Vietnam" tvg-name="CinemaWorld (Vietnam)" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/D2qNVZ7.png",CinemaWorld (Vietnam)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+http://antm.dynu.net:14285/rtp/232.84.1.44:8244
 #EXTINF:-1 tvg-id="MaahTV.my@SD" tvg-name="Maah TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/FkyueH6.png",Maah TV
 https://hls.maahtv.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="UpinIpinChannel.my@HD" tvg-name="Upin & Ipin Channel" group-title="Other broadcasters" tvg-logo="https://videocdn.bamboo-cloud.com/p/11261/sp/1126100/thumbnail/entry_id/0_bfi3ryy4/version/100002/width/800",Upin & Ipin Channel

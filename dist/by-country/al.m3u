@@ -17,13 +17,17 @@ http://tv.balkanweb.com:8081/news24/livestream/playlist.m3u8
 https://protokolldns.xyz/ntv.l.i.v.e5547892023/index.m3u8
 #EXTINF:-1 tvg-id="OraNews.al@SD" tvg-name="Ora News" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Ora_News_%28Albania%29.svg/960px-Ora_News_%28Albania%29.svg.png",Ora News
 https://live1.mediadesk.al/oranews.m3u8
+#EXTINF:-1 tvg-id="RTSH1.al@SD" tvg-name="RTSH 1" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Y8wotC4.png",RTSH 1
+http://edge02.cdn.omxx.net/live/al/al/unit/rtsh_1/index.m3u8
+#EXTINF:-1 tvg-id="RTSH2.al@SD" tvg-name="RTSH 2" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/AZ43XZn.png",RTSH 2
+http://edge02.cdn.omxx.net/live/al/al/unit/rtsh_2/index.m3u8
 #EXTINF:-1 tvg-id="Syri.al@SD" tvg-name="Syri" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/EEHyKdL.jpeg",Syri
 https://stream.syritv.al/live/syritv/playlist.m3u8
+#EXTINF:-1 tvg-id="TringTring.al@SD" tvg-name="Tring Tring" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/VrXyMt5.png",Tring Tring
+http://edge02.cdn.omxx.net/live/al/al/unit/tring_tring/index.m3u8
 #EXTINF:-1 tvg-id="TropojaTelevizion.al@SD" tvg-name="Tropoja Televizion" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/D3hNOVS.png",Tropoja Televizion
 https://live.prostream.al/al/smil:tropojatv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TVJohaniter.al@SD" tvg-name="TV Johaniter" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Zo9lJgP.png",TV Johaniter
 https://protokolldns.xyz/johaniterweb44547dsd/index.m3u8
 #EXTINF:-1 tvg-id="VizionPlus.al@SD" tvg-name="Vizion Plus" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Vizion_Plus.svg/960px-Vizion_Plus.svg.png",Vizion Plus
 https://tringliveviz.akamaized.net/delta/105/out/u/qwaszxerdfcvrtryuy.m3u8
-#EXTINF:-1 tvg-id="ZjarrTV.al@SD" tvg-name="Zjarr TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/hNuWZWe.png",Zjarr TV
-https://zjarr.future.al/hls/playlist.m3u8
