@@ -23,9 +23,6 @@ https://viewhn.com/chtv/live/playlist.m3u8
 https://s.emisoras.tv:8081/diostevetv/index.m3u8
 #EXTINF:-1 tvg-id="DiosTeVeKids.hn@SD" tvg-name="Dios Te Ve Kids" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/GnZicVH.png",Dios Te Ve Kids
 https://s.emisoras.tv:8081/diostevekids/index.m3u8
-#EXTINF:-1 tvg-id="EbenezerTV.hn@SD" tvg-name="Ebenezer TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/IC30j61.png",Ebenezer TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
-https://5e85d90130e77.streamlock.net/6010/ngrp:6010_all/playlist.m3u8
 #EXTINF:-1 tvg-id="EDNTV.hn@SD" tvg-name="EDN TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/5fPsYTz.png",EDN TV
 https://60417ddeaf0d9.streamlock.net/edntv/videoedntv/playlist.m3u8
 #EXTINF:-1 tvg-id="EmanuelTV.hn@SD" tvg-name="Emanuel TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/I9ChVMD.png",Emanuel TV
@@ -105,6 +102,8 @@ http://186.33.57.100:8000/play/a2r7/index.m3u8
 https://mdstrm.com/live-stream-playlist/6287fdc9303e3008289ab711.m3u8
 #EXTINF:-1 tvg-id="TVCentro272HD.hn@SD" tvg-name="TV Centro 27.2 HD" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Wo2scQf.jpg",TV Centro 27.2 HD
 https://cloud2.streaminglivehd.com:1936/8004/8004/playlist.m3u8
+#EXTINF:-1 tvg-id="TVCentroHD.hn@SD" tvg-name="TV Centro HD" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/bcfmqHb.png",TV Centro HD
+https://cloud2.streaminglivehd.com:1936/8032/8032/playlist.m3u8
 #EXTINF:-1 tvg-id="TVCopan.hn@SD" tvg-name="TV Copan" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/JiPmRFr.png",TV Copan
 https://s.emisoras.tv:8081/tvcopan/index.m3u8
 #EXTINF:-1 tvg-id="TVEstrella.hn@SD" tvg-name="TV Estrella" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/QqSR7l7.png",TV Estrella

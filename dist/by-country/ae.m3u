@@ -30,6 +30,12 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama/2c28a458e2f3253e678
 https://dbbv9umqcd7cs.cloudfront.net/out/v1/db15b75c3cc0400c91961468d6a232ac/index.m3u8
 #EXTINF:-1 tvg-id="MBCPersia.ae@SD" tvg-name="MBC Persia" group-title="MBC" tvg-logo="https://i.imgur.com/4FXiyjn.png",MBC Persia
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-persia/818ee8e4b592dc497608f066d825bfb4/index.m3u8
+#EXTINF:-1 tvg-id="MBCPlusEtisalat.ae@SD" tvg-name="MBC+ Etisalat" group-title="MBC",MBC+ Etisalat
+http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_elife/index.m3u8
+#EXTINF:-1 tvg-id="MBCPlusPower.ae@SD" tvg-name="MBC+ Power" group-title="MBC" tvg-logo="https://i.imgur.com/SWa6PX4.png",MBC+ Power
+http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_power/index.m3u8
+#EXTINF:-1 tvg-id="MBCPlusVariety.ae@SD" tvg-name="MBC+ Variety" group-title="MBC" tvg-logo="https://i.imgur.com/SfA0YaR.png",MBC+ Variety
+http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_variety/index.m3u8
 #EXTINF:-1 tvg-id="NickJrArabia.ae@SD" tvg-name="Nick Jr. Arabia" group-title="Nickelodeon" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png",Nick Jr. Arabia
 http://85.237.89.159:3342/ar-s/Nick-jr/index.m3u8
 #EXTINF:-1 tvg-id="NickelodeonArabia.ae@SD" tvg-name="Nickelodeon Arabia" group-title="Nickelodeon" tvg-logo="https://i.imgur.com/E84jnP8.png",Nickelodeon Arabia
@@ -49,6 +55,8 @@ https://amg01117-amg01117c8-amgplt0643.playout.now3.amagi.tv/ts-eu-w1-n2/playlis
 https://amg30483-amg30483c23-amgplt0794.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg30483-amg30483c23-amgplt0794/playlist.m3u8?ads.appname=[APP_NAME]&ads.appstoreurl=[APP_STOREURL]&ads.appversion=[APP_VERSION]&ads.bundleid=[APP_BUNDLE]&ads.coppa=0&ads.country=[COUNTRY]&ads.deviceid=[DEVICE_ID]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.devicetype=[DEVICE_TYPE]&ads.donotsell=[DNS]&ads.fck=[FCK]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.givn=[NONCE]&ads.ic=[IC]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.ip=[IP]&ads.lat=[LMT]&ads.network_name=[networkname]&ads.targetad=[TARGETAD_ALLOWED]&ads.ua=[UA]&ads.usprivacy=[US_PRIVACY]&ads.viewsize=[VIEWSIZE]
 #EXTINF:-1 tvg-id="AlQamarTV.ae@SD" tvg-name="Al Qamar TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/zkBT0C8.png",Al Qamar TV
 https://streamer3.premio.link/alqamar/playlist.m3u8
+#EXTINF:-1 tvg-id="AlSafwa.ae@SD" tvg-name="Al Safwa" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/bMk4O5E.png",Al Safwa
+http://edge02.cdn.omxx.net/live/ar/ae/osn/safwah/index.m3u8
 #EXTINF:-1 tvg-id="AlShallalTV.ae@SD" tvg-name="Al Shallal TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/otAHLRo.png",Al Shallal TV
 https://amg01480-alshallalfze-alshallal-ono-q0hfg.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="AlSharqiyaMinKabla.ae@SD" tvg-name="Al Sharqiya Min Kabla" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/m4qheI4.png",Al Sharqiya Min Kabla
@@ -57,10 +65,38 @@ https://svs.itworkscdn.net/kablatvlive/kabtv1.smil/playlist.m3u8
 https://svs.itworkscdn.net/alwoustalive/alwoustatv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AlYaumTV.ae@SD" tvg-name="Al Yaum TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/rBixF3P.png",Al Yaum TV
 https://hlspackager.akamaized.net/live/DB/ALYAUM_TV/HLS/ALYAUM_TV.m3u8
+#EXTINF:-1 tvg-id="AlYawm.ae@SD" tvg-name="Al Yawm" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/0HYTK6w.png",Al Yawm
+http://edge02.cdn.omxx.net/live/ar/ae/osn/alyawm/index.m3u8
+#EXTINF:-1 tvg-id="Cinema1.ae@SD" tvg-name="Cinema 1" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/qvfmqE1.png",Cinema 1
+http://edge02.cdn.omxx.net/live/ar/ae/osn/cinema_1/index.m3u8
+#EXTINF:-1 tvg-id="Cinema2.ae@SD" tvg-name="Cinema 2" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/rOvgTZf.png",Cinema 2
+http://edge02.cdn.omxx.net/live/ar/ae/osn/cinema_2/index.m3u8
+#EXTINF:-1 tvg-id="Fann.ae@SD" tvg-name="Fann" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/bQWhS0W.png",Fann
+http://edge02.cdn.omxx.net/live/ar/ae/osn/fan/index.m3u8
+#EXTINF:-1 tvg-id="Fatafeat.ae@SD" tvg-name="Fatafeat" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/jCsUXTk.png",Fatafeat
+http://edge02.cdn.omxx.net/live/ar/ae/osn/fatafeat/index.m3u8
 #EXTINF:-1 tvg-id="NourTV.ae@SD" tvg-name="Nour TV" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/8c/Nourtv_logo.jpg",Nour TV
 https://cdn.bestream.io:19360/elfaro4/elfaro4.m3u8
 #EXTINF:-1 tvg-id="NTVUAEHD.ae@SD" tvg-name="NTV UAE HD" group-title="Other broadcasters" tvg-logo="https://play-lh.googleusercontent.com/YwH6c1AqIM7LFOIBx0taFOmdHeoyIhLChk8PZCEHMtdm06-fK4fmpmsTl9tMjDRHSvOtz6gFKQygccgXQgAVSTE",NTV UAE HD
 https://stream.logichost.in/NTV/live/chunklist_w833817414.m3u8
+#EXTINF:-1 tvg-id="OSNFamily.ae@SD" tvg-name="OSN Family" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/UHKrdBL.png",OSN Family
+http://edge02.cdn.omxx.net/live/ar/ae/osn/movies_Family/index.m3u8
+#EXTINF:-1 tvg-id="OSNMezze.ae@SD" tvg-name="OSN Mezze" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/BGypWYj.png",OSN Mezze
+http://edge02.cdn.omxx.net/live/ar/ae/osn/mezze/index.m3u8
+#EXTINF:-1 tvg-id="OSNMoviesAction.ae@SD" tvg-name="OSN Movies Action" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/uOzyKup.png",OSN Movies Action
+http://edge02.cdn.omxx.net/live/ar/ae/osn/movies_action/index.m3u8
+#EXTINF:-1 tvg-id="OSNMoviesHollywood.ae@SD" tvg-name="OSN Movies Hollywood" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ygywH3O.png",OSN Movies Hollywood
+http://edge02.cdn.omxx.net/live/ar/ae/osn/movies_hollywood/index.m3u8
+#EXTINF:-1 tvg-id="OSNSeriesPrime.ae@SD" tvg-name="OSN Series Prime" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/5UO3QHi.png",OSN Series Prime
+http://edge02.cdn.omxx.net/live/ar/ae/osn/crime/index.m3u8
+#EXTINF:-1 tvg-id="OSNShowcase.ae@SD" tvg-name="OSN Showcase" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/o43yDem.png",OSN Showcase
+http://edge02.cdn.omxx.net/live/ar/ae/osn/showcase/index.m3u8
+#EXTINF:-1 tvg-id="OSNShowcaseClassics.ae@SD" tvg-name="OSN Showcase Classics" group-title="Other broadcasters" tvg-logo="https://www.ooredoo.qa/web/wp-content/uploads/2025/01/OSNtv-Showcase-classic-494-wob.png",OSN Showcase Classics
+http://edge02.cdn.omxx.net/live/ar/ae/osn/showcase_classics/index.m3u8
+#EXTINF:-1 tvg-id="OSNYahala.ae@SD" tvg-name="OSN Yahala" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/FHyYEDC.png",OSN Yahala
+http://edge02.cdn.omxx.net/live/ar/ae/osn/yahala/index.m3u8
+#EXTINF:-1 tvg-id="OSNYahalaBilArabi.ae@SD" tvg-name="OSN Yahala Bil Arabi" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/963jtZb.png",OSN Yahala Bil Arabi
+http://edge02.cdn.omxx.net/live/ar/ae/osn/yahala_bil_arabi/index.m3u8
 #EXTINF:-1 tvg-id="PMC.ae@SD" tvg-name="PMC" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/AbrHI7K.png",PMC
 https://pmchls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="PMCRoyale.ae@SD" tvg-name="PMC Royale" group-title="Other broadcasters",PMC Royale
@@ -79,6 +115,8 @@ https://live.kwikmotion.com/smc1live/smc1tv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="SpacetoonArabic.ae@SD" tvg-name="Spacetoon Arabic" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/en/2/2b/Spacetoon_logo.png",Spacetoon Arabic
 #EXTVLCOPT:http-referrer=https://spacetoon.com
 https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u8
+#EXTINF:-1 tvg-id="StarMoviesMiddleEast.ae@SD" tvg-name="Star Movies Middle East" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/JhT3k6R.png",Star Movies Middle East
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_star_movies_hd/index.m3u8
 #EXTINF:-1 tvg-id="StarWorldMiddleEast.ae@SD" tvg-name="Star World Middle East" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/TD8d1eQ.png",Star World Middle East
 http://85.237.89.159:3342/ar-s/STAR-World-HD/index.m3u8
 #EXTINF:-1 tvg-id="WatarRadio.ae@SD" tvg-name="Watar Radio" group-title="Other broadcasters" tvg-logo="https://sbauae.faulio.com/storage/mediagallery/d2/ad/fullhd_48adf2291d08266c05ed1b0c24f326c86b1095b7.png",Watar Radio

@@ -60,8 +60,6 @@ https://s5.mexside.net:1936/lsac/lsac/playlist.m3u8
 https://s5.mexside.net:1936/envio2/envio2/playlist.m3u8
 #EXTINF:-1 tvg-id="BAMOSTV.mx@SD" tvg-name="BAMOS TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ntK4D64.png",BAMOS TV
 https://video2.getstreamhosting.com:19360/8092/8092.m3u8
-#EXTINF:-1 tvg-id="CaliforniaMediosTV.mx@SD" tvg-name="California Medios TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/IDvpRNI.png",California Medios TV
-https://s5.mexside.net:1936/medios/medios/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal5TVCozumel.mx@SD" tvg-name="Canal 5 TV Cozumel" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/0nzNMuP.jpeg",Canal 5 TV Cozumel
 https://video0.rogohosting.com:19360/tvcozumel/tvcozumel.m3u8
 #EXTINF:-1 tvg-id="Canal10Durango.mx@SD" tvg-name="Canal 10 Durango" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/H34quHQ.png",Canal 10 Durango
@@ -179,6 +177,9 @@ https://webprod.sipse.com.mx:8080/show/tvcun.m3u8
 https://s5.mexside.net:1936/enlinea/enlinea/playlist.m3u8
 #EXTINF:-1 tvg-id="SonyChannel.mx@SD" tvg-name="Sony Channel" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png",Sony Channel
 https://streaming.onnethn.com/SONY_HD/index.m3u8
+#EXTINF:-1 tvg-id="TeleYucatan.mx@SD" tvg-name="Tele Yucatan" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/XkpDSmO.png",Tele Yucatan
+#EXTVLCOPT:http-referrer=https://www.teleyucatan.gob.mx/
+https://5ca3e84a76d30.streamlock.net/teleyucatan/videoteleyucatan/playlist.m3u8
 #EXTINF:-1 tvg-id="TeleFormula.mx@SD" tvg-name="TeleFormula" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/y0a0xwY.png",TeleFormula
 https://mdstrm.com/live-stream-playlist/62f2c855f7981b5a5a2d8763.m3u8
 #EXTINF:-1 tvg-id="Telemax.mx@XEWHTDT" tvg-name="Telemax (XEWHTDT)" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/klhTyDU.png",Telemax (XEWHTDT)
@@ -213,6 +214,8 @@ https://5ca3e84a76d30.streamlock.net/gpacifico4/smil:mazatlan.smil/playlist.m3u8
 https://5ca3e84a76d30.streamlock.net/gpacifico3/obregon.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="UAATV.mx@SD" tvg-name="UAA TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/brCSiGh.png",UAA TV
 https://5fe2654d6127d.streamlock.net/uaa2/videouaa2/playlist.m3u8
+#EXTINF:-1 tvg-id="UMTV.mx@SD" tvg-name="UMTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/sjxVdPh.png",UMTV
+https://60417ddeaf0d9.streamlock.net/montemorelos/videomontemorelos/playlist.m3u8
 #EXTINF:-1 tvg-id="VisionTelevision.mx@SD" tvg-name="Vision Television" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/HV5tgcM.png",Vision Television
 https://cloudvideo.servers10.com:8081/8016/index.m3u8
 #EXTINF:-1 tvg-id="WeatherSpy.mx@SD" tvg-name="WeatherSpy" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/KIEKOt1.png",WeatherSpy

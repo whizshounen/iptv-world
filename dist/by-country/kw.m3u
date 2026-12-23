@@ -1,4 +1,10 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="AlBawadiTV.kw@SD" tvg-name="Al-Bawadi TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/i3FRml2.png",Al-Bawadi TV
+http://edge02.cdn.omxx.net/live/ar/kw/xx/albawadi/index.m3u8
+#EXTINF:-1 tvg-id="AlraiTV.kw@SD" tvg-name="Alrai TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ZohZFuq.png",Alrai TV
+http://edge02.cdn.omxx.net/live/ar/kw/xx/alrai/index.m3u8
+#EXTINF:-1 tvg-id="AlshahedTV.kw@SD" tvg-name="Alshahed TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/aiK384O.png",Alshahed TV
+http://edge02.cdn.omxx.net/live/ar/kw/xx/alshahed/index.m3u8
 #EXTINF:-1 tvg-id="Ch4TeenDocumentary.kw@SD" tvg-name="Ch4Teen Documentary" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/pHpFGeg.png",Ch4Teen Documentary
 https://ch14.tv/live/ch4teendoc/playlist.m3u8
 #EXTINF:-1 tvg-id="KTV1.kw@SD" tvg-name="KTV 1" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/kG0d8Ay.png",KTV 1

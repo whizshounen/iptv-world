@@ -83,10 +83,6 @@ https://k20.usastreams.com:8081/telered/index.m3u8
 https://s1.tvdatta.com:3582/live/telesurlive.m3u8
 #EXTINF:-1 tvg-id="TicaVision.cr@SD" tvg-name="TicaVision" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/mev90pC.jpg",TicaVision
 https://5eac7b031d945.streamlock.net/TICAVISION/TICAVISION/playlist.m3u8
-#EXTINF:-1 tvg-id="Trivision36.cr@SD" tvg-name="Trivision 36" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/aadWnIx.jpg",Trivision 36
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
-#EXTVLCOPT:http-referrer=https://player.instantvideocloud.net/
-https://liveingesta118.cdnmedia.tv/trivisionlive/rtmp01-900/chunklist.m3u8?DVR=
 #EXTINF:-1 tvg-id="TVSurCanal9.cr@SD" tvg-name="TV Sur Canal 9" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/7HbISMV.png",TV Sur Canal 9
 http://tv.ticosmedia.com:1935/TVSUR/TVSUR/playlist.m3u8
 #EXTINF:-1 tvg-id="TVSurCanal14.cr@SD" tvg-name="TV Sur Canal 14" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/OpHYYZA.png",TV Sur Canal 14
