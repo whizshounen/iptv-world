@@ -1,6 +1,10 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="MTVAva.fi@HD" tvg-name="MTV Ava" group-title="MTV" tvg-logo="https://i.imgur.com/WxNCiAk.png",MTV Ava
 https://live-fi.tvkaista.net/ava/live.m3u8
+#EXTINF:-1 tvg-id="MTVSub.fi@HD" tvg-name="MTV Sub" group-title="MTV" tvg-logo="https://i.imgur.com/rmV8LO1.png",MTV Sub
+https://live-fi.tvkaista.net/sub/live.m3u8
+#EXTINF:-1 tvg-id="Eveo.fi@SD" tvg-name="Eveo" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/fFIq7tY.png",Eveo
+https://live-fi.tvkaista.net/eveo/live.m3u8?hd=true
 #EXTINF:-1 tvg-id="Hero.fi@SD" tvg-name="Hero" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/4t5JQLY.png",Hero
 https://live-fi.tvkaista.net/hero/live.m3u8?hd=true
 #EXTINF:-1 tvg-id="HimlenTV7.fi@SD" tvg-name="Himlen TV7" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/k8a7KNn.png",Himlen TV7
@@ -17,6 +21,8 @@ https://live-fi.tvkaista.net/mtv3/live.m3u8
 https://streaming.nartv.fi/live/ngrp:NAR_TV.stream_all/playlist.m3u8
 #EXTINF:-1 tvg-id="NavahangTV.fi@SD" tvg-name="Navahang TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/YteKXJy.png",Navahang TV
 https://hls.navahang.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="Nelonen.fi@SD" tvg-name="Nelonen" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/BFbCyfY.png",Nelonen
+https://live-fi.tvkaista.net/nelonen/live.m3u8
 #EXTINF:-1 tvg-id="NopolaNews.fi@SD" tvg-name="Nopola News" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/vDoQaGl.png",Nopola News
 https://virta2.nopolanews.fi:8443/live/smil:Stream1.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="OnniTV.fi@SD" tvg-name="Onni TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Vba4jUk.png",Onni TV
