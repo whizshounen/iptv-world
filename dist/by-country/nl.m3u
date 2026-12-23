@@ -53,8 +53,6 @@ https://dash2.antik.sk/live/test_fashionbox_medium_atk/playlist.m3u8
 https://dash3.antik.sk/live/test_fast_and_funbox_medium_atk/playlist.m3u8
 #EXTINF:-1 tvg-id="FightBox.nl@HD" tvg-name="FightBox" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/mRsnztA.png",FightBox
 https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8
-#EXTINF:-1 tvg-id="FightBox.nl@Rossiya" tvg-name="FightBox (Rossiya)" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/mRsnztA.png",FightBox (Rossiya)
-http://194.213.121.1:4321/udp/228.0.0.229:1234
 #EXTINF:-1 tvg-id="FunBoxUHD.nl@SD" tvg-name="FunBox UHD" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/9FJct9o.png",FunBox UHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 https://webtvstream.bhtelecom.ba/funbox.m3u8

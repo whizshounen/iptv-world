@@ -61,6 +61,8 @@ https://v1.tustreaming.cl/canal30loncomilla/index.m3u8
 https://videostream.chileservidores.com:8081/chiloe2/index.m3u8
 #EXTINF:-1 tvg-id="CanalISB.cl@SD" tvg-name="Canal ISB" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/cQ4ggTw.png",Canal ISB
 https://unlimited1-us.dps.live/isb/isb.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="CanalLatino54.cl@SD" tvg-name="Canal Latino 54" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/mKUQoX7.png",Canal Latino 54
+https://videostream.chileservidores.com:8081/latina/index.m3u8
 #EXTINF:-1 tvg-id="CanalLocal.cl@SD" tvg-name="Canal Local" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ReZXqWR.png",Canal Local
 https://v2.tustreaming.cl/canallocalcl/index.m3u8
 #EXTINF:-1 tvg-id="CanalSurvisionAlerce.cl@SD" tvg-name="Canal Survision Alerce" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/FknQYSp.png",Canal Survision Alerce
@@ -71,6 +73,8 @@ https://freya.mivideo.pro/centraltv/video.m3u8
 https://v2.tustreaming.cl/chilechannel/index.m3u8
 #EXTINF:-1 tvg-id="ChileVision.cl@SD" tvg-name="ChileVision" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/PRijvR0.png",ChileVision
 http://186.33.57.100:8000/play/a13e/index.m3u8
+#EXTINF:-1 tvg-id="ChiloeRed25.cl@SD" tvg-name="Chiloe Red 25" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/3tqrImm.png",Chiloe Red 25
+https://v2.tustreaming.cl/chiloered/index.m3u8
 #EXTINF:-1 tvg-id="ChinaChannel.cl@SD" tvg-name="China Channel" group-title="Other broadcasters" tvg-logo="https://cdn.m3u.cl/logo/1769_China_Channel.png",China Channel
 https://v2.tustreaming.cl/chinachannel/index.m3u8
 #EXTINF:-1 tvg-id="ChocolateFM.cl@SD" tvg-name="Chocolate FM" group-title="Other broadcasters" tvg-logo="https://cdn.m3u.cl/logo/382_ChocolateFM.png",Chocolate FM
@@ -93,8 +97,6 @@ https://stmv2.voxtvhd.com.br/crtvchile/crtvchile/playlist.m3u8
 https://5eaccbab48461.streamlock.net:1936/dancefm_1/dancefm_1/playlist.m3u8
 #EXTINF:-1 tvg-id="DCHTV.cl@SD" tvg-name="DCH TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/65Xk6oI.png",DCH TV
 https://v2.tustreaming.cl/dchtv/index.m3u8
-#EXTINF:-1 tvg-id="DecimaTV.cl@SD" tvg-name="Decima TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/eu8hDDc.png",Decima TV
-https://unlimited2-cl-isp.dps.live/decimatv/decimatv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="El3deConce.cl@SD" tvg-name="El 3 de Conce" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/KvsrWyE.png",El 3 de Conce
 https://5ff3d9babae13.streamlock.net/xedkektnqj/xedkektnqj/playlist.m3u8
 #EXTINF:-1 tvg-id="ElCanalFeliz.cl@SD" tvg-name="El Canal Feliz" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/UlmYraS.png",El Canal Feliz
@@ -187,6 +189,8 @@ https://video.ipstream.cl:3710/hybrid/play.m3u8
 https://vdochile.com:3194/live/mvqutymylive.m3u8
 #EXTINF:-1 tvg-id="NCTV.cl@SD" tvg-name="NCTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/oo5vDBv.png",NCTV
 https://pantera1-100gb-cl-movistar.dps.live/nctv/nctv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="NinaTV.cl@SD" tvg-name="Nina TV" group-title="Other broadcasters" tvg-logo="https://cdn.m3u.cl/logo/1552_Nina_TV.png",Nina TV
+https://tv1.ninatv.cl/hls/stream.m3u8
 #EXTINF:-1 tvg-id="NuevoTiempoTV.cl@SD" tvg-name="Nuevo Tiempo TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/eCPzibM.png",Nuevo Tiempo TV
 http://190.181.61.93:8000/play/a00o/index.m3u8
 #EXTINF:-1 tvg-id="OdiseaTV.cl@SD" tvg-name="Odisea TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/8SCnoiZ.png",Odisea TV
@@ -198,6 +202,8 @@ https://v4.tustreaming.cl/retroplaytv/index.m3u8
 https://envivo.osornotv.cl/memfs/cb5800be-330b-40c9-8519-af788c7e29eb.m3u8
 #EXTINF:-1 tvg-id="PalMundoFM.cl@SD" tvg-name="PalMundo FM" group-title="Other broadcasters" tvg-logo="https://cdn.m3u.cl/logo/1803_PalMundo_FM.png",PalMundo FM
 https://streampanelcp.palmundofm.cl/hls/palmundofm/visual/hd.m3u8
+#EXTINF:-1 tvg-id="PatagoniaRadioTV.cl@SD" tvg-name="Patagonia Radio TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/oFuWBZO.png",Patagonia Radio TV
+https://video01.logicahost.com.br/grupomedia/grupomedia/playlist.m3u8
 #EXTINF:-1 tvg-id="Pauta.cl@SD" tvg-name="Pauta" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/UAKLJAt.png",Pauta
 https://redirector.rudo.video/hls-video/ey6283je82983je9823je8jowowiekldk9838274/pautatv/pautatv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="PichilemuTV.cl@SD" tvg-name="Pichilemu TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/eaJVCwM.png",Pichilemu TV
@@ -326,8 +332,7 @@ https://stv4.janus.cl/playlist/stream.m3u8
 #EXTINF:-1 tvg-id="TVPlus.cl@SD" tvg-name="TV+" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/TV%2B_%282018%29.png/960px-TV%2B_%282018%29.png",TV+
 https://jireh-8-hls-video-us-isp.dps.live/hls-video/ey6283je82983je9823je8jowowiekldk9838274/tvmas/tvmas.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TVN.cl@SD" tvg-name="TVN" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/3FKZHL4.png",TVN
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
-http://15.204.246.24:8080/TVNHD/index.m3u8
+http://138.121.15.230:9002/TVN/index.m3u8
 #EXTINF:-1 tvg-id="TVN3.cl@SD" tvg-name="TVN3" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/9LEiQPJ.png",TVN3
 https://mdstrm.com/live-stream-playlist/5653641561b4eba30a7e4929.m3u8
 #EXTINF:-1 tvg-id="TVOSanVicente.cl@SD" tvg-name="TVO San Vicente" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/PCVWtHd.png",TVO San Vicente
