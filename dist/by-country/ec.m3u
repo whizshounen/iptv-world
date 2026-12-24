@@ -32,8 +32,6 @@ https://streamtv.wnetwork.app/elsolnetworktv.m3u8
 http://186.33.57.100:8000/play/a19i/index.m3u8
 #EXTINF:-1 tvg-id="GaviotaTV.ec@SD" tvg-name="Gaviota TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/1vlZA6O.png",Gaviota TV
 https://gaviotatv.streamseguro.com:3195/live/gaviotatvlive.m3u8
-#EXTINF:-1 tvg-id="HechosEcuador.ec@SD" tvg-name="Hechos Ecuador" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/koMQZNX.png",Hechos Ecuador
-https://online.hechosecuador.com:5443/WebRTCApp/streams/hechosecuador.m3u8
 #EXTINF:-1 tvg-id="IeanJesusEcuador.ec@SD" tvg-name="IeanJesus Ecuador" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/TyckDSV.png",IeanJesus Ecuador
 https://cloud37.ecuatel.com/iglesia2020/Stream1/playlist.m3u8
 #EXTINF:-1 tvg-id="InfinitaTV.ec@SD" tvg-name="Infinita TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/1nHxdkR.png",Infinita TV
@@ -48,6 +46,8 @@ https://loretotv.moxapps.shop/live/QFM7KYOlxWd47ybXB3Z1u2P13Py1/index.m3u8
 https://revo2.discovr.now/majestadtv.m3u8
 #EXTINF:-1 tvg-id="Manavision.ec@SD" tvg-name="Manavision" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/mZkW342.png",Manavision
 https://play.once.net.ec/play/Ily2oYdd3E1fi9wK2zORoRovFU9P5xM0g3CNVK2MT0M/.m3u8
+#EXTINF:-1 tvg-id="MarcaTV.ec@SD" tvg-name="Marca TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ez1NxwJ.jpg",Marca TV
+http://200.7.219.221:8088/live/livetv/index.m3u8
 #EXTINF:-1 tvg-id="MaxivisionCanal8.ec@SD" tvg-name="Maxivision Canal 8" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/rlFAtnO.jpeg",Maxivision Canal 8
 http://181.119.97.124:8080/play/a00w/index.m3u8
 #EXTINF:-1 tvg-id="MelRadioTV.ec@SD" tvg-name="Mel Radio TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/uu8Clh2.png",Mel Radio TV
@@ -93,8 +93,6 @@ https://video.compuwebecuador.com:3672/live/onlineeclive.m3u8
 https://video.makrodigital.com/radiopuntorojo/radiopuntorojo/playlist.m3u8
 #EXTINF:-1 tvg-id="REYTVCanal39.ec@HD" tvg-name="REY TV Canal 39" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Vsa29Jx.jpeg",REY TV Canal 39
 https://cloudvideo.servers10.com:8081/8064/index.m3u8
-#EXTINF:-1 tvg-id="RTRTV.ec@SD" tvg-name="RTRTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/dvP2yqB.png",RTRTV
-https://tv3ecuador.site/hls/stream/index.m3u8
 #EXTINF:-1 tvg-id="RTS.ec@SD" tvg-name="RTS" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/PML8cJA.png",RTS
 http://186.33.57.100:8000/play/a19l/index.m3u8
 #EXTINF:-1 tvg-id="RTU.ec@SD" tvg-name="RTU" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/1OWvMP4.png",RTU

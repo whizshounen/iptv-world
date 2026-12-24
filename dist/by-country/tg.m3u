@@ -1,4 +1,7 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="ChandelTV.tg@SD" tvg-name="Chandel TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/jQO7dVE.png",Chandel TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+https://kali.vdopanel.com:3660/live/vj6jlam1rlive.m3u8
 #EXTINF:-1 tvg-id="NWEconomie.tg@SD" tvg-name="NW Economie" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/OmlFQa8.png",NW Economie
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://hls.newworldtv.com/nw-economie/video/live.m3u8
