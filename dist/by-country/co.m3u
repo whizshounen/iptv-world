@@ -139,9 +139,6 @@ https://movil.ejeserver.com/live/masmusica.m3u8
 https://backupmaxmedia.hvmultiplay.com/hls/stream2/momento24.m3u8
 #EXTINF:-1 tvg-id="Noticiero90Minutos.co@SD" tvg-name="Noticiero 90 Minutos" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ThaRRCN.png",Noticiero 90 Minutos
 https://play.cdn.enetres.net/621B146D29C541AFB1507809F038F471021/021/playlist.m3u8
-#EXTINF:-1 tvg-id="NSTV.co@SD" tvg-name="NSTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ES6xFAv.png",NSTV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
-http://138.186.23.7:22281/nstv/nstv/playlist.m3u8
 #EXTINF:-1 tvg-id="OasisTV.co@SD" tvg-name="Oasis TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/VKYzFpZ.png",Oasis TV
 https://5e85d90130e77.streamlock.net/6020/6020/playlist.m3u8
 #EXTINF:-1 tvg-id="OrigenChannel.co@SD" tvg-name="Origen Channel" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/QI3b4HI.png",Origen Channel
@@ -181,16 +178,10 @@ https://backupmaxmedia.hvmultiplay.com/hls/stream4/supermusica.m3u8
 https://us.streaminghd.cl/suramtv/index.m3u8
 #EXTINF:-1 tvg-id="TDIColombia.co@SD" tvg-name="TDI Colombia" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/svNeBNv.png",TDI Colombia
 https://live.amelbatv.co:81/tdicolombiatv/index.m3u8
-#EXTINF:-1 tvg-id="TeleAmiga.co@SD" tvg-name="Tele Amiga" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/gBZFZNv.png",Tele Amiga
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
-https://liveingesta118.cdnmedia.tv/teleamigatvlive/smil:dvrlive.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TeleMocoaCanal10.co@SD" tvg-name="Tele Mocoa Canal 10" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/XHtpEfu.png",Tele Mocoa Canal 10
 https://live.amelbatv.co:81/telemocoalive/index.m3u8
 #EXTINF:-1 tvg-id="TeleSanJacinto.co@SD" tvg-name="Tele San Jacinto" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/t8aT4eT.png",Tele San Jacinto
 https://vs20.live.opencaster.com/sjradio_4c916ece/index.m3u8
-#EXTINF:-1 tvg-id="TeleVid.co@SD" tvg-name="Tele Vid" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/OZ4kiXP.png",Tele Vid
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
-https://liveingesta118.cdnmedia.tv/televidtvlive/smil:rtmp01.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Teleantioquia.co@SD" tvg-name="Teleantioquia" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/6WMV2Az.png",Teleantioquia
 http://181.78.211.244:8005/play/a07y/index.m3u8
 #EXTINF:-1 tvg-id="Telebolivar.co@SD" tvg-name="Telebolivar" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/dYhnVoV.png",Telebolivar
@@ -200,14 +191,8 @@ https://tvstreaming.albpo.com/memfs/18dd99fc-d98e-41ad-b5e8-03f2d7f98bdb.m3u8
 http://181.78.16.156:18000/play/a0dt
 #EXTINF:-1 tvg-id="Telecaribe.co@SD" tvg-name="Telecaribe" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/E35cXHt.png",Telecaribe
 http://38.134.250.110:8000/play/a013/index.m3u8
-#EXTINF:-1 tvg-id="TelecaribePlus.co@SD" tvg-name="Telecaribe Plus" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/su7Y5bC.png",Telecaribe Plus
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
-https://liveingesta118.cdnmedia.tv/telecaribetvlive/smil:rtmp02.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Teleislas.co@SD" tvg-name="Teleislas" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/aKHGRyk.png",Teleislas
 http://181.78.211.244:8005/play/a08d/index.m3u8
-#EXTINF:-1 tvg-id="Telemedellin.co@SD" tvg-name="Telemedellin" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/6NGOIhH.png",Telemedellin
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
-https://liveingesta118.cdnmedia.tv/tvtelemedellinlive/smil:rtmp01.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TeleNostalgia.co@SD" tvg-name="TeleNostalgia" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/WZeMZNy.png",TeleNostalgia
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 http://38.134.250.110:8000/play/a01q/index.m3u8
@@ -217,6 +202,8 @@ https://play.cdn.enetres.net/6E5C615AA5FF4123ACAF0DAB57B7B8DC021/022/playlist.m3
 https://cloud6.livescast.com:3900/live/tevecolombialive.m3u8
 #EXTINF:-1 tvg-id="TuUniversoTV.co@SD" tvg-name="Tu Universo TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/e6esjLZ.jpg",Tu Universo TV
 https://5bf8041cb3fed.streamlock.net/TUUNIVERSOTV/TUUNIVERSOTV/playlist.m3u8
+#EXTINF:-1 tvg-id="TV3LaPlata.co@SD" tvg-name="TV3 La Plata" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/uRMq5HC.jpeg",TV3 La Plata
+https://live.amelbatv.co:81/teleopita/index.fmp4.m3u8
 #EXTINF:-1 tvg-id="TVGolfoUraba.co@SD" tvg-name="TV Golfo Uraba" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Nd5axnS.png",TV Golfo Uraba
 https://stmv7.voxtvhd.com.br/golfo/golfo/playlist.m3u8
 #EXTINF:-1 tvg-id="TVIpiales.co@SD" tvg-name="TV Ipiales" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ONkLzdn.jpg",TV Ipiales
@@ -224,8 +211,6 @@ https://stmv7.voxtvhd.com.br/golfo/golfo/playlist.m3u8
 https://server.asilivehd.com/live/tvipiale.m3u8
 #EXTINF:-1 tvg-id="TVAgro.co@SD" tvg-name="TVAgro" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/9nzY7Ch.png",TVAgro
 http://186.33.57.100:8000/play/a1t8/index.m3u8
-#EXTINF:-1 tvg-id="TVGracia.co@SD" tvg-name="TVGracia" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/tMl4ISO.png",TVGracia
-https://vs20.live.opencaster.com/diego_57244803/index.m3u8
 #EXTINF:-1 tvg-id="TVNGlobal.co@SD" tvg-name="TVN Global" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/1TcZUzH.png",TVN Global
 https://videostreaming2.vsgtech.co:3470/live/canaltvnlive.m3u8
 #EXTINF:-1 tvg-id="UMCTV.co@SD" tvg-name="UMC TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/YQUK4wO.png",UMC TV

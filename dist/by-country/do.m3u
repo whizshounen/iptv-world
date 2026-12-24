@@ -17,9 +17,6 @@ https://183.giatvcdn.com/giatv/giatv-adoram/adoram/playlist.m3u8
 https://fox.hostlagarto.com:8081/aguilatv/playlist.m3u8
 #EXTINF:-1 tvg-id="AhoraTV.do@SD" tvg-name="Ahora TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/dyJyuXc.png",Ahora TV
 https://stream.haislin.com/ahoratv/index.m3u8
-#EXTINF:-1 tvg-id="AIONTV.do@SD" tvg-name="AION TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/DBvm7YS.png",AION TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
-https://edge.essastream.com/aiontelevision/playlist.m3u8
 #EXTINF:-1 tvg-id="AlcarrizosTV.do@SD" tvg-name="Alcarrizos TV" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/C3fdPYGs/Alcarrizo.jpg",Alcarrizos TV
 https://5790d294af2dc.streamlock.net/alcarrizostv/alcarrizostv/playlist.m3u8
 #EXTINF:-1 tvg-id="AlegreTVRD.do@SD" tvg-name="Alegre TV RD" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/O6USO8r.png",Alegre TV RD
@@ -30,6 +27,8 @@ https://stream.haislin.com/ls_j3BOKxBbUJ/index.m3u8
 https://ddycmnicl95kp.cloudfront.net/live/1odfmwd056bc/master.m3u8
 #EXTINF:-1 tvg-id="Antena21.do@HD" tvg-name="Antena 21" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/QE0XWLh.png",Antena 21
 https://ddycmnicl95kp.cloudfront.net/live/g0j7tkd8z6ih/master.m3u8
+#EXTINF:-1 tvg-id="AtabalTV.do@HD" tvg-name="Atabal TV" group-title="Other broadcasters" tvg-logo="https://imgur.com/QWR9SOH.png",Atabal TV
+https://vdopanel.jlahozconsulting.com:3648/live/atabaltvlive.m3u8
 #EXTINF:-1 tvg-id="BajoTechoTV.do@SD" tvg-name="Bajo Techo TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/I2wRq88.png",Bajo Techo TV
 https://fox.hostlagarto.com:8081/bajotechotv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="BaniVision.do@HD" tvg-name="Bani Vision" group-title="Other broadcasters" tvg-logo="https://www.banivision.com/wp-content/uploads/2023/04/Bani-Vision-Favicon.png",Bani Vision
@@ -69,6 +68,8 @@ https://canalda.rgradio.net:3084/live/canaldalive.m3u8
 https://cdn.streamingcpanel.com:3545/live/canangatlive.m3u8
 #EXTINF:-1 tvg-id="CaobaTVRadio.do@HD" tvg-name="Caoba TV Radio" group-title="Other broadcasters" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3906-294x165-FFFFFF.jpg",Caoba TV Radio
 https://host.streamingnation.live:3940/live/caobatvlive.m3u8
+#EXTINF:-1 tvg-id="Carivision.do@SD" tvg-name="Carivision" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/XjGb2UM.png",Carivision
+https://ss2.tvrdomi.com:1936/carivision/carivision/playlist.m3u8
 #EXTINF:-1 tvg-id="CascaraTV.do@SD" tvg-name="Cascara TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/DEUR7mB.png",Cascara TV
 https://ss2.tvrdomi.com:1936/cascaratv/cascaratv/playlist.m3u8
 #EXTINF:-1 tvg-id="CDN.do@HD" tvg-name="CDN" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/eQyjIgf.png",CDN
@@ -127,8 +128,6 @@ https://fox.hostlagarto.com:8081/deltatv50/tracks-v1a1/mono.m3u8
 https://live2.telemicro.com.do/live/digital15cast_1080p/playlist.m3u8
 #EXTINF:-1 tvg-id="DigitalVision63.do@SD" tvg-name="Digital Vision 63" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/FQkLIMR.png",Digital Vision 63
 https://ss2.tvrdomi.com:1936/digitalvision/digitalvision/playlist.m3u8
-#EXTINF:-1 tvg-id="EcosCanal57.do@HD" tvg-name="Ecos Canal 57" group-title="Other broadcasters" tvg-logo="https://imgur.com/ccFwraQ.png",Ecos Canal 57
-https://live.obitv.com.do/canal57.m3u8
 #EXTINF:-1 tvg-id="Ecovision.do@SD" tvg-name="Ecovision" group-title="Other broadcasters" tvg-logo="https://imgur.com/Y4ahiYu.png",Ecovision
 https://streaming.grupomediosdelnorte.com:19360/ecovision/ecovision.m3u8
 #EXTINF:-1 tvg-id="ElNuevoDiarioTV.do@SD" tvg-name="El Nuevo Diario TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/yjuTl6N.png",El Nuevo Diario TV
@@ -149,8 +148,6 @@ https://stream.haislin.com/entelevision/index.m3u8
 #EXTINF:-1 tvg-id="EnterateRD.do@HD" tvg-name="Enterate RD" group-title="Other broadcasters" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3508-294x165-FFFFFF.jpg",Enterate RD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://5790d294af2dc.streamlock.net/enteraterd/enteraterd/playlist.m3u8
-#EXTINF:-1 tvg-id="EntunoTV.do@HD" tvg-name="Entuno TV" group-title="Other broadcasters" tvg-logo="https://imgur.com/U9OsybQ.jpg",Entuno TV
-https://soportedvb.click:3442/live/entunotvlive.m3u8
 #EXTINF:-1 tvg-id="Extra86TV.do@HD" tvg-name="Extra 86 TV" group-title="Other broadcasters" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3780-294x165-FFFFFF.jpg",Extra 86 TV
 https://video-eu1.streamerr.co/hls/sb77f834a54/live.m3u8
 #EXTINF:-1 tvg-id="Farovision.do@SD" tvg-name="Farovision" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/YtdOXWb.png",Farovision
@@ -268,6 +265,8 @@ https://cnn.hostlagarto.com/ntvnavarrete/index.m3u8
 https://5790d294af2dc.streamlock.net/Nexxo/Nexxo/playlist.m3u8
 #EXTINF:-1 tvg-id="NitidaTV.do@SD" tvg-name="Nitida TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/z9JkxcM.png",Nitida TV
 https://vs20.live.opencaster.com/bznudxxdtppv/index.m3u8
+#EXTINF:-1 tvg-id="Noticias16.do@SD" tvg-name="Noticias 16" group-title="Other broadcasters",Noticias 16
+https://edge.essastream.com/noticias16/playlist.m3u8
 #EXTINF:-1 tvg-id="NotisurTV.do@HD" tvg-name="Notisur TV" group-title="Other broadcasters" tvg-logo="https://rdomint.com/images/station/300.jpg",Notisur TV
 https://ss2.tvrdomi.com:1936/notisur/notisur/playlist.m3u8
 #EXTINF:-1 tvg-id="OEPMTV.do@SD" tvg-name="OEPM TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/QghtwMB.jpeg",OEPM TV
@@ -302,10 +301,6 @@ https://edge.essastream.com/rdntv/tracks-v1a1/mono.m3u8
 https://streamrd.cloud:5443/LiveApp/streams/J3E3REmLNBzirS9A10575071547538.m3u8
 #EXTINF:-1 tvg-id="RetrovisionTV.do@HD" tvg-name="Retro vision TV" group-title="Other broadcasters" tvg-logo="https://retrovisionmia.com/assets/retrovision-logo-BHToA3lv.png",Retro vision TV
 https://5790d294af2dc.streamlock.net/retrovision/retrovision/playlist.m3u8
-#EXTINF:-1 tvg-id="RNN.do@SD" tvg-name="RNN" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/12Z9qPw.png",RNN
-https://live.obitv.com.do/canal27.m3u8
-#EXTINF:-1 tvg-id="RNN.do@DOS" tvg-name="RNN (DOS)" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/12Z9qPw.png",RNN (DOS)
-https://live.obitv.com.do/canal67.m3u8
 #EXTINF:-1 tvg-id="RocavisionTV.do@SD" tvg-name="Rocavision TV" group-title="Other broadcasters" tvg-logo="https://imgur.com/FkHqqsi.jpg",Rocavision TV
 https://streamunoapp.com:3331/live/rocavisiontvlive.m3u8
 #EXTINF:-1 tvg-id="RomanaTVCanal42.do@SD" tvg-name="Romana TV Canal 42" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/EXnsmhx.png",Romana TV Canal 42
@@ -326,8 +321,6 @@ https://streamunoapp.com:3809/live/siembratvlive.m3u8
 https://stream1.28tv.online/Simavision/index.m3u8
 #EXTINF:-1 tvg-id="SiTV.do@SD" tvg-name="SiTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/f8bDccF.png",SiTV
 http://190.122.104.210:5080/LiveApp/streams/sitv2.m3u8
-#EXTINF:-1 tvg-id="Super7FM.do@SD" tvg-name="Super7FM" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/TJEqwZo.png",Super7FM
-https://stream.haislin.com/super7fm/index.m3u8
 #EXTINF:-1 tvg-id="SuperCanal.do@SD" tvg-name="Super Canal" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/AZBamNi.png",Super Canal
 https://cnn.hostlagarto.com/supercanalhd/playlist.m3u8
 #EXTINF:-1 tvg-id="SuperDigitalTV.do@SD" tvg-name="Super Digital TV" group-title="Other broadcasters" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3431-294x165-FFFFFF.jpg",Super Digital TV
@@ -355,8 +348,6 @@ https://teleola.ddns.net/hls/stream.m3u8
 https://cdn.telepoder.online:3229/dash/stream.m3u8
 #EXTINF:-1 tvg-id="TeleProyectoTV.do@HD" tvg-name="Tele Proyecto TV" group-title="Other broadcasters" tvg-logo="https://imgur.com/LmBxN5x.png",Tele Proyecto TV
 https://5790d294af2dc.streamlock.net/Teleproyecto/Teleproyecto/playlist.m3u8
-#EXTINF:-1 tvg-id="TeleBendicion.do@SD" tvg-name="TeleBendicion" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/nh4sNVI.png",TeleBendicion
-https://ss2.tvrdomi.com:1936/telebendicion/telebendicion/playlist.m3u8
 #EXTINF:-1 tvg-id="Telecanal12.do@SD" tvg-name="Telecanal 12" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/90cTK8S.png",Telecanal 12
 https://edge.essastream.com/telecanal12/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Telecanal28.do@SD" tvg-name="Telecanal 28" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/hEJ6lZ9.png",Telecanal 28
@@ -442,8 +433,6 @@ https://59d39900ebfb8.streamlock.net/tv10sanjuan/tv10sanjuan/playlist.m3u8
 https://streamtvs.tvcanalsur.com.do/hls/stream.m3u8
 #EXTINF:-1 tvg-id="TVCotuiCanal31.do@SD" tvg-name="TV Cotui Canal 31" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/sMF7JDm.png",TV Cotui Canal 31
 https://183.giatvcdn.com/ssh101/ssh101/tvcotui/playlist.m3u8
-#EXTINF:-1 tvg-id="TVExitos.do@SD" tvg-name="TV Exitos" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ahz7X7u.png",TV Exitos
-https://streaming.grupomediosdelnorte.com:19360/tvexitos/tvexitos.m3u8
 #EXTINF:-1 tvg-id="TVLuz.do@SD" tvg-name="TV Luz" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/FZUQ2WP.png",TV Luz
 https://host.streamingnation.live/p/3780/live/tvluzlive.m3u8
 #EXTINF:-1 tvg-id="TVMontanaCanal10.do@SD" tvg-name="TV Montana Canal 10" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/DHyRWc0.png",TV Montana Canal 10
@@ -459,8 +448,6 @@ https://edge.essastream.com/vozzmedia/index.m3u8
 https://videoserver.tmcreativos.com:19360/gkemzxrrmr/gkemzxrrmr.m3u8
 #EXTINF:-1 tvg-id="TVS.do@SD" tvg-name="TVS" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/a2YX1oj.jpg",TVS
 https://imagenuniversaltv.net:3741/live/tvslive.m3u8
-#EXTINF:-1 tvg-id="UVATV.do@HD" tvg-name="UVA TV" group-title="Other broadcasters" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3918-294x165-FFFFFF.jpg",UVA TV
-https://www.uvatvhd.com/hls.php?file=live.m3u8
 #EXTINF:-1 tvg-id="ValleNuevoTV.do@SD" tvg-name="Valle Nuevo TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/RvIkFxp.png",Valle Nuevo TV
 https://stmv6.voxtvhd.com.br/vallenuevotv/vallenuevotv/playlist.m3u8
 #EXTINF:-1 tvg-id="Vallevision.do@SD" tvg-name="Vallevision" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/lNpgFAU.png",Vallevision

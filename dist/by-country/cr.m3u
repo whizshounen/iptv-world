@@ -7,8 +7,6 @@ http://k3.usastreams.com/CableLatino/88stereo/playlist.m3u8
 https://acceso.mediosdecostarica.com:3638/live/360rftvcrlive.m3u8
 #EXTINF:-1 tvg-id="AgrotendenciaTV.cr@SD" tvg-name="Agrotendencia TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/frd60hR.png",Agrotendencia TV
 https://5fc584f3f19c9.streamlock.net/agrotendencia/videoagrotendencia_hls1/playlist.m3u8
-#EXTINF:-1 tvg-id="AntenaSeisTV.cr@SD" tvg-name="Antena Seis TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/9Nh2mo9.png",Antena Seis TV
-https://video1.azulstream.com:8081/antenaseistv/index.m3u8
 #EXTINF:-1 tvg-id="BestClasicosTV.cr@SD" tvg-name="BestClasicosTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/a/BRb8AVL.png",BestClasicosTV
 https://acceso.mediosdecostarica.com:3873/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="Canal1.cr@SD" tvg-name="Canal 1" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/KhNS8Dy/cropped-logoo-1.png",Canal 1
@@ -36,8 +34,8 @@ https://627bb251f23c7.streamlock.net:444/ExtremaKids/ExtremaKids/playlist.m3u8
 https://627bb251f23c7.streamlock.net:444/ExtremaTV/ExtremaTV/playlist.m3u8
 #EXTINF:-1 tvg-id="FUTV.cr@SD" tvg-name="FUTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/f8BkLql.png",FUTV
 http://186.33.57.100:8000/play/a179/index.m3u8
-#EXTINF:-1 tvg-id="GuatusoTV.cr@SD" tvg-name="Guatuso TV" group-title="Other broadcasters" tvg-logo="https://www.grupodgrajal.com/images/logoguatusochannel.png",Guatuso TV
-https://5cf4a2c2512a2.streamlock.net/8176/8176/playlist.m3u8
+#EXTINF:-1 tvg-id="GAMTVcr.cr@SD" tvg-name="GAMTV.cr" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/xFCS7wM/GAMTVCR.png",GAMTV.cr
+https://v2.azulstream.com:8081/gamtv/gamtv/index.m3u8
 #EXTINF:-1 tvg-id="HopeChannelPROYECTOJA.cr@SD" tvg-name="Hope Channel PROYECTO JA" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/VDyf36C.png",Hope Channel PROYECTO JA
 https://edge1-us-miami.picarto.tv/stream/hls/golive%2bXSTUDIOCODE/0_1/index.m3u8
 #EXTINF:-1 tvg-id="ImpactChannel.cr@SD" tvg-name="Impact Channel" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/YRRID7W.png",Impact Channel
@@ -83,10 +81,6 @@ https://k20.usastreams.com:8081/telered/index.m3u8
 https://s1.tvdatta.com:3582/live/telesurlive.m3u8
 #EXTINF:-1 tvg-id="TicaVision.cr@SD" tvg-name="TicaVision" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/mev90pC.jpg",TicaVision
 https://5eac7b031d945.streamlock.net/TICAVISION/TICAVISION/playlist.m3u8
-#EXTINF:-1 tvg-id="Trivision36.cr@SD" tvg-name="Trivision 36" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/aadWnIx.jpg",Trivision 36
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
-#EXTVLCOPT:http-referrer=https://player.instantvideocloud.net/
-https://liveingesta118.cdnmedia.tv/trivisionlive/rtmp01-900/chunklist.m3u8?DVR=
 #EXTINF:-1 tvg-id="TVSurCanal9.cr@SD" tvg-name="TV Sur Canal 9" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/7HbISMV.png",TV Sur Canal 9
 http://tv.ticosmedia.com:1935/TVSUR/TVSUR/playlist.m3u8
 #EXTINF:-1 tvg-id="TVSurCanal14.cr@SD" tvg-name="TV Sur Canal 14" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/OpHYYZA.png",TV Sur Canal 14
