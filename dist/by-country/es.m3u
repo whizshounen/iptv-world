@@ -13,6 +13,10 @@ http://edge02.cdn.omxx.net/live/es/es/unit/blaze/index.m3u8
 http://edge02.cdn.omxx.net/live/ru/ru/unit/hollywood_hd/index.m3u8
 #EXTINF:-1 tvg-id="Historia.es@SD" tvg-name="Historia" group-title="AMC Networks" tvg-logo="https://i.imgur.com/VUy8xIG.png",Historia
 https://d1k3vzh2ivy22k.cloudfront.net/Historia.m3u8
+#EXTINF:-1 tvg-id="Somos.es@SD" tvg-name="Somos" group-title="AMC Networks" tvg-logo="https://i.imgur.com/xAyOKCB.png",Somos
+http://edge02.cdn.omxx.net/live/es/es/unit/somos/index.m3u8
+#EXTINF:-1 tvg-id="XTRM.es@SD" tvg-name="XTRM" group-title="AMC Networks" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/XTRM_Espa%C3%B1a.png/960px-XTRM_Espa%C3%B1a.png",XTRM
+http://edge02.cdn.omxx.net/live/es/es/unit/xtrm_hd/index.m3u8
 #EXTINF:-1 tvg-id="Canal33Madrid.es@SD" tvg-name="Canal 33 Madrid" group-title="Canal33" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Logo_Canal_33_Madrid_2025.jpg/960px-Logo_Canal_33_Madrid_2025.jpg",Canal 33 Madrid
 https://media2.streambrothers.com:1936/8140/8140/playlist.m3u8
 #EXTINF:-1 tvg-id="GaliciaTVAmerica.es@SD" tvg-name="Galicia TV America" group-title="CRTVG" tvg-logo="https://i.imgur.com/s59AaqG.png",Galicia TV America
@@ -62,11 +66,6 @@ https://lge-lgla2.otteravision.com/lge/lgcla/lgcla.m3u8
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/clan_int_main_1080.m3u8
 #EXTINF:-1 tvg-id="La1.es@SD" tvg-name="La 1" group-title="TVE" tvg-logo="https://i.ibb.co/MxJNPHsn/La-1.png",La 1
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=15619&avod=1&coppa=0&td=6&is_lat=%5BLMT%5D&dnt=%5BDNS%5D&us_privacy=%5BUS_PRIVACY%5D&did=%5BDEVICE_ID%5D&ip=%5BIP%5D&ua=%5BUA%5D&ifa_type=%5BIFA_TYPE%5D&app_bundle=%5BAPP_BUNDLE%5D
-#EXTINF:-1 tvg-id="La2.es@SD" tvg-name="La 2" group-title="TVE" tvg-logo="https://i.ibb.co/rfsr9PSh/La-2.png",La 2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
-https://rtvelivestream.rtve.es/rtvesec/la2/la2_main_dvr.m3u8
-#EXTINF:-1 tvg-id="La2Canarias.es@SD" tvg-name="La 2 Canarias" group-title="TVE" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Logo_La_2_Canarias.png/960px-Logo_La_2_Canarias.png",La 2 Canarias
-https://ztnr.rtve.es/ztnr/5468585.m3u8
 #EXTINF:-1 tvg-id="Radio3.es@SD" tvg-name="Radio 3" group-title="TVE" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/RNE_Radio_3_2026.svg/500px-RNE_Radio_3_2026.svg.png",Radio 3
 https://rtvelivestream.rtve.es/rtvesec/rne/rne3_main.m3u8
 #EXTINF:-1 tvg-id="RNEparatodos.es@SD" tvg-name="RNE para todos" group-title="TVE" tvg-logo="https://i.ibb.co/dsgrWTP8/fast-rneaudioparatodos-nac.png",RNE para todos
@@ -119,6 +118,8 @@ https://streaming01.gestec-video.com/hls/artequatreAlacanti.m3u8
 http://217.182.77.27/live/alcarriatv-livestream.m3u8
 #EXTINF:-1 tvg-id="Almeria24hTV.es@SD" tvg-name="Almeria 24h TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/GFjWtrV.png",Almeria 24h TV
 https://broadcast1.radioponiente.org/almeria24h_aac/index.m3u8
+#EXTINF:-1 tvg-id="AMCLiving.es@SD" tvg-name="AMC Living" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/VRP6BnZ/AMC-Living.png",AMC Living
+http://edge02.cdn.omxx.net/live/es/es/unit/decasa/index.m3u8
 #EXTINF:-1 tvg-id="Antena3Internacional.es@SD" tvg-name="Antena 3 Internacional" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/83/Antena3Internacional2025.png",Antena 3 Internacional
 http://138.59.177.78:9999/play/a08q/index.m3u8
 #EXTINF:-1 tvg-id="ArabiTVYecla.es@SD" tvg-name="Arabi TV Yecla" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/9Vp9Ghg/LOGO-WEB-ARABI-TV-3.png",Arabi TV Yecla
@@ -140,6 +141,8 @@ https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/axy/usergend3h5jkc9
 #EXTINF:-1 tvg-id="BCNGospelTV.es@HD" tvg-name="BCN Gospel TV" group-title="Other broadcasters" tvg-logo="https://bcngospelchannel.com/wp-content/uploads/2025/09/bcn-gospel-channer-favicon.png",BCN Gospel TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://live1.ovalcast.com:3916/live/bcngospeltvlive.m3u8
+#EXTINF:-1 tvg-id="BeMad.es@SD" tvg-name="Be Mad" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/BeMad_2022_Logo.svg/960px-BeMad_2022_Logo.svg.png",Be Mad
+http://edge02.cdn.omxx.net/live/es/es/unit/be_mad_hd/index.m3u8
 #EXTINF:-1 tvg-id="Beteve.es@SD" tvg-name="Beteve" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Logotip_betev%C3%A9.svg/960px-Logotip_betev%C3%A9.svg.png",Beteve
 https://cdnapisec.kaltura.com/p/2346171/sp/234617100/playManifest/entryId/1_vfibi2fe/protocol/https/format/applehttp/a.m3u8?referrer=aHR0cHM6Ly9iZXRldmUuY2F0
 #EXTINF:-1 tvg-id="Boing.es@SD" tvg-name="Boing" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/nUYuCAP.png",Boing
@@ -158,9 +161,6 @@ https://avantstreaming.es/hls/canal3.m3u8
 https://5caf24a595d94.streamlock.net:1937/8014/8014/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal4Mallorca.es@SD" tvg-name="Canal 4 Mallorca" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/tQh8C3s.png",Canal 4 Mallorca
 https://5caf24a595d94.streamlock.net:1937/8110/8110/playlist.m3u8
-#EXTINF:-1 tvg-id="Canal7TeleValencia.es@SD" tvg-name="Canal 7 TeleValencia" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ILfXDRs.png",Canal 7 TeleValencia
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
-https://play.cdn.enetres.net/9E9557EFCEBB43A89CEC8FBD3C500247022/028/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal45Andujar.es@SD" tvg-name="Canal 45 Andujar" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/yEfSnGt.png",Canal 45 Andujar
 https://nlb1-live.emitstream.com/hls/625csn5et2iszm9oze65/master.m3u8
 #EXTINF:-1 tvg-id="Canal56Castellon.es@SD" tvg-name="Canal 56 Castellon" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/pwRVbCz.png",Canal 56 Castellon
@@ -241,6 +241,10 @@ https://streaming-1.eltorotv.com/lb0/eltorotv-streaming-web/index.m3u8
 https://elche7tv.gestec-video.com/hls/canal2.m3u8
 #EXTINF:-1 tvg-id="EmpordaTV.es@SD" tvg-name="Emporda TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/jc0lUbX.png",Emporda TV
 https://video3.lhdserver.es/empordatv2/live.m3u8
+#EXTINF:-1 tvg-id="Energy.es@SD" tvg-name="Energy" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Energy.svg/960px-Energy.svg.png",Energy
+http://edge02.cdn.omxx.net/live/es/es/unit/energy/index.m3u8
+#EXTINF:-1 tvg-id="Esport3.es@Originals" tvg-name="Esport3 (Originals)" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Esport3.svg/960px-Esport3.svg.png",Esport3 (Originals)
+https://directes-tv-int.3catdirectes.cat/live-content/esport3-hls/master.m3u8
 #EXTINF:-1 tvg-id="EsteponaTelevision.es@SD" tvg-name="Estepona Television" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/rMAB720.png",Estepona Television
 https://cloudvideo.servers10.com:8081/8022/index.m3u8
 #EXTINF:-1 tvg-id="EsTuTeleMadrid.es@SD" tvg-name="EsTuTele Madrid" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/bsAbcmC.png",EsTuTele Madrid
@@ -383,6 +387,8 @@ https://nlb2-live.emitstream.com/hls/5z6oj7ziwxzfnj78vg2m/master.m3u8
 https://live.telemadrid.cross-media.es/6389770581112/eu-central-1/6416060453001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiajI5YjgyLmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjQxNjA2MDQ1MzAwMSIsImVobiI6ImxpdmUudGVsZW1hZHJpZC5jcm9zcy1tZWRpYS5lcyIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiNjQxNjA2MDQ1MzAwMSJdLCJqdGkiOiI2Mzg5NzcwNTgxMTEyIn0.kqriAMUkHT6m0V6wkCHJum_EUyL4PAi1zJMKlfmYHEU/playlist-hls.m3u8
 #EXTINF:-1 tvg-id="Telemino.es@SD" tvg-name="Telemino" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/8hWehAQ.png",Telemino
 https://laregionlive.flumotion.cloud/laregionlive/smil:channel1.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Telemotril.es@SD" tvg-name="Telemotril" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/4nspLHb.png",Telemotril
+https://video.telemotril.com/telemotril-channel-1/index.m3u8
 #EXTINF:-1 tvg-id="Teleonuba.es@SD" tvg-name="Teleonuba" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/cHMfmO7.png",Teleonuba
 https://5f71743aa95e4.streamlock.net:1936/Teleonuba/endirecto/playlist.m3u8
 #EXTINF:-1 tvg-id="TeleVigo.es@SD" tvg-name="TeleVigo" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/4iVmlFa.png",TeleVigo
@@ -441,6 +447,8 @@ https://cloud2.streaminglivehd.com:1936/universfaller/universfaller/playlist.m3u
 https://5940924978228.streamlock.net/j_Directo2/mp4:j_Directo2/playlist.m3u8
 #EXTINF:-1 tvg-id="VentdelnordTV.es@SD" tvg-name="Ventdelnord TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/6sUkVOd.png",Ventdelnord TV
 https://ventdelnord.tv:8080/hls/directe.m3u8
+#EXTINF:-1 tvg-id="VinTV.es@SD" tvg-name="VinTV" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Logo_de_VinTV.png/960px-Logo_de_VinTV.png",VinTV
+http://edge02.cdn.omxx.net/live/es/es/unit/enfamilia/index.m3u8
 #EXTINF:-1 tvg-id="VinxTV.es@SD" tvg-name="Vinx TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/6EGV2eo.png",Vinx TV
 https://live.enfoque.media:5443/live/streams/vinxtv.m3u8
 #EXTINF:-1 tvg-id="Vision6TV.es@SD" tvg-name="Vision 6 TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/TB1wMQ7.jpg",Vision 6 TV
@@ -449,6 +457,8 @@ https://streaming.proceso.info:8888/vision6-web/stream.m3u8
 #EXTINF:-1 tvg-id="VOTVVallesOriental.es@SD" tvg-name="VOTV Valles Oriental" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/1g2Z64L.png",VOTV Valles Oriental
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
 https://ingest2-video.streaming-pro.com/votv/streaming_web/playlist.m3u8
+#EXTINF:-1 tvg-id="WarnerTV.es@SD" tvg-name="Warner TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/QtGQR0c.png",Warner TV
+http://edge02.cdn.omxx.net/live/es/es/unit/warner_tv/index.m3u8
 #EXTINF:-1 tvg-id="XaloaTelebista.es@SD" tvg-name="Xaloa Telebista" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/buitZQD.png",Xaloa Telebista
 https://streaming.mediacast.pro/live/xaloa/playlist.m3u8
 #EXTINF:-1 tvg-id="XPTV1.es@SD" tvg-name="XPTV1" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Ty7GkoN.png",XPTV1

@@ -7,6 +7,10 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr/956eac069c78a35d4724
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-2/754931856515075b0aabf0e583495c68/index.m3u8
 #EXTINF:-1 tvg-id="AghapyTV.eg@SD" tvg-name="Aghapy TV" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/en/e/eb/AghapyTV.jpg",Aghapy TV
 https://5b622f07944df.streamlock.net/aghapy.tv/aghapy.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="AlKaheraWalNas.eg@SD" tvg-name="Al Kahera Wal Nas" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/SD0YYqYW/alkahera-welnas.png",Al Kahera Wal Nas
+http://edge02.cdn.omxx.net/live/ar/eg/xx/alkahera_wal_nas/index.m3u8
+#EXTINF:-1 tvg-id="AlKaheraWalNas2.eg@SD" tvg-name="Al Kahera Wal Nas 2" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/5GVcS8t.png",Al Kahera Wal Nas 2
+http://edge02.cdn.omxx.net/live/ar/eg/xx/alkahera_wal_nas_2/index.m3u8
 #EXTINF:-1 tvg-id="AlQaheraNews.eg@SD" tvg-name="Al Qahera News" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/37t7yfO.png",Al Qahera News
 http://edge02.cdn.omxx.net/live/ar/eg/xx/alqahera_news/index.m3u8
 #EXTINF:-1 tvg-id="AlfathSonnahTV.eg@SD" tvg-name="Alfath Sonnah TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/7VYJStp.png",Alfath Sonnah TV
@@ -47,5 +51,7 @@ http://edge02.cdn.omxx.net/live/ar/eg/xx/mix_one/index.m3u8
 http://185.9.2.18/chid_352/index.m3u8
 #EXTINF:-1 tvg-id="NogoumFMTV.eg@SD" tvg-name="NogoumFMTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/krp3kgv.png",NogoumFMTV
 https://nogoumtv.nrpstream.com/hls/stream.m3u8
+#EXTINF:-1 tvg-id="TeN.eg@SD" tvg-name="TeN" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/gMnn6PD.png",TeN
+http://edge02.cdn.omxx.net/live/ar/eg/xx/ten/index.m3u8
 #EXTINF:-1 tvg-id="WatanTV.eg@SD" tvg-name="Watan TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/pZyKaUH.png",Watan TV
 https://rp.tactivemedia.com/watantv_source/live/playlist.m3u8

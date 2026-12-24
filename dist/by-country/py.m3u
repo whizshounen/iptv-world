@@ -16,11 +16,12 @@ https://tv.mitvparaguay.com/hls?id=americatv&type=hls
 https://videoserver.tmcreativos.com:19360/dcsajkpvrh/dcsajkpvrh.m3u8
 #EXTINF:-1 tvg-id="Canal5TVMax.py@SD" tvg-name="Canal 5 TV Max" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/6oihaDM.png",Canal 5 TV Max
 https://tvmaxsa.com.py/hls/FB-430927919930380-0-AbzjnbAzAIR0NaFg.m3u8
+#EXTINF:-1 tvg-id="Canal8CCProducciones.py@SD" tvg-name="Canal 8 C&C Producciones" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/SVj5fjg.jpg",Canal 8 C&C Producciones
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+https://video.hostingcaaguazu.com:19360/canal8cvs/canal8cvs.m3u8
 #EXTINF:-1 tvg-id="CanalPro.py@SD" tvg-name="Canal Pro" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/h7qelDq.png",Canal Pro
 #EXTVLCOPT:http-referrer=https://www.canalpro.com.py/en-vivo
 https://www.desde-paraguay.com/pro.m3u8
-#EXTINF:-1 tvg-id="CosmosTV.py@SD" tvg-name="Cosmos TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/dAMyExY.jpg",Cosmos TV
-https://video.hostingcaaguazu.com:19360/cosmostv/cosmostv.m3u8
 #EXTINF:-1 tvg-id="DelReyTV.py@SD" tvg-name="Del Rey TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Zjxvg9u.jpeg",Del Rey TV
 #EXTVLCOPT:http-referrer=https://tvonline.com.py/
 https://video.hostingcaaguazu.com:19360/delreytv/delreytv.m3u8
@@ -38,6 +39,8 @@ https://stmv6.voxtvhd.com.br/losangeles/losangeles/playlist.m3u8
 https://www.desde-paraguay.com/mega.m3u8
 #EXTINF:-1 tvg-id="NextHD.py@SD" tvg-name="Next HD" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/c2rF3SS.png",Next HD
 https://live.enhdtv.com:19360/nexthd/nexthd.m3u8
+#EXTINF:-1 tvg-id="OasisTV.py@SD" tvg-name="Oasis TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/u9umNKp.jpeg",Oasis TV
+https://video.hostingcaaguazu.com:19360/oasistv/oasistv.m3u8
 #EXTINF:-1 tvg-id="OviedoTV.py@SD" tvg-name="Oviedo TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/6OlfgSQ.png",Oviedo TV
 https://video.wilohosting.com:19360/oviedotv/oviedotv.m3u8
 #EXTINF:-1 tvg-id="Paravision.py@SD" tvg-name="Paravision" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/yd9Dw2G.png",Paravision
@@ -48,6 +51,8 @@ https://tvdatta.com:3041/live/colmenarlive.m3u8
 https://tvdatta.com:3991/live/guairatvlive.m3u8
 #EXTINF:-1 tvg-id="RadioSanCristobal887FM.py@SD" tvg-name="Radio San Cristobal 88.7 FM" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/zaJhBdj.png",Radio San Cristobal 88.7 FM
 https://video.wilohosting.com:19360/sancristobalfm/sancristobalfm.m3u8
+#EXTINF:-1 tvg-id="RedDigital.py@SD" tvg-name="Red Digital" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/3jj0MQP.jpg",Red Digital
+https://video.hostingcaaguazu.com:19360/reddigitalsanpedro/reddigitalsanpedro.m3u8
 #EXTINF:-1 tvg-id="RedInteriorTV.py@SD" tvg-name="Red Interior TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/z89GLCw.png",Red Interior TV
 https://video.wilohosting.com:19360/redinteriortv/redinteriortv.m3u8
 #EXTINF:-1 tvg-id="RegionalTVYaguaron.py@SD" tvg-name="Regional TV Yaguaron" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/iL5JnSy.jpeg",Regional TV Yaguaron

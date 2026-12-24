@@ -1,3 +1,9 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="Balastan.kg@SD" tvg-name="Balastan" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/D5ylCiX.png",Balastan
+https://stream.utrk.kg/tv/balastan/playlist.m3u8
+#EXTINF:-1 tvg-id="Madaniyat.kg@SD" tvg-name="Madaniyat" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/nMbzmos.png",Madaniyat
+https://stream.utrk.kg/tv/madanyat/playlist.m3u8
 #EXTINF:-1 tvg-id="ManasTV.kg@SD" tvg-name="Manas TV" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/2Kvcj5Q/manas.jpg",Manas TV
 http://212.42.111.152:8080/hls/manas.m3u8
+#EXTINF:-1 tvg-id="UTRK.kg@SD" tvg-name="UTRK" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/VJ7cPRH/Xp5clCA.png",UTRK
+https://stream.utrk.kg/tv/utrk2026/playlist.m3u8
