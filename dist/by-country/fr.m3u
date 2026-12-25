@@ -111,8 +111,6 @@ http://c9851ec-rbm-hilv-fsly.cdn.redbee.live/L4/b21193ce/2ee2c40a.isml/.m3u8
 https://ott.tv5monde.com/Content/HLS/Live/channel(style1)/variant.m3u8
 #EXTINF:-1 tvg-id="6ter.fr@SD" tvg-name="6ter" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/2nd5Cox.png",6ter
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/6ter_fr/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="13emeRue.fr@SD" tvg-name="13eme Rue" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/k0DCMTL.png",13eme Rue
-http://92.5.166.217:3000/direct/1295685361
 #EXTINF:-1 tvg-id="AB1.fr@SD" tvg-name="AB1" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/9C7UsOe.png",AB1
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ab1/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="Action.fr@SD" tvg-name="Action" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Zv9VsVq.png",Action
@@ -246,8 +244,6 @@ https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/gulli/live.livx/playlist.m3
 https://srv.webtvmanager.fr:3697/stream/play.m3u8
 #EXTINF:-1 tvg-id="HistoireTV.fr@SD" tvg-name="Histoire TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/hxuJXll.png",Histoire TV
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/histoire/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="ILTV.fr@SD" tvg-name="ILTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/fVhrJHK.png",ILTV
-https://live.creacast.com/iltv/smil:iltv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="IntoCrime.fr@SD" tvg-name="Into Crime" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/43at4M2.png",Into Crime
 https://amg00711-zylo-amg00711c10-rakuten-fr-6731.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="LEquipe.fr@SD" tvg-name="L'Equipe" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/t35zhM9.png",L'Equipe
@@ -375,7 +371,7 @@ https://channels.trace.plus/Traceprod/GOSPEL_FR_hd/index.m3u8
 #EXTVLCOPT:http-referrer=https://trace.plus
 https://channels.trace.plus/Traceprod/GOSPEL_ROA_hd/index.m3u8
 #EXTINF:-1 tvg-id="TraceGospel.fr@SouthernAfrica" tvg-name="Trace Gospel (SouthernAfrica)" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/X0UmU3K.png",Trace Gospel (SouthernAfrica)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://trace.plus
 https://channels.trace.plus/Traceprod/GOSPEL_SA_hd/index.m3u8
 #EXTINF:-1 tvg-id="TraceIvoire.fr@SD" tvg-name="Trace Ivoire" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/W2l3rVx.png",Trace Ivoire
