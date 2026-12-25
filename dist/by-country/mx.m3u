@@ -56,8 +56,8 @@ https://azt-mun.otteravision.com/azt/mun/mun.m3u8
 https://s5.mexside.net:1936/lsac/lsac/playlist.m3u8
 #EXTINF:-1 tvg-id="B15Zacatecas.mx@SD" tvg-name="B15 Zacatecas" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/kaUhEQy.png",B15 Zacatecas
 https://s5.mexside.net:1936/envio2/envio2/playlist.m3u8
-#EXTINF:-1 tvg-id="CaliforniaMediosTV.mx@SD" tvg-name="California Medios TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/IDvpRNI.png",California Medios TV
-https://s5.mexside.net:1936/medios/medios/playlist.m3u8
+#EXTINF:-1 tvg-id="BAMOSTV.mx@SD" tvg-name="BAMOS TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ntK4D64.png",BAMOS TV
+https://video2.getstreamhosting.com:19360/8092/8092.m3u8
 #EXTINF:-1 tvg-id="Canal5TVCozumel.mx@SD" tvg-name="Canal 5 TV Cozumel" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/0nzNMuP.jpeg",Canal 5 TV Cozumel
 https://video0.rogohosting.com:19360/tvcozumel/tvcozumel.m3u8
 #EXTINF:-1 tvg-id="Canal10Durango.mx@SD" tvg-name="Canal 10 Durango" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/H34quHQ.png",Canal 10 Durango
@@ -77,7 +77,7 @@ https://60417ddeaf0d9.streamlock.net/srtc/smil:srtc.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="CBTVMichoacan.mx@SD" tvg-name="CB TV Michoacan" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/oFeCIeD.png",CB TV Michoacan
 https://5ca3e84a76d30.streamlock.net/cbtv/videoc3b3t3v3/playlist.m3u8
 #EXTINF:-1 tvg-id="CineLatino.mx@SD" tvg-name="CineLatino" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/2V0R0xT.png",CineLatino
-http://168.196.127.137:6001/play/a08o/index.m3u8
+http://200.115.96.61:9090/play/a0i5/index.m3u8
 #EXTINF:-1 tvg-id="ClaroCinema.mx@SD" tvg-name="Claro Cinema" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/SOLGQxQ.jpg",Claro Cinema
 http://45.171.64.30:6060/play/a039/index.m3u8
 #EXTINF:-1 tvg-id="ClaroSports.mx@SD" tvg-name="Claro Sports" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/n0kd17r.png",Claro Sports
@@ -96,6 +96,8 @@ http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/39.m3u8
 http://138.121.15.230:9002/DISTRITO-COMEDIA/index.m3u8
 #EXTINF:-1 tvg-id="ElChavoTV.mx@HD" tvg-name="El Chavo TV" group-title="Other broadcasters" tvg-logo="https://gia.tv/streams/pptv/211465.png",El Chavo TV
 https://183.giatvcdn.com/giatvplayout7/giatv-211465/playlist.m3u8
+#EXTINF:-1 tvg-id="ExpresaTV.mx@SD" tvg-name="Expresa TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/kFVVGrg.png",Expresa TV
+https://5ca9af4645e15.streamlock.net/teleradio/smil:teleradio.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Filmex.mx@SD" tvg-name="Filmex" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Hiz2OyC.png",Filmex
 https://filmex-filmex-xumo.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="FilmexClasico.mx@SD" tvg-name="Filmex Clasico" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/D3dj4mv.png",Filmex Clasico
@@ -136,15 +138,13 @@ https://5ca3e84a76d30.streamlock.net/tvlobo/videotvlobo/playlist.m3u8
 #EXTINF:-1 tvg-id="MariaVision.mx@SD" tvg-name="Maria Vision" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/GylOPxE.png",Maria Vision
 https://1601580044.rsc.cdn77.org/live/_jcn_/amlst:Mariavision/master.m3u8
 #EXTINF:-1 tvg-id="MC.mx@SD" tvg-name="MC" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/TAjbaml.png",MC
-http://168.196.127.137:6001/play/a070/index.m3u8
+http://45.5.118.152:8000/play/a03r/index.m3u8
 #EXTINF:-1 tvg-id="MexiquenseTV.mx@SD" tvg-name="Mexiquense TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/iVfzakA.png",Mexiquense TV
 https://5e50264bd6766.streamlock.net/mexiquense/videomexiquense/playlist.m3u8
 #EXTINF:-1 tvg-id="MilenioTelevision.mx@SD" tvg-name="Milenio Television" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/TG1T5Oh.png",Milenio Television
 https://jmp2.uk/plu-652e922db4b047000825f975.m3u8
 #EXTINF:-1 tvg-id="MonteMaria.mx@SD" tvg-name="Monte Maria" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/0rMHbbM.png",Monte Maria
 https://5ca9af4645e15.streamlock.net/montemaria/videomontemaria/playlist.m3u8
-#EXTINF:-1 tvg-id="MultiPremier.mx@SD" tvg-name="MultiPremier" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/H3PzGZW.png",MultiPremier
-http://168.196.127.137:6001/play/a08n/index.m3u8
 #EXTINF:-1 tvg-id="MyTimeMovieNetwork.mx@SD" tvg-name="MyTime Movie Network" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/pw4NZK1.png",MyTime Movie Network
 https://appletree-mytime-samsungmexico.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="NayaritComunica.mx@SD" tvg-name="Nayarit Comunica" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/aZCTkjU.jpg",Nayarit Comunica

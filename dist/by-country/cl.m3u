@@ -37,12 +37,8 @@ https://streaming.bitsur.cl:3534/live/vdo1102live.m3u8
 #EXTINF:-1 tvg-id="AntofagastaTV.cl@SD" tvg-name="Antofagasta TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/XIQr0fs.png",Antofagasta TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://unlimited6-cl.dps.live/atv/atv.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="AtacamaNoticias.cl@SD" tvg-name="Atacama Noticias" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Avx4Ecf.png",Atacama Noticias
-https://v2.tustreaming.cl/atacamanoticias/index.m3u8
 #EXTINF:-1 tvg-id="BioBioTV.cl@SD" tvg-name="Bio Bio TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/lhglEUP.png",Bio Bio TV
 https://redirector.rudo.video/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/bbtv/bbtv.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="CalderaVision.cl@SD" tvg-name="Caldera Vision" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/A3Jiffe.png",Caldera Vision
-https://tv.arkeo.cl:1936/kymczwbrge/kymczwbrge/playlist.m3u8
 #EXTINF:-1 tvg-id="CampoAbiertoTV.cl@SD" tvg-name="Campo Abierto TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/KL6pgaL.png",Campo Abierto TV
 https://v2.tustreaming.cl/catvlive/index.m3u8
 #EXTINF:-1 tvg-id="CampusTV.cl@SD" tvg-name="CampusTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/LvzLg33.png",CampusTV
@@ -214,6 +210,7 @@ https://redirector.rudo.video/hls-video/ey6283je82983je9823je8jowowiekldk9838274
 #EXTINF:-1 tvg-id="PichilemuTV.cl@SD" tvg-name="Pichilemu TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/eaJVCwM.png",Pichilemu TV
 https://5ff3d9babae13.streamlock.net/8028/8028/playlist.m3u8
 #EXTINF:-1 tvg-id="PolarTV.cl@SD" tvg-name="Polar TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/4exfvPt.png",Polar TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://polartv.webredirect.org/memfs/319ac83c-e602-4e91-8104-2b5501380b5e.m3u8
 #EXTINF:-1 tvg-id="PrimitivosTV.cl@SD" tvg-name="Primitivos TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/w9WpbTN.jpeg",Primitivos TV
 https://5eaccbab48461.streamlock.net:1936/heqhvtgebg/heqhvtgebg/playlist.m3u8

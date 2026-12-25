@@ -5,8 +5,24 @@ https://dash4.antik.sk/live/test_skynews/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Win64
 #EXTVLCOPT:http-referrer=https://www.cula4.com
 http://41.180.140.146:4200/bysid/2106
+#EXTINF:-1 tvg-id="DublinCommunityTelevision.ie@SD" tvg-name="Dublin Community Television" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Jmvq8qA.png",Dublin Community Television
+https://cdn-cloudfront.eu-central-1.prod.ingest.aws-infra.dacast.com/live/47cfde4b-281f-95a7-09e3-f353130ce3f6/master.m3u8
 #EXTINF:-1 tvg-id="F1Channel.ie@US" tvg-name="F1 Channel (US)" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/cjXzWsI.png",F1 Channel (US)
 https://amg12058-c15studio-amg12058c1-lg-us-5787.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="OireachtasTV.ie@SD" tvg-name="Oireachtas TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/aC4fsCI.png",Oireachtas TV
+https://oirtv.oireachtas.ie/hls.m3u8
+#EXTINF:-1 tvg-id="OireachtasTVCommitteeRoom1.ie@SD" tvg-name="Oireachtas TV Committee Room 1" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/JLYqKC0.jpg",Oireachtas TV Committee Room 1
+https://cr1.oireachtas.ie/hls.m3u8
+#EXTINF:-1 tvg-id="OireachtasTVCommitteeRoom2.ie@SD" tvg-name="Oireachtas TV Committee Room 2" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/2Wxx2jK.jpg",Oireachtas TV Committee Room 2
+https://cr2.oireachtas.ie/hls.m3u8
+#EXTINF:-1 tvg-id="OireachtasTVCommitteeRoom3.ie@SD" tvg-name="Oireachtas TV Committee Room 3" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/EoAQeg5.jpg",Oireachtas TV Committee Room 3
+https://cr3.oireachtas.ie/hls.m3u8
+#EXTINF:-1 tvg-id="OireachtasTVCommitteeRoom4.ie@SD" tvg-name="Oireachtas TV Committee Room 4" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/U9U4rgs.jpg",Oireachtas TV Committee Room 4
+https://cr4.oireachtas.ie/hls.m3u8
+#EXTINF:-1 tvg-id="OireachtasTVDailEireann.ie@SD" tvg-name="Oireachtas TV Dail Eireann" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/mexKiS0.jpg",Oireachtas TV Dail Eireann
+https://dail.oireachtas.ie/hls.m3u8
+#EXTINF:-1 tvg-id="OireachtasTVSeanadEireann.ie@SD" tvg-name="Oireachtas TV Seanad Eireann" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/c5TI2DT.jpg",Oireachtas TV Seanad Eireann
+https://seanad.oireachtas.ie/hls.m3u8
 #EXTINF:-1 tvg-id="PremierSports1.ie@SD" tvg-name="Premier Sports 1" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/eOybZMU.png",Premier Sports 1
 http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports/index.m3u8
 #EXTINF:-1 tvg-id="PremierSports2.ie@SD" tvg-name="Premier Sports 2" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Fx1n84p.png",Premier Sports 2

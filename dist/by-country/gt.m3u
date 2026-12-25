@@ -21,8 +21,6 @@ http://181.119.177.253:8000/play/a03n/index.m3u8
 http://200.115.96.61:9090/play/a0l2/index.m3u8
 #EXTINF:-1 tvg-id="Canal11.gt@SD" tvg-name="Canal 11" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/nmlBLpI.png",Canal 11
 http://179.60.224.196:8000/play/a0dv/index.m3u8
-#EXTINF:-1 tvg-id="Canal13.gt@SD" tvg-name="Canal 13" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f2/Canal_13_Guatemala_Logo.svg",Canal 13
-http://168.196.127.137:6001/play/a064/index.m3u8
 #EXTINF:-1 tvg-id="Canal13Chiquimula.gt@HD" tvg-name="Canal 13 Chiquimula" group-title="Other broadcasters",Canal 13 Chiquimula
 https://vs20.live.opencaster.com/canal13tlcom_bef56183/index.m3u8
 #EXTINF:-1 tvg-id="Canal13Esquipulas.gt@SD" tvg-name="Canal 13 Esquipulas" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/INKZvlN.png",Canal 13 Esquipulas
@@ -34,7 +32,7 @@ https://183.giatvcdn.com/giatv/giatv-chinique100tvenvivo/chinique100tvenvivo/pla
 #EXTINF:-1 tvg-id="ConectadosconDios.gt@SD" tvg-name="Conectados con Dios" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Drn8nql.png",Conectados con Dios
 https://cdn.oktvus.com/ConectadoConDios/tracks-v2a1/mono.ts.m3u8
 #EXTINF:-1 tvg-id="Guatevision.gt@SD" tvg-name="Guatevision" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/mbmHPnO.png",Guatevision
-http://168.196.127.137:6001/play/a04m/index.m3u8
+http://200.115.120.1:8000/play/ca066/index.m3u8
 #EXTINF:-1 tvg-id="IglesiaDelCamino.gt@SD" tvg-name="Iglesia Del Camino" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/vHfb3Z4.png",Iglesia Del Camino
 http://streamingcontrol.com:1935/ectv/ectv/playlist.m3u8
 #EXTINF:-1 tvg-id="JubiloTV.gt@SD" tvg-name="Jubilo TV" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/R4QSfYd/Ba073d3280959c5ba7d25d40052a7349.png",Jubilo TV
@@ -70,9 +68,6 @@ https://cdn.streamhispanatv.net:3819/live/tvflorecialive.m3u8
 https://5ca9af4645e15.streamlock.net/mayas/videomayas/playlist.m3u8
 #EXTINF:-1 tvg-id="TVSRetro.gt@SD" tvg-name="TVS Retro" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/jdnHci0.png",TVS Retro
 https://cdn.streamhispanatv.net:3531/live/tvsretrogtlive.m3u8
-#EXTINF:-1 tvg-id="VeaCanal.gt@SD" tvg-name="Vea Canal" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/oPJlbNf.png",Vea Canal
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
-http://181.78.106.127:5000/play/ca090/index.m3u8
 #EXTINF:-1 tvg-id="VisionTV.gt@SD" tvg-name="Vision TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/S0JrfIl.png",Vision TV
 https://cdn.streamhispanatv.net:3076/live/visiontvlive.m3u8
 #EXTINF:-1 tvg-id="WorldTVGuatemala.gt@HD" tvg-name="World TV Guatemala" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/G4cTmRgz/World-Tv-Guatemala.png",World TV Guatemala

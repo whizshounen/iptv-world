@@ -70,8 +70,6 @@ http://190.109.2.92:8000/play/a010/index.m3u8
 http://181.78.21.38:8000/play/a0df/index.m3u8
 #EXTINF:-1 tvg-id="Canal8TVPlus.co@SD" tvg-name="Canal 8 TV+" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/peOIG1F.png",Canal 8 TV+
 https://movil.ejeserver.com/live/canal8tv.m3u8
-#EXTINF:-1 tvg-id="Canal9Cosespu.co@SD" tvg-name="Canal 9 Cosespu" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/w5e1d8k.png",Canal 9 Cosespu
-https://video2.lhdserver.es/canal9cosespu/live.m3u8
 #EXTINF:-1 tvg-id="Canal12Valledupar.co@SD" tvg-name="Canal 12 Valledupar" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/2xqMZrE.png",Canal 12 Valledupar
 http://181.78.8.199:8000/play/a0e4/index.m3u8
 #EXTINF:-1 tvg-id="Canal55TelemoriscoTV.co@SD" tvg-name="Canal 55 Telemorisco TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/9BwZyhM.jpg",Canal 55 Telemorisco TV
@@ -176,10 +174,16 @@ https://backupmaxmedia.hvmultiplay.com/hls/stream4/supermusica.m3u8
 https://us.streaminghd.cl/suramtv/index.m3u8
 #EXTINF:-1 tvg-id="TDIColombia.co@SD" tvg-name="TDI Colombia" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/svNeBNv.png",TDI Colombia
 https://live.amelbatv.co:81/tdicolombiatv/index.m3u8
+#EXTINF:-1 tvg-id="TeleAmiga.co@SD" tvg-name="Tele Amiga" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/gBZFZNv.png",Tele Amiga
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
+https://liveingesta118.cdnmedia.tv/teleamigatvlive/smil:dvrlive.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TeleMocoaCanal10.co@SD" tvg-name="Tele Mocoa Canal 10" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/XHtpEfu.png",Tele Mocoa Canal 10
 https://live.amelbatv.co:81/telemocoalive/index.m3u8
 #EXTINF:-1 tvg-id="TeleSanJacinto.co@SD" tvg-name="Tele San Jacinto" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/t8aT4eT.png",Tele San Jacinto
 https://vs20.live.opencaster.com/sjradio_4c916ece/index.m3u8
+#EXTINF:-1 tvg-id="TeleVid.co@SD" tvg-name="Tele Vid" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/OZ4kiXP.png",Tele Vid
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
+https://liveingesta118.cdnmedia.tv/televidtvlive/smil:rtmp01.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Teleantioquia.co@SD" tvg-name="Teleantioquia" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/6WMV2Az.png",Teleantioquia
 http://181.78.211.244:8005/play/a07y/index.m3u8
 #EXTINF:-1 tvg-id="Telebolivar.co@SD" tvg-name="Telebolivar" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/dYhnVoV.png",Telebolivar
@@ -189,8 +193,14 @@ https://tvstreaming.albpo.com/memfs/18dd99fc-d98e-41ad-b5e8-03f2d7f98bdb.m3u8
 http://181.78.16.156:18000/play/a0dt
 #EXTINF:-1 tvg-id="Telecaribe.co@SD" tvg-name="Telecaribe" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/E35cXHt.png",Telecaribe
 http://38.134.250.110:8000/play/a013/index.m3u8
+#EXTINF:-1 tvg-id="TelecaribePlus.co@SD" tvg-name="Telecaribe Plus" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/su7Y5bC.png",Telecaribe Plus
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
+https://liveingesta118.cdnmedia.tv/telecaribetvlive/smil:rtmp02.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Teleislas.co@SD" tvg-name="Teleislas" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/aKHGRyk.png",Teleislas
 http://181.78.211.244:8005/play/a08d/index.m3u8
+#EXTINF:-1 tvg-id="Telemedellin.co@SD" tvg-name="Telemedellin" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/6NGOIhH.png",Telemedellin
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
+https://liveingesta118.cdnmedia.tv/tvtelemedellinlive/smil:rtmp01.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TeleNostalgia.co@SD" tvg-name="TeleNostalgia" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/WZeMZNy.png",TeleNostalgia
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 http://38.134.250.110:8000/play/a01q/index.m3u8
