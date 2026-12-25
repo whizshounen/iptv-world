@@ -80,8 +80,6 @@ http://91.235.165.117:8002/play/a026/index.m3u8
 https://live77cdn2.antenaplay.ro/live2_fast/ch6/stream.m3u8
 #EXTINF:-1 tvg-id="AgroTV.ro@SD" tvg-name="Agro TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/S7X1PiC.png",Agro TV
 https://agrotv.streamnet.ro/mobile_tv/agrotv.m3u8
-#EXTINF:-1 tvg-id="AlephBusiness.ro@SD" tvg-name="Aleph Business" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/IqvZBeo.png",Aleph Business
-https://streamw.m.ro/Aleph/ngrp:Alephbiz.stream_all/playlist.m3u8
 #EXTINF:-1 tvg-id="AlephNews.ro@SD" tvg-name="Aleph News" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/qPRQZMI.png",Aleph News
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://stream-aleph.m.ro/Aleph/ngrp:Alephnewsmain.stream_all/playlist.m3u8
@@ -110,8 +108,6 @@ https://hls02ns.antenaplay.ro/hls/b1-tv-hd/index.m3u8
 https://www.btv.ro/hls/banat-tv.m3u8
 #EXTINF:-1 tvg-id="BeautyON.ro@SD" tvg-name="Beauty ON" group-title="Other broadcasters" tvg-logo="https://static.cinemagia.ro/img/tv_station/beauty-on.jpg",Beauty ON
 http://91.235.165.117:8002/play/bautyon_hd/index.m3u8
-#EXTINF:-1 tvg-id="BihorTV.ro@SD" tvg-name="Bihor TV" group-title="Other broadcasters",Bihor TV
-https://bihor-tv.ro/hls/bihortv.m3u8
 #EXTINF:-1 tvg-id="BollywoodClassic.ro@Romania" tvg-name="Bollywood Classic (Romania)" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ugPo6ca.png",Bollywood Classic (Romania)
 https://hls02ns.antenaplay.ro/hls/bollywood-sd/index.m3u8
 #EXTINF:-1 tvg-id="BollywoodHD.ro@Russia" tvg-name="Bollywood HD (Russia)" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/scDKOLS.png",Bollywood HD (Russia)
@@ -158,6 +154,8 @@ http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_3/index.m3u8
 http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_4/index.m3u8
 #EXTINF:-1 tvg-id="DigiWorld.ro@SD" tvg-name="Digi World" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/pGICS9K.png",Digi World
 https://live.colatvromania.com/digiworld/manifest
+#EXTINF:-1 tvg-id="Diva.ro@SD" tvg-name="Diva" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/bgBZgW0.png",Diva
+https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/diva/usergenm48Qhxrnd.m3u8
 #EXTINF:-1 tvg-id="DottoTV.ro@SD" tvg-name="Dotto TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/pfs882Z.png",Dotto TV
 https://live.dottotv.ro/index.m3u8
 #EXTINF:-1 tvg-id="DuckTV.ro@SD" tvg-name="Duck TV" group-title="Other broadcasters",Duck TV
@@ -236,8 +234,13 @@ https://www.livemetropolatv.ro/MetropolaTV/Metro/playlist.m3u8
 https://stream1.antenaplay.ro/live/MireasaExtra/playlist.m3u8
 #EXTINF:-1 tvg-id="MireasaPlus.ro@SD" tvg-name="Mireasa+" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/URwmGuY.png",Mireasa+
 https://live77cdn2.antenaplay.ro/live2_mireasadoi/live2_mireasadoi.m3u8
-#EXTINF:-1 tvg-id="MISATV.ro@SD" tvg-name="MISA TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/2RxQNm6.png",MISA TV
-https://vidl.misatv.ro:5050/MSTV/romanian_720p_baseline/playlist.m3u8
+#EXTINF:-1 tvg-id="MISATV.ro@Czech" tvg-name="MISA TV (Czech)" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/2RxQNm6.png",MISA TV (Czech)
+https://vidl.youniverse.name:5050/MSTV/czech_360p/playlist.m3u8
+#EXTINF:-1 tvg-id="MISATV.ro@English" tvg-name="MISA TV (English)" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/2RxQNm6.png",MISA TV (English)
+https://vidh.youniverse.name:5050/MSTV/english/chunklist_w1133422319.m3u8
+#EXTINF:-1 tvg-id="MISATV.ro@Hungarian" tvg-name="MISA TV (Hungarian)" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/2RxQNm6.png",MISA TV (Hungarian)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+https://vidl.youniverse.name:5050/MSTV/hungarian_360p/playlist.m3u8
 #EXTINF:-1 tvg-id="MoozDance.ro@HD" tvg-name="Mooz Dance" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/aX70RD2.png",Mooz Dance
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 http://91.235.165.117:8001/play/a07s/index.m3u8
@@ -297,6 +300,8 @@ https://live.ro24tv.ro/hls/stream.m3u8
 https://streamlov.alsolnet.com/radiofxnet/live/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioRomania3Net.ro@SD" tvg-name="Radio Romania 3Net" group-title="Other broadcasters" tvg-logo="https://www.radio3net.ro/img/logos/logo_3.png",Radio Romania 3Net
 https://media.3netmedia.ro/hls/stream.m3u8
+#EXTINF:-1 tvg-id="RadioRomaniaAntenaSatelor.ro@720p" tvg-name="Radio Romania Antena Satelor" group-title="Other broadcasters" tvg-logo="https://www.antenasatelor.ro/templates/default/images/custom/logo-main.svg",Radio Romania Antena Satelor
+https://stream3.srr.ro/live/antenasatelor/chunklist_w1642210843.m3u8
 #EXTINF:-1 tvg-id="RadioRomaniaIasi.ro@SD" tvg-name="Radio Romania Iasi" group-title="Other broadcasters" tvg-logo="https://www.radioiasi.ro/wp-content/themes/radioiasi/images/custom/logo-iasi.svg",Radio Romania Iasi
 https://stream3.srr.ro/live/radio-iasi/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioRomaniaOlteniaCraiova.ro@SD" tvg-name="Radio Romania Oltenia-Craiova" group-title="Other broadcasters" tvg-logo="https://www.rador.ro/wp-content/uploads/2017/06/logo-radio-oltenia-craiova.png",Radio Romania Oltenia-Craiova
@@ -340,7 +345,6 @@ https://rundle.tv/proxy5.php?src=https%3A%2F%2Fthor1.syndula001.cfd%2Fschi1%2Fus
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://rundle.tv/proxy5.php?src=https%3A%2F%2Fthor1.syndula001.cfd%2Fschi2%2Fusergendxj85trnd-got.htm
 #EXTINF:-1 tvg-id="SmartRadio.ro@SD" tvg-name="Smart Radio" group-title="Other broadcasters" tvg-logo="https://www.smartradio.ro/wp-content/themes/smart-radio/img/Logo_SmartRadio.png",Smart Radio
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://streamw.m.ro/Regie/radio.stream/chunklist.m3u8
 #EXTINF:-1 tvg-id="SmartTV.ro@SD" tvg-name="Smart TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/3QUH7WS.png",Smart TV
 https://stream-aleph.m.ro/live/Smartv.stream/playlist.m3u8
@@ -370,9 +374,6 @@ https://stream.tequilamusic.net/hls/tequila_tv.m3u8
 https://nosignal1.antenaplay.ro/hls/dzi-int-hd/index.m3u8
 #EXTINF:-1 tvg-id="TLC.ro@SD" tvg-name="TLC" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png",TLC
 http://91.235.165.117:8001/play/a08f/index.m3u8
-#EXTINF:-1 tvg-id="TraditionalTV.ro@SD" tvg-name="Traditional TV" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/G5bNH48/Traditional-TV-HD.png",Traditional TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
-http://83.103.149.75:8085/udp/239.30.0.9:4000
 #EXTINF:-1 tvg-id="TraLaLaDSN.ro@SD" tvg-name="TraLaLa DSN" group-title="Other broadcasters" tvg-logo="https://tralaladsn.ro/assets/identity/logo.svg",TraLaLa DSN
 https://hls01ns.antenaplay.ro/hls/tralala-desene-animate-hd/index.m3u8
 #EXTINF:-1 tvg-id="TraLaLaTV.ro@SD" tvg-name="TraLaLa TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/xJBMnjy.png",TraLaLa TV
