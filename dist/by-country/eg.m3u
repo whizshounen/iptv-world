@@ -20,6 +20,7 @@ http://edge02.cdn.omxx.net/live/ar/eg/cbc/cbc/index.m3u8
 #EXTINF:-1 tvg-id="CBCDrama.eg@SD" tvg-name="CBC Drama" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/I8YdakH.png",CBC Drama
 http://edge02.cdn.omxx.net/live/ar/eg/cbc/cbc_drama/index.m3u8
 #EXTINF:-1 tvg-id="CBCSofra.eg@SD" tvg-name="CBC Sofra" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/YAdk2WR.png",CBC Sofra
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 http://edge02.cdn.omxx.net/live/ar/eg/cbc/cbc_sofra/index.m3u8
 #EXTINF:-1 tvg-id="CopticTV.eg@SD" tvg-name="Coptic TV" group-title="Other broadcasters" tvg-logo="https://www.ctvchannel.tv/images/CTV-logo-white.png",Coptic TV
 https://ctv.icopts.app/CTV/index.fmp4.m3u8
@@ -43,13 +44,17 @@ https://5d658d7e9f562.streamlock.net/koogi.tv/koogi.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Mazzika.eg@SD" tvg-name="Mazzika" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/P7PUHIx.png",Mazzika
 http://149.100.11.235:8080/Mazzika/index.m3u8
 #EXTINF:-1 tvg-id="MixBelAraby.eg@SD" tvg-name="Mix Bel Araby" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/KucgM9c.png",Mix Bel Araby
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 http://edge02.cdn.omxx.net/live/ar/eg/xx/mix_bel_araby/index.m3u8
 #EXTINF:-1 tvg-id="MixOne.eg@SD" tvg-name="Mix One" group-title="Other broadcasters",Mix One
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 http://edge02.cdn.omxx.net/live/ar/eg/xx/mix_one/index.m3u8
 #EXTINF:-1 tvg-id="NileDrama.eg@SD" tvg-name="Nile Drama" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/FasJFMM.png",Nile Drama
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0 Win64 x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/109.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://entv.dz/
 http://185.9.2.18/chid_352/index.m3u8
+#EXTINF:-1 tvg-id="NogoumFMTV.eg@SD" tvg-name="NogoumFMTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/krp3kgv.png",NogoumFMTV
+https://nogoumtv.nrpstream.com/hls/stream.m3u8
 #EXTINF:-1 tvg-id="TeN.eg@SD" tvg-name="TeN" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/gMnn6PD.png",TeN
 http://edge02.cdn.omxx.net/live/ar/eg/xx/ten/index.m3u8
 #EXTINF:-1 tvg-id="WatanTV.eg@SD" tvg-name="Watan TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/pZyKaUH.png",Watan TV

@@ -14,6 +14,7 @@ http://edge02.cdn.omxx.net/live/ar/tn/xx/hannibal/index.m3u8
 #EXTINF:-1 tvg-id="MosaiqueFM.tn@SD" tvg-name="Mosaique FM" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/GDUykah.png",Mosaique FM
 https://webcam.mosaiquefm.net/mosatv/_definst_/studio/playlist.m3u8?DVR
 #EXTINF:-1 tvg-id="TelvzaTV.tn@SD" tvg-name="Telvza TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/3VTZ1QC.png",Telvza TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 http://edge02.cdn.omxx.net/live/ar/tn/xx/telvza/index.m3u8
 #EXTINF:-1 tvg-id="TunisnaTV.tn@SD" tvg-name="Tunisna TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/EePmh2R.png",Tunisna TV
 http://edge02.cdn.omxx.net/live/ar/tn/xx/tunisna/index.m3u8

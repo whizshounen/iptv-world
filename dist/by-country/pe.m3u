@@ -68,11 +68,8 @@ https://live-evg10.tv360.bitel.com.pe/bitel/canal25ayacucho/playlist.m3u8
 http://190.93.224.42/IPE/index.m3u8
 #EXTINF:-1 tvg-id="CANALMTelevision.pe@SD" tvg-name="CANAL M Television" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/EcdNFuJ.png",CANAL M Television
 https://live-evg10.tv360.bitel.com.pe/bitel/anqaratv/playlist.m3u8
-#EXTINF:-1 tvg-id="CanalMasTV.pe@SD" tvg-name="Canal Mas TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/rdHygJ1.png",Canal Mas TV
-https://live-evg11.tv360.bitel.com.pe/bitel/mastvSRT/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalN.pe@SD" tvg-name="Canal N" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Xytvw3J.png",Canal N
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
-http://190.108.91.206:9050/play/a0bd/index.m3u8
+http://38.250.174.39:8199/play/a03o/index.m3u8
 #EXTINF:-1 tvg-id="CasmaTV.pe@SD" tvg-name="Casma TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/42aE0nm.jpeg",Casma TV
 https://live-evg7.tv360.bitel.com.pe/bitel/casmatvSRT-TRA/playlist.m3u8
 #EXTINF:-1 tvg-id="CharapaTV.pe@SD" tvg-name="Charapa TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/tFRmMkf.png",Charapa TV
@@ -109,6 +106,11 @@ https://sc3.wasidata.com/Genios2_1902/video.m3u8
 https://tv.huachotv.com/stream.m3u8
 #EXTINF:-1 tvg-id="ImpactoTelevision.pe@SD" tvg-name="Impacto Television" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/bkpCGP6.png",Impacto Television
 https://cloudvideo.servers10.com:8081/impactotv/index.m3u8
+#EXTINF:-1 tvg-id="ImperialTelevision.pe@SD" tvg-name="Imperial Television" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/eYXqkyN.png",Imperial Television
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+https://live-evg5.tv360.bitel.com.pe/bitel/imperialSRT/playlist.m3u8
+#EXTINF:-1 tvg-id="IntuitivaTV.pe@SD" tvg-name="Intuitiva TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/zcehR4M.png",Intuitiva TV
+https://video2.lhdserver.es/cableperu/live.m3u8
 #EXTINF:-1 tvg-id="JuntosTV.pe@SD" tvg-name="Juntos TV" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bd/Juntos_TV_Logo.png",Juntos TV
 http://45.70.201.81:8000/play/a019/index.m3u8
 #EXTINF:-1 tvg-id="Karibena.pe@SD" tvg-name="Karibena" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/cgHjg1e.png",Karibena
@@ -150,8 +152,6 @@ https://videoserver.tmcreativos.com:19360/nqvnhujhrx/nqvnhujhrx.m3u8
 https://h.jcp.live.opencaster.com/play_src/index.m3u8
 #EXTINF:-1 tvg-id="MovistarDeportes.pe@SD" tvg-name="Movistar Deportes" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Zt3iE86.png",Movistar Deportes
 http://186.33.57.100:8000/play/a2m7/index.m3u8
-#EXTINF:-1 tvg-id="MovistarPlus.pe@SD" tvg-name="Movistar Plus" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/yGQGDoi.png",Movistar Plus
-http://190.108.91.206:9050/play/a0bb/index.m3u8
 #EXTINF:-1 tvg-id="NacionalTvPeru.pe@SD" tvg-name="Nacional Tv Peru" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ad0GNqa.png",Nacional Tv Peru
 https://play.agenciastreaming.com:8081/nacionaltv/index.m3u8
 #EXTINF:-1 tvg-id="Nativa.pe@SD" tvg-name="Nativa" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Y9k9XSO.png",Nativa
@@ -206,6 +206,8 @@ https://videoserver.tmcreativos.com:19360/rnyurimaguas/rnyurimaguas.m3u8
 http://190.93.224.42/RPP/index.m3u8
 #EXTINF:-1 tvg-id="RSelvaTV.pe@SD" tvg-name="RSelvaTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/DAK5ZnD.png",RSelvaTV
 https://live.obslivestream.com/selvatv/index.m3u8
+#EXTINF:-1 tvg-id="RTP.pe@SD" tvg-name="RTP" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/nHMqAHn.jpeg",RTP
+https://live-evg7.tv360.bitel.com.pe/bitel/rtp/playlist.m3u8
 #EXTINF:-1 tvg-id="RumbaMixTV.pe@SD" tvg-name="RumbaMix TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/rwA3HIp.png",RumbaMix TV
 https://live-evg5.tv360.bitel.com.pe/bitel/mixtvSRT/playlist.m3u8
 #EXTINF:-1 tvg-id="RumboMineroTV.pe@SD" tvg-name="Rumbo Minero TV" group-title="Other broadcasters" tvg-logo="https://www.rumbominero.com/wp-content/uploads/2021/05/logo_RM_AM_2.png",Rumbo Minero TV
@@ -304,5 +306,3 @@ https://live-evg7.tv360.bitel.com.pe/bitel/ncanalSRT/playlist.m3u8
 https://live-evg7.tv360.bitel.com.pe/bitel/yurimaguastvSRT/playlist.m3u8
 #EXTINF:-1 tvg-id="Yurivision.pe@SD" tvg-name="Yurivision" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/VhWuaER.jpeg",Yurivision
 https://live-evg5.tv360.bitel.com.pe/bitel/yurivisionSRT/playlist.m3u8
-#EXTINF:-1 tvg-id="ZeleveTV.pe@SD" tvg-name="Zeleve TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/CGWaunJ.jpeg",Zeleve TV
-https://7.innovatestream.pe:19360/zelevetv/zelevetv.m3u8

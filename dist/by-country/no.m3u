@@ -6,7 +6,6 @@ http://edge02.cdn.omxx.net/live/no/no/nickelodeon/nickelodeon_hd/index.m3u8
 #EXTINF:-1 tvg-id="CanalMotor.no@SD" tvg-name="Canal Motor" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/nCAt3QN.png",Canal Motor
 https://digicom.hls.iptvdc.com/canalmotor/index.m3u8
 #EXTINF:-1 tvg-id="FEM.no@SD" tvg-name="FEM" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/8WHxcei.png",FEM
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 http://edge02.cdn.omxx.net/live/no/no/unit/fem/index.m3u8
 #EXTINF:-1 tvg-id="NRK1.no@SD" tvg-name="NRK1" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/9tj8ds7.png",NRK1
 http://185.19.191.171:8090/NRK1/index.m3u8

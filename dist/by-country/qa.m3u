@@ -81,8 +81,6 @@ http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_5/index.m3u8
 http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_4/index.m3u8
 #EXTINF:-1 tvg-id="AlkassNine.qa@SD" tvg-name="Alkass Nine" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/HZmyKrS.png",Alkass Nine
 http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_9/index.m3u8
-#EXTINF:-1 tvg-id="AlkassOne.qa@SD" tvg-name="Alkass One" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/10mmlha.png",Alkass One
-http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_1/index.m3u8
 #EXTINF:-1 tvg-id="AlkassSeven.qa@SD" tvg-name="Alkass Seven" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/3eyHP3S.png",Alkass Seven
 http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_7/index.m3u8
 #EXTINF:-1 tvg-id="AlkassSHOOF.qa@SD" tvg-name="Alkass SHOOF" group-title="Other broadcasters" tvg-logo="https://shoof.alkass.net/assets/images/shoof.png",Alkass SHOOF
@@ -95,10 +93,12 @@ http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_3/index.m3u8
 #EXTINF:-1 tvg-id="AlkassSix.qa@SD" tvg-name="Alkass Six" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/CrPSPSC.png",Alkass Six
 http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_6/index.m3u8
 #EXTINF:-1 tvg-id="AlkassTen.qa@SD" tvg-name="Alkass Ten" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/zbWYks3.png",Alkass Ten
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_10/index.m3u8
 #EXTINF:-1 tvg-id="AlkassThree.qa@SD" tvg-name="Alkass Three" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/d57BdFh.png",Alkass Three
 http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_3/index.m3u8
 #EXTINF:-1 tvg-id="AlkassTwo.qa@SD" tvg-name="Alkass Two" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/8w61kFX.png",Alkass Two
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_2/index.m3u8
 #EXTINF:-1 tvg-id="Baraem.qa@SD" tvg-name="Baraem" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/7woV4Cz.png",Baraem
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_baraem/index.m3u8
