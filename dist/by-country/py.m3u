@@ -5,6 +5,8 @@ http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/13.m3u8
 https://tv.mitvparaguay.com/hls?id=a24&type=hls
 #EXTINF:-1 tvg-id="ABCTVParaguay.py@SD" tvg-name="ABC-TV Paraguay" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/OqfBMGy.png",ABC-TV Paraguay
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/7.m3u8
+#EXTINF:-1 tvg-id="AGRFMTV.py@SD" tvg-name="AGR FM TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/tg6EjTU.png",AGR FM TV
+https://tigocloud.desdeparaguay.net/agrtv/agrtv/playlist.m3u8
 #EXTINF:-1 tvg-id="AlcanceFMPLAYTV.py@SD" tvg-name="Alcance FM PLAY TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ymcWecA.png",Alcance FM PLAY TV
 https://video.wilohosting.com:19360/alcancefmtv/alcancefmtv.m3u8
 #EXTINF:-1 tvg-id="AltMediaTV.py@SD" tvg-name="Alt Media TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/YkOgWMc.png",Alt Media TV
@@ -27,8 +29,6 @@ https://video.hostingcaaguazu.com:19360/cosmostv/cosmostv.m3u8
 #EXTINF:-1 tvg-id="DelReyTV.py@SD" tvg-name="Del Rey TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Zjxvg9u.jpeg",Del Rey TV
 #EXTVLCOPT:http-referrer=https://tvonline.com.py/
 https://video.hostingcaaguazu.com:19360/delreytv/delreytv.m3u8
-#EXTINF:-1 tvg-id="InvasivaTV.py@SD" tvg-name="Invasiva TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/R9E6jEC.png",Invasiva TV
-https://tv-omega-nine.vercel.app/hls/live.m3u8
 #EXTINF:-1 tvg-id="LosAngelesTVRadio.py@SD" tvg-name="Los Angeles TV Radio" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/CaNdkpJ.jpeg",Los Angeles TV Radio
 https://stmv6.voxtvhd.com.br/losangeles/losangeles/playlist.m3u8
 #EXTINF:-1 tvg-id="NextHD.py@SD" tvg-name="Next HD" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/c2rF3SS.png",Next HD
@@ -46,8 +46,6 @@ https://tvdatta.com:3041/live/colmenarlive.m3u8
 https://tvdatta.com:3991/live/guairatvlive.m3u8
 #EXTINF:-1 tvg-id="RadioSanCristobal887FM.py@SD" tvg-name="Radio San Cristobal 88.7 FM" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/zaJhBdj.png",Radio San Cristobal 88.7 FM
 https://video.wilohosting.com:19360/sancristobalfm/sancristobalfm.m3u8
-#EXTINF:-1 tvg-id="RedDigital.py@SD" tvg-name="Red Digital" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/3jj0MQP.jpg",Red Digital
-https://video.hostingcaaguazu.com:19360/reddigitalsanpedro/reddigitalsanpedro.m3u8
 #EXTINF:-1 tvg-id="RedInteriorTV.py@SD" tvg-name="Red Interior TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/z89GLCw.png",Red Interior TV
 https://video.wilohosting.com:19360/redinteriortv/redinteriortv.m3u8
 #EXTINF:-1 tvg-id="RegionalTVYaguaron.py@SD" tvg-name="Regional TV Yaguaron" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/iL5JnSy.jpeg",Regional TV Yaguaron
@@ -56,8 +54,6 @@ https://video.hostingcaaguazu.com:19360/regionaltv/regionaltv.m3u8
 https://vid.hls.protv.ro/liveibu6/liveibu6_highw/index.m3u8?1
 #EXTINF:-1 tvg-id="SNT.py@SD" tvg-name="SNT" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/af/SNT_LOGO.jpg",SNT
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/113.m3u8
-#EXTINF:-1 tvg-id="SucesoTV.py@SD" tvg-name="Suceso TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/BwRNes1.png",Suceso TV
-https://live.enhdtv.com:8081/8060/index.m3u8
 #EXTINF:-1 tvg-id="SURTVItapua.py@SD" tvg-name="SUR TV Itapua" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ltJQvZd.png",SUR TV Itapua
 http://45.170.130.224:8000/play/a036/index.m3u8?hls
 #EXTINF:-1 tvg-id="Telefuturo.py@SD" tvg-name="Telefuturo" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/6lVrFvb.png",Telefuturo
@@ -74,7 +70,5 @@ http://45.170.130.224:8000/play/a03x/index.m3u8?hls
 https://video.hostingcaaguazu.com:19360/tvcanindeyu/tvcanindeyu.m3u8
 #EXTINF:-1 tvg-id="Unicanal.py@SD" tvg-name="Unicanal" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/cgTD2TW.png",Unicanal
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/72.m3u8
-#EXTINF:-1 tvg-id="UniRadioTV.py@SD" tvg-name="UniRadio TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Co3YrU0.png",UniRadio TV
-https://video.hostingcaaguazu.com:19360/uniradiotv/uniradiotv.m3u8
 #EXTINF:-1 tvg-id="VenusMedia.py@SD" tvg-name="Venus Media" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/XwmUbfp.png",Venus Media
 https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8
