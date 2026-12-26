@@ -72,16 +72,19 @@ http://edge02.cdn.omxx.net/live/ar/ae/osn/alyawm/index.m3u8
 #EXTINF:-1 tvg-id="Cinema1.ae@SD" tvg-name="Cinema 1" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/qvfmqE1.png",Cinema 1
 http://edge02.cdn.omxx.net/live/ar/ae/osn/cinema_1/index.m3u8
 #EXTINF:-1 tvg-id="Cinema2.ae@SD" tvg-name="Cinema 2" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/rOvgTZf.png",Cinema 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 http://edge02.cdn.omxx.net/live/ar/ae/osn/cinema_2/index.m3u8
 #EXTINF:-1 tvg-id="Fann.ae@SD" tvg-name="Fann" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/bQWhS0W.png",Fann
 http://edge02.cdn.omxx.net/live/ar/ae/osn/fan/index.m3u8
 #EXTINF:-1 tvg-id="Fatafeat.ae@SD" tvg-name="Fatafeat" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/jCsUXTk.png",Fatafeat
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 http://edge02.cdn.omxx.net/live/ar/ae/osn/fatafeat/index.m3u8
 #EXTINF:-1 tvg-id="NourTV.ae@SD" tvg-name="Nour TV" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/8c/Nourtv_logo.jpg",Nour TV
 https://cdn.bestream.io:19360/elfaro4/elfaro4.m3u8
 #EXTINF:-1 tvg-id="NTVUAEHD.ae@SD" tvg-name="NTV UAE HD" group-title="Other broadcasters" tvg-logo="https://play-lh.googleusercontent.com/YwH6c1AqIM7LFOIBx0taFOmdHeoyIhLChk8PZCEHMtdm06-fK4fmpmsTl9tMjDRHSvOtz6gFKQygccgXQgAVSTE",NTV UAE HD
 https://stream.logichost.in/NTV/live/chunklist_w833817414.m3u8
 #EXTINF:-1 tvg-id="OSNFamily.ae@SD" tvg-name="OSN Family" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/UHKrdBL.png",OSN Family
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 http://edge02.cdn.omxx.net/live/ar/ae/osn/movies_Family/index.m3u8
 #EXTINF:-1 tvg-id="OSNMezze.ae@SD" tvg-name="OSN Mezze" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/BGypWYj.png",OSN Mezze
 http://edge02.cdn.omxx.net/live/ar/ae/osn/mezze/index.m3u8

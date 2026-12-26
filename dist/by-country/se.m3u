@@ -531,6 +531,7 @@ https://komhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="MiracleChannel.se@SD" tvg-name="Miracle Channel" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/yrt7Rw9.png",Miracle Channel
 https://live.miracleonline.org/hls/miracle1.m3u8
 #EXTINF:-1 tvg-id="SFkanalen.se@SD" tvg-name="SF-kanalen" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/YpnN63k.png",SF-kanalen
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 http://edge02.cdn.omxx.net/live/se/se/unit/sf_kanalen/index.m3u8
 #EXTINF:-1 tvg-id="Sjuan.se@SD" tvg-name="Sjuan" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Sjuan_2018.svg/960px-Sjuan_2018.svg.png",Sjuan
 http://edge02.cdn.omxx.net/live/se/se/unit/sjuan/index.m3u8
@@ -561,8 +562,10 @@ http://edge02.cdn.omxx.net/live/se/se/unit/c_more_live_3/index.m3u8
 #EXTINF:-1 tvg-id="TV4SportLive4.se@SD" tvg-name="TV4 Sport Live 4" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/KBHOg6D.png",TV4 Sport Live 4
 http://edge02.cdn.omxx.net/live/se/se/unit/c_more_live_4/index.m3u8
 #EXTINF:-1 tvg-id="TV4Sportkanalen.se@SD" tvg-name="TV4 Sportkanalen" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/TV4_Sportkanalen_Logo_2023.svg/960px-TV4_Sportkanalen_Logo_2023.svg.png",TV4 Sportkanalen
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 http://edge02.cdn.omxx.net/live/se/se/unit/tv4_sportkanalen/index.m3u8
 #EXTINF:-1 tvg-id="TV4Tennis.se@SD" tvg-name="TV4 Tennis" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ZW4rCG1.png",TV4 Tennis
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8
 #EXTINF:-1 tvg-id="VFilmHits.se@SD" tvg-name="V Film Hits" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ga6EOsb.png",V Film Hits
 http://edge02.cdn.omxx.net/live/se/se/unit/v_film_hits/index.m3u8
@@ -570,9 +573,5 @@ http://edge02.cdn.omxx.net/live/se/se/unit/v_film_hits/index.m3u8
 http://edge02.cdn.omxx.net/live/se/se/unit/v_film_premiere/index.m3u8
 #EXTINF:-1 tvg-id="VSeries.se@SD" tvg-name="V Series" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/IXWuXB0.png",V Series
 http://edge02.cdn.omxx.net/live/se/se/unit/v_series/index.m3u8
-#EXTINF:-1 tvg-id="VSportGolf.se@SD" tvg-name="V Sport Golf" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/wCw8Pmz.png",V Sport Golf
-http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_golf/index.m3u8
 #EXTINF:-1 tvg-id="VSportMotor.se@SD" tvg-name="V Sport Motor" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/zspl8AY.png",V Sport Motor
 http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_motor/index.m3u8
-#EXTINF:-1 tvg-id="VSportVinter.se@SD" tvg-name="V Sport Vinter" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/1vtjktv.png",V Sport Vinter
-http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_vinter/index.m3u8

@@ -22,6 +22,7 @@ http://edge02.cdn.omxx.net/live/al/al/unit/rtsh_1/index.m3u8
 #EXTINF:-1 tvg-id="RTSH2.al@SD" tvg-name="RTSH 2" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/AZ43XZn.png",RTSH 2
 http://edge02.cdn.omxx.net/live/al/al/unit/rtsh_2/index.m3u8
 #EXTINF:-1 tvg-id="Syri.al@SD" tvg-name="Syri" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/EEHyKdL.jpeg",Syri
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://stream.syritv.al/live/syritv/playlist.m3u8
 #EXTINF:-1 tvg-id="TringTring.al@SD" tvg-name="Tring Tring" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/VrXyMt5.png",Tring Tring
 http://edge02.cdn.omxx.net/live/al/al/unit/tring_tring/index.m3u8
