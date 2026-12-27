@@ -93,8 +93,6 @@ http://131.221.41.94/hls/canal2.m3u8
 http://138.121.15.230:9002/CANAL-INSTITUCIONAL/index.m3u8
 #EXTINF:-1 tvg-id="CanalMasTelevision.co@SD" tvg-name="Canal Mas Television" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ODMa27W.jpg",Canal Mas Television
 https://movil.ejeserver.com/live/teledoradahd.m3u8
-#EXTINF:-1 tvg-id="CanalNets.co@SD" tvg-name="Canal Nets" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/edaAexc.png",Canal Nets
-https://movil.ejeserver.com/live/nets.m3u8
 #EXTINF:-1 tvg-id="CanalOracionConSon.co@SD" tvg-name="Canal Oracion Con Son" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/rfnFqU3.png",Canal Oracion Con Son
 https://canal.mediaserver.com.co/live/oracionconson.m3u8
 #EXTINF:-1 tvg-id="CanalTelefamilia.co@SD" tvg-name="Canal Telefamilia" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/D1s1Q3k.png",Canal Telefamilia
@@ -109,7 +107,7 @@ https://live.amelbatv.co:81/womtvlive/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 http://181.78.14.26:4000/play/a00d/index.m3u8
 #EXTINF:-1 tvg-id="CaracolInternacional.co@SD" tvg-name="Caracol Internacional" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/h7LWbt5.png",Caracol Internacional
-http://45.5.117.57:8200/play/a0e9/index.m3u8
+http://138.59.177.78:9999/play/a0a8/index.m3u8
 #EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-name="Caracol TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/WbfdJbk.png",Caracol TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 http://38.211.118.56:50002/play/a0gq/index.m3u8

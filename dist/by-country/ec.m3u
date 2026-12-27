@@ -74,6 +74,8 @@ https://video.makrodigital.com/americaestereoguayaquil/americaestereoguayaquil/p
 https://video.makrodigital.com/americaestereoibarra/americaestereoibarra/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioAmericaEstereoQuito.ec@SD" tvg-name="Radio America Estereo Quito" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/gUqKymM.png",Radio America Estereo Quito
 https://video.makrodigital.com/americaestereoquito/americaestereoquito/playlist.m3u8
+#EXTINF:-1 tvg-id="RadioAmericaEstereoTulcan.ec@SD" tvg-name="Radio America Estereo Tulcan" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/gUqKymM.png",Radio America Estereo Tulcan
+https://video.makrodigital.com/americaestereotulcan/americaestereotulcan/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioBonita1067FMLaMana.ec@SD" tvg-name="Radio Bonita 106.7 FM La Mana" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/IvZtqyz.png",Radio Bonita 106.7 FM La Mana
 https://cloudvideo.servers10.com:8081/8154/index.m3u8
 #EXTINF:-1 tvg-id="RadioCuencaEstereo.ec@SD" tvg-name="Radio Cuenca Estereo" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/qZzSOeU.png",Radio Cuenca Estereo
@@ -102,8 +104,6 @@ http://186.33.57.100:8000/play/a22c/index.m3u8
 #EXTINF:-1 tvg-id="SonoOndaTV.ec@SD" tvg-name="Sono Onda TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/HWHeqWY.png",Sono Onda TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://live.obslivestream.com/sonoondatv/index.m3u8
-#EXTINF:-1 tvg-id="Sonovision.ec@SD" tvg-name="Sonovision" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/W5eOKif.png",Sonovision
-https://tv.miasonovision.ec/sonovision/index.m3u8
 #EXTINF:-1 tvg-id="TCTelevision.ec@SD" tvg-name="TC Television" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/okK02EN.png",TC Television
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 http://186.33.57.100:8000/play/a2bd/index.m3u8
