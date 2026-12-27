@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="AlInsenTV.tn@SD" tvg-name="Al Insen TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Hkdwoe8.png",Al Insen TV
+http://edge02.cdn.omxx.net/live/ar/tn/xx/alinsen/index.m3u8
 #EXTINF:-1 tvg-id="AttessiaTV.tn@SD" tvg-name="Attessia TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/kmfRNVy.png",Attessia TV
 http://edge02.cdn.omxx.net/live/ar/tn/xx/attessia/index.m3u8
 #EXTINF:-1 tvg-id="ElWatania1.tn@SD" tvg-name="El Watania 1" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/gNr2V14.png",El Watania 1
@@ -13,6 +15,8 @@ https://tv.elyssatv.com/live/master.m3u8
 http://edge02.cdn.omxx.net/live/ar/tn/xx/hannibal/index.m3u8
 #EXTINF:-1 tvg-id="MosaiqueFM.tn@SD" tvg-name="Mosaique FM" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/GDUykah.png",Mosaique FM
 https://webcam.mosaiquefm.net/mosatv/_definst_/studio/playlist.m3u8?DVR
+#EXTINF:-1 tvg-id="NessmaElJadida.tn@SD" tvg-name="Nessma El Jadida" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/66CJtdz.png",Nessma El Jadida
+http://edge02.cdn.omxx.net/live/ar/tn/xx/nessma_ejdida/index.m3u8
 #EXTINF:-1 tvg-id="TelvzaTV.tn@SD" tvg-name="Telvza TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/3VTZ1QC.png",Telvza TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 http://edge02.cdn.omxx.net/live/ar/tn/xx/telvza/index.m3u8
