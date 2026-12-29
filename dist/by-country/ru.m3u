@@ -234,7 +234,7 @@ http://tshift-1.telecoma.tv/8channel/index.m3u8
 #EXTVLCOPT:http-referrer=http://live-11cinema.cdnvideo.net/11cinemanet/11cinemanet/playlist.m3u8
 http://live-11cinema.cdnvideo.net/11cinemanet/11cinemanet/playlist.m3u8
 #EXTINF:-1 tvg-id="Channel8Novosibirsk.ru@SD" tvg-name="Channel 8 Novosibirsk" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/eHGETvU.png",Channel 8 Novosibirsk
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
 https://live-8knsk.cdnvideo.ru/8knsk/stream1/playlist.m3u8
 #EXTINF:-1 tvg-id="Channel10.ru@SD" tvg-name="Channel 10" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/k8JjFDw.png",Channel 10
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
@@ -396,6 +396,9 @@ https://stream8.cinerama.uz/1218/tracks-v1a1/mono.m3u8
 https://stream8.cinerama.uz/1219/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Mir.ru@Kazakhstan" tvg-name="Mir (Kazakhstan)" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/AqWaJT8.png",Mir (Kazakhstan)
 http://tvcdn01.esilnet.kz/tv/mir/index.m3u8
+#EXTINF:-1 tvg-id="Mir.ru@Plus7" tvg-name="Mir (Plus7)" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/AqWaJT8.png",Mir (Plus7)
+#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
+https://zabava-htlive.cdn.ngenix.net/hls/CH_MIR_7/variant.m3u8
 #EXTINF:-1 tvg-id="MirBelogorya.ru@SD" tvg-name="Mir Belogorya" group-title="Other broadcasters" tvg-logo="https://mirbelogorya.ru/images/logo/Logo_Mir_Belogorya_purple_gradient.png",Mir Belogorya
 http://mirbelogorya.ru:8080/mirbelogorya/index.m3u8
 #EXTINF:-1 tvg-id="MMATVcom.ru@SD" tvg-name="MMA-TV.com" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/QhdxNsB.png",MMA-TV.com
@@ -419,6 +422,8 @@ https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz2/muzsoyuz.6fw0-58xp-acts-esy0/playlist.m
 https://stream8.cinerama.uz/1200/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Muzhskoekino.ru@SD" tvg-name="Muzhskoe kino" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/8RN3tQC.png",Muzhskoe kino
 http://185.121.1.163:8083/MuzhskoeKino/index.m3u8
+#EXTINF:-1 tvg-id="Muzhskoy.ru@HD" tvg-name="Muzhskoy" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/xyztpBf.png",Muzhskoy
+https://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8
 #EXTINF:-1 tvg-id="MuzykaPervogo.ru@SD" tvg-name="Muzyka Pervogo" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/U0vKj3P.png",Muzyka Pervogo
 https://stream8.cinerama.uz/1201/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Nano.ru@HD" tvg-name="Nano" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/dYj3XDa.png",Nano
@@ -442,7 +447,7 @@ http://31.131.139.253:9002/novoros/index.m3u8
 #EXTINF:-1 tvg-id="NST.ru@SD" tvg-name="NST" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/uv2yxa5.png",NST
 https://vod.tuva.ru/nst/index.m3u8
 #EXTINF:-1 tvg-id="NTK21.ru@HD" tvg-name="NTK 21" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/W9s1flH.png",NTK 21
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 https://s97982.cdn.ngenix.net/hls/CH_R79_OTT_DV_HVSK_NTK/variant.m3u8
 #EXTINF:-1 tvg-id="NTM.ru@SD" tvg-name="NTM" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/AH50pGT.png",NTM
 https://live-ntm13.cdnvideo.ru/ntm13/smil:ntm13.smil/playlist.m3u8
@@ -563,6 +568,9 @@ https://2vko9pchwon.a.trbcdn.net/livemaster/8ilgc_cw63ucn03p.smil/playlist.m3u8
 http://catchup.videoline.ru/shanson/index.m3u8
 #EXTINF:-1 tvg-id="ShchyolkovskoeTV.ru@SD" tvg-name="Shchyolkovskoe TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/0us6l04.png",Shchyolkovskoe TV
 http://stream0.tv41.ru/live.m3u8
+#EXTINF:-1 tvg-id="Shef.ru@SD" tvg-name="Shef" group-title="Other broadcasters" tvg-logo="https://cdn2-static.ntv.ru/home/promo/24740/shef_llive.jpg",Shef
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+https://cdn-dvr.ntv.ru/Shef/index.m3u8
 #EXTINF:-1 tvg-id="ShoppingLive.ru@SD" tvg-name="Shopping Live" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/EMmGnjV.png",Shopping Live
 http://serv30.vintera.tv:8081/shoppinglive/shoppinglive_stream/playlist.m3u8
 #EXTINF:-1 tvg-id="Sibir24.ru@KYA" tvg-name="Sibir 24 (KYA)" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/jgwQPl0.png",Sibir 24 (KYA)

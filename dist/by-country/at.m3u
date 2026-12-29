@@ -1,5 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="HitradioO3.at@SD" tvg-name="Hitradio O3" group-title="ORF" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Hitradio_%C3%963.svg/960px-Hitradio_%C3%963.svg.png",Hitradio O3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://studiocam-oe3.mdn.ors.at/orf/studiocam_oe3/q6a/manifest.mpd
 #EXTINF:-1 tvg-id="ORF1.at@SD" tvg-name="ORF 1" group-title="ORF" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/ORF_1_2019.svg/960px-ORF_1_2019.svg.png",ORF 1
 https://test02.mdn.ors.at/orf/orf1/qxa/manifest.m3u8
