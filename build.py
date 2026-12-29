@@ -32,6 +32,10 @@ AUDIT_SIZE = 100
 MIN_COVERAGE = 0.78
 MIN_MAJOR_COUNTRY_COVERAGE = 0.55
 MIN_CATEGORY_COVERAGE = 0.55
+# If the published release is older than this, a smaller but still healthy
+# build is accepted instead of holding forever.
+STALE_HOLD_SECONDS = 6 * 3600
+MIN_COVERAGE_RELAXED = 0.60
 SOURCES = {
     'index': (catalog.INDEX, 1_000),
     'channels': (catalog.API + 'channels.json', 10_000),
@@ -355,18 +359,40 @@ def select(pool, alive, now):
     return selected, len(options) - len(selected)
 
 
-def coverage_guard(previous, country_counts):
+def coverage_guard(previous, country_counts, available=None, relax=False):
+    """Hold a bad release, but never chase a baseline the sources cannot reach.
+
+    available is what the current sources could still supply per country, so a
+    baseline that shrank upstream (or that a source no longer lists) cannot hold
+    the build forever. relax lets a stale release accept a smaller healthy build.
+    """
     count = sum(country_counts.values())
     if not count:
         raise HoldBuild('No verified streams')
     baseline = previous.get('live_channels', 0)
-    if count < baseline * MIN_COVERAGE:
+    if available:
+        baseline = min(baseline, sum(available.values()))
+    floor = MIN_COVERAGE_RELAXED if relax else MIN_COVERAGE
+    if count < baseline * floor:
         raise HoldBuild(f'Global coverage dropped to {count}/{baseline}; keeping last good release')
-    regressions = [f'{cc}: {country_counts.get(cc, 0)}/{n}'
+    regressions = [f'{cc}: {country_counts.get(cc, 0)}/{min(n, available.get(cc, n)) if available else n}'
                    for cc, n in sorted(previous.get('country_counts', {}).items())
-                   if n >= 30 and country_counts.get(cc, 0) < n * MIN_MAJOR_COUNTRY_COVERAGE]
+                   if n >= 30 and country_counts.get(cc, 0)
+                   < (min(n, available.get(cc, n)) if available else n) * MIN_MAJOR_COUNTRY_COVERAGE]
     if regressions:
-        raise HoldBuild('Major country coverage dropped: ' + ', '.join(regressions))
+        if not relax:
+            raise HoldBuild('Major country coverage dropped: ' + ', '.join(regressions))
+        print('[relax] accepting lower coverage: ' + ', '.join(regressions), flush=True)
+
+
+def release_age(previous, now):
+    try:
+        checked = datetime.fromisoformat(previous.get('checked_at') or '')
+        if checked.tzinfo is None:
+            checked = checked.replace(tzinfo=timezone.utc)
+        return now - checked.timestamp()
+    except (TypeError, ValueError):
+        return None
 
 
 def audit(candidates, seed, threads, size=AUDIT_SIZE):
@@ -533,7 +559,12 @@ def rebuild(root, threads, *, genre_source=None):
     stats_path = root / 'dist' / 'stats.json'
     if stats_path.is_file():
         previous = json.loads(stats_path.read_text(encoding='utf-8'))
-    coverage_guard(previous, counts)
+    available = Counter(pool[key]['meta']['country'] for key in pool)
+    age = release_age(previous, now)
+    stale = age is not None and age > STALE_HOLD_SECONDS
+    if stale:
+        print(f'[relax] published release is {age / 3600:.1f}h old; coverage gate relaxed', flush=True)
+    coverage_guard(previous, counts, available, relax=stale)
     audit_stats = audit([selected[k] for k in sorted(selected)], now // 3600, threads)
     switched = sum(pool[key]['primary'] not in ('', c['url']) for key, c in selected.items())
     for key, c in selected.items():

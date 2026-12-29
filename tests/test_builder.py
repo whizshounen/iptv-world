@@ -230,6 +230,26 @@ class HealTests(unittest.TestCase):
         with self.assertRaisesRegex(build.HoldBuild, 'No verified'):
             build.coverage_guard({}, Counter())
 
+    def test_coverage_guard_uses_available_when_upstream_shrank(self):
+        # A source that no longer lists a country must not hold the build forever.
+        with self.assertRaisesRegex(build.HoldBuild, 'Major country'):
+            build.coverage_guard({'live_channels': 500, 'country_counts': {'QA': 61}},
+                                 Counter(QA=17, US=480), Counter(QA=61, US=600))
+        build.coverage_guard({'live_channels': 500, 'country_counts': {'QA': 61}},
+                             Counter(QA=17, US=480), Counter(QA=19, US=600))
+
+    def test_coverage_guard_relaxes_a_stale_release(self):
+        previous = {'live_channels': 500, 'country_counts': {'DE': 325}}
+        available = Counter(DE=400, US=400)
+        counts = Counter(DE=156, US=350)
+        with self.assertRaisesRegex(build.HoldBuild, 'Major country'):
+            build.coverage_guard(previous, counts, available)
+        build.coverage_guard(previous, counts, available, relax=True)
+        from datetime import datetime, timezone
+        base = datetime(2026, 1, 1, tzinfo=timezone.utc).timestamp()
+        self.assertEqual(build.release_age({'checked_at': '2026-01-01T00:00:00+00:00'}, base + 7 * 3600), 7 * 3600)
+        self.assertIsNone(build.release_age({}, base))
+
     def test_world_groups_each_country_once_and_country_files_group_brands(self):
         pool, selected = {}, {}
         for i, (country, name, brand) in enumerate([
