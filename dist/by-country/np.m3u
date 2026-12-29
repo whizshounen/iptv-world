@@ -1,5 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="CapitalTVHD.np@HD" tvg-name="Capital TV HD" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/hb4bq1t.png",Capital TV HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://streaming.tvnepal.com:19360/capitaltv/720p.m3u8
 #EXTINF:-1 tvg-id="DivyaDarshanTV.np@HD" tvg-name="Divya Darshan TV" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/WWn5gFnp/Divya-Darshan-TV-HD.png",Divya Darshan TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36

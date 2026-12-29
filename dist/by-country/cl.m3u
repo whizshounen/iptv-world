@@ -95,8 +95,6 @@ https://stmv2.voxtvhd.com.br/crtvchile/crtvchile/playlist.m3u8
 https://5eaccbab48461.streamlock.net:1936/dancefm_1/dancefm_1/playlist.m3u8
 #EXTINF:-1 tvg-id="DCHTV.cl@SD" tvg-name="DCH TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/65Xk6oI.png",DCH TV
 https://v2.tustreaming.cl/dchtv/index.m3u8
-#EXTINF:-1 tvg-id="DecimaTV.cl@SD" tvg-name="Decima TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/eu8hDDc.png",Decima TV
-https://unlimited2-cl-isp.dps.live/decimatv/decimatv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="El3deConce.cl@SD" tvg-name="El 3 de Conce" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/KvsrWyE.png",El 3 de Conce
 https://5ff3d9babae13.streamlock.net/xedkektnqj/xedkektnqj/playlist.m3u8
 #EXTINF:-1 tvg-id="ElCanalFeliz.cl@SD" tvg-name="El Canal Feliz" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/UlmYraS.png",El Canal Feliz
@@ -138,6 +136,8 @@ https://videostream.chileservidores.com:8081/tome/index.m3u8
 https://unlimited1-us.dps.live/holvoettv/holvoettv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="IquiqueTV.cl@SD" tvg-name="Iquique TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ZpXXLox.png",Iquique TV
 https://origin.skarnetchile.com:8081/iquiquetv-hd/index.m3u8
+#EXTINF:-1 tvg-id="ISATV.cl@SD" tvg-name="ISA TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/24qGdyn.jpeg",ISA TV
+https://scl.edge.grupoz.cl/isatv/live/playlist.m3u8
 #EXTINF:-1 tvg-id="IslitaTV.cl@SD" tvg-name="Islita TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/YGLbCeC.png",Islita TV
 https://tv.arkeo.cl:1936/unetev/unetev/playlist.m3u8
 #EXTINF:-1 tvg-id="ITVPatagonia.cl@SD" tvg-name="ITV Patagonia" group-title="Other broadcasters" tvg-logo="https://rhk91h.infiniteuploads.cloud/2025/08/Logo-ITV-Patagonia.jpg",ITV Patagonia
@@ -276,7 +276,6 @@ https://v4.tustreaming.cl/sannicolastv/index.m3u8
 #EXTINF:-1 tvg-id="SantaMariaTelevision.cl@SD" tvg-name="Santa Maria Television" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/SnbGpoK.png",Santa Maria Television
 https://pantera1-100gb-cl-movistar.dps.live/smtv/smtv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="SensacionCosta.cl@SD" tvg-name="Sensacion Costa" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/oYQoWAB.png",Sensacion Costa
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://tvcosta.gleeze.com/memfs/4d48db09-0b1e-4803-8da7-22be388bdd7e.m3u8
 #EXTINF:-1 tvg-id="Sextavision.cl@SD" tvg-name="Sextavision" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/mwUZBU9.png",Sextavision
 https://5ff3d9babae13.streamlock.net/fzkqsdfray/fzkqsdfray/playlist.m3u8
@@ -288,8 +287,6 @@ https://sproxy.solotv.cl/hls/live/fhd.m3u8
 http://138.121.15.230:9002/STAR-CHANNEL/index.m3u8
 #EXTINF:-1 tvg-id="SURTV.cl@SD" tvg-name="SUR TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/wDCqoor.png",SUR TV
 https://surtv-2.mddsoluciones.cl/play/ZZZ-WEB-001:ULpj2JxXM9/live/surtvweb/playlist.m3u8
-#EXTINF:-1 tvg-id="SurenaTV.cl@SD" tvg-name="Surena TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ZQRb3L3.png",Surena TV
-https://vs20.live.opencaster.com/surenatv_187f915a/index.m3u8
 #EXTINF:-1 tvg-id="T13EnVivo.cl@SD" tvg-name="T13 En Vivo" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/2Vlkl2x.png",T13 En Vivo
 https://redirector.dps.live/hls/t13/playlist.m3u8
 #EXTINF:-1 tvg-id="TVinet.cl@SD" tvg-name="T-Vinet" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/KisHIpA.png",T-Vinet
