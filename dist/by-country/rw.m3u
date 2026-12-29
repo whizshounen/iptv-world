@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="BTNTV.rw@SD" tvg-name="BTN TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/WmaP8zP.png",BTN TV
+https://tv.btnrwanda.com:3973/live/btnv2live.m3u8
 #EXTINF:-1 tvg-id="IsangoTV.rw@SD" tvg-name="Isango TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/EfsHaMQ.png",Isango TV
 http://80.241.215.175:1935/isangostar/isangostar/playlist.m3u8
 #EXTINF:-1 tvg-id="IsiboTV.rw@SD" tvg-name="Isibo TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/bXhEeTC.png",Isibo TV

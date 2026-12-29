@@ -1,8 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="WCLO501.pr@SD" tvg-name="WCLO 50.1" group-title="Nueva Vida TV" tvg-logo="https://publicfiles.fcc.gov/api/manager/download/entity/logo/3255/tv",WCLO 50.1
 https://stream.nuevavidafm.net:3937/live/nuevavidalive.m3u8
-#EXTINF:-1 tvg-id="WELU81.pr@HD" tvg-name="WELU 8.1" group-title="Spanish Independent" tvg-logo="https://i.imgur.com/42UdwD0.png",WELU 8.1
-https://video1.getstreamhosting.com:1936/8226/8226/playlist.m3u8
 #EXTINF:-1 tvg-id="WKAQTV22.pr@HD" tvg-name="WKAQ-TV 2.2" group-title="Spanish Independent" tvg-logo="https://i.imgur.com/TL6xy4y.png",WKAQ-TV 2.2
 https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream2/master.m3u8
 #EXTINF:-1 tvg-id="WXWZLD231.pr@HD" tvg-name="WXWZ-LD 23.1" group-title="Spanish Independent" tvg-logo="https://i.imgur.com/rjmGc9p.png",WXWZ-LD 23.1
@@ -18,6 +16,8 @@ https://6110f70ea8d0e.streamlock.net/1689/1689/playlist.m3u8
 https://627bb251f23c7.streamlock.net:444/CDMInternacional/CDMInternacional/playlist.m3u8
 #EXTINF:-1 tvg-id="DeFianceMedia.pr@SD" tvg-name="DeFiance Media" group-title="Other broadcasters" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/DISTROTV/LIVECHANNEL/66698943bac4421ebc533695/images/logo_20231219_193005_68.png",DeFiance Media
 https://amg01529-defiancetv-defiancemedia-glewed-tre8x.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="EBNTelevision.pr@WIDP" tvg-name="EBN Television (WIDP)" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/4OCptwT.png",EBN Television (WIDP)
+https://627bb251f23c7.streamlock.net:444/EBNTELEVISION/EBNTELEVISION/playlist.m3u8
 #EXTINF:-1 tvg-id="FarodeSantidadTV.pr@SD" tvg-name="Faro de Santidad TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/GoNBFzI.png",Faro de Santidad TV
 https://5dbcd1053301e.streamlock.net:4443/farodesantidad/farodesantidad/playlist.m3u8
 #EXTINF:-1 tvg-id="LaX.pr@SD" tvg-name="La-X" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/i2GnQTq.png",La-X
@@ -37,5 +37,3 @@ https://627bb251f23c7.streamlock.net:444/TopRadioTV/TopRadioTV/playlist.m3u8
 https://live.11-cdn.com/TeleOnce/3fc63fe00050c646635f16b071cd33e2.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="TheRetroChannel.pr@HD" tvg-name="The Retro Channel" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/t3i1HtE.jpg",The Retro Channel
 https://583ed2f226ac2.streamlock.net/theretrochannel/stream/playlist.m3u8
-#EXTINF:-1 tvg-id="WAPATV41.pr@HD" tvg-name="WAPA-TV 4.1" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/kqq7tD9.png",WAPA-TV 4.1
-https://wapa.hostless.app/WAPA-TV-4-1.m3u8
