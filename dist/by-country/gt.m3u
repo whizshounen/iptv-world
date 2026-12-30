@@ -7,6 +7,8 @@ https://s.emisoras.tv:8081/penielkids/index.m3u8
 https://s.emisoras.tv:8081/penielmusical/index.m3u8
 #EXTINF:-1 tvg-id="CanalTVRadioMayaTGBA.gt@SD" tvg-name="Canal TV Radio Maya TGBA" group-title="Radio Maya TGBA" tvg-logo="https://i.imgur.com/kORStT1.png",Canal TV Radio Maya TGBA
 https://s.emisoras.tv:8081/radiomaya/index.m3u8
+#EXTINF:-1 tvg-id="APlusGuate.gt@SD" tvg-name="A+ Guate" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/BtGK7iZ.png",A+ Guate
+http://45.130.161.15:8000/play/a012/index.m3u8
 #EXTINF:-1 tvg-id="AmigosTVChiquimula.gt@SD" tvg-name="Amigos TV Chiquimula" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/tLhcNTD/amigos-tv-chiquimula.png",Amigos TV Chiquimula
 https://antmedia.cablevisionrobles.com:5443/LiveApp/streams/CqwAgRagMvBNYN8c1731608980342.m3u8
 #EXTINF:-1 tvg-id="AuroraMediaFilms.gt@SD" tvg-name="Aurora Media Films" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/DVC5w6H.png",Aurora Media Films
@@ -23,6 +25,8 @@ http://200.115.96.61:9090/play/a0l2/index.m3u8
 http://179.60.224.196:8000/play/a0dv/index.m3u8
 #EXTINF:-1 tvg-id="Canal13.gt@SD" tvg-name="Canal 13" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f2/Canal_13_Guatemala_Logo.svg",Canal 13
 http://168.196.127.137:6001/play/a064/index.m3u8
+#EXTINF:-1 tvg-id="Canal13Chiquimula.gt@HD" tvg-name="Canal 13 Chiquimula" group-title="Other broadcasters",Canal 13 Chiquimula
+https://vs20.live.opencaster.com/canal13tlcom_bef56183/index.m3u8
 #EXTINF:-1 tvg-id="Canal13Esquipulas.gt@SD" tvg-name="Canal 13 Esquipulas" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/INKZvlN.png",Canal 13 Esquipulas
 https://tv91.hostingnuclear.com:19360/intercable/intercable.m3u8
 #EXTINF:-1 tvg-id="Canal30TVBethel.gt@SD" tvg-name="Canal 30 TV Bethel" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/PP4U1JL.png",Canal 30 TV Bethel
@@ -58,8 +62,6 @@ https://cdn.streamhispanatv.net:3390/live/sastvgtlive.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, como Gecko) Chrome
 #EXTVLCOPT:http-referrer=https://www.facebook.com/Siltv32
 https://183.giatvcdn.com/giatv/giatv-SilTvOnline/SilTvOnline/playlist.m3u8
-#EXTINF:-1 tvg-id="SolTV.gt@SD" tvg-name="Sol TV" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/YXYv8sf/logo-soltv2.png",Sol TV
-https://cdn.streamhispanatv.net:3409/live/soltvlive.m3u8
 #EXTINF:-1 tvg-id="Telecosta.gt@SD" tvg-name="Telecosta" group-title="Other broadcasters" tvg-logo="https://www.telecostaescuintla.com/gallery_gen/f57408fa00aca6d969248be4b56b48e6.png",Telecosta
 https://tv91.hostingnuclear.com:19360/telecosta/telecosta.m3u8
 #EXTINF:-1 tvg-id="TVFlorencia.gt@SD" tvg-name="TV Florencia" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/jsbwnRb.png",TV Florencia

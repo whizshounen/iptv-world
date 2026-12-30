@@ -32,8 +32,6 @@ http://170.83.16.50/FRANCE_24/index.m3u8
 https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_2300.m3u8
 #EXTINF:-1 tvg-id="France24.fr@Spanish" tvg-name="France 24 (Spanish)" group-title="France 24" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FRANCE_24/images/LOGO_HD/image.png",France 24 (Spanish)
 https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8
-#EXTINF:-1 tvg-id="M6International.fr@SD" tvg-name="M6 International" group-title="M6" tvg-logo="https://i.imgur.com/67KIo8a.png",M6 International
-https://allinonereborn2.online/xc/index.php?id=356133
 #EXTINF:-1 tvg-id="MTV.fr@SD" tvg-name="MTV" group-title="MTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png",MTV
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mtv/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="SciFi.fr@HD" tvg-name="SciFi" group-title="NBCUniversal" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d1/SciFi_2026.svg",SciFi
@@ -192,9 +190,6 @@ https://s7.iptv-24.net/1439/playlist.m3u8
 http://213.91.179.28:8000/play/a04b
 #EXTINF:-1 tvg-id="Eurosport2.fr@Czechia" tvg-name="Eurosport 2 (Czechia)" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/f56dHgR.png",Eurosport 2 (Czechia)
 http://88.212.7.14/live/test_esp2_hevc_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="Eurosport2.fr@Germany" tvg-name="Eurosport 2 (Germany)" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/f56dHgR.png",Eurosport 2 (Germany)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://46.244.99.71:8181/stream/74/index.m3u8
 #EXTINF:-1 tvg-id="Eurosport2.fr@Hungary" tvg-name="Eurosport 2 (Hungary)" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/f56dHgR.png",Eurosport 2 (Hungary)
 http://88.212.7.14/live/esp2_hun/index.m3u8
 #EXTINF:-1 tvg-id="Eurosport2.fr@Russia" tvg-name="Eurosport 2 (Russia)" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/f56dHgR.png",Eurosport 2 (Russia)
@@ -423,5 +418,3 @@ https://srv.webtvmanager.fr:3970/live/viatelepaeselive.m3u8
 https://vosgestv.live-kd.com/live/vosgestv/vosgestv/playlist.m3u8
 #EXTINF:-1 tvg-id="W9.fr@SD" tvg-name="W9" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/reYeMuE.png",W9
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/w9_fr/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="zenith.fr@HD" tvg-name="zenith" group-title="Other broadcasters" tvg-logo="https://znth.tv/images/logo.png",zenith
-https://live.azenagroup.com/zenith/index.ll.m3u8

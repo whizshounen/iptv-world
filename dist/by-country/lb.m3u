@@ -12,8 +12,6 @@ https://cdn.streamlane.tv/hls/aghanitv/index.m3u8
 http://185.105.4.151:8080/_defapp_/ittihad/index.m3u8
 #EXTINF:-1 tvg-id="AlJadeed.lb@SD" tvg-name="Al Jadeed" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/CfxR8o3.png",Al Jadeed
 http://185.9.2.18/chid_391/mono.m3u8
-#EXTINF:-1 tvg-id="AlMayadeenTV.lb@SD" tvg-name="Al Mayadeen TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/GtQOKeW.png",Al Mayadeen TV
-https://mdnlv.cdn.octivid.com/almdn/smil:mpegts.stream.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AlImanTV.lb@SD" tvg-name="Al-Iman TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/4WKQppG.png",Al-Iman TV
 https://svs.itworkscdn.net/alimanlive/imantv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AlManar.lb@SD" tvg-name="Al-Manar" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/sOQLV7L.png",Al-Manar
@@ -30,14 +28,14 @@ https://cdn.streamlane.tv/hls/ltv/master.m3u8
 http://185.9.2.18/chid_521/index.m3u8
 #EXTINF:-1 tvg-id="mfm.lb@HD" tvg-name="mfm" group-title="Other broadcasters" tvg-logo="https://www.mtv.com.lb/images/header/mfm-logo.svg",mfm
 https://hms.pfs.gdn/hms/v1/broadcast/hlmvmp2hfriode891/playlist.m3u8
+#EXTINF:-1 tvg-id="NBN.lb@SD" tvg-name="NBN" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/EefFcIk.png",NBN
+https://93-115-18-51.nip.io/playback/live.m3u8
 #EXTINF:-1 tvg-id="NourAlKoddass.lb@SD" tvg-name="Nour Al Koddass" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/dF4Mvts.png",Nour Al Koddass
 https://svs.itworkscdn.net/nour1satlive/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="NourAlSharq.lb@SD" tvg-name="Nour Al Sharq" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/EEy2dUr.png",Nour Al Sharq
 https://svs.itworkscdn.net/nour8satlive/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="Noursat.lb@SD" tvg-name="Noursat" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/6Zs5rx4.png",Noursat
 https://svs.itworkscdn.net/nour4satlive/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="NoursatEnglish.lb@SD" tvg-name="Noursat English" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/RC5Kw82.png",Noursat English
-https://svs.itworkscdn.net/noursatenglive/noursateng.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="OTV.lb@SD" tvg-name="OTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/toxFMeY.png",OTV
 https://otv.hibridcdn.net/otv/tv_abr/playlist.m3u8
 #EXTINF:-1 tvg-id="PalestineAlYawm.lb@SD" tvg-name="Palestine Al Yawm" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/n8dSgx4.png",Palestine Al Yawm
