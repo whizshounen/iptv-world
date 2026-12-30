@@ -34,8 +34,12 @@ https://ma.anixa.tv/clips/stream/mtv/playlist.php
 https://ma.anixa.tv/clips/stream/nickelodeon/playlist.php
 #EXTINF:-1 tvg-id="16AnnieIncinta.de@IT" tvg-name="16 Anni e Incinta (IT)" group-title="Pluto TV" tvg-logo="https://images.pluto.tv/channels/60940a07d88ba90007b9cb71/colorLogoPNG.png",16 Anni e Incinta (IT)
 https://jmp2.uk/plu-60940a07d88ba90007b9cb71.m3u8
-#EXTINF:-1 tvg-id="Becker.de@DACH" tvg-name="Becker (DACH)" group-title="Pluto TV" tvg-logo="https://images.pluto.tv/channels/630348a54c48ce00077eb6c7/colorLogoPNG.png",Becker (DACH)
-https://jmp2.uk/plu-630348a54c48ce00077eb6c7.m3u8
+#EXTINF:-1 tvg-id="AuctionHunters.de@DACH" tvg-name="Auction Hunters (DACH)" group-title="Pluto TV" tvg-logo="https://i.imgur.com/4SPOVN7.png",Auction Hunters (DACH)
+https://jmp2.uk/plu-5ede45d077746000072be0fe.m3u8
+#EXTINF:-1 tvg-id="AuctionHunters.de@GB" tvg-name="Auction Hunters (GB)" group-title="Pluto TV" tvg-logo="https://i.imgur.com/4SPOVN7.png",Auction Hunters (GB)
+https://jmp2.uk/plu-62ac50e92c48f900071444c9.m3u8
+#EXTINF:-1 tvg-id="Avatar.de@GB" tvg-name="Avatar (GB)" group-title="Pluto TV" tvg-logo="https://images.pluto.tv/channels/656df599c0fc8800089c75ab/colorLogoPNG.png",Avatar (GB)
+https://jmp2.uk/plu-656df599c0fc8800089c75ab.m3u8
 #EXTINF:-1 tvg-id="RTDE.de@SD" tvg-name="RT DE" group-title="RT" tvg-logo="https://i.imgur.com/v1PIbB2.png",RT DE
 https://rt-ger.rttv.com/dvr/rtdeutsch/playlist.m3u8
 #EXTINF:-1 tvg-id="3sat.de@SD" tvg-name="3sat" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/3sat_2019.svg/960px-3sat_2019.svg.png",3sat
@@ -96,6 +100,8 @@ https://bibeltv03.iptv-playoutcenter.de/bibeltv03/bibeltv03.stream_all/playlist.
 https://5acade5fc0c29.streamlock.net/kabeljournal/live2020.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="Filstalwelle.de@SD" tvg-name="Filstalwelle" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/19iKLvf.png",Filstalwelle
 https://h055.video-stream-hosting.de/filstalwelle-live/_definst_/mp4:livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="FinestTV.de@SD" tvg-name="Finest TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/1uoP10V.png",Finest TV
+https://media.finest.tv/hls/live.m3u8
 #EXTINF:-1 tvg-id="FrankenFernsehen.de@SD" tvg-name="Franken Fernsehen" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/3pGGLLD.png",Franken Fernsehen
 https://frankentv.iptv-playoutcenter.de/frankentv/frankentv.stream_1/playlist.m3u8
 #EXTINF:-1 tvg-id="GrjngoWesternMovies.de@SD" tvg-name="Grjngo Western Movies" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/wFqhK3p.png",Grjngo Western Movies
