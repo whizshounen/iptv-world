@@ -42,6 +42,8 @@ https://m1b2.worldcast.tv/dancetelevisionone/2/dancetelevisionone.m3u8
 http://ms2.mx-cd.net/tv/Omroep_Helmond.smil/chunklist.m3u8
 #EXTINF:-1 tvg-id="DocuBox.nl@SD" tvg-name="DocuBox" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/pX4U9OG.png",DocuBox
 https://dash3.antik.sk/live/test_docubox_medium_atk/playlist.m3u8
+#EXTINF:-1 tvg-id="DocuBox.nl@Russia" tvg-name="DocuBox (Russia)" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/pX4U9OG.png",DocuBox (Russia)
+http://194.213.121.1:4321/udp/228.0.0.226:1234
 #EXTINF:-1 tvg-id="FashionBox.nl@SD" tvg-name="FashionBox" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Taqj4yi.png",FashionBox
 https://dash2.antik.sk/live/test_fashionbox_medium_atk/playlist.m3u8
 #EXTINF:-1 tvg-id="FastFunBox.nl@SD" tvg-name="Fast&FunBox" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/a9ZtP17.png",Fast&FunBox
@@ -125,6 +127,7 @@ https://ms2.mx-cd.net/tv/141-573555/OPEN_Rotterdam.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ORTSTV.nl@SD" tvg-name="ORTS TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/RZM4Myo.png",ORTS TV
 https://ms7.mx-cd.net/tv/200-1006554/ORTS_TV.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ParamountNetwork.nl@SD" tvg-name="Paramount Network" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/I0JJySN.png",Paramount Network
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 http://195.184.91.188:8080/play/14/index.m3u8
 #EXTINF:-1 tvg-id="Qmusic.nl@SD" tvg-name="Qmusic" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/fMTuqDu.png",Qmusic
 https://stream.qmusic.nl/qmusic/videohls.m3u8

@@ -8,6 +8,7 @@ https://asomatv.cloud-ip.cc/livestream/stream.m3u8
 #EXTINF:-1 tvg-id="AustralTV.ec@SD" tvg-name="Austral TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/zgGuCYL.png",Austral TV
 https://stmv3.voxtvhd.com.br/australtv/australtv/playlist.m3u8
 #EXTINF:-1 tvg-id="BacanTeVeo.ec@SD" tvg-name="Bacan Te Veo" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/m1LK6rY.png",Bacan Te Veo
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://stmv6.voxtvhd.com.br/vacantveo2/vacantveo2/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalSur.ec@SD" tvg-name="Canal Sur" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/LMoIpU2.jpg",Canal Sur
 https://canalsur.streamseguro.com/hls/canalsur-master.m3u8
@@ -32,8 +33,6 @@ https://streamtv.wnetwork.app/elsolnetworktv.m3u8
 #EXTINF:-1 tvg-id="Gamavision.ec@SD" tvg-name="Gamavision" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/94/Gamavisi%C3%B3n2018new.png",Gamavision
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 http://186.33.57.100:8000/play/a19i/index.m3u8
-#EXTINF:-1 tvg-id="HechosEcuador.ec@SD" tvg-name="Hechos Ecuador" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/koMQZNX.png",Hechos Ecuador
-https://online.hechosecuador.com:5443/WebRTCApp/streams/hechosecuador.m3u8
 #EXTINF:-1 tvg-id="IeanJesusEcuador.ec@SD" tvg-name="IeanJesus Ecuador" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/TyckDSV.png",IeanJesus Ecuador
 https://cloud37.ecuatel.com/iglesia2020/Stream1/playlist.m3u8
 #EXTINF:-1 tvg-id="InfinitaTV.ec@SD" tvg-name="Infinita TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/1nHxdkR.png",Infinita TV
@@ -139,5 +138,3 @@ https://webcato.laouy.win/canal/index.m3u8
 http://provedores.unsion.tv:8081/srt/1/playlist.m3u8
 #EXTINF:-1 tvg-id="VosyTV.ec@SD" tvg-name="Vos y TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/294FDCB.png",Vos y TV
 https://cloud37.ecuatel.com/vostv/live/manifest.m3u8
-#EXTINF:-1 tvg-id="WuanPlus.ec@SD" tvg-name="Wuan+" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/pJNx1za.png",Wuan+
-https://7.innovatestream.pe:19360/ecuadortest/ecuadortest.m3u8
