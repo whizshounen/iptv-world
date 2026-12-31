@@ -3,6 +3,8 @@
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
 #EXTVLCOPT:http-referrer=https://kcnawatch.org/
 https://streamer.nknews.org/tvdash/stream.mpd
+#EXTINF:-1 tvg-id="MansudaeTelevision.kp@HD" tvg-name="Mansudae Television" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/7xowUs2.png",Mansudae Television
+https://live.koryocdn.org/mansudae/89132171/video.m3u8
 #EXTINF:-1 tvg-id="RyongnamsanTelevision.kp@HD" tvg-name="Ryongnamsan Television" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/1BHJjY4.png",Ryongnamsan Television
 https://live.koryocdn.org/ryongnamsan/index.m3u8
 #EXTINF:-1 tvg-id="SportsTelevision.kp@HD" tvg-name="Sports Television" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/HvFpGeH.png",Sports Television

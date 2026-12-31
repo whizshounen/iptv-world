@@ -12,14 +12,10 @@ https://cdn.streamlane.tv/hls/aghanitv/index.m3u8
 http://185.105.4.151:8080/_defapp_/ittihad/index.m3u8
 #EXTINF:-1 tvg-id="AlJadeed.lb@SD" tvg-name="Al Jadeed" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/CfxR8o3.png",Al Jadeed
 http://185.9.2.18/chid_391/mono.m3u8
-#EXTINF:-1 tvg-id="AlMayadeenTV.lb@SD" tvg-name="Al Mayadeen TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/GtQOKeW.png",Al Mayadeen TV
-https://mdnlv.cdn.octivid.com/almdn/smil:mpegts.stream.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AlImanTV.lb@SD" tvg-name="Al-Iman TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/4WKQppG.png",Al-Iman TV
 https://svs.itworkscdn.net/alimanlive/imantv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AlManar.lb@SD" tvg-name="Al-Manar" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/sOQLV7L.png",Al-Manar
 https://edge.fastpublish.me/live/index.m3u8
-#EXTINF:-1 tvg-id="ALWifakNewsTV.lb@SD" tvg-name="ALWifak News TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/1vqhmNz.png",ALWifak News TV
-http://alwifaklive.info:1935/live/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="ArabicaTV.lb@SD" tvg-name="Arabica TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/sTOoDy1.png",Arabica TV
 http://istream.binarywaves.com:8081/hls/arabica/playlist.m3u8
 #EXTINF:-1 tvg-id="CharityTV.lb@SD" tvg-name="Charity TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/U9z8WBY.png",Charity TV
@@ -42,8 +38,6 @@ https://svs.itworkscdn.net/nour4satlive/livestream/playlist.m3u8
 https://otv.hibridcdn.net/otv/tv_abr/playlist.m3u8
 #EXTINF:-1 tvg-id="PalestineAlYawm.lb@SD" tvg-name="Palestine Al Yawm" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/n8dSgx4.png",Palestine Al Yawm
 https://live.paltodaytv.com/paltv/live/playlist_sfm4s.m3u8
-#EXTINF:-1 tvg-id="RedTVLebanon.lb@HD" tvg-name="Red TV Lebanon" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/bWwY885.png",Red TV Lebanon
-https://live.kwikmotion.com/redtvlive/redtv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="SensesTV.lb@SD" tvg-name="Senses TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/hnTx8eK.png",Senses TV
 http://31.14.41.69:8080/hls/sensesonline/index.m3u8
 #EXTINF:-1 tvg-id="TahaTV.lb@SD" tvg-name="Taha TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/hdsrxvX.png",Taha TV
