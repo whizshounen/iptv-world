@@ -10,6 +10,8 @@ https://ncdn.telewebion.ir/dena/live/playlist.m3u8
 https://ncdn.telewebion.ir/tv1/live/playlist.m3u8
 #EXTINF:-1 tvg-id="IRIB2.ir@SD" tvg-name="IRIB 2" group-title="IRIB" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/IRIB_TV2_logo.svg/960px-IRIB_TV2_logo.svg.png",IRIB 2
 https://ncdn.telewebion.ir/tv2/live/playlist.m3u8
+#EXTINF:-1 tvg-id="IRIB3.ir@SD" tvg-name="IRIB 3" group-title="IRIB" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/IRIB_TV3_LOGO.svg/960px-IRIB_TV3_LOGO.svg.png",IRIB 3
+https://ncdn.telewebion.ir/tv3/live/playlist.m3u8
 #EXTINF:-1 tvg-id="IRIB4.ir@SD" tvg-name="IRIB 4" group-title="IRIB" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/IRIB_TV4_logo.svg/960px-IRIB_TV4_logo.svg.png",IRIB 4
 https://ncdn.telewebion.ir/tv4/live/playlist.m3u8
 #EXTINF:-1 tvg-id="IRIBMostanad.ir@SD" tvg-name="IRIB Mostanad" group-title="IRIB" tvg-logo="https://upload.wikimedia.org/wikipedia/fa/8/89/Mostanad-tv.png",IRIB Mostanad
@@ -52,8 +54,6 @@ https://ncdn.telewebion.ir/tehran/live/playlist.m3u8
 https://hls.247box.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="AflakTV.ir@SD" tvg-name="Aflak TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/LkLCHpf.png",Aflak TV
 https://ncdn.telewebion.ir/aflak/live/playlist.m3u8
-#EXTINF:-1 tvg-id="AFNTV.ir@SD" tvg-name="AFN TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/LctanF8.png",AFN TV
-https://bozztv.com/1gbw5/tintv2/tintv2/playlist.m3u8
 #EXTINF:-1 tvg-id="AfraFilm.ir@SD" tvg-name="Afra Film" group-title="Other broadcasters",Afra Film
 https://afrafhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="AftabTV.ir@SD" tvg-name="Aftab TV" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/6/6e/Arak_AFTAB.svg/960px-Arak_AFTAB.svg.png",Aftab TV
@@ -184,6 +184,8 @@ https://ncdn.telewebion.ir/hdtest/live/playlist.m3u8
 https://hls.nejat.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="TVITN.ir@SD" tvg-name="TV ITN" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/U4sKHWy.png",TV ITN
 https://itnhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="VarzeshTV.ir@SD" tvg-name="Varzesh TV" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/f/f5/Iribvarzesh2022.png/960px-Iribvarzesh2022.png",Varzesh TV
+https://ncdn.telewebion.ir/varzesh/live/playlist.m3u8
 #EXTINF:-1 tvg-id="VelayatTV.ir@SD" tvg-name="Velayat TV" group-title="Other broadcasters" tvg-logo="https://static.telewebion.com/channelsLogo/ae05de5b-9fe4-4012-900a-4d0763d6fafc/default",Velayat TV
 https://ncdn.telewebion.ir/velayat/live/playlist.m3u8
 #EXTINF:-1 tvg-id="WestAzerbaijanTV.ir@SD" tvg-name="West Azerbaijan TV" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/2/21/Urmia_TV.svg/960px-Urmia_TV.svg.png",West Azerbaijan TV
