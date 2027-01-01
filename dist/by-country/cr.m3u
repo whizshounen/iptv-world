@@ -1,12 +1,8 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="88Stereo.cr@SD" tvg-name="88 Stereo" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/i3YwORV.png",88 Stereo
-http://k3.usastreams.com/CableLatino/88stereo/playlist.m3u8
 #EXTINF:-1 tvg-id="360RFTV.cr@SD" tvg-name="360 RFTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/EBtgnxR.png",360 RFTV
 https://acceso.mediosdecostarica.com:3638/live/360rftvcrlive.m3u8
 #EXTINF:-1 tvg-id="AgrotendenciaTV.cr@SD" tvg-name="Agrotendencia TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/frd60hR.png",Agrotendencia TV
 https://5fc584f3f19c9.streamlock.net/agrotendencia/videoagrotendencia_hls1/playlist.m3u8
-#EXTINF:-1 tvg-id="AntenaSeisTV.cr@SD" tvg-name="Antena Seis TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/9Nh2mo9.png",Antena Seis TV
-https://video1.azulstream.com:8081/antenaseistv/index.m3u8
 #EXTINF:-1 tvg-id="BestClasicosTV.cr@SD" tvg-name="BestClasicosTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/a/BRb8AVL.png",BestClasicosTV
 https://acceso.mediosdecostarica.com:3873/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="Canal1.cr@SD" tvg-name="Canal 1" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/KhNS8Dy/cropped-logoo-1.png",Canal 1
@@ -66,6 +62,8 @@ https://rtmp.info/sanjosetv/envivo/playlist.m3u8
 https://stream.lamegatv.com/hls/sanvitotelevision/index.m3u8
 #EXTINF:-1 tvg-id="SarapiquiTV.cr@SD" tvg-name="Sarapiqui TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/obTnd32.png",Sarapiqui TV
 http://tiquiciatv.com:1935/stv/web/playlist.m3u8
+#EXTINF:-1 tvg-id="SOYPlanchaTV.cr@SD" tvg-name="SOY Plancha TV" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/P4kpMgk/1689344714578.jpg",SOY Plancha TV
+https://59ef525c24caa.streamlock.net/vmtv/soyplancha/playlist.m3u8
 #EXTINF:-1 tvg-id="SuperCable.cr@SD" tvg-name="Super Cable" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/KYtJp8F.png",Super Cable
 http://191.102.39.254:5000/live/5up3r5/playlist.m3u8
 #EXTINF:-1 tvg-id="TDMas2.cr@SD" tvg-name="TD Mas 2" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/zIYrbeX.png",TD Mas 2
@@ -102,8 +100,6 @@ https://59ef525c24caa.streamlock.net/tvurbano/tvurbano/playlist.m3u8
 http://45.163.139.42:8000/play/a03d/index.m3u8
 #EXTINF:-1 tvg-id="VoiceOverRadioTV.cr@SD" tvg-name="VoiceOver Radio TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/HzGs1Eh.png",VoiceOver Radio TV
 https://cloudvideo.servers10.com:8081/8198/index.m3u8
-#EXTINF:-1 tvg-id="XperTV.cr@SD" tvg-name="XperTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/0Aftiln.png",XperTV
-http://45.163.139.42:8000/play/a02x/index.m3u8
 #EXTINF:-1 tvg-id="ZurquiTV.cr@SD" tvg-name="Zurqui TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/XvktUBB.jpg",Zurqui TV
 https://videoserver.tmcreativos.com:19360/gesfnvpamn/gesfnvpamn.m3u8
 #EXTINF:-1 tvg-id="OPA.cr@SD" tvg-name="¡OPA!" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/300c1ZH.png",¡OPA!

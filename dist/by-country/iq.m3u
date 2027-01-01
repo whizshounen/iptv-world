@@ -46,8 +46,6 @@ https://live.beitolabbas.tv/live/beitolabbastv.m3u8
 https://live.channel8.com/Channel8-Kurdish/index.fmp4.m3u8
 #EXTINF:-1 tvg-id="DijlahTV.iq@SD" tvg-name="Dijlah TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/kyzH3G5.png",Dijlah TV
 https://ghaasiflu.online/Dijlah/index.m3u8
-#EXTINF:-1 tvg-id="EmanTv.iq@HD" tvg-name="EmanTv" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/QmgaPSi.png",EmanTv
-https://avr.host247.net/live/emantv/playlist.m3u8
 #EXTINF:-1 tvg-id="FarmodaTV.iq@HD" tvg-name="FarmodaTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/x4KCQlH.png",FarmodaTV
 https://avr.host247.net/live/FarmodaTV/playlist.m3u8
 #EXTINF:-1 tvg-id="INews.iq@SD" tvg-name="I News" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/9lOuzHQ.png",I News
@@ -98,5 +96,7 @@ https://stream.shams.tv/hls/stream.m3u8
 https://utviraqi-live.lg.mncdn.com/utviraqi-live/64c80359/index.m3u8
 #EXTINF:-1 tvg-id="WaarTV.iq@SD" tvg-name="Waar TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/rK0y02d.png",Waar TV
 https://hlspackager.akamaized.net/live/DB/WAAR_HD/HLS/WAAR_HD.m3u8
+#EXTINF:-1 tvg-id="Zagros24.iq@SD" tvg-name="Zagros 24" group-title="Other broadcasters" tvg-logo="https://zagros24.net/wp-content/uploads/2026/04/ZAGROS24-Pos-scaled.png",Zagros 24
+https://hlspackager.akamaized.net/live/DB/ZAGROS_24/HLS/ZAGROS_24.m3u8
 #EXTINF:-1 tvg-id="ZagrosTV.iq@SD" tvg-name="Zagros TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/9Mspf32.png",Zagros TV
 https://hlspackager.akamaized.net/live/DB/ZAGROS_TV/HLS/ZAGROS_TV.m3u8

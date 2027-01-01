@@ -101,6 +101,8 @@ https://cdn.live247stream.com/hyder/tv/playlist.m3u8
 https://rcavlive-dai.akamaized.net/hls/live/696614/cancbftprem/master.m3u8
 #EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CFHDDT" tvg-name="Ici Radio-Canada Tele (CFHDDT)" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/x0vLIWr.png",Ici Radio-Canada Tele (CFHDDT)
 https://amdici.akamaized.net/hls/live/873426/ICI-Live-Stream/master.m3u8
+#EXTINF:-1 tvg-id="IciRDI.ca@SD" tvg-name="Ici RDI" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/ICI_RDI_logo.svg/960px-ICI_RDI_logo.svg.png",Ici RDI
+http://204.15.194.229:5004/auto/v25.1
 #EXTINF:-1 tvg-id="ICnet1.ca@SD" tvg-name="ICnet 1" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/aeS4Sjv.png",ICnet 1
 https://icnet1hls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="ICnet2.ca@SD" tvg-name="ICnet 2" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Ke5xn4E.png",ICnet 2
