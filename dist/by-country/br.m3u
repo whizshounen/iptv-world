@@ -146,9 +146,6 @@ https://stmv8.samcast.com.br/neryfm/neryfm/playlist.m3u8
 http://wz3.dnip.com.br:1935/novaeratv/novaeratv.sdp/live.m3u8
 #EXTINF:-1 tvg-id="NovoTempo.br@SD" tvg-name="Novo Tempo" group-title="Other broadcasters",Novo Tempo
 http://186.219.52.187/novo_tempo/index.m3u8
-#EXTINF:-1 tvg-id="NTV.br@SD" tvg-name="NTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/n79nkVC.png",NTV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
-https://cdn.livespanel.com/nossatv/nossatv/playlist.m3u8
 #EXTINF:-1 tvg-id="PetloversTV.br@SD" tvg-name="Petlovers TV" group-title="Other broadcasters" tvg-logo="https://petloverstv.com.br/storage/357/config/yqP4nOugWRxRFCmgLqXF4gRKyM9ybsAOfHgUaqPt.png",Petlovers TV
 https://video04.logicahost.com.br/petloverstv/petloverstv/playlist.m3u8
 #EXTINF:-1 tvg-id="PlayTV.br@SD" tvg-name="Play TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Ikrj3lk.png",Play TV
@@ -217,18 +214,6 @@ https://cdn.live.br1.jmvstream.com/webtv/AVJ-12952/playlist/playlist.m3u8
 https://live.tcm10.com.br/tcm10hd/stream.m3u8
 #EXTINF:-1 tvg-id="TelecineAction.br@SD" tvg-name="Telecine Action" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/BHYWG0h.png",Telecine Action
 http://46.151.196.223:14326
-#EXTINF:-1 tvg-id="TelecineCult.br@SD" tvg-name="Telecine Cult" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/6GuHXnr.png",Telecine Cult
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://45.185.15.154:9080/stream/64/index.m3u8
-#EXTINF:-1 tvg-id="TelecineFun.br@SD" tvg-name="Telecine Fun" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/MO2Ynki.png",Telecine Fun
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://45.185.15.154:9080/stream/63/index.m3u8
-#EXTINF:-1 tvg-id="TelecinePremium.br@SD" tvg-name="Telecine Premium" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/uVFgIr8.png",Telecine Premium
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://45.185.15.154:9080/stream/28/index.m3u8
-#EXTINF:-1 tvg-id="TelecineTouch.br@SD" tvg-name="Telecine Touch" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Nky0hRo.png",Telecine Touch
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://45.185.15.154:9080/stream/29/index.m3u8
 #EXTINF:-1 tvg-id="TerraViva.br@SD" tvg-name="Terra Viva" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/wnYsE3O.png",Terra Viva
 https://9ada494d.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYnJfVXBseW5rLU5ld2NvX0hMUw/playlist.m3u8
 #EXTINF:-1 tvg-id="TooncastBrasil.br@SD" tvg-name="Tooncast Brasil" group-title="Other broadcasters",Tooncast Brasil
@@ -245,8 +230,13 @@ https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8
 https://cdn.jmvstream.com/w/LVW-9716/LVW9716_HbtQtezcaw/playlist.m3u8
 #EXTINF:-1 tvg-id="TVBrasil.br@SD" tvg-name="TV Brasil" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/TvBrasil2023.png/960px-TvBrasil2023.png",TV Brasil
 http://186.219.52.187/tv_brasil/index.m3u8
+#EXTINF:-1 tvg-id="TVBrasilOeste.br@SD" tvg-name="TV Brasil Oeste" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/noqGfuy.png",TV Brasil Oeste
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8
 #EXTINF:-1 tvg-id="TVBRICSPortuguese.br@SD" tvg-name="TV BRICS Portuguese" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/vLpm8tN.png",TV BRICS Portuguese
 https://porbrics.mediacdn.ru/cdn/brics/portuguese/playlist.m3u8
+#EXTINF:-1 tvg-id="TVBrusque.br@SD" tvg-name="TV Brusque" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/J2EAZPS.png",TV Brusque
+https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8
 #EXTINF:-1 tvg-id="TVCamara.br@SD" tvg-name="TV Camara" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Sdou1Ab.png",TV Camara
 http://186.219.52.187/tv_camara/index.m3u8
 #EXTINF:-1 tvg-id="TVCancaoNova.br@SD" tvg-name="TV Cancao Nova" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/OaM9hkH.png",TV Cancao Nova
@@ -308,8 +298,6 @@ https://5a57bda70564a.streamlock.net/tvpasso/tvpasso.sdp/playlist.m3u8
 https://video02.logicahost.com.br/tvpetropolis/tvpetropolis/playlist.m3u8
 #EXTINF:-1 tvg-id="TVRaTimBum.br@SD" tvg-name="TV Ra Tim Bum" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/JIQwz0w.png",TV Ra Tim Bum
 http://186.219.52.187/ratimbum/index.m3u8
-#EXTINF:-1 tvg-id="TVSaoRaimundo.br@SD" tvg-name="TV Sao Raimundo" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/f34CQIG.png",TV Sao Raimundo
-https://stmv1.voxtvhd.com.br/9030/9030/playlist.m3u8
 #EXTINF:-1 tvg-id="TVSenado.br@SD" tvg-name="TV Senado" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/duy6waL.png",TV Senado
 http://186.219.52.187/tv_senado/index.m3u8
 #EXTINF:-1 tvg-id="TVSeries.br@SD" tvg-name="TV Series" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Ff5mj0o.png",TV Series

@@ -31,20 +31,18 @@ https://d3f4oii5n0oeqi.cloudfront.net/11701/88814594/hls/master.m3u8?ads.xumo_ch
 https://lotus.stingray.com/manifest/zenlife-zen001-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="5AABTV.ca@SD" tvg-name="5AAB TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/jrGrfof.png",5AAB TV
 http://158.69.124.9:1935/5aabtv/5aabtv/playlist.m3u8
-#EXTINF:-1 tvg-id="AmazingDiscoveriesTV.ca@SD" tvg-name="Amazing Discoveries TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/I0oPFTj.png",Amazing Discoveries TV
-https://uni01rtmp.tulix.tv/amazingdtv/amazingdtv/playlist.m3u8
 #EXTINF:-1 tvg-id="ApnaPunjabTV.ca@SD" tvg-name="Apna Punjab TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/IM4D8Wz.png",Apna Punjab TV
 https://plus.gigabitcdn.net/live-stream/apna-punjab-H3sE/playlist.m3u8
 #EXTINF:-1 tvg-id="AzStarTV.ca@SD" tvg-name="Az Star TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/di3XX5L.png",Az Star TV
 http://live.azstartv.com/azstar/smil:azstar.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="AzanTV.ca@SD" tvg-name="Azan TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/JlqS6I4.jpeg",Azan TV
-https://dbcanada.sonarbanglatv.com/azantv/atv/index.m3u8
 #EXTINF:-1 tvg-id="CMalayalamTV.ca@SD" tvg-name="C Malayalam TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/rpg0bQA.png",C Malayalam TV
 https://2-fss-2.streamhoster.com/pl_120/206508-3261972-1/playlist.m3u8
 #EXTINF:-1 tvg-id="CanadaOne.ca@SD" tvg-name="Canada One" group-title="Other broadcasters",Canada One
 http://cdn8.live247stream.com/canadaone/tv/playlist.m3u8
 #EXTINF:-1 tvg-id="CBCNewsNetwork.ca@SD" tvg-name="CBC News Network" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/SjTdhvJ.png",CBC News Network
 https://aka-live1050.delivery.roku.com/0c24a9ef-e9c3-485c-bf68-3f1ae5ef3e85/t2-origin/out/v1/live.m3u8
+#EXTINF:-1 tvg-id="CBCTelevision.ca@CBOTDT" tvg-name="CBC Television (CBOTDT)" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/v3DJUa8.png",CBC Television (CBOTDT)
+http://204.15.194.229:5004/auto/v5.1
 #EXTINF:-1 tvg-id="CityNewsCalgary.ca@SD" tvg-name="CityNews Calgary" group-title="Other broadcasters" tvg-logo="https://m.media-amazon.com/images/I/51Icdznow+L.png",CityNews Calgary
 https://citynewsregional.akamaized.net/hls/live/1024053/Regional_Live_8/master.m3u8
 #EXTINF:-1 tvg-id="CityNewsEdmonton.ca@SD" tvg-name="CityNews Edmonton" group-title="Other broadcasters" tvg-logo="https://m.media-amazon.com/images/I/51Icdznow+L.png",CityNews Edmonton
@@ -55,9 +53,6 @@ https://citynewsregional.akamaized.net/hls/live/1024052/Regional_Live_7/master.m
 https://citynewsregional.akamaized.net/hls/live/1024054/Regional_Live_9/master.m3u8
 #EXTINF:-1 tvg-id="CKNOFM.ca@SD" tvg-name="CKNO-FM" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/sF2g7KE.png",CKNO-FM
 https://videostream.jpbgdigital.com/NOWTV.m3u8
-#EXTINF:-1 tvg-id="DesheBidesheTV.ca@SD" tvg-name="DesheBideshe TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Ek1Ohj6.png",DesheBideshe TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
-https://dbcanada.sonarbanglatv.com/deshebideshe/dbtv/index.m3u8
 #EXTINF:-1 tvg-id="DeshiTV.ca@SD" tvg-name="Deshi TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/PzqzgMm.png",Deshi TV
 https://deshitv.deshitv24.net/live/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="DoyelTV.ca@SD" tvg-name="Doyel TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/8pR8Q4J.png",Doyel TV
@@ -103,6 +98,8 @@ https://cdn.live247stream.com/hyder/tv/playlist.m3u8
 https://rcavlive-dai.akamaized.net/hls/live/696614/cancbftprem/master.m3u8
 #EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CFHDDT" tvg-name="Ici Radio-Canada Tele (CFHDDT)" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/x0vLIWr.png",Ici Radio-Canada Tele (CFHDDT)
 https://amdici.akamaized.net/hls/live/873426/ICI-Live-Stream/master.m3u8
+#EXTINF:-1 tvg-id="IciRDI.ca@SD" tvg-name="Ici RDI" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/ICI_RDI_logo.svg/960px-ICI_RDI_logo.svg.png",Ici RDI
+http://204.15.194.229:5004/auto/v25.1
 #EXTINF:-1 tvg-id="ICnet1.ca@SD" tvg-name="ICnet 1" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/aeS4Sjv.png",ICnet 1
 https://icnet1hls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="ICnet2.ca@SD" tvg-name="ICnet 2" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Ke5xn4E.png",ICnet 2

@@ -7,8 +7,6 @@ http://iptv.makrodigitaltv.makrodigital.com:8081/makrodigitaltelevision/iptv/pla
 https://asomatv.cloud-ip.cc/livestream/stream.m3u8
 #EXTINF:-1 tvg-id="AustralTV.ec@SD" tvg-name="Austral TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/zgGuCYL.png",Austral TV
 https://stmv3.voxtvhd.com.br/australtv/australtv/playlist.m3u8
-#EXTINF:-1 tvg-id="BacanTeVeo.ec@SD" tvg-name="Bacan Te Veo" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/m1LK6rY.png",Bacan Te Veo
-https://stmv6.voxtvhd.com.br/vacantveo2/vacantveo2/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalSur.ec@SD" tvg-name="Canal Sur" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/LMoIpU2.jpg",Canal Sur
 https://canalsur.streamseguro.com/hls/canalsur-master.m3u8
 #EXTINF:-1 tvg-id="CiracuTV.ec@SD" tvg-name="Ciracu TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/mkf2TJ6.png",Ciracu TV
@@ -32,8 +30,6 @@ https://streamtv.wnetwork.app/elsolnetworktv.m3u8
 #EXTINF:-1 tvg-id="Gamavision.ec@SD" tvg-name="Gamavision" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/94/Gamavisi%C3%B3n2018new.png",Gamavision
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 http://186.33.57.100:8000/play/a19i/index.m3u8
-#EXTINF:-1 tvg-id="HechosEcuador.ec@SD" tvg-name="Hechos Ecuador" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/koMQZNX.png",Hechos Ecuador
-https://online.hechosecuador.com:5443/WebRTCApp/streams/hechosecuador.m3u8
 #EXTINF:-1 tvg-id="IeanJesusEcuador.ec@SD" tvg-name="IeanJesus Ecuador" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/TyckDSV.png",IeanJesus Ecuador
 https://cloud37.ecuatel.com/iglesia2020/Stream1/playlist.m3u8
 #EXTINF:-1 tvg-id="InfinitaTV.ec@SD" tvg-name="Infinita TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/1nHxdkR.png",Infinita TV
@@ -41,13 +37,12 @@ https://s2.tvdatta.com:3753/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="LaPerlaRadioTV.ec@SD" tvg-name="La Perla Radio TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/8wDMgmB.jpg",La Perla Radio TV
 https://eu1.servers10.com:8081/8068/index.m3u8
 #EXTINF:-1 tvg-id="LatacungaTV.ec@SD" tvg-name="LatacungaTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/YjgYYH3.png",LatacungaTV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://stmv1.voxtvhd.com.br/latacungatv/latacungatv/playlist.m3u8
 #EXTINF:-1 tvg-id="MajestadTelevision.ec@SD" tvg-name="Majestad Television" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/d1GWRnm.png",Majestad Television
 https://revo2.discovr.now/majestadtv.m3u8
 #EXTINF:-1 tvg-id="Manavision.ec@SD" tvg-name="Manavision" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/mZkW342.png",Manavision
 https://play.once.net.ec/play/Ily2oYdd3E1fi9wK2zORoRovFU9P5xM0g3CNVK2MT0M/.m3u8
-#EXTINF:-1 tvg-id="MarcaTV.ec@SD" tvg-name="Marca TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ez1NxwJ.jpg",Marca TV
-http://200.7.219.221:8088/live/livetv/index.m3u8
 #EXTINF:-1 tvg-id="MaxivisionCanal8.ec@SD" tvg-name="Maxivision Canal 8" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/rlFAtnO.jpeg",Maxivision Canal 8
 http://181.119.97.124:8080/play/a00w/index.m3u8
 #EXTINF:-1 tvg-id="MelRadioTV.ec@SD" tvg-name="Mel Radio TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/uu8Clh2.png",Mel Radio TV

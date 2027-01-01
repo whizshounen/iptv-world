@@ -34,8 +34,6 @@ https://cdn5.smart-tv-data.com/bluesky/bluesky-live/playlist.m3u8
 https://eu1.streams.gr:8081/centertv/index.m3u8
 #EXTINF:-1 tvg-id="Channel8.gr@HD" tvg-name="Channel 8" group-title="Other broadcasters" tvg-logo="https://www.channel8.gr/img/channel8.png",Channel 8
 https://gra1.crystalweb.net:1936/channel8/channel8/playlist.m3u8
-#EXTINF:-1 tvg-id="Choice.gr@SD" tvg-name="Choice" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/m7gb941.png",Choice
-https://eu1.streams.gr:8081/choicetv/index.m3u8
 #EXTINF:-1 tvg-id="CorfuChannel.gr@SD" tvg-name="Corfu Channel" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/EFL1Tjg.png",Corfu Channel
 https://itv.streams.ovh:1936/corfuchannel/corfuchannel/playlist.m3u8
 #EXTINF:-1 tvg-id="DELTATV.gr@SD" tvg-name="DELTA TV" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/Nt79gnx/319386123-3050873715211949-6691293256713061450-n-1024x752.png",DELTA TV
@@ -43,6 +41,8 @@ https://itv.streams.ovh:1936/corfuchannel/corfuchannel/playlist.m3u8
 http://81.171.10.42:554/liveD/DStream.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="EcclesiaTV.gr@SD" tvg-name="Ecclesia TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/QQSSMZx.png",Ecclesia TV
 https://liveopen.siliconweb.com/openTvLive/openEcclessia/playlist.m3u8
+#EXTINF:-1 tvg-id="EgnatiaTV.gr@SD" tvg-name="Egnatia TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/zuyYIca.png",Egnatia TV
+https://video.streams.ovh:1936/egnatiatv/egnatiatv/index.m3u8
 #EXTINF:-1 tvg-id="EllinikosFM.gr@SD" tvg-name="Ellinikos FM" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/y0ydCNB/unnamed-4.png",Ellinikos FM
 https://rtmp.win:3603/live/ellinikosfmlive.m3u8
 #EXTINF:-1 tvg-id="ENAChannel.gr@SD" tvg-name="ENA Channel" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/3g3yjAq.png",ENA Channel
@@ -64,8 +64,6 @@ https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTNews/default/index.m3u8
 https://183.giatvcdn.com/ssh101/ssh101/eurotvlive/playlist.m3u8
 #EXTINF:-1 tvg-id="ExtraProNews.gr@SD" tvg-name="Extra ProNews" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/VKW9xw6.png",Extra ProNews
 http://62.1.176.18:8888/extra/index.m3u8
-#EXTINF:-1 tvg-id="FarosTV2.gr@SD" tvg-name="Faros TV2" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/7xtz1Jo.png",Faros TV2
-https://s1.cystream.net/live/faros2/playlist.m3u8
 #EXTINF:-1 tvg-id="GnomiTV.gr@SD" tvg-name="Gnomi TV" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/ZNCXr79/gnomi-logo.png",Gnomi TV
 https://live.streams.ovh:8081/gnomitv/index.m3u8
 #EXTINF:-1 tvg-id="GroovyTV.gr@SD" tvg-name="Groovy TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ZYNQuf1.png",Groovy TV
@@ -96,6 +94,8 @@ https://c98db5952cb54b358365984178fb898a.msvdn.net/live/S99841657/NU0xOarAMJ5X/p
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:160.0) Gecko/20100101 Firefox/160.0
 #EXTVLCOPT:http-referrer=https://p1.dos.pm/
 https://rtmp.win:3793/live/mesogeiostvlive.m3u8
+#EXTINF:-1 tvg-id="MessatidaTV.gr@SD" tvg-name="Messatida TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/WEYrIrC.png",Messatida TV
+https://rtmp.streams.ovh:8081/mtv/index.m3u8
 #EXTINF:-1 tvg-id="NaftemporikiTV.gr@HD" tvg-name="Naftemporiki TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/9OFdMud.png",Naftemporiki TV
 https://telmaco.ascdn.broadpeak.io/nafteboriki/default/index.m3u8
 #EXTINF:-1 tvg-id="NeaTV.gr@SD" tvg-name="Nea TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/nvNW8G7.png",Nea TV
