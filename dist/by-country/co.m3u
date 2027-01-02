@@ -40,6 +40,8 @@ https://movil.ejeserver.com/live/visiondorada.m3u8
 http://181.78.211.244:8005/play/a09u/index.m3u8
 #EXTINF:-1 tvg-id="Canal1.co@SD" tvg-name="Canal 1" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/YFywPLC.png",Canal 1
 http://190.109.2.92:8000/play/a010/index.m3u8
+#EXTINF:-1 tvg-id="Canal2AlpavisionNeiva.co@SD" tvg-name="Canal 2 Alpavision Neiva" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Yv8XIGW.png",Canal 2 Alpavision Neiva
+https://stmv1.voxtvhd.com.br/alpavision/alpavision/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal8Sincelejo.co@SD" tvg-name="Canal 8 Sincelejo" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/6lAA8lL.png",Canal 8 Sincelejo
 http://181.78.21.38:8000/play/a0df/index.m3u8
 #EXTINF:-1 tvg-id="Canal8TVPlus.co@SD" tvg-name="Canal 8 TV+" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/peOIG1F.png",Canal 8 TV+
@@ -99,8 +101,6 @@ https://stmv3.voxtvhd.com.br/conex2/conex2/playlist.m3u8
 http://181.78.21.38:8000/play/a040/index.m3u8
 #EXTINF:-1 tvg-id="FrecuenciaFTV.co@SD" tvg-name="Frecuencia F TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Cw5k96N.png",Frecuencia F TV
 https://tv.frecuenciaf.com/live/envivo_1080p4000kbs/index.m3u8
-#EXTINF:-1 tvg-id="HogarTV.co@SD" tvg-name="Hogar TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/zqovMhf.png",Hogar TV
-http://181.78.211.244:8005/play/a06w/index.m3u8
 #EXTINF:-1 tvg-id="HuilaTV.co@SD" tvg-name="Huila TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/hFlGHNZ.png",Huila TV
 https://server.asilivehd.com:3333/live/huilatvlive.m3u8
 #EXTINF:-1 tvg-id="LaMoradaRadioTV.co@SD" tvg-name="La Morada Radio TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/E3wDEX5.png",La Morada Radio TV

@@ -5,6 +5,10 @@ https://mumbai-edge.smartplaytv.in/ShakthiTV/index.m3u8
 https://rtmp01.voaplus.com/hls/6x6ik312qk4grfxocfcv.m3u8
 #EXTINF:-1 tvg-id="HiruTV.lk@SD" tvg-name="Hiru TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/M66UqPB.png",Hiru TV
 https://tv.hiruhost.com:1936/8012/8012/playlist.m3u8
+#EXTINF:-1 tvg-id="ImaiTV.lk@SD" tvg-name="Imai TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/9tODclu.png",Imai TV
+https://jalworldiptv.vercel.app/iptv/imaitv/playlist.m3u8
+#EXTINF:-1 tvg-id="NDTVLANKA.lk@SD" tvg-name="NDTV LANKA" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/5cyTVRJ.png",NDTV LANKA
+https://bk7l2699yx53-hls-live.5centscdn.com/Mainstream/d9ff71ddc33cff89ee9f68c602688427.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="Rupavahini.lk@SD" tvg-name="Rupavahini" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/vgHTfR0.png",Rupavahini
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://rpn.bozztv.com/slrclive/slrc/slrclive/index.m3u8
