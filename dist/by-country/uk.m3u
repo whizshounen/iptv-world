@@ -43,9 +43,6 @@ http://88.212.7.14/live/test_bbc_eartch_hevc/playlist.m3u8
 #EXTINF:-1 tvg-id="BBCEarth.uk@Hungary" tvg-name="BBC Earth (Hungary)" group-title="BBC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg",BBC Earth (Hungary)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.7.14/live/bbce_hun/index.m3u8
-#EXTINF:-1 tvg-id="BBCEarth.uk@Romania" tvg-name="BBC Earth (Romania)" group-title="BBC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg",BBC Earth (Romania)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
-https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/ert/usergenrx8ofzq1kr-got.htm
 #EXTINF:-1 tvg-id="BBCEarth.uk@RomaniaHD" tvg-name="BBC Earth (RomaniaHD)" group-title="BBC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg",BBC Earth (RomaniaHD)
 https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444174
 #EXTINF:-1 tvg-id="BBCEarth.uk@Turkiye" tvg-name="BBC Earth (Turkiye)" group-title="BBC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg",BBC Earth (Turkiye)
@@ -100,6 +97,8 @@ https://amg01079-nbcuuk-amg01079c2-samsung-gb-1258.playouts.now.amagi.tv/playlis
 http://85.237.89.70:9590/uk-s/Discovery-Channel/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryScienceEurope.uk@UK" tvg-name="Discovery Science Europe (UK)" group-title="Discovery" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Discovery_Science_2017_Logo.svg/960px-Discovery_Science_2017_Logo.svg.png",Discovery Science Europe (UK)
 http://85.237.89.70:9590/uk-s/Discovery-Science/index.m3u8
+#EXTINF:-1 tvg-id="DiscoveryTurbo.uk@SD" tvg-name="Discovery Turbo" group-title="Discovery" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb2409.png",Discovery Turbo
+http://85.237.89.70:9590/uk-s/Discovery-Turbo/index.m3u8
 #EXTINF:-1 tvg-id="DisneyChannelEMEA.uk@SD" tvg-name="Disney Channel EMEA" group-title="Disney" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",Disney Channel EMEA
 http://5.57.74.130/Disney/index.m3u8
 #EXTINF:-1 tvg-id="FoodNetwork.uk@SD" tvg-name="Food Network" group-title="Food Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png",Food Network
@@ -149,22 +148,6 @@ http://85.237.89.70:9590/uk-s/Nickelodeon/index.m3u8
 http://185.19.191.2:8090/PBS/index.m3u8
 #EXTINF:-1 tvg-id="SkyNewsWeather.uk@SD" tvg-name="Sky News Weather" group-title="Sky" tvg-logo="https://pbs.twimg.com/profile_images/1604994875459518464/lGt2wEqM_400x400.jpg",Sky News Weather
 https://distro001-gb-hls1-prd.delivery.skycdp.com/easel_cdn/ngrp:weather_loop.stream_all/playlist.m3u8
-#EXTINF:-1 tvg-id="SkySportsCricket.uk@SD" tvg-name="Sky Sports Cricket" group-title="Sky" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1302.png",Sky Sports Cricket
-http://15.204.22.117/stream/838/index.m3u8
-#EXTINF:-1 tvg-id="SkySportsF1.uk@SD" tvg-name="Sky Sports F1" group-title="Sky" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1306.png",Sky Sports F1
-http://15.204.22.117/stream/840/index.m3u8
-#EXTINF:-1 tvg-id="SkySportsFootball.uk@SD" tvg-name="Sky Sports Football" group-title="Sky" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3838.png",Sky Sports Football
-http://15.204.22.117/stream/837/index.m3u8
-#EXTINF:-1 tvg-id="SkySportsGolf.uk@SD" tvg-name="Sky Sports Golf" group-title="Sky" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1322.png",Sky Sports Golf
-http://15.204.22.117:80/stream/839/index.m3u8
-#EXTINF:-1 tvg-id="SkySportsNews.uk@SD" tvg-name="Sky Sports News" group-title="Sky" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1314.png",Sky Sports News
-http://15.204.22.117/stream/1530/index.m3u8
-#EXTINF:-1 tvg-id="SkySportsNFL.uk@SD" tvg-name="Sky Sports NFL" group-title="Sky" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1333.png",Sky Sports NFL
-http://15.204.22.117/stream/843/index.m3u8
-#EXTINF:-1 tvg-id="SkySportsRacing.uk@UK" tvg-name="Sky Sports Racing (UK)" group-title="Sky" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1354.png",Sky Sports Racing (UK)
-http://15.204.22.117/stream/845/index.m3u8
-#EXTINF:-1 tvg-id="SkySportsPlus.uk@HD" tvg-name="Sky Sports+" group-title="Sky" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3839.png",Sky Sports+
-http://15.204.22.117/stream/1531/index.m3u8
 #EXTINF:-1 tvg-id="AnimalPlanet.uk@SD" tvg-name="Animal Planet" group-title="Skydance EMEA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",Animal Planet
 http://85.237.89.70:9590/uk-s/Animal-Planet-HD/index.m3u8
 #EXTINF:-1 tvg-id="AnimalPlanetEurope.uk@Romania" tvg-name="Animal Planet Europe (Romania)" group-title="Skydance EMEA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",Animal Planet Europe (Romania)
@@ -173,7 +156,7 @@ https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444152
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.7.14/live/test_epic_drama_atk_tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ViasatEpicDrama.uk@Romania" tvg-name="Viasat Epic Drama (Romania)" group-title="Viasat World" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e1/Viasat_Epic_Drama_2026.svg",Viasat Epic Drama (Romania)
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444035
+https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/epi/usergendxt1v8klq6rnd.m3u8
 #EXTINF:-1 tvg-id="ViasatEpicDrama.uk@Ukraine" tvg-name="Viasat Epic Drama (Ukraine)" group-title="Viasat World" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e1/Viasat_Epic_Drama_2026.svg",Viasat Epic Drama (Ukraine)
 http://195.189.60.253/118/index.m3u8
 #EXTINF:-1 tvg-id="ZeeOne.uk@French" tvg-name="Zee One (French)" group-title="Zee" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/24/Zee_One_Logo_2025.png",Zee One (French)
@@ -219,12 +202,16 @@ http://41.180.140.146:4202/bysid/6972
 http://antm.dynu.net:14285/rtp/232.84.3.200:11122
 #EXTINF:-1 tvg-id="CelebTVUK.uk@HD" tvg-name="Celeb TV UK" group-title="Other broadcasters" tvg-logo="https://phil.rocks/wp-content/uploads/2026/12/Celeb-TV-UK-IPTV.png",Celeb TV UK
 https://tv.phil.rocks/live/stream.m3u8
+#EXTINF:-1 tvg-id="Challenge.uk@SD" tvg-name="Challenge" group-title="Other broadcasters" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb2202.png",Challenge
+http://85.237.89.70:9590/uk-s/Challenge-HD/index.m3u8
 #EXTINF:-1 tvg-id="Channel4.uk@UK" tvg-name="Channel 4 (UK)" group-title="Other broadcasters" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1621.png",Channel 4 (UK)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/channel_4/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="Channel5.uk@SD" tvg-name="Channel 5" group-title="Other broadcasters" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1800.png",Channel 5
 http://85.237.89.70:9590/uk-s/Channel-5/index.m3u8
 #EXTINF:-1 tvg-id="ComedyCentral.uk@SD" tvg-name="Comedy Central" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png",Comedy Central
 http://85.237.89.70:9590/uk-s/Comedy-Central-HD/index.m3u8
+#EXTINF:-1 tvg-id="ComedyCentralExtra.uk@SD" tvg-name="Comedy Central Extra" group-title="Other broadcasters" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1813.png",Comedy Central Extra
+http://85.237.89.70:9590/uk-s/Comedy-Central-Extra-HD/index.m3u8
 #EXTINF:-1 tvg-id="DeenTV.uk@SD" tvg-name="Deen TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Zp62Nbd.png",Deen TV
 https://cd198.anystream.uk:9092/iqapp/d33ntv/playlist.m3u8
 #EXTINF:-1 tvg-id="DerTV.uk@SD" tvg-name="Der TV" group-title="Other broadcasters" tvg-logo="https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Der%20TV.jpeg",Der TV
@@ -292,9 +279,6 @@ https://ott.god.tv/live/us/master.m3u8
 https://amg01753-narrativeentert-greatmovies-samsunguk-7z6eh.amagi.tv/playlist/amg01753-narrativeentert-greatmovies-samsunguk/playlist.m3u8
 #EXTINF:-1 tvg-id="GREATromance.uk@UK" tvg-name="GREAT! romance (UK)" group-title="Other broadcasters" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3643.png",GREAT! romance (UK)
 https://amg01753-narrativeentert-greatchristmas-samsunguk-8atls.amagi.tv/playlist/amg01753-narrativeentert-greatchristmas-samsunguk/playlist.m3u8
-#EXTINF:-1 tvg-id="HalaLondon.uk@SD" tvg-name="Hala London" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/bM4VZDH.png",Hala London
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
-https://halalondon-live.ercdn.net/halalondon/halalondon.m3u8
 #EXTINF:-1 tvg-id="HellenicTV.uk@SD" tvg-name="Hellenic TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/NE7ddhC.png",Hellenic TV
 https://l5.cloudskep.com/hellenictv/htv/playlist.m3u8
 #EXTINF:-1 tvg-id="HistoryHit.uk@SD" tvg-name="History Hit" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/ulHoqlP.png",History Hit
@@ -325,6 +309,8 @@ https://live.kanshitv.co.uk/mobile/kanshitvkey.m3u8
 https://hlspackager.akamaized.net/live/DB/KICC_TV/HLS/KICC_TV.m3u8
 #EXTINF:-1 tvg-id="KMTV.uk@SD" tvg-name="KMTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/hRqX1wW.png",KMTV
 https://live.ex.co/content/livestream_3d8e9203-08dc-4422-a32c-5d290031c95b_69dd0b62ebe90e64cc0d383b_standard/livea/main_720p30.m3u8
+#EXTINF:-1 tvg-id="LatestTV.uk@SD" tvg-name="Latest TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Cl1iGEb.jpeg",Latest TV
+https://5a0e89631aa14.streamlock.net/live/LatestTelevision/playlist.m3u8
 #EXTINF:-1 tvg-id="MiracleTV.uk@SD" tvg-name="Miracle TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/pTn8Vc3.png",Miracle TV
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_030/Stream/playlist.m3u8
 #EXTINF:-1 tvg-id="MoonbugKids.uk@SD" tvg-name="Moonbug Kids" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/auecTS3.png",Moonbug Kids
@@ -410,6 +396,8 @@ https://af7a8b4e.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2
 https://488f4ce4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfVGFsa19ITFM/playlist.m3u8
 #EXTINF:-1 tvg-id="TBNUK.uk@SD" tvg-name="TBN UK" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/vFllwLd.png",TBN UK
 https://live-tbn-ssai.simplestreamcdn.com/v1/master/774d979dd66704abea7c5b62cb34c6815fda0d35/tbn-live/manifest.m3u8
+#EXTINF:-1 tvg-id="Teletubbies.uk@SD" tvg-name="Teletubbies" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/J9iWjWL.png",Teletubbies
+https://dv8lsrd8fecw9.cloudfront.net/master.m3u8
 #EXTINF:-1 tvg-id="TheChatShowChannel.uk@SD" tvg-name="The Chat Show Channel" group-title="Other broadcasters" tvg-logo="https://yt3.googleusercontent.com/aQ_vvywmcBt4X1SmeEMgT3uf7bb1Z__I9XVwabeg7RrSSEuIhswMlvwhyi0Wl4PlLHwXufLgOg=s900-c-k-c0x00ffffff-no-rj",The Chat Show Channel
 https://amg00426-lds-amg00426c11-rakuten-uk-3888.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="TheGrahamNortonShow.uk@SD" tvg-name="The Graham Norton Show" group-title="Other broadcasters" tvg-logo="https://image.tmdb.org/t/p/w500/xZkWYamzlT6nFu9MI2Rr6NkjedX.png",The Graham Norton Show
@@ -420,14 +408,6 @@ https://amg01753-narrativeentert-tinypop-samsunguk-hvvb7.amagi.tv/playlist/amg01
 https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(TJCOTT)/index.m3u8
 #EXTINF:-1 tvg-id="TLC.uk@SD" tvg-name="TLC" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png",TLC
 http://85.237.89.70:9590/uk-s/TLC/index.m3u8
-#EXTINF:-1 tvg-id="TNTSports1.uk@SD" tvg-name="TNT Sports 1" group-title="Other broadcasters",TNT Sports 1
-http://57.128.184.116:80/stream/729/index.m3u8
-#EXTINF:-1 tvg-id="TNTSports2.uk@SD" tvg-name="TNT Sports 2" group-title="Other broadcasters",TNT Sports 2
-http://57.128.184.116/stream/730/index.m3u8
-#EXTINF:-1 tvg-id="TNTSports3.uk@SD" tvg-name="TNT Sports 3" group-title="Other broadcasters",TNT Sports 3
-http://57.128.184.116/stream/731/index.m3u8
-#EXTINF:-1 tvg-id="TNTSports4.uk@SD" tvg-name="TNT Sports 4" group-title="Other broadcasters",TNT Sports 4
-http://57.128.184.116/stream/732/index.m3u8
 #EXTINF:-1 tvg-id="TopGear.uk@SD" tvg-name="Top Gear" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/S6Su6QH.png",Top Gear
 https://amg00793-amg00793c5-vizio-us-2666.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbctopgear8minother-vizious/playlist.m3u8
 #EXTINF:-1 tvg-id="TraceUK.uk@HD" tvg-name="Trace UK" group-title="Other broadcasters" tvg-logo="https://a.jsrdn.com/hls/23073/trace-uk/logo_20240627_183320_70.png",Trace UK

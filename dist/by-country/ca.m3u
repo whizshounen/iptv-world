@@ -43,6 +43,8 @@ https://2-fss-2.streamhoster.com/pl_120/206508-3261972-1/playlist.m3u8
 http://cdn8.live247stream.com/canadaone/tv/playlist.m3u8
 #EXTINF:-1 tvg-id="CBCNewsNetwork.ca@SD" tvg-name="CBC News Network" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/SjTdhvJ.png",CBC News Network
 https://aka-live1050.delivery.roku.com/0c24a9ef-e9c3-485c-bf68-3f1ae5ef3e85/t2-origin/out/v1/live.m3u8
+#EXTINF:-1 tvg-id="CBCTelevision.ca@CBOTDT" tvg-name="CBC Television (CBOTDT)" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/v3DJUa8.png",CBC Television (CBOTDT)
+http://204.15.194.229:5004/auto/v5.1
 #EXTINF:-1 tvg-id="CityNewsCalgary.ca@SD" tvg-name="CityNews Calgary" group-title="Other broadcasters" tvg-logo="https://m.media-amazon.com/images/I/51Icdznow+L.png",CityNews Calgary
 https://citynewsregional.akamaized.net/hls/live/1024053/Regional_Live_8/master.m3u8
 #EXTINF:-1 tvg-id="CityNewsEdmonton.ca@SD" tvg-name="CityNews Edmonton" group-title="Other broadcasters" tvg-logo="https://m.media-amazon.com/images/I/51Icdznow+L.png",CityNews Edmonton
@@ -68,6 +70,9 @@ https://eu.streamjo.com/eetlive/eettv.m3u8
 https://hls.erfanhalgheh.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="FEVATV.ca@SD" tvg-name="FEVA TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/QSi0YTS.png",FEVA TV
 https://d3c1w351ahk83d.cloudfront.net/scheduler/scheduleMaster/416.m3u8
+#EXTINF:-1 tvg-id="FightNetwork.ca@SD" tvg-name="Fight Network" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/vlKPZHR.png",Fight Network
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+https://a-cdn.klowdtv.com/live2/fight_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="GamePlus.ca@SD" tvg-name="Game+" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Lj69WbR.png",Game+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 https://a-cdn.klowdtv.com/live2/fntsy_720p/playlist.m3u8
@@ -95,6 +100,8 @@ https://cdn.live247stream.com/hyder/tv/playlist.m3u8
 https://rcavlive-dai.akamaized.net/hls/live/696614/cancbftprem/master.m3u8
 #EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CFHDDT" tvg-name="Ici Radio-Canada Tele (CFHDDT)" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/x0vLIWr.png",Ici Radio-Canada Tele (CFHDDT)
 https://amdici.akamaized.net/hls/live/873426/ICI-Live-Stream/master.m3u8
+#EXTINF:-1 tvg-id="IciRDI.ca@SD" tvg-name="Ici RDI" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/ICI_RDI_logo.svg/960px-ICI_RDI_logo.svg.png",Ici RDI
+http://204.15.194.229:5004/auto/v25.1
 #EXTINF:-1 tvg-id="ICnet1.ca@SD" tvg-name="ICnet 1" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/aeS4Sjv.png",ICnet 1
 https://icnet1hls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="ICnet2.ca@SD" tvg-name="ICnet 2" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Ke5xn4E.png",ICnet 2
@@ -119,8 +126,6 @@ https://rakutenaa-blueskyent-lovepetsemea-rakuten-ikc4q.amagi.tv/playlist/rakute
 https://mhz-samsung-linear-ca.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="MontrealGreekTV.ca@SD" tvg-name="Montreal Greek TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/Y5YnUit.png",Montreal Greek TV
 http://live.greektv.ca/hls1/greektv.m3u8
-#EXTINF:-1 tvg-id="NACTV.ca@SD" tvg-name="NACTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/FzM95rH.png",NACTV
-https://stream2.pivotalelements.com/memfs/2d2e1038-9eb2-44df-a9b9-109de5752f3b_output_0.m3u8
 #EXTINF:-1 tvg-id="NatureTime.ca@SD" tvg-name="NatureTime" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/72JmyjM.png",NatureTime
 https://bamusa-naturetime-emea-eng-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="NatureTime.ca@AU" tvg-name="NatureTime (AU)" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/72JmyjM.png",NatureTime (AU)
@@ -137,9 +142,8 @@ https://2-fss-1.streamhoster.com/pl_122/201748-1431018-1/playlist.m3u8
 https://2-fss-1.streamhoster.com/pl_122/201748-1431018-1/chunklist.m3u8
 #EXTINF:-1 tvg-id="PamirTV.ca@SD" tvg-name="Pamir TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/sCBbBOj.png",Pamir TV
 http://live.stream.cdn.pamirtv.com/ptv/d0dbe915091d400bd8ee7f27f0791303.sdp/index.m3u8
-#EXTINF:-1 tvg-id="PlanetePlusCanada.ca@SD" tvg-name="Planete+ Canada" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/xmwKS1g.png",Planete+ Canada
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=902110
+#EXTINF:-1 tvg-id="PardesiTV.ca@SD" tvg-name="Pardesi TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/CwAdPpZ.jpg",Pardesi TV
+http://stream.pardesitv.online/pardesi/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="PrimeAsiaTV.ca@SD" tvg-name="Prime Asia TV" group-title="Other broadcasters" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Prime_Asia_HD.png",Prime Asia TV
 http://primeasia.selfip.net/Samsung/index.m3u8
 #EXTINF:-1 tvg-id="ProbashiTVNews.ca@SD" tvg-name="Probashi TV News" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/7oTsfQ4.png",Probashi TV News
@@ -155,6 +159,8 @@ http://158.69.124.9:1935/sardaritv/sardaritv/playlist.m3u8
 https://hls.savoir.media/live/stream.m3u8
 #EXTINF:-1 tvg-id="SikhSpiritualCentreRexdale.ca@SD" tvg-name="Sikh Spiritual Centre Rexdale" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/YKXoIsr.png",Sikh Spiritual Centre Rexdale
 https://cdn12.henico.net:8443/live/ssct/index.m3u8
+#EXTINF:-1 tvg-id="SohailTV.ca@SD" tvg-name="Sohail TV" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/dtzjKfT/Sohail-TV.png",Sohail TV
+https://iptv.sohailtv.com/sohail/playlist/index.m3u8
 #EXTINF:-1 tvg-id="StingrayAlternative.ca@SD" tvg-name="Stingray Alternative" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png",Stingray Alternative
 https://lotus.stingray.com/manifest/ose-102ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="StingrayClassicRock.ca@SD" tvg-name="Stingray Classic Rock" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/FBgu8yB.png",Stingray Classic Rock

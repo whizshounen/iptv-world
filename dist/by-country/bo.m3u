@@ -30,8 +30,12 @@ https://edge.enhdtv.com/aynitv/index.m3u8
 http://190.181.61.93:8000/play/a001/index.m3u8
 #EXTINF:-1 tvg-id="Bolivision.bo@LaPaz" tvg-name="Bolivision (LaPaz)" group-title="Other broadcasters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/75/Bolivisi%C3%B3n2025.png",Bolivision (LaPaz)
 http://190.181.61.93:8000/play/a00j/index.m3u8
+#EXTINF:-1 tvg-id="CadenaA.bo@LaPaz" tvg-name="Cadena A (LaPaz)" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/BxQPPAA.png",Cadena A (LaPaz)
+http://190.181.61.93:8000/play/a00k/index.m3u8
 #EXTINF:-1 tvg-id="CanalGuiaABE.bo@SD" tvg-name="Canal Guia ABE" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/NAvMyZK.png",Canal Guia ABE
 http://190.181.61.93:8000/play/a00q/index.m3u8
+#EXTINF:-1 tvg-id="CEACOMTV.bo@SD" tvg-name="CEACOM TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/hutdRfk.png",CEACOM TV
+https://eu1.servers10.com:8081/ceacom/index.m3u8
 #EXTINF:-1 tvg-id="CineramaTelevision.bo@SD" tvg-name="Cinerama Television" group-title="Other broadcasters" tvg-logo="https://play-lh.googleusercontent.com/RJ49IeJve4VPALBXqrqJGeAYOEoLQIZZ4zWwtJhofisng6ZYwGemZ-VXCx9ZQ-u7fw",Cinerama Television
 https://tv.cineramatvbo.com/hls/stream.m3u8
 #EXTINF:-1 tvg-id="ConectatelTV.bo@SD" tvg-name="Conectatel TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/eLf026p.jpeg",Conectatel TV
@@ -46,6 +50,8 @@ http://190.181.61.93:8000/play/a00p/index.m3u8
 https://st.deltaboliviainstitucion.org:3778/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="DmodaChannel.bo@SD" tvg-name="Dmoda Channel" group-title="Other broadcasters" tvg-logo="https://dmoda.com.bo/wp-content/uploads/2025/07/09-LOGO-EN-BLANCO-LIGHT-380-X-180-pixeles.png",Dmoda Channel
 https://master.tucableip.com/dmoda/index.m3u8
+#EXTINF:-1 tvg-id="DTPlay.bo@SD" tvg-name="DT Play" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/2nVIjho.png",DT Play
+https://stmv1.deportetotal.com.bo/demo/demo/playlist.m3u8
 #EXTINF:-1 tvg-id="ELDEBER.bo@SD" tvg-name="EL DEBER" group-title="Other broadcasters" tvg-logo="https://www.trabajopolis.bo/attachment/images/cw600_ch315_sw585_sh300_clfff_q100_id618378_8e3aaf1db590f10.jpeg",EL DEBER
 https://master.tucableip.com/eldebertv/index.m3u8
 #EXTINF:-1 tvg-id="EnVivoTV.bo@SD" tvg-name="En Vivo TV" group-title="Other broadcasters" tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/d3971ef0-0005-4a40-a152-390ce681a7a7-profile_image-150x150.png",En Vivo TV
@@ -62,8 +68,12 @@ https://master.tucableip.com/ftvhd/index.m3u8
 http://190.181.61.93:8000/play/a00i/index.m3u8
 #EXTINF:-1 tvg-id="GoGoPlayTV.bo@SD" tvg-name="GoGoPlayTV" group-title="Other broadcasters" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/ba/Gogoplay_TV.jpg",GoGoPlayTV
 https://183.giatvcdn.com/giatv/giatv-NEOGOGOPLAY/NEOGOGOPLAY/playlist.m3u8
+#EXTINF:-1 tvg-id="ImperialTV.bo@SD" tvg-name="Imperial TV" group-title="Other broadcasters" tvg-logo="https://i.ibb.co/8XHSVWY/IMG-20210613-153444.png",Imperial TV
+https://tv.centaurychile.com/imperial/streams/EnCyCiwNLsqEQ2kv2852222720686498.m3u8
 #EXTINF:-1 tvg-id="InteractivoTelevision.bo@SD" tvg-name="Interactivo Television" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/sGOSDo2.jpeg",Interactivo Television
 https://mist89.homestreamiptv.com/hls/interactivotv2/index.m3u8
+#EXTINF:-1 tvg-id="LaExitosaTVRiberalta.bo@SD" tvg-name="La Exitosa TV Riberalta" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/LnF0zWB.png",La Exitosa TV Riberalta
+https://ares.disfrutaenlared.com:1936/exitosa/exitosa/playlist.m3u8
 #EXTINF:-1 tvg-id="MegaTVYacuiba.bo@SD" tvg-name="MegaTV Yacuiba" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/wAw2XJJ.png",MegaTV Yacuiba
 https://edge.enhdtv.com/8220/index.m3u8
 #EXTINF:-1 tvg-id="PalenqueTV.bo@SD" tvg-name="Palenque TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/wAIBvaO.png",Palenque TV
@@ -82,6 +92,10 @@ https://streamlov.alsolnet.com/grupocentrobo/live/playlist.m3u8
 https://ares.disfrutaenlared.com:1936/clasica/clasica/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioKollasuyo.bo@SD" tvg-name="Radio Kollasuyo" group-title="Other broadcasters" tvg-logo="https://kollasuyobucket.s3.amazonaws.com/wp_files/2022/08/01/rk-white-500.png",Radio Kollasuyo
 https://azura2.bitstreaming.net/hls/kollasuyo3/live.m3u8
+#EXTINF:-1 tvg-id="RadioMegaTVAmazonia.bo@SD" tvg-name="Radio Mega TV Amazonia" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/yzSNWZ3.png",Radio Mega TV Amazonia
+https://ares.disfrutaenlared.com:1936/megatv/megatv/playlist.m3u8
+#EXTINF:-1 tvg-id="RadioTVMega.bo@SD" tvg-name="Radio TV Mega" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/pwRhOHB.png",Radio TV Mega
+https://183.giatvcdn.com/ssh101/ssh101/radiotvmega26/playlist.m3u8
 #EXTINF:-1 tvg-id="RedCCTV.bo@SD" tvg-name="Red CCTV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/YC5FRmq.png",Red CCTV
 https://ares.disfrutaenlared.com:1936/redcctv/redcctv/playlist.m3u8
 #EXTINF:-1 tvg-id="RedTVShop.bo@SD" tvg-name="Red TV Shop" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/I7yB176.png",Red TV Shop
@@ -96,6 +110,11 @@ http://186.33.57.100:8000/play/a2sn/index.m3u8
 https://59d39900ebfb8.streamlock.net/rytqrolive/rytqrolive/playlist.m3u8
 #EXTINF:-1 tvg-id="SigloXXITV.bo@SD" tvg-name="Siglo XXI TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/d1N2WzD.png",Siglo XXI TV
 http://190.181.61.93:8000/play/a00b/index.m3u8
+#EXTINF:-1 tvg-id="SPCCanal15.bo@SD" tvg-name="SPC Canal 15" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/8GzjELt.jpeg",SPC Canal 15
+https://183.giatvcdn.com/giatv/giatv-1762252013SPC/1762252013SPC/playlist.m3u8
+#EXTINF:-1 tvg-id="SucremantaTV.bo@SD" tvg-name="Sucremanta TV" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/noN0Yhe.png",Sucremanta TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+https://183.giatvcdn.com/ssh101/ssh101/ok2026/playlist.m3u8
 #EXTINF:-1 tvg-id="TDTMultimedia.bo@SD" tvg-name="TDT Multimedia" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/JkCywl5.png",TDT Multimedia
 https://video01.brascast.com/juan6318/juan6318/playlist.m3u8
 #EXTINF:-1 tvg-id="TELE6.bo@SD" tvg-name="TELE 6" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/p7tt72X.png",TELE 6

@@ -130,6 +130,8 @@ https://livestar.siliconweb.com/starvod/star_int/star_int.m3u8
 https://telmaco-cdn.akamaized.net/starcgr/default/index.m3u8
 #EXTINF:-1 tvg-id="SyrosTV1.gr@SD" tvg-name="Syros TV1" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/arQe5qS.png",Syros TV1
 https://eco.streams.ovh:1936/syrostv1/syrostv1/playlist.m3u8
+#EXTINF:-1 tvg-id="TopChannel.gr@SD" tvg-name="Top Channel" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/SfV2gJg.png",Top Channel
+https://fr.crystalweb.net:1936/topchannel/topchannel/playlist.m3u8
 #EXTINF:-1 tvg-id="TV100.gr@SD" tvg-name="TV 100" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/OBH2DfE.png",TV 100
 https://gwebstream.net/hls/master.m3u8
 #EXTINF:-1 tvg-id="TVCreta.gr@SD" tvg-name="TV Creta" group-title="Other broadcasters" tvg-logo="https://i.imgur.com/CpIeJyt.png",TV Creta
